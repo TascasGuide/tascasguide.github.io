@@ -81,7 +81,7 @@ export function placeShareTexts(
   return {
     title: `${place.name}, ${town} — ${SITE_NAME}`,
     description: trimText(
-      `${TYPE_LABEL[place.type]} em ${where}. ${place.dishes.slice(0, 3).join(", ")}.`,
+      `${TYPE_LABEL[place.type]}, ${where}. ${place.dishes.slice(0, 3).join(", ")}.`,
     ),
   };
 }

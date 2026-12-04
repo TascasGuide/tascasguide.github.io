@@ -131,6 +131,25 @@ test.describe("offline", () => {
     await context.setOffline(false);
   });
 
+  test("a shared link still opens its house once the guide is stored on the device", async ({
+    page,
+  }) => {
+    const house = PLACES[0];
+    if (!house) throw new Error("the guide data is empty");
+    await openApp(page);
+    await expect
+      .poll(() => page.evaluate(() => navigator.serviceWorker.controller !== null))
+      .toBe(true);
+    // The worker must leave the small share pages alone: they are what forwards to the house.
+    await page.goto(`/casa/${house.id}/`);
+    await expect(page).toHaveURL(new RegExp(`/#/casa/${house.id}$`));
+    await expect(page.locator(".detail h1")).toHaveText(house.name);
+    await page.goto("/moto/?de=41.1496,-8.6109,Porto&para=41.3006,-7.7441,Vila%20Real&d=10");
+    await expect(page).toHaveURL(/\/#\/moto\?de=41\.1496/);
+    await page.goto("/rotas/");
+    await expect(page).toHaveURL(/\/#\/rotas$/);
+  });
+
   test("a new version is offered, not forced", async ({ page }) => {
     await openApp(page);
     await expect

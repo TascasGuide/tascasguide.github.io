@@ -55,6 +55,10 @@ export default defineConfig({
         // they redirect into index.html, which the visitor then caches. Precaching them too
         // would only grow the install for nothing, so the service worker ignores them.
         globIgnores: ["casa/**", "rotas/**", "moto/**"],
+        // And it must not answer for them either: a returning visitor who taps a shared link
+        // has to reach the door mat itself, which forwards to the right house. Without this the
+        // offline fallback would hand over index.html at the door mat's address, with no house.
+        navigateFallbackDenylist: [/\/(?:casa|rotas|moto)\//],
         // index.html carries the whole guide, fonts included.
         maximumFileSizeToCacheInBytes: 6_000_000,
         // The single-file build has no hashed asset folder, and the plugin's default then treats

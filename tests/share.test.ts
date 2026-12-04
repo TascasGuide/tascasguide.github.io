@@ -84,7 +84,7 @@ describe("share texts", () => {
     expect(xico).toBeDefined();
     const texts = placeShareTexts(xico!);
     expect(texts.title).toBe(`Casa dos Presuntos "Xico", Porto — Tascas do Norte`);
-    expect(texts.description).toContain("Tasca e petiscos em Porto.");
+    expect(texts.description).toContain("Tasca e petiscos, Porto.");
     expect(texts.description).toContain("Rojões, salpicão de Cinfães, sandes de presunto.");
     expect(texts.description.length).toBeLessThanOrEqual(DESCRIPTION_MAX);
   });
