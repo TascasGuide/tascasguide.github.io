@@ -143,8 +143,9 @@ svg {
   white-space: nowrap;
 }
 
+/* Stronger than the display of whatever the element also is (a button, a link). */
 .only-mobile {
-  display: none;
+  display: none !important;
 }
 
 /* ---------- Type ---------- */
@@ -191,6 +192,12 @@ svg {
 
 .textlink:hover {
   text-decoration-thickness: 2px;
+}
+
+/* A text link that is a button on its own line: same look, a taller area to press. */
+button.textlink {
+  padding-block: 9px;
+  margin-block: -9px;
 }
 
 .sep {
@@ -356,7 +363,9 @@ svg {
   padding-bottom: 56px;
 }
 
-.detail h1:focus {
+.detail h1:focus,
+.detail .empty__title:focus,
+.panel__scroll:focus {
   outline: none;
 }
 
@@ -667,6 +676,8 @@ select option {
   display: flex;
   align-items: center;
   gap: 9px;
+  /* The whole line is the target, and 20px of text is too little to hit with a thumb. */
+  min-height: 36px;
   font-size: 13.5px;
   font-weight: 500;
   cursor: pointer;
@@ -1170,6 +1181,10 @@ input[type="checkbox"]:checked {
 
 .notices li {
   padding: 8px 0;
+}
+
+.notices .actions {
+  margin: 10px 0 2px;
 }
 
 .notices li + li {
@@ -2183,7 +2198,7 @@ textarea.input {
   }
 
   .only-mobile {
-    display: inline-grid;
+    display: inline-grid !important;
   }
 
   .app {
@@ -2250,6 +2265,11 @@ textarea.input {
 
   .app.is-map .panel {
     visibility: hidden;
+  }
+
+  /* Above the map button, which sits in the same spot. */
+  .toasts {
+    bottom: calc(var(--tabs) + 70px);
   }
 
   .map-toggle {
@@ -2390,8 +2410,19 @@ textarea.input {
     padding-bottom: 64px;
   }
 
+  /* Room to scroll the last links clear of the floating map button. */
+  .colophon {
+    padding-bottom: 84px;
+  }
+
   .facets {
     grid-template-columns: 1fr;
+  }
+
+  /* Open, the filters are taller than half a phone screen: pinned, they would leave a
+     sliver of list. They scroll away with the page until they are closed again. */
+  .filters.is-open {
+    position: static;
   }
 
   .row {
@@ -2429,6 +2460,44 @@ textarea.input {
 
   .detail {
     padding-bottom: 40px;
+  }
+
+  .check {
+    min-height: 44px;
+  }
+}
+
+/* A phone turned sideways, as on a handlebar mount: wide but very short. The header, the
+   tiled band and the tabs would leave a strip for the content, so they shrink, and the
+   search bar scrolls away with the page instead of staying on top of the list. */
+@media (max-width: 860px) and (max-height: 500px) {
+  :root {
+    --bar: 44px;
+    --tabs: calc(44px + env(safe-area-inset-bottom));
+  }
+
+  /* Kept as a thin rule: removing it would shift the rows of the page grid. */
+  .frieze {
+    height: 0;
+    border-bottom: 0;
+  }
+
+  .brand__name {
+    font-size: 21px;
+  }
+
+  .nav--tabs .nav__item {
+    flex-direction: row;
+    gap: 7px;
+  }
+
+  .filters {
+    position: static;
+  }
+
+  .map-toggle {
+    height: 38px;
+    bottom: calc(var(--tabs) + 10px);
   }
 }
 

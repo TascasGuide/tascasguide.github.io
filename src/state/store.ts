@@ -19,6 +19,7 @@ import {
   straightRide,
 } from "../domain/moto.ts";
 import { alongPath, pathKm } from "../domain/path.ts";
+import { positionAge } from "../domain/position.ts";
 import type { Stored, Theme } from "../domain/persist.ts";
 import { parseStored, serializeStored, STORAGE_KEY } from "../domain/persist.ts";
 import type { TravelMode } from "../domain/route.ts";
@@ -38,6 +39,19 @@ export const loc = signal<Loc>(initialLoc);
 export const filters = signal<Filters>(
   initialLoc.view === "explore" ? initialLoc.filters : { ...DEFAULT_FILTERS },
 );
+
+/** Phones show either the list or the map. */
+export const mobileMapOpen = signal(false);
+
+export type Section = "explore" | "routes" | "moto" | "saved" | "about";
+
+/** The top-level section a screen belongs to: what the navigation highlights. */
+export function sectionOf(view: BaseLoc["view"]): Section {
+  if (view === "route" || view === "my-route") return "routes";
+  if (view === "road") return "moto";
+  if (view === "suggest") return "about";
+  return view;
+}
 
 /** The ride being planned. Kept while the person looks at other screens. */
 export const plan = signal<Plan>(
@@ -62,6 +76,11 @@ function depth(): number {
 }
 
 function accept(next: Loc): void {
+  // Arriving in another section (also by the back button) leaves the phone map behind. Opening a
+  // house, or closing it back onto its own screen, keeps the map as the person left it.
+  if (next.view !== "place" && sectionOf(next.view) !== sectionOf(base.value.view)) {
+    mobileMapOpen.value = false;
+  }
   loc.value = next;
   if (next.view !== "place") base.value = next;
   if (next.view === "explore" && filtersToQuery(next.filters) !== filtersToQuery(filters.value)) {
@@ -77,6 +96,9 @@ window.addEventListener("popstate", syncFromUrl);
 window.addEventListener("hashchange", syncFromUrl);
 
 export function go(next: Loc, options: { replace?: boolean } = {}): void {
+  // Any deliberate move to another screen (the brand link, a toast action, the section links)
+  // brings the phone back to the list. `replace` is how a house closes onto its own screen.
+  if (!options.replace && next.view !== "place") mobileMapOpen.value = false;
   const hash = toHash(next);
   if (options.replace) {
     window.history.replaceState({ depth: depth() }, "", hash);
@@ -90,7 +112,22 @@ export function goExplore(): void {
   go({ view: "explore", filters: filters.value });
 }
 
+/** The control that opened the house page, so closing it can put keyboard focus back there. */
+let opener: HTMLElement | null = null;
+
+/** Hands over (once) the control that opened the current house page, if there was one. */
+export function takeOpener(): HTMLElement | null {
+  const found = opener;
+  opener = null;
+  return found;
+}
+
 export function openPlace(id: string): void {
+  // Only the first house of a visit counts: "Perto daqui" hops should still return to the list row.
+  if (loc.value.view !== "place") {
+    const focused = document.activeElement;
+    opener = focused instanceof HTMLElement && focused !== document.body ? focused : null;
+  }
   // Moving between houses replaces the entry, so "back" always returns to the list underneath.
   go({ view: "place", id }, { replace: loc.value.view === "place" });
 }
@@ -287,23 +324,42 @@ export function optimizeMyRoute(): void {
 export const userLocation = signal<LatLon | null>(null);
 export const locating = signal(false);
 
+/** When `userLocation` was taken (epoch ms); only read together with it. */
+let locationTakenAt = 0;
+let locateRequest: Promise<LatLon | null> | null = null;
+
 export function locate(): Promise<LatLon | null> {
-  if (userLocation.value) return Promise.resolve(userLocation.value);
+  const known = userLocation.value;
+  // A position is only good for a few minutes: the rider may be 100 km away by now.
+  if (known && positionAge(locationTakenAt, Date.now()) === "fresh") return Promise.resolve(known);
   if (!("geolocation" in navigator)) {
     notify("Este navegador não dá acesso à localização.");
     return Promise.resolve(null);
   }
+  // One question at a time: a second tap while the device is still looking joins the first.
+  if (locateRequest) return locateRequest;
   locating.value = true;
-  return new Promise((resolve) => {
+  locateRequest = new Promise<LatLon | null>((resolve) => {
     navigator.geolocation.getCurrentPosition(
       (position) => {
         const here = { lat: position.coords.latitude, lon: position.coords.longitude };
         userLocation.value = here;
+        locationTakenAt = Date.now();
         locating.value = false;
+        locateRequest = null;
         resolve(here);
       },
       (error) => {
         locating.value = false;
+        locateRequest = null;
+        const previous = userLocation.value;
+        // A recent fix survives a failed refresh, and the person is told it is the old one.
+        if (previous && positionAge(locationTakenAt, Date.now()) !== "stale") {
+          notify("Não foi possível atualizar a tua localização. Fica a última que tínhamos.");
+          resolve(previous);
+          return;
+        }
+        userLocation.value = null;
         notify(
           error.code === error.PERMISSION_DENIED
             ? "Sem permissão para usar a localização. Podes ativá-la nas definições do navegador."
@@ -311,9 +367,10 @@ export function locate(): Promise<LatLon | null> {
         );
         resolve(null);
       },
-      { enableHighAccuracy: false, timeout: 10_000, maximumAge: 300_000 },
+      { enableHighAccuracy: false, timeout: 10_000, maximumAge: 30_000 },
     );
   });
+  return locateRequest;
 }
 
 export async function sortByNearest(): Promise<void> {
@@ -340,12 +397,12 @@ const rideKey = computed(() => {
 
 let rideRequest: AbortController | null = null;
 
-effect(() => {
-  const key = rideKey.value;
+/** Asks for the ride of the current plan, dropping any request still in the air. */
+function startRide(): void {
   rideRequest?.abort();
   rideRequest = null;
   const { from, to, backRoads } = plan.peek();
-  if (key === "" || !from || !to) {
+  if (!from || !to) {
     ride.value = { status: "idle" };
     return;
   }
@@ -362,7 +419,18 @@ effect(() => {
       if (!controller.signal.aborted) ride.value = { status: "ready", ride: found };
     })
     .catch(() => undefined);
+}
+
+effect(() => {
+  // Only a change of start, end or road type asks again; the rest of the plan is read untracked.
+  void rideKey.value;
+  startRide();
 });
+
+/** "Tentar de novo": the routing server did not answer, ask it once more. */
+export function retryRide(): void {
+  startRide();
+}
 
 export interface RideStop {
   place: Place;
@@ -409,9 +477,6 @@ export const hoveredId = signal<string | null>(null);
 /** When on, the list only shows what is inside the visible map. */
 export const boundsOnly = signal(false);
 export const mapBounds = signal<Bounds | null>(null);
-
-/** Phones show either the list or the map. */
-export const mobileMapOpen = signal(false);
 
 export type MapFocus =
   { kind: "fit"; tick: number } | { kind: "point"; at: LatLon; zoom: number; tick: number };

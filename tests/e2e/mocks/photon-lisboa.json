@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "geometry": { "coordinates": [-9.1365919, 38.7077507] },
+      "properties": { "name": "Lisboa", "county": "Lisboa", "countrycode": "PT" }
+    },
+    {
+      "geometry": { "coordinates": [-9.1630319, 38.8871372] },
+      "properties": { "name": "Lisboa VOR-DME", "county": "Lisboa", "countrycode": "PT" }
+    },
+    {
+      "geometry": { "coordinates": [-9.1512778, 38.7760344] },
+      "properties": { "name": "Alta de Lisboa", "county": "Lisboa", "countrycode": "PT" }
+    },
+    {
+      "geometry": { "coordinates": [-9.1550947, 38.7258933] },
+      "properties": {
+        "name": "Ritz Four Seasons Hotel Lisboa",
+        "county": "Lisboa",
+        "countrycode": "PT"
+      }
+    },
+    {
+      "geometry": { "coordinates": [-7.940931, 40.5059403] },
+      "properties": { "name": "Póvoa de Lisboa", "county": "Viseu", "countrycode": "PT" }
+    },
+    {
+      "geometry": { "coordinates": [-7.816708, 38.17183] },
+      "properties": { "name": "Herdade da Lisboa", "county": "Beja", "countrycode": "PT" }
+    }
+  ]
+}

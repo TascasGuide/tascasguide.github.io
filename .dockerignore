@@ -5,3 +5,5 @@ dist
 research
 *.log
 tascas-norte.html
+test-results
+playwright-report

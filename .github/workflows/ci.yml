@@ -49,3 +49,31 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: docker build -t tascas-norte .
+
+  # The whole guide in real browsers (Chrome, Firefox and Safari's engine) at six window
+  # sizes, against the local stack: the built page, the reviews API and its database.
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 10 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright install --with-deps chromium firefox webkit
+      - run: docker compose up --build -d
+      - name: Wait for the page and the API
+        run: |
+          curl --fail --silent --retry 40 --retry-delay 3 --retry-all-errors -o /dev/null http://localhost:8080/
+          curl --fail --silent --retry 40 --retry-delay 3 --retry-all-errors -o /dev/null "http://localhost:3001/reviews?select=id&limit=1"
+      - run: pnpm exec playwright test
+        env:
+          E2E_WORKERS: 4
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-results
+          path: test-results
+          retention-days: 7

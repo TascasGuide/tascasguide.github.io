@@ -1,7 +1,7 @@
 # Tascas do Norte
 
 A pocket guide to cheap, traditional places to eat from Coimbra northwards, plus a few across
-the Galician border: 204 houses in 93 towns.
+the Galician border: 203 houses in 93 towns.
 
 - **Explore**: search, filters, a map, "near me", saved and visited lists.
 - **Routes**: six ready-made routes and a builder for your own, with Google Maps and GPX export.
@@ -38,6 +38,23 @@ Quality gates, all run by CI:
 pnpm lint && pnpm typecheck && pnpm test && pnpm build
 DATABASE_URL=postgres://app:app@localhost:5433/app pnpm test:db   # needs `docker compose up db`
 ```
+
+**Browser tests.** `tests/e2e` drives the built guide with Playwright in Chrome, Firefox and
+Safari's engine at six window sizes (360, 390, 768, 1024, 1366 and 1920 px wide). Every test
+runs at 390 and 1366; the other sizes run the layout checks. They need the local stack and
+never touch the production reviews database; the public map, routing and town-search servers
+are replaced by stand-ins.
+
+```sh
+docker compose up --build -d                 # page on :8080, reviews API on :3001, database on :5433
+pnpm exec playwright install chromium firefox
+pnpm test:e2e                                # Chrome and Firefox
+pnpm test:e2e --project=chromium-390         # one browser at one size
+pnpm test:e2e:webkit                         # Safari's engine, inside Playwright's Docker image
+```
+
+Rebuild the `web` container after changing `src/`: the tests run against the built page, not
+the dev server.
 
 ## Hosting, for free
 
@@ -78,6 +95,31 @@ openstreetmap.de (motorcycle routing) and Photon (town search). The last two are
 with no guarantees; when routing does not answer, the planner falls back to a straight line and
 says so.
 
+## Link previews
+
+Pasting a link into WhatsApp, Telegram, X, Slack or iMessage shows a card with an image, a title
+and a text. The crawlers behind those cards do not run JavaScript and never see the URL hash, so
+the build gives them something to read, all static and free:
+
+- `public/og.png` — the card image, 1200×630, drawn as the cover of the printed guide. Its source
+  is `scripts/og-image.html`; regenerate with `npx -y pnpm@10 og:image` (renders it with the system
+  Chromium, no network needed: the fonts come from node_modules).
+- One tiny page per shareable screen — `casa/<id>/`, `rotas/<id>/`, `rotas/`, `moto/` and
+  `moto/<road-id>/` — emitted at build time by the plugin in `scripts/share-pages.ts`. Each carries
+  its own title, description and address and redirects straight into the app with a relative path,
+  so the same files work at the site root, under a sub-folder and on localhost. The service worker
+  does not precache them; they are door mats for crawlers, not for visitors.
+- The preview tags of the main page that need an absolute address (`og:url`, `og:image`,
+  `twitter:image`, canonical) are filled in at build time from `VITE_SITE_URL` in
+  `.env.production`. Builds without it (local, Docker) simply leave those tags out rather than
+  emit broken values.
+
+Honest limits: a shared ride plan (`moto/?de=…&para=…`) lands on the right plan in the app, but its
+card is the generic planner card — the plan travels in the query and the image and text cannot
+change per link without a server. Personal routes and the saved list have no card of their own and
+show the guide's. And the apps cache previews for days: after a change, old cards keep circulating
+until each app re-fetches (WhatsApp is the slowest).
+
 ## Layout
 
 | Path                   | What it holds                                                                                                       |
@@ -85,6 +127,7 @@ says so.
 | `src/data/places.json` | The guide itself, one house per line. Validated at startup.                                                         |
 | `src/data/roads.json`  | Riding roads: text, waypoints and the line of each road.                                                            |
 | `src/data/routes.ts`   | The six curated routes (lists of place ids per day).                                                                |
+| `scripts/`             | The preview-card source (`og-image.html`) and the build plugin that writes the tiny share pages.                    |
 | `src/domain/`          | Pure logic: schemas, filtering, distances, route and corridor maths, GPX, URL and storage formats, form validation. |
 | `src/api/`             | The three network clients: reviews (PostgREST), routing (Valhalla), town search (Photon).                           |
 | `src/state/`           | App state (signals), routing between screens, saved lists, install prompt.                                          |

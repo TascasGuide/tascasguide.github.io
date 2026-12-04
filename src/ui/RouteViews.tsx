@@ -11,7 +11,7 @@ import {
   X,
 } from "lucide-preact";
 import { Fragment } from "preact";
-import { PLACES, placesOf } from "../data/index.ts";
+import { PLACES, PLACE_BY_ID, placesOf } from "../data/index.ts";
 import type { CuratedRoute } from "../data/routes.ts";
 import { ROUTE_BY_ID, ROUTES } from "../data/routes.ts";
 import { DEFAULT_FILTERS } from "../domain/filter.ts";
@@ -308,10 +308,24 @@ export function RouteDetailView({ id }: { id: string }) {
           type="button"
           class="btn"
           onClick={() => {
+            const before = myRoute.value;
+            const modeBefore = myRouteMode.value;
             setRoute(allStops);
             myRouteMode.value = route.mode;
             go({ view: "my-route", shared: null });
-            notify("Copiada para a tua rota. Podes tirar, juntar e reordenar paragens.");
+            notify(
+              "Copiada para a tua rota. Podes tirar, juntar e reordenar paragens.",
+              // It replaces whatever route was there: offer the way back.
+              before.length > 0
+                ? {
+                    label: "Anular",
+                    run: () => {
+                      setRoute(before);
+                      myRouteMode.value = modeBefore;
+                    },
+                  }
+                : undefined,
+            );
           }}
         >
           Usar como base da minha rota
@@ -346,6 +360,8 @@ export function MyRouteView({ shared }: { shared: string[] | null }) {
   const stops = placesOf(ids);
   const stats = routeStats(stops, mode);
   const savedCount = saved.value.length;
+  // A link whose houses have all left the guide: nothing to show, nothing to save.
+  const noneKnown = isShared && stops.length === 0;
 
   return (
     <div class="page">
@@ -365,19 +381,26 @@ export function MyRouteView({ shared }: { shared: string[] | null }) {
         )}
       </header>
 
-      {isShared && (
+      {isShared && !noneKnown && (
         <div class="banner">
           <p>Esta rota veio num link e ainda não está guardada neste dispositivo.</p>
           <button
             type="button"
             class="btn btn--primary"
             onClick={() => {
-              setRoute(shared);
+              const before = myRoute.value;
+              const known = shared.filter((id) => PLACE_BY_ID.has(id));
               go({ view: "my-route", shared: null }, { replace: true });
+              // A link to houses that have all left the guide must not empty the route
+              // the person already has.
+              if (known.length === 0) {
+                notify("Nenhuma destas casas está no guia.");
+                return;
+              }
+              setRoute(known);
               notify(
-                myRoute.value.length > 0
-                  ? "Guardada como a tua rota."
-                  : "Nenhuma destas casas está no guia.",
+                "Guardada como a tua rota.",
+                before.length > 0 ? { label: "Anular", run: () => setRoute(before) } : undefined,
               );
             }}
           >
@@ -386,7 +409,17 @@ export function MyRouteView({ shared }: { shared: string[] | null }) {
         </div>
       )}
 
-      {stops.length === 0 ? (
+      {noneKnown ? (
+        <div class="empty">
+          <p class="empty__title">Nenhuma destas casas está no guia.</p>
+          <p>O link pode ser antigo, ou as casas fecharam e saíram da lista.</p>
+          <div class="actions">
+            <Link to={{ view: "my-route", shared: null }} class="btn btn--primary">
+              Ir para a minha rota
+            </Link>
+          </div>
+        </div>
+      ) : stops.length === 0 ? (
         <div class="empty">
           <p class="empty__title">Ainda não tens paragens.</p>
           <p>

@@ -2,7 +2,7 @@ import { useSignal } from "@preact/signals";
 import { Route } from "lucide-preact";
 import { PLACES, placesOf } from "../data/index.ts";
 import { DEFAULT_FILTERS } from "../domain/filter.ts";
-import { go, optimizeMyRoute, saved, setRoute, visited } from "../state/store.ts";
+import { go, myRoute, notify, optimizeMyRoute, saved, setRoute, visited } from "../state/store.ts";
 import { Link, plural } from "./bits.tsx";
 import { PlaceRow } from "./PlaceRow.tsx";
 
@@ -69,9 +69,19 @@ export function SavedView() {
                 type="button"
                 class="btn btn--primary"
                 onClick={() => {
+                  const before = myRoute.value;
                   setRoute(wantIds);
                   optimizeMyRoute();
                   go({ view: "my-route", shared: null });
+                  // It replaces whatever route was there: say so, and offer the way back. This
+                  // toast takes the place of the one from optimizeMyRoute, whose undo would only
+                  // restore the saved order, not the route that was lost.
+                  if (before.length > 0 && before.join() !== myRoute.value.join()) {
+                    notify("Rota feita com os teus guardados. Substituiu a anterior.", {
+                      label: "Anular",
+                      run: () => setRoute(before),
+                    });
+                  }
                 }}
               >
                 <Route size={16} aria-hidden="true" />

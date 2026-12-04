@@ -297,7 +297,9 @@ function setupMap(container: HTMLElement): { map: MapLibreMap; dispose: () => vo
         const first = lastFrameKey === null;
         lastFrameKey = model.frameKey;
         // While the list follows the map, or a house is open, the person is in charge of the view.
-        if (!boundsOnly.peek() && !selected) frame(!first);
+        // "Listar só o que está no mapa" only exists on Explore: elsewhere it must not hold the map still.
+        const listFollowsMap = base.peek().view === "explore" && boundsOnly.peek();
+        if (!listFollowsMap && !selected) frame(!first);
       }
 
       if (selected && selected.id !== lastSelectedId && usable()) {

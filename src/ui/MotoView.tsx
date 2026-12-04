@@ -5,7 +5,7 @@ import type { Detour } from "../domain/moto.ts";
 import { clockOf, DETOURS, GROUP_PACE, isLunchtime, minutesOfDay } from "../domain/moto.ts";
 import { mapsPathUrl } from "../domain/route.ts";
 import type { RideStop } from "../state/store.ts";
-import { plan, ride, rideStops, setPlan } from "../state/store.ts";
+import { plan, retryRide, ride, rideStops, setPlan } from "../state/store.ts";
 import { Link, plural, share } from "./bits.tsx";
 import { gpxPoint, saveGpx } from "./gpxExport.ts";
 import { PlaceRow } from "./PlaceRow.tsx";
@@ -175,6 +175,11 @@ function RideResult() {
           <li>
             <b>Percurso em linha reta.</b> O serviço de rotas não respondeu, por isso as casas e as
             distâncias são medidas à linha reta entre os dois pontos. Tenta de novo daqui a pouco.
+            <div class="actions">
+              <button type="button" class="btn btn--small" onClick={retryRide}>
+                Tentar de novo
+              </button>
+            </div>
           </li>
         </ul>
       )}

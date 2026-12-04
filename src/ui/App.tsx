@@ -10,12 +10,12 @@ import {
   Sun,
 } from "lucide-preact";
 import type { ComponentChildren } from "preact";
-import { useEffect } from "preact/hooks";
+import { useEffect, useRef } from "preact/hooks";
 import { PLACE_BY_ID } from "../data/index.ts";
 import { ROAD_BY_ID } from "../data/roads.ts";
 import { ROUTE_BY_ID } from "../data/routes.ts";
 import type { Loc } from "../domain/url.ts";
-import type { BaseLoc } from "../state/store.ts";
+import type { BaseLoc, Section } from "../state/store.ts";
 import {
   base,
   closePlace,
@@ -27,6 +27,8 @@ import {
   plan,
   results,
   saved,
+  sectionOf,
+  takeOpener,
   toast,
   toggleTheme,
 } from "../state/store.ts";
@@ -39,15 +41,6 @@ import { PlaceDetail, PlaceMissing } from "./PlaceDetail.tsx";
 import { MyRouteView, RouteDetailView, RoutesView } from "./RouteViews.tsx";
 import { SavedView } from "./SavedView.tsx";
 import { SuggestView } from "./SuggestView.tsx";
-
-type Section = "explore" | "routes" | "moto" | "saved" | "about";
-
-function sectionOf(view: BaseLoc["view"]): Section {
-  if (view === "route" || view === "my-route") return "routes";
-  if (view === "road") return "moto";
-  if (view === "suggest") return "about";
-  return view;
-}
 
 function sectionLoc(section: Section): Loc {
   switch (section) {
@@ -220,6 +213,25 @@ export function App() {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
+  // Closing a house returns keyboard focus to what opened it (a list row, a map pin, the "ao
+  // acaso" button). Only when focus was lost with the page: if the person moved on to another
+  // section by its link, that link keeps the focus.
+  const wasPlace = useRef(false);
+  const panel = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const isPlace = current.view === "place";
+    if (wasPlace.current && !isPlace && !mobileMapOpen.peek()) {
+      const active = document.activeElement;
+      if (active === null || active === document.body) {
+        const opener = takeOpener();
+        const target = opener?.isConnected ? opener : panel.current;
+        target?.focus({ preventScroll: true });
+      }
+    }
+    if (!isPlace) takeOpener();
+    wasPlace.current = isPlace;
+  }, [current.view]);
+
   // Each screen keeps its own scroll position; a different route or list starts at the top.
   const scrollKey = at.view === "route" || at.view === "road" ? `${at.view}:${at.id}` : at.view;
 
@@ -229,7 +241,15 @@ export function App() {
       <div class="frieze" aria-hidden="true" />
       <div class="stage">
         <main class="panel">
-          <div class="panel__scroll" key={scrollKey}>
+          {/* A house page covers the list: keep the list out of reach of Tab and screen readers
+              (`inert` is not in Preact's typings yet). */}
+          <div
+            class="panel__scroll"
+            key={scrollKey}
+            ref={panel}
+            tabIndex={-1}
+            {...{ inert: current.view === "place" }}
+          >
             <BaseView at={at} />
           </div>
           {current.view === "place" && (place ? <PlaceDetail place={place} /> : <PlaceMissing />)}

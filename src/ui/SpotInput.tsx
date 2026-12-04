@@ -17,6 +17,7 @@ type Option = { kind: "here" } | { kind: "spot"; spot: Spot };
 
 const MIN_REMOTE_CHARS = 3;
 const REMOTE_DELAY_MS = 320;
+const FINDING_TEXT = "A localizar…";
 
 /**
  * A town picker: type a name and choose from the list. Towns of the guide are matched at once,
@@ -28,6 +29,8 @@ export function SpotInput({ label, placeholder, value, onPick }: SpotInputProps)
   const open = useSignal(false);
   const active = useSignal(0);
   const remote = useSignal<Spot[]>([]);
+  // "Onde estou agora" can take up to ten seconds to answer: say so in the field meanwhile.
+  const finding = useSignal(false);
   const input = useRef<HTMLInputElement>(null);
 
   // The plan can change from outside (a shared link, the swap button): show what it holds.
@@ -35,7 +38,7 @@ export function SpotInput({ label, placeholder, value, onPick }: SpotInputProps)
     text.value = value?.name ?? "";
   }, [value, text]);
 
-  const query = text.value.trim();
+  const query = finding.value ? "" : text.value.trim();
   useEffect(() => {
     remote.value = [];
     if (query.length < MIN_REMOTE_CHARS || query === value?.name) return;
@@ -61,14 +64,23 @@ export function SpotInput({ label, placeholder, value, onPick }: SpotInputProps)
     ...spots.map((spot): Option => ({ kind: "spot", spot })),
   ];
 
+  // The highlighted option can point past the end when the list shrinks (typing, clearing,
+  // refocusing): always read it through this, never `active.value` directly.
+  const current = Math.min(active.value, options.length - 1);
+
   const choose = (option: Option): void => {
     open.value = false;
+    active.value = 0;
     if (option.kind === "spot") {
       onPick(option.spot);
       return;
     }
+    finding.value = true;
+    text.value = FINDING_TEXT;
     void locate().then((here) => {
+      finding.value = false;
       if (here) onPick({ ...here, name: "Onde estou" });
+      else text.value = value?.name ?? "";
     });
   };
 
@@ -77,11 +89,11 @@ export function SpotInput({ label, placeholder, value, onPick }: SpotInputProps)
       event.preventDefault();
       open.value = true;
       const step = event.key === "ArrowDown" ? 1 : -1;
-      active.value = (active.value + step + options.length) % options.length;
+      active.value = (current + step + options.length) % options.length;
     } else if (event.key === "Enter" && open.value) {
       event.preventDefault();
       // With something typed, Enter takes the first real match rather than "where I am".
-      const option = options[active.value === 0 && spots.length > 0 ? 1 : active.value];
+      const option = options[current === 0 && spots.length > 0 ? 1 : current];
       if (option) choose(option);
     } else if (event.key === "Escape" && open.value) {
       event.stopPropagation();
@@ -103,7 +115,8 @@ export function SpotInput({ label, placeholder, value, onPick }: SpotInputProps)
           aria-expanded={open.value}
           aria-controls={`${id}-list`}
           aria-autocomplete="list"
-          aria-activedescendant={open.value ? `${id}-${active.value}` : undefined}
+          aria-activedescendant={open.value ? `${id}-${current}` : undefined}
+          aria-busy={finding.value}
           autocomplete="off"
           spellcheck={false}
           enterkeyhint="search"
@@ -111,12 +124,13 @@ export function SpotInput({ label, placeholder, value, onPick }: SpotInputProps)
           value={text.value}
           onFocus={(event) => {
             open.value = true;
+            active.value = 0;
             event.currentTarget.select();
           }}
           onBlur={() => {
             open.value = false;
             // Leaving half a word behind would look like a choice: put back what is selected.
-            text.value = value?.name ?? "";
+            if (!finding.value) text.value = value?.name ?? "";
           }}
           onInput={(event) => {
             text.value = event.currentTarget.value;
@@ -140,6 +154,9 @@ export function SpotInput({ label, placeholder, value, onPick }: SpotInputProps)
           </button>
         )}
       </div>
+      <span class="sr-only" role="status">
+        {finding.value ? FINDING_TEXT : ""}
+      </span>
       {open.value && (
         <ul class="spot__list" id={`${id}-list`} role="listbox" aria-label={label}>
           {options.map((option, index) => (
@@ -147,13 +164,13 @@ export function SpotInput({ label, placeholder, value, onPick }: SpotInputProps)
               key={option.kind === "here" ? "here" : option.spot.name}
               id={`${id}-${index}`}
               role="option"
-              aria-selected={index === active.value}
-              class={index === active.value ? "is-active" : ""}
-              // mousedown, not click: the input's blur would close the list before a click lands.
-              onMouseDown={(event) => {
-                event.preventDefault();
-                choose(option);
-              }}
+              aria-selected={index === current}
+              class={index === current ? "is-active" : ""}
+              // Choosing happens on click, so a screen reader's click (which sends no mousedown)
+              // works too. The mousedown only keeps focus in the input: its blur would close the
+              // list before the click lands.
+              onMouseDown={(event) => event.preventDefault()}
+              onClick={() => choose(option)}
               onMouseEnter={() => {
                 active.value = index;
               }}

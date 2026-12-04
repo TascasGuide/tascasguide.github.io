@@ -73,9 +73,12 @@ export function parseHash(hash: string): Loc {
 
   if (head === "casa" && ID_PATTERN.test(tail)) return { view: "place", id: tail };
   if (head === "rotas" && tail === "minha") {
-    const shared = parseList(new URLSearchParams(query).get("s")).filter((id) =>
-      ID_PATTERN.test(id),
-    );
+    // A house listed twice in a hand-made link is still one stop.
+    const shared = [
+      ...new Set(
+        parseList(new URLSearchParams(query).get("s")).filter((id) => ID_PATTERN.test(id)),
+      ),
+    ];
     return { view: "my-route", shared: shared.length > 0 ? shared : null };
   }
   if (head === "rotas" && ID_PATTERN.test(tail)) return { view: "route", id: tail };

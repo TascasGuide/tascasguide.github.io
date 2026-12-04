@@ -5,3 +5,5 @@ research
 tascas-norte.html
 src/data/places.json
 src/data/roads.json
+test-results
+playwright-report

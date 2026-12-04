@@ -19,6 +19,7 @@ import {
   boundsOnly,
   filters,
   go,
+  loc,
   locating,
   openPlace,
   plan,
@@ -105,8 +106,12 @@ function FilterBar() {
       const target = event.target;
       const typing =
         target instanceof HTMLElement &&
-        (target.tagName === "INPUT" || target.tagName === "SELECT" || target.isContentEditable);
-      if (event.key === "/" && !typing) {
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable);
+      // A house page covers the list: its search box is not there to be focused.
+      if (event.key === "/" && !typing && loc.peek().view !== "place") {
         event.preventDefault();
         input.current?.focus();
       }
@@ -116,7 +121,7 @@ function FilterBar() {
   }, []);
 
   return (
-    <section class="filters" aria-label="Pesquisa e filtros">
+    <section class={`filters${open.value ? " is-open" : ""}`} aria-label="Pesquisa e filtros">
       <div class="search">
         <Search size={20} aria-hidden="true" />
         <input

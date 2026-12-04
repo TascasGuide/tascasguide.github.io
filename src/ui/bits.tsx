@@ -2,6 +2,7 @@ import type { ComponentChildren, TargetedMouseEvent } from "preact";
 import type { Price } from "../domain/schema.ts";
 import { PRICE_LABEL } from "../domain/schema.ts";
 import type { Loc } from "../domain/url.ts";
+import { sharePageUrl } from "../domain/share.ts";
 import { toHash } from "../domain/url.ts";
 import { go, notify, openPlace } from "../state/store.ts";
 
@@ -110,7 +111,13 @@ export function download(fileName: string, text: string, type: string): void {
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-/** The full address of a screen of the guide, for messages and share sheets. */
+/** The full address of a screen of the guide, for messages and share sheets.
+    Houses, routes, roads and ride plans have a small page of their own (see
+    scripts/share-pages.ts) whose only job is to give the link a proper preview card before
+    forwarding here; anything else is shared by its address inside the guide. */
 export function absoluteUrl(loc: Loc): string {
-  return `${window.location.origin}${window.location.pathname}${toHash(loc)}`;
+  const here = `${window.location.origin}${window.location.pathname}`;
+  // The dev server has no built pages to forward from.
+  const page = import.meta.env.DEV ? null : sharePageUrl(loc, here);
+  return page ?? `${here}${toHash(loc)}`;
 }

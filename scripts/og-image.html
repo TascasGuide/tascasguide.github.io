@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <title>Capa — Tascas do Norte</title>
+    <!--
+      Source of public/og.png (1200×630), the link-preview card.
+      Regenerate with: npx -y pnpm@10 og:image
+      The design is the site's own system (src/styles/app.css): white paper, black ink,
+      cobalt and yellow from the azulejo, square corners, no shadows. A wall of the logo's
+      tile with a plaque set into it, like a street-name plate. The type is the site's
+      Archivo (62% condensed, 800) and Source Serif 4, loaded from node_modules so the
+      render never depends on the network. The plaque is the middle 630px, so the centred
+      square that some messaging apps crop to keeps all the words.
+    -->
+    <style>
+      @font-face {
+        font-family: "Archivo Variable";
+        font-style: normal;
+        font-weight: 100 900;
+        font-stretch: 62% 125%;
+        src: url("../node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2")
+          format("woff2-variations");
+      }
+      @font-face {
+        font-family: "Source Serif 4 Variable";
+        font-style: normal;
+        font-weight: 200 900;
+        src: url("../node_modules/@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2")
+          format("woff2-variations");
+      }
+
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+      }
+
+      /* A wall of the site's azulejo tile, 90px each: seven rows fill the height exactly, and
+         the 15px offset puts a joint on both edges of the plaque. */
+      .page {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        color: #111315;
+        background: #ffffff
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M0 0h6a6 6 0 0 1-6 6zM20 0v6a6 6 0 0 1-6-6zM20 20h-6a6 6 0 0 1 6-6zM0 20v-6a6 6 0 0 1 6 6z' fill='%231d3bb3'/%3E%3Cpath d='M10 3.5 16.5 10 10 16.5 3.5 10z' fill='%231d3bb3'/%3E%3Ccircle cx='10' cy='10' r='2.2' fill='%23f5c518'/%3E%3C/svg%3E")
+          15px 0 / 90px 90px repeat;
+      }
+
+      /* The plaque: like a street-name plate set into a tiled wall. It is the middle
+         630px, seven tiles wide and five tall, so a square crop keeps all of it. */
+      .plaque {
+        position: absolute;
+        left: 285px;
+        top: 90px;
+        width: 630px;
+        height: 450px;
+        padding: 34px 42px 30px;
+        display: flex;
+        flex-direction: column;
+        background: #ffffff;
+        border: 3px solid #111315;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .brand svg {
+        display: block;
+        width: 42px;
+        height: 42px;
+        outline: 1.5px solid #111315;
+      }
+
+      .brand__name {
+        font-family: "Archivo Variable", sans-serif;
+        font-stretch: 62%;
+        font-weight: 800;
+        font-size: 30px;
+        line-height: 1;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+
+      .brand__rule {
+        margin-top: 20px;
+        border-top: 1.5px solid #111315;
+      }
+
+      .headline {
+        margin-top: 28px;
+        font-family: "Archivo Variable", sans-serif;
+        font-stretch: 62%;
+        font-weight: 800;
+        font-size: 61px;
+        line-height: 1.02;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+
+      .headline .dot {
+        color: #1d3bb3;
+      }
+
+      .lead {
+        margin-top: 24px;
+        font-family: "Source Serif 4 Variable", Georgia, serif;
+        font-size: 22px;
+        line-height: 1.45;
+        color: #3b4046;
+      }
+
+      .foot {
+        margin-top: auto;
+        padding-top: 14px;
+        border-top: 1px solid #d8d7d1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .foot__url {
+        font-family: "Archivo Variable", sans-serif;
+        font-stretch: 62%;
+        font-weight: 800;
+        font-size: 20px;
+        line-height: 1;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #1d3bb3;
+      }
+
+      .foot__mark {
+        font-family: "Archivo Variable", sans-serif;
+        font-stretch: 62%;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 1;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #6a7078;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <div class="plaque">
+        <div class="brand">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <rect width="20" height="20" fill="#ffffff" />
+            <path
+              d="M0 0h6a6 6 0 0 1-6 6zM20 0v6a6 6 0 0 1-6-6zM20 20h-6a6 6 0 0 1 6-6zM0 20v-6a6 6 0 0 1 6 6z"
+              fill="#1d3bb3"
+            />
+            <path d="M10 3.5 16.5 10 10 16.5 3.5 10z" fill="#1d3bb3" />
+            <circle cx="10" cy="10" r="2.2" fill="#f5c518" />
+          </svg>
+          <span class="brand__name">Tascas do Norte</span>
+        </div>
+        <div class="brand__rule"></div>
+
+        <h1 class="headline">
+          Comer bem e barato,<br />de Coimbra para cima<span class="dot">.</span>
+        </h1>
+
+        <p class="lead">
+          Tascas, adegas e casas de pasto. Mapa, rotas e almoço a caminho para quem anda de moto.
+        </p>
+
+        <div class="foot">
+          <span class="foot__url">tascasguide.github.io</span>
+          <span class="foot__mark">Guia de bolso</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -253,7 +253,9 @@ export function PlaceDetail({ place }: { place: Place }) {
         Muitas destas casas só servem almoços.
       </p>
 
-      <Reviews place={place} />
+      {/* Keyed by house: a review still being sent belongs to the house it was written for, and
+          must not leave its "Obrigado" (or its half-written form) on the next one. */}
+      <Reviews key={place.id} place={place} />
 
       {(through.length > 0 || roads.length > 0) && (
         <section class="block">
@@ -307,8 +309,14 @@ export function PlaceDetail({ place }: { place: Place }) {
 }
 
 export function PlaceMissing() {
+  const title = useRef<HTMLParagraphElement>(null);
+  // Same as a real house: focus lands on the page's heading so it is announced.
+  useEffect(() => {
+    title.current?.focus({ preventScroll: true });
+  }, []);
+
   return (
-    <article class="detail">
+    <article class="detail" aria-labelledby="detail-missing">
       <div class="detail__bar">
         <button type="button" class="back" onClick={closePlace}>
           <ArrowLeft size={18} aria-hidden="true" />
@@ -316,7 +324,9 @@ export function PlaceMissing() {
         </button>
       </div>
       <div class="empty">
-        <p class="empty__title">Esta casa já não está no guia.</p>
+        <p class="empty__title" id="detail-missing" ref={title} tabIndex={-1}>
+          Esta casa já não está no guia.
+        </p>
         <p>O link pode ser antigo, ou a casa fechou e saiu da lista.</p>
         <button type="button" class="btn" onClick={closePlace}>
           Ver todas as casas

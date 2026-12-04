@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "og:image": "chromium --headless=new --hide-scrollbars --force-device-scale-factor=1 --window-size=1200,630 --screenshot=public/og.png scripts/og-image.html",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
@@ -17,7 +18,9 @@
     "test:watch": "vitest",
     "db:migrate": "tsx db/migrate.ts",
     "test:db": "vitest run --config vitest.db.config.ts",
-    "db:print": "tsx db/migrate.ts --print"
+    "db:print": "tsx db/migrate.ts --print",
+    "test:e2e": "playwright test --project='chromium-*' --project='firefox-*'",
+    "test:e2e:webkit": "docker run --rm --network host --ipc=host --user \"$(id -u):$(id -g)\" -e HOME=/tmp -e E2E_WORKERS -v \"$PWD\":/work -w /work mcr.microsoft.com/playwright:v1.65.2-noble npx playwright test --project='webkit-*'"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.0",
@@ -30,6 +33,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
