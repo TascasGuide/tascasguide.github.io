@@ -1,0 +1,210 @@
+[
+  {
+    "name": "A Adega",
+    "city": "Mirandela",
+    "region": "Bragança",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.48294, "lon": -7.17775,
+    "address": "Avenida 25 de Abril 866, 5370-202 Mirandela",
+    "dishes": ["Presunto, queijo e alheira", "Butelo com casulas", "Posta à mirandesa", "Cabrito assado"],
+    "note": "Adega regional aberta desde 1984, decorada à moda vinícola. As doses chegam para dois; o butelo com casulas e o cabrito são o que se pede.",
+    "rating": 4.6, "reviews": 1884, "ratingSource": "https://wanderlog.com/place/details/1094980/a-adega",
+    "sources": [
+      "https://www.allaboutportugal.pt/pt/mirandela/restaurantes/a-adega",
+      "https://wanderlog.com/place/details/1094980/a-adega",
+      "https://cardapio.menu/restaurants/mirandela/a-adega-3"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "O Abel",
+    "city": "Bragança (Gimonde)",
+    "region": "Bragança",
+    "type": "carne",
+    "price": 2,
+    "lat": 41.80132, "lon": -6.69756,
+    "address": "Gimonde, 5300 Bragança",
+    "dishes": ["Posta à Abel", "Alheira", "Cordeiro", "Costela de vitela"],
+    "note": "Casa de família aberta em 1984, à porta do Montesinho. Posta de vitela na brasa com ervas, a referência em Bragança. As salas enchem depressa.",
+    "rating": 4.7, "reviews": 4880, "ratingSource": "https://wanderlog.com/place/details/1094970/o-abel",
+    "sources": [
+      "https://www.e-konomista.pt/braganca-comer-posta-abel/",
+      "https://wanderlog.com/place/details/1094970/o-abel"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Vasco da Gama",
+    "city": "Vinhais",
+    "region": "Bragança",
+    "type": "regional",
+    "price": 1,
+    "lat": 41.83529, "lon": -7.00303,
+    "address": "Rua da Calçada 24, 5320-322 Vinhais",
+    "dishes": ["Alheira", "Vitela", "Borrego", "Gelado caseiro"],
+    "note": "Cozinha caseira em Vinhais, capital do fumeiro. Alheira, vitela e borrego com produtos da região; gelado feito em casa.",
+    "rating": 4.6, "reviews": 469, "ratingSource": "https://wanderlog.com/place/details/2822360/vasco-da-gama",
+    "sources": [
+      "https://wanderlog.com/place/details/2822360/vasco-da-gama",
+      "https://cardapio.menu/restaurants/vinhais/vasco-da-gama-7"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Restaurante Lombada",
+    "city": "Bragança (Babe)",
+    "region": "Bragança",
+    "type": "carne",
+    "price": 2,
+    "lat": 41.81756, "lon": -6.62943,
+    "address": "Lugar de Babe, 5300-421 Bragança",
+    "dishes": ["Posta à Lombada", "Costeleta de vitela", "Rodeão", "Alheira"],
+    "note": "Grelhados na brasa em Babe, junto ao Montesinho. Sala ampla e rústica, comida de carne transmontana a cerca de 20 € por pessoa.",
+    "rating": 4.6, "reviews": 786, "ratingSource": "https://wanderlog.com/place/details/2723455/restaurante-lombada",
+    "sources": [
+      "https://lifecooler.com/artigo/comer/restaurante-lombada/451325",
+      "https://wanderlog.com/place/details/2723455/restaurante-lombada"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Tasca do Açougue",
+    "city": "Montalegre",
+    "region": "Vila Real",
+    "type": "tasca",
+    "price": 2,
+    "lat": 41.82540, "lon": -7.79150,
+    "address": "Terreiro do Açougue 7, 5470-250 Montalegre",
+    "dishes": ["Posta barrosã", "Presunto, salpicão e alheira", "Polvo grelhado"],
+    "note": "Casa de pedra mesmo debaixo do castelo. Tapas ibéricas e fumeiro, vitela barrosã com legumes cozidos. Convém reservar ao sábado à noite.",
+    "rating": 4.4, "reviews": 551, "ratingSource": "https://wanderlog.com/place/details/3044380",
+    "sources": [
+      "https://wanderlog.com/place/details/3044380",
+      "https://www.lonelyplanet.com/portugal/montalegre/restaurants"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Adega Regional 7 Condes",
+    "city": "Mondim de Basto",
+    "region": "Vila Real",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.41171, "lon": -7.95345,
+    "address": "Rua Velha - Travessa do Escourido 13, 4880-256 Mondim de Basto",
+    "dishes": ["Posta maronesa", "Vitela assada em forno de lenha", "Bacalhau com batatas a murro", "Mousse de chocolate"],
+    "note": "Carne maronesa certificada, posta e vitela de forno de lenha, a cerca de 13 € por pessoa. A travessa de grelhados dá para dois.",
+    "rating": 4.6, "reviews": 1892, "ratingSource": "https://wanderlog.com/place/details/2564576/adega-regional-7-condes",
+    "sources": [
+      "https://lifecooler.com/artigo/comer/adega-regional-sete-condes/355584",
+      "https://wanderlog.com/place/details/2564576/adega-regional-7-condes"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Adega Regional Escondidinho",
+    "city": "Mondim de Basto",
+    "region": "Vila Real",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.41195, "lon": -7.95374,
+    "approx": true,
+    "address": "Rua Velha, 4880-256 Mondim de Basto",
+    "dishes": ["Alheira", "Naco de vitela", "Bacalhau com batatas a murro"],
+    "note": "Adega escondida numa viela da Rua Velha, gerida em família. Doses grandes, jarro de tinto e mesas cheias de famílias.",
+    "rating": 4.7, "reviews": 2168, "ratingSource": "https://wanderlog.com/place/details/2822793/adega-regional-escondidinho",
+    "sources": [
+      "https://wanderlog.com/place/details/2822793/adega-regional-escondidinho",
+      "https://wanderlog.com/list/geoCategory/208030"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Tasca do Zéquinha",
+    "city": "Mesão Frio",
+    "region": "Vila Real",
+    "type": "tasca",
+    "price": 1,
+    "lat": 41.15975, "lon": -7.89064,
+    "address": "Avenida Conselheiro José Maria Alpoim 567, 5040-310 Mesão Frio",
+    "dishes": ["Sardinhas", "Bochechas de porco com castanhas", "Sopa"],
+    "note": "Tasca de vila no Douro, comida caseira em doses fartas e preço baixo. Vinho da casa e do Porto; fecha à quarta-feira.",
+    "rating": 4.5, "reviews": 1135, "ratingSource": "https://wanderlog.com/place/details/2564565/tasca-do-zéquinha",
+    "sources": [
+      "https://wanderlog.com/place/details/2564565/tasca-do-zéquinha",
+      "https://wanderlog.com/list/geoCategory/208030"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Taska Quim Barbeiro",
+    "city": "Vidago",
+    "region": "Vila Real",
+    "type": "tasca",
+    "price": 2,
+    "lat": 41.64047, "lon": -7.57285,
+    "approx": true,
+    "address": "Largo Mercado 15, 5425-335 Vidago",
+    "dishes": ["Bolinhos de bacalhau", "Posta na pedra", "Presunto de Chaves"],
+    "note": "Casa familiar perto do mercado de Vidago, com pratos caseiros e carne na pedra. Opiniões mistas: há dias de falta de pratos.",
+    "rating": 4.5, "reviews": 534, "ratingSource": "https://wanderlog.com/place/details/2822802/taska-quim-barbeiro",
+    "sources": [
+      "https://wanderlog.com/place/details/2822802/taska-quim-barbeiro",
+      "https://codigopostal.ciberforma.pt/dir/0/tasca-quim-barbeiro/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Tasca do João",
+    "city": "Amarante (Padronelo)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "lat": 41.25676, "lon": -8.05346,
+    "address": "Rua Santo André 1185, 4600-704 Padronelo, Amarante",
+    "dishes": ["Cabrito assado no forno a lenha", "Cozido à portuguesa", "Cabidela", "Arroz de lampreia"],
+    "note": "Tasca desde 1976, famosa pelos petiscos e pelo verde. Cozido, cabrito e cabidela só por encomenda; avisar antes.",
+    "rating": 4.5, "reviews": 867, "ratingSource": "https://wanderlog.com/place/details/2719726",
+    "sources": [
+      "https://www.rotadoromanico.com/en/Experiences/where-to-eat/tasca-do-joao/",
+      "https://wanderlog.com/place/details/2719726"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Taberna do Coelho",
+    "city": "Amarante (Cepelos)",
+    "region": "Porto",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.26034, "lon": -8.08337,
+    "address": "Rua da Boavista 393, Cepelos, 4600-052 Amarante",
+    "dishes": ["Cabrito assado no forno a lenha", "Bacalhau à Coelho"],
+    "note": "Taberna rústica com meio século, cabrito de forno a lenha servido em louça de barro. Em 2023 só abria ao fim de semana: confirmar antes de ir.",
+    "rating": 4.6, "reviews": 757, "ratingSource": "https://wanderlog.com/place/details/2719745",
+    "sources": [
+      "https://www.rotadoromanico.com/en/Experiences/where-to-eat/taberna-do-coelho",
+      "https://wanderlog.com/place/details/2719745"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Tasca das Alminhas",
+    "city": "Amarante",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "lat": 41.26972, "lon": -8.08445,
+    "approx": true,
+    "address": "Rua Francisco Sá Carneiro, 4600-758 Amarante",
+    "dishes": ["Assado de vitela", "Cabrito assado", "Rojões", "Arroz de pato"],
+    "note": "Tasca simples e acolhedora, com vinho verde, grelhados, rojões e arroz de pato. A vitela assada é o que mais elogiam.",
+    "rating": 4.3, "reviews": 221, "ratingSource": "https://wanderlog.com/place/details/3133296",
+    "sources": [
+      "https://www.rotadoromanico.com/en/Experiences/where-to-eat/tasca-das-alminhas",
+      "https://wanderlog.com/place/details/3133296"
+    ],
+    "confidence": "medium"
+  }
+]

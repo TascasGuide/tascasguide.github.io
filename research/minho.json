@@ -1,0 +1,253 @@
+[
+  {
+    "name": "Casa de Pasto Maria de Perre",
+    "city": "Viana do Castelo",
+    "region": "Viana do Castelo",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.69176,
+    "lon": -8.82773,
+    "approx": true,
+    "address": "Rua de Viana 118, 4900-326 Viana do Castelo",
+    "dishes": [
+      "Bacalhau à Maria de Perre",
+      "Cabrito assado",
+      "Costeletão na tábua",
+      "Caldo verde"
+    ],
+    "note": "Casa de pasto antiga no centro histórico, cozinha minhota e doses grandes. Reviews de 2025–26 elogiam o serviço e o cabrito.",
+    "rating": 4.3,
+    "reviews": 1328,
+    "ratingSource": "https://wanderlog.com/place/details/249733/casa-de-pasto-maria-de-perre",
+    "sources": [
+      "https://wanderlog.com/place/details/249733/casa-de-pasto-maria-de-perre",
+      "https://bellaciao.pt/restaurante/casa-de-pasto-maria-de-perre/",
+      "https://lifecooler.com/artigo/comer/casa-de-pasto-maria-de-perre/356017"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Cantinho dos Sabores",
+    "city": "Guimarães",
+    "region": "Braga",
+    "type": "tasca",
+    "price": 1,
+    "lat": 41.44468,
+    "lon": -8.29495,
+    "address": "Rua Francisco Agra 33, 4800-157 Guimarães",
+    "dishes": [
+      "Prato do dia",
+      "Picadinho",
+      "Sopa de legumes",
+      "Fígado"
+    ],
+    "note": "Tasca de bairro fora do centro turístico, com prato do dia barato e doses fartas. Comida caseira e serviço simpático.",
+    "rating": 4.3,
+    "reviews": 1580,
+    "ratingSource": "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district",
+    "sources": [
+      "https://bellaciao.pt/restaurante/cantinho-dos-sabores/",
+      "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Taberna Trovador",
+    "city": "Guimarães",
+    "region": "Braga",
+    "type": "tasca",
+    "price": 2,
+    "lat": 41.44064,
+    "lon": -8.29357,
+    "address": "Largo do Trovador 10, 4810-451 Guimarães",
+    "dishes": [
+      "Bochechas de porco estufadas",
+      "Moelas",
+      "Espetada de vitela",
+      "Sopa de tomate com arroz"
+    ],
+    "note": "Taberna pequena (cerca de 12 lugares) junto à Alameda, petiscos para partilhar. Convém reservar ou chegar cedo.",
+    "rating": 4.4,
+    "reviews": 2472,
+    "ratingSource": "https://wanderlog.com/list/geoCategory/21130/best-cheap-eats-in-guimaraes",
+    "sources": [
+      "https://wanderlog.com/list/geoCategory/21130/best-cheap-eats-in-guimaraes",
+      "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district",
+      "https://dicadeportugal.com/?p=353"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Adega Sabino",
+    "city": "Melgaço",
+    "region": "Viana do Castelo",
+    "type": "regional",
+    "price": 2,
+    "lat": 42.11317,
+    "lon": -8.2593,
+    "address": "Largo Hermenegildo Solheiro 46, 4960-551 Melgaço",
+    "dishes": [
+      "Bacalhau com broa",
+      "Naco",
+      "Bifes",
+      "Lampreia do Minho (em época)"
+    ],
+    "note": "Casa no centro da vila, nascida como tasca nos anos 1940. Aderente à lampreia do rio Minho (janeiro–abril de 2026).",
+    "rating": 4.5,
+    "reviews": 1670,
+    "ratingSource": "https://extensionembed.wanderlog.com/place/details/2553035",
+    "sources": [
+      "https://discovermelgaco.pt/wp-content/uploads/2023/12/Brochura_LRMm_2026.pdf",
+      "https://extensionembed.wanderlog.com/place/details/2553035",
+      "https://lifecooler.com/artigo/atividades/adega-sabino/456909"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Adega do Sossego",
+    "city": "Melgaço (Paderne)",
+    "region": "Viana do Castelo",
+    "type": "regional",
+    "price": 2,
+    "lat": 42.10463,
+    "lon": -8.28678,
+    "address": "Avenida do Peso 1179, 4960-256 Melgaço",
+    "dishes": [
+      "Lampreia (em época)",
+      "Cabrito assado",
+      "Posta de vitela",
+      "Costeletão de boi"
+    ],
+    "note": "Cozinha minhota numa sala rústica com garrafeira grande. Doces caseiros e lampreia na época; aderente em 2026.",
+    "sources": [
+      "https://www.allaboutportugal.pt/pt/melgaco/restaurantes/adega-do-sossego",
+      "https://discovermelgaco.pt/wp-content/uploads/2023/12/Brochura_LRMm_2026.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Encanada",
+    "city": "Ponte de Lima",
+    "region": "Viana do Castelo",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.76675,
+    "lon": -8.5854,
+    "address": "Largo Doutor António Magalhães, Mercado Municipal Loja 8, 4990-110 Ponte de Lima",
+    "dishes": [
+      "Bolinhos de bacalhau",
+      "Rojões",
+      "Lampreia do Lima (em época)"
+    ],
+    "note": "Casa de pasto na zona do mercado municipal, junto ao rio. Cozinha minhota e lampreia de janeiro a abril.",
+    "rating": 4.0,
+    "reviews": 2392,
+    "ratingSource": "https://wanderlog.com/list/geoCategory/186032/best-cheap-eats-in-ponte-de-lima",
+    "sources": [
+      "https://www.cm-pontedelima.pt/cmpontedelima/uploads/writer_file/document/7651/epocabaixa_2025_2026_restaurantes_aderentes.pdf",
+      "https://wanderlog.com/list/geoCategory/186032/best-cheap-eats-in-ponte-de-lima",
+      "https://lifecooler.com/artigo/comer/restaurante-encanada/331809/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Cruz Sobral",
+    "city": "Braga",
+    "region": "Braga",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.54975,
+    "lon": -8.42993,
+    "address": "Campo das Hortas 7, 4700-210 Braga",
+    "dishes": [
+      "Assados no forno a lenha",
+      "Bacalhau à Braga",
+      "Arroz de pato",
+      "Papas de sarrabulho (sábados)"
+    ],
+    "note": "Casa da mesma família desde 1926, forno a lenha e azulejos. Fecha à segunda.",
+    "rating": 4.2,
+    "reviews": 256,
+    "ratingSource": "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district",
+    "sources": [
+      "https://tablejourney.com/portugal/braga/restaurants/cruz-sobral/",
+      "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Bem-me-quer",
+    "city": "Braga",
+    "region": "Braga",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.54979,
+    "lon": -8.42987,
+    "address": "Campo das Hortas 6, 4700-210 Braga",
+    "dishes": [
+      "Papas de sarrabulho",
+      "Rojões",
+      "Bacalhau"
+    ],
+    "note": "Antiga casa de pastos junto ao Arco da Porta Nova, aberta desde 1953. Serviço de mesa à moda de casa.",
+    "rating": 4.4,
+    "reviews": 642,
+    "ratingSource": "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district",
+    "sources": [
+      "https://www.guiarepsol.com/es/fichas/bem-me-quer-pt405383/",
+      "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Restaurante Tia Isabel",
+    "city": "Braga (Maximinos)",
+    "region": "Braga",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.54926,
+    "lon": -8.4056,
+    "approx": true,
+    "address": "Avenida Frei Bartolomeu dos Mártires 32, 4715-385 Braga",
+    "dishes": [
+      "Papas de sarrabulho",
+      "Bacalhau recheado à Braga",
+      "Cabrito assado"
+    ],
+    "note": "Cozinha minhota fora do centro, com muita clientela local ao domingo. Reviews de 2025–26 divergem no preço; convém reservar.",
+    "rating": 4.6,
+    "reviews": 3035,
+    "ratingSource": "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district",
+    "sources": [
+      "https://tablejourney.com/portugal/braga/casual-dining/tia-isabel-casual/",
+      "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Bar Monte Aloia",
+    "city": "Tui (Monte Aloia)",
+    "region": "Galiza",
+    "country": "Espanha",
+    "type": "tasca",
+    "price": 1,
+    "lat": 42.08427,
+    "lon": -8.67924,
+    "address": "Parque Natural Monte Aloia s/n, 36700 Tui",
+    "dishes": [
+      "Menú do día",
+      "Pulpo",
+      "Empanada",
+      "Churrasco"
+    ],
+    "note": "Bar de merendas no parque natural, comida caseira e raciones grandes. Comentários de agosto e setembro de 2026 elogiam o preço.",
+    "rating": 4.5,
+    "reviews": 983,
+    "ratingSource": "https://wanderlog.com/list/geoCategory/200696/where-to-eat-best-restaurants-in-tui",
+    "sources": [
+      "https://gastroranking.es/r/bar-monte-aloia_25198/",
+      "https://wanderlog.com/list/geoCategory/200696/where-to-eat-best-restaurants-in-tui"
+    ],
+    "confidence": "medium"
+  }
+]

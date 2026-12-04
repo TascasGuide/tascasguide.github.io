@@ -1,0 +1,56 @@
+# Local copy of everything the guide talks to: `docker compose up --build`, then open
+# http://localhost:8080. Production hosts the page on GitHub Pages and the API on Supabase.
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+      POSTGRES_DB: app
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app -d app"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  migrate:
+    build:
+      context: .
+      target: build
+    command: ["pnpm", "db:migrate"]
+    environment:
+      DATABASE_URL: postgres://app:app@db:5432/app
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # The reviews API: PostgREST over the two tables, the same software Supabase runs.
+  api:
+    image: postgrest/postgrest:v14.1
+    environment:
+      PGRST_DB_URI: postgres://app:app@db:5432/app
+      PGRST_DB_SCHEMAS: public
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_SERVER_PORT: "3000"
+    ports:
+      - "3001:3000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  web:
+    build:
+      context: .
+      args:
+        COMMUNITY_URL: http://localhost:3001
+    ports:
+      - "8080:8080"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:

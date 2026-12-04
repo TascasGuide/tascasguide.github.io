@@ -1,0 +1,7 @@
+dist
+node_modules
+pnpm-lock.yaml
+research
+tascas-norte.html
+src/data/places.json
+src/data/roads.json

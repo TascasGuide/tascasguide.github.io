@@ -1,0 +1,330 @@
+[
+  {
+    "name": "Taberna das Caldas",
+    "city": "Manteigas (Caldas de Manteigas)",
+    "region": "Guarda",
+    "type": "regional",
+    "price": 1,
+    "lat": 40.38432,
+    "lon": -7.54554,
+    "approx": true,
+    "address": "Caldas de Manteigas, Manteigas",
+    "dishes": [
+      "Truta",
+      "feijoca",
+      "carne em vinha-d'alhos",
+      "queijo e presunto"
+    ],
+    "note": "Casa pequena, rústica, gerida pela dona e as filhas, nas Caldas de Manteigas. Comida caseira a preço justo; não aceitam reservas, convém chegar cedo.",
+    "rating": 4.3,
+    "reviews": 750,
+    "ratingSource": "https://gastroranking.pt/r/taberna-das-caldas_35407/",
+    "sources": [
+      "https://gastroranking.pt/r/taberna-das-caldas_35407/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Restaurante Zé Nabeiro",
+    "city": "Sabugal (Soito)",
+    "region": "Guarda",
+    "type": "carne",
+    "price": 2,
+    "lat": 40.35695,
+    "lon": -6.96412,
+    "address": "Rua das Hortas 9, 6320-654 Soito, Sabugal",
+    "dishes": [
+      "Grelhada mista",
+      "sopa de cornos (quartas e sábados)",
+      "queijo"
+    ],
+    "note": "Casa de aldeia raiana, grelhada mista com leitão bísaro e vitela por cerca de 22 €, com pão, salada e queijo. Sopa de cornos às quartas e sábados.",
+    "rating": 4.6,
+    "reviews": 1147,
+    "ratingSource": "https://gastroranking.pt/r/restaurante-ze-nabeiro_58370/",
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-ze-nabeiro_58370/",
+      "https://gastroranking.pt/restaurantes/guarda/sabugal/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Café 2000",
+    "city": "Sabugal",
+    "region": "Guarda",
+    "type": "sandes",
+    "price": 1,
+    "lat": 40.35322,
+    "lon": -7.08059,
+    "approx": true,
+    "address": "Rua do Emigrante 28, 6320-352 Sabugal",
+    "dishes": [
+      "Bifana com cebola caramelizada",
+      "prato do dia"
+    ],
+    "note": "Café-restaurante do Sabugal com bifanas elogiadas ao nível das de Vendas Novas. Refeição farta sem gastar muito, segundo as críticas de 2026.",
+    "rating": 4.3,
+    "reviews": 137,
+    "ratingSource": "https://gastroranking.pt/r/cafe-2000_64330/",
+    "sources": [
+      "https://gastroranking.pt/r/cafe-2000_64330/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Domingos Ambrósio",
+    "city": "Sabugal",
+    "region": "Guarda",
+    "type": "carne",
+    "price": 2,
+    "lat": 40.35039,
+    "lon": -7.07791,
+    "address": "Rua Doutor João Lopes 26, Sabugal",
+    "dishes": [
+      "Vitela grelhada",
+      "cabrito",
+      "sobremesas caseiras"
+    ],
+    "note": "Cozinha tradicional da Raia, muito procurada pelos locais; enche cedo. Cerca de 17 € com bebida, prato e sobremesa. Convém marcar.",
+    "rating": 4.4,
+    "reviews": 635,
+    "ratingSource": "https://gastroranking.pt/r/domingos-ambrosio_79515/",
+    "sources": [
+      "https://gastroranking.pt/r/domingos-ambrosio_79515/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Grelhados da Serra",
+    "city": "Seia (Sabugueiro)",
+    "region": "Guarda",
+    "type": "regional",
+    "price": 1,
+    "lat": 40.40326,
+    "lon": -7.64207,
+    "address": "Sabugueiro, 6270-151 Seia",
+    "dishes": [
+      "Chanfana",
+      "feijoca",
+      "cabrito grelhado",
+      "bacalhau grelhado"
+    ],
+    "note": "Casa de aldeia no Sabugueiro, na Serra da Estrela. Pratos da serra em doses grandes e preço acessível; chanfana, feijoca e cabrito na brasa.",
+    "rating": 4.3,
+    "reviews": 531,
+    "ratingSource": "https://gastroranking.pt/r/grelhados-da-serra_38684/",
+    "sources": [
+      "https://gastroranking.pt/r/grelhados-da-serra_38684/",
+      "https://wanderlog.com/place/details/3224011/grelhados-da-serra"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "O Velho",
+    "city": "Almeida (Vilar Formoso)",
+    "region": "Guarda",
+    "type": "tasca",
+    "price": 1,
+    "lat": 40.60794,
+    "lon": -6.83101,
+    "approx": true,
+    "address": "Rua do Caminho Velho, 6355-286 Vilar Formoso, Almeida",
+    "dishes": [
+      "Menu fixo do dia (3 pratos, bebida e sobremesa)",
+      "carnes"
+    ],
+    "note": "Tasca de aspeto rústico, sem luxo. Menu fixo por cerca de 15 € com três pratos, bebida e sobremesa, em doses enormes e comida caseira.",
+    "rating": 4.0,
+    "reviews": 347,
+    "ratingSource": "https://gastroranking.pt/r/o-velho_39106/",
+    "sources": [
+      "https://gastroranking.pt/r/o-velho_39106/",
+      "https://cardapio.menu/restaurants/almeida-3/o-velho"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "O Borges",
+    "city": "Seia",
+    "region": "Guarda",
+    "type": "regional",
+    "price": 2,
+    "lat": 40.41909,
+    "lon": -7.70179,
+    "address": "Travessa do Funchal, 6270-496 Seia",
+    "dishes": [
+      "Bife Borges",
+      "vitela com presunto e queijo",
+      "feijão",
+      "cabrito"
+    ],
+    "note": "Restaurante de Seia, muito cheio ao almoço e ao jantar. Pratos de carne e cozinha serrana a bom preço; convém reservar.",
+    "rating": 4.4,
+    "reviews": 2176,
+    "ratingSource": "https://gastroranking.pt/r/o-borges-2_38745/",
+    "sources": [
+      "https://gastroranking.pt/r/o-borges-2_38745/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Restaurante Típico do Mezio",
+    "city": "Castro Daire (Mezio)",
+    "region": "Viseu",
+    "type": "regional",
+    "price": 2,
+    "lat": 40.97968,
+    "lon": -7.88669,
+    "address": "EN 2, Mezio, 3600-404 Castro Daire",
+    "dishes": [
+      "Arroz de salpicão em pote de barro",
+      "arroz de enchidos",
+      "arroz de feijão"
+    ],
+    "note": "Casa na EN 2 com arroz de salpicão em pote de barro e enchidos da região. Pão quente feito no local, serviço rápido e preço honesto.",
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-tipico-do-mezio-2_81518/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Margarida Restaurante",
+    "city": "Vouzela",
+    "region": "Viseu",
+    "type": "regional",
+    "price": 2,
+    "lat": 40.7238,
+    "lon": -8.10983,
+    "approx": true,
+    "address": "Rua Mouzinho de Albuquerque 33, 3670 Vouzela",
+    "dishes": [
+      "Vitela dourada",
+      "arroz de carne",
+      "pão torrado com queijo da serra e mel"
+    ],
+    "note": "Casa pequena e familiar, gerida pelo casal Margarida e Fernando. Vitela que se desfaz com o garfo e arroz de carnes; é preciso reservar.",
+    "bookAhead": true,
+    "rating": 4.7,
+    "reviews": 874,
+    "ratingSource": "https://gastroranking.pt/r/margarida-restaurante_55469/",
+    "sources": [
+      "https://gastroranking.pt/r/margarida-restaurante_55469/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Taberna Escondidinho",
+    "city": "Murtosa",
+    "region": "Aveiro",
+    "type": "peixe",
+    "price": 2,
+    "lat": 40.7483,
+    "lon": -8.65236,
+    "address": "Viela Fontes 5, 3870-190 Murtosa",
+    "dishes": [
+      "Enguias fritas",
+      "caldeirada",
+      "peixe grelhado"
+    ],
+    "note": "Casa discreta escondida numa viela da Murtosa, estilo tasca. Carta curta de peixe da ria, com enguias fritas e caldeirada. Não é das mais baratas.",
+    "rating": 4.4,
+    "reviews": 565,
+    "ratingSource": "https://gastroranking.pt/r/taberna-escondidinho_51646/",
+    "sources": [
+      "https://gastroranking.pt/r/taberna-escondidinho_51646/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "A Tasquinha de São Lourenço",
+    "city": "Murtosa",
+    "region": "Aveiro",
+    "type": "tasca",
+    "price": 1,
+    "lat": 40.75029,
+    "lon": -8.65147,
+    "address": "Rua Carlos Sousa Ferreira 5C, 3870-209 Murtosa",
+    "dishes": [
+      "Frango de churrasco",
+      "prato do dia"
+    ],
+    "note": "Tasquinha de bairro com pratos do dia fartos e preços de praia a sério: meio frango de churrasco por 3,75 €. Comida simples e acolhedora.",
+    "rating": 4.2,
+    "reviews": 304,
+    "ratingSource": "https://gastroranking.pt/r/a-tasquinha-de-sao-lourenco_57546/",
+    "sources": [
+      "https://gastroranking.pt/r/a-tasquinha-de-sao-lourenco_57546/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Engraça \"Tasca Portuguesa\"",
+    "city": "Estarreja (Fermelã)",
+    "region": "Aveiro",
+    "type": "tasca",
+    "price": 1,
+    "lat": 40.70661,
+    "lon": -8.55401,
+    "approx": true,
+    "address": "EN 109 n.º 59, Fermelã, Estarreja",
+    "dishes": [
+      "Arroz de vinha-d'alhos",
+      "arroz de febras",
+      "naco de vitela na brasa (por encomenda)",
+      "tábua de presunto e queijo"
+    ],
+    "note": "Tasca caseira da dona Graça na EN 109. Prato do dia por cerca de 11 €; com tábua e sobremesa fica abaixo dos 20 €. Alguns pratos pedem reserva.",
+    "rating": 4.5,
+    "reviews": 225,
+    "ratingSource": "https://gastroranking.pt/r/engraca-tasca-portuguesa_75237/",
+    "sources": [
+      "https://gastroranking.pt/r/engraca-tasca-portuguesa_75237/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Restaurante do Pedrogão",
+    "city": "Arouca (Pedrogão)",
+    "region": "Aveiro",
+    "type": "regional",
+    "price": 2,
+    "lat": 40.89909,
+    "lon": -8.2123,
+    "address": "Pedrogão, Moldes, Arouca",
+    "dishes": [
+      "Cabrito",
+      "vitela assada",
+      "sopa",
+      "doces caseiros"
+    ],
+    "note": "Casa de família no lugar de Pedrogão, em plena serra de Arouca. Servida pelos donos; cabrito e vitela assada, preço de casa de aldeia.",
+    "rating": 4.8,
+    "reviews": 299,
+    "ratingSource": "https://gastroranking.pt/r/restaurante-do-pedrogao_36264/",
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-do-pedrogao_36264/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Jó Bifanas",
+    "city": "Penacova",
+    "region": "Coimbra",
+    "type": "sandes",
+    "price": 1,
+    "lat": 40.26979,
+    "lon": -8.28178,
+    "address": "Rua Conselheiro Barjona de Freitas, 3360 Penacova",
+    "dishes": [
+      "Bifana"
+    ],
+    "note": "Paragem na rota da N2, com vista para o Mondego. Bifanas elogiadas, serviço simpático e preço justo; costuma estar cheio e a espera pode ser longa.",
+    "rating": 4.8,
+    "reviews": 874,
+    "ratingSource": "https://gastroranking.pt/r/jo-bifanas_34120/",
+    "sources": [
+      "https://gastroranking.pt/r/jo-bifanas_34120/"
+    ],
+    "confidence": "medium"
+  }
+]

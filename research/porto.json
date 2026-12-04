@@ -1,0 +1,438 @@
+[
+  {
+    "name": "Casa Expresso",
+    "city": "Porto",
+    "region": "Porto",
+    "type": "sandes",
+    "price": 1,
+    "lat": 41.14872,
+    "lon": -8.61533,
+    "address": "Praça de Carlos Alberto 73, 4050-158 Porto",
+    "dishes": [
+      "Sandes de rojões",
+      "Sandes de panado de porco",
+      "Fígado de cebolada",
+      "Feijoada ao almoço"
+    ],
+    "note": "Tasca colada à Praça de Carlos Alberto, famosa pelas sandes bojudas de rojões e de panado. Ao almoço há pratinhos do dia, como a feijoada a 4 €.",
+    "rating": 4.7,
+    "reviews": 2324,
+    "ratingSource": "https://wanderlog.com/place/details/1177484",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/as-melhores-tascas-no-porto",
+      "https://wanderlog.com/place/details/1177484"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "O Golfinho",
+    "city": "Porto",
+    "region": "Porto",
+    "type": "cachorro",
+    "price": 1,
+    "lat": 41.14858,
+    "lon": -8.61502,
+    "address": "Rua de Sá de Noronha 137, 4050-526 Porto",
+    "dishes": [
+      "Francesinha",
+      "Prego no prato",
+      "Cachorro especial",
+      "Bacalhau à Brás"
+    ],
+    "note": "Casa de pasto minúscula, com balcão corrido e meia dúzia de mesas. Carta curta, francesinha com molho da casa e pregos no prato.",
+    "rating": 4.3,
+    "reviews": 1180,
+    "ratingSource": "https://wanderlog.com/place/details/1378456",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/as-melhores-tascas-no-porto",
+      "https://wanderlog.com/place/details/1378456"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "A Viela (Adega A Viela)",
+    "city": "Porto (Campanhã)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 1,
+    "lat": 41.14878,
+    "lon": -8.58694,
+    "address": "Travessa de Miraflor 15, 4300-430 Porto",
+    "dishes": [
+      "Bife da casa com batata frita e arroz",
+      "Tripas enfarinhadas",
+      "Morcela frita",
+      "Pudim de ovos"
+    ],
+    "note": "Adega perto da estação de Campanhã, com mesas corridas partilhadas. Almoço de bife e petiscos à tarde. Serve só ao almoço, de segunda a sábado.",
+    "rating": 4.4,
+    "reviews": 521,
+    "ratingSource": "https://wanderlog.com/place/details/4551590",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/as-melhores-tascas-no-porto",
+      "https://wanderlog.com/place/details/4551590"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Adega Alfredo Portista",
+    "city": "Porto",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 1,
+    "lat": 41.14417,
+    "lon": -8.60923,
+    "address": "Rua do Cativo 14, 4000-098 Porto",
+    "dishes": [
+      "Bifana",
+      "Bolinhos de bacalhau",
+      "Bucho",
+      "Panados e fígado"
+    ],
+    "note": "Tasca com cerca de 90 anos, toda em azul e branco do FC Porto, perto de São Bento. Petiscos ao balcão e almoço no primeiro andar. Fecha ao domingo.",
+    "rating": 4.8,
+    "reviews": 375,
+    "ratingSource": "https://wanderlog.com/place/details/4551612",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/sente-se-a-mesa-aqui-prova-se-o-verdadeiro-porto",
+      "https://wanderlog.com/place/details/4551612"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Taberna Santo António",
+    "city": "Porto (Miragaia)",
+    "region": "Porto",
+    "type": "regional",
+    "price": 1,
+    "lat": 41.14343,
+    "lon": -8.6181,
+    "address": "Rua das Virtudes 32, 4050-630 Porto",
+    "dishes": [
+      "Rissóis",
+      "Pataniscas de bacalhau",
+      "Vitela estufada",
+      "Tripas à moda do Porto"
+    ],
+    "note": "Casa familiar nas Virtudes, com comida caseira e doses generosas a cerca de 10 €. Montra de sobremesas à entrada; a Time Out diz que a mousse de chocolate é a melhor da cidade.",
+    "rating": 4.5,
+    "reviews": 4647,
+    "ratingSource": "https://wanderlog.com/place/details/400335",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+      "https://versa.iol.pt/tasca-da-badalhoca/restaurante/nao-percas-a-esperanca-ainda-podes-comer-por-menos-de-10-euros-nestas-5-tascas-emblematicas-do-porto/20260501/69f32fc5d34edcee7c63a168",
+      "https://wanderlog.com/place/details/400335"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "O Buraco",
+    "city": "Porto (Bolhão)",
+    "region": "Porto",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.15114,
+    "lon": -8.60752,
+    "address": "Rua do Bolhão 95, 4000-112 Porto",
+    "dishes": [
+      "Empadão de vitela",
+      "Arroz de pato",
+      "Tripas à moda do Porto",
+      "Sardinhas com arroz de feijão"
+    ],
+    "note": "Casa de comida caseira junto ao Bolhão, de doses fartas e rabanada de sobremesa. Costuma estar cheia; vá cedo.",
+    "rating": 4.4,
+    "reviews": 3470,
+    "ratingSource": "https://wanderlog.com/place/details/487044",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+      "https://wanderlog.com/place/details/487044"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Restaurante Líder",
+    "city": "Porto (Antas)",
+    "region": "Porto",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.16261,
+    "lon": -8.5936,
+    "approx": true,
+    "address": "Alameda de Eça de Queirós 120, 4200-429 Porto",
+    "dishes": [
+      "Tripas à moda do Porto com arroz branco",
+      "Leitão",
+      "Assado de porco"
+    ],
+    "note": "Casa com mais de 30 anos, cujas tripas são quase uma instituição. O dono preside à Confraria das Tripas à Moda do Porto.",
+    "rating": 4.5,
+    "reviews": 606,
+    "ratingSource": "https://wanderlog.com/place/details/1700437",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+      "https://wanderlog.com/place/details/1700437"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "República dos Cachorros",
+    "city": "Porto (Baixa)",
+    "region": "Porto",
+    "type": "cachorro",
+    "price": 1,
+    "lat": 41.1461,
+    "lon": -8.60464,
+    "address": "Rua de Santo André 28, 4000-033 Porto",
+    "dishes": [
+      "Cachorrinho",
+      "Francesinha",
+      "Batatas fritas"
+    ],
+    "note": "Snack-bar de cachorrinhos com pão da Padaria Oriental e salsichas do Bolhão, pincelados com molho picante. Perto da Praça dos Poveiros.",
+    "rating": 4.1,
+    "reviews": 4081,
+    "ratingSource": "https://wanderlog.com/place/details/1287805",
+    "sources": [
+      "https://wanderlog.com/place/details/1287805",
+      "https://www.timeout.com/porto/restaurants/best-cachorrinhos-in-porto"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Buraquinho do Freixo",
+    "city": "Porto (Campanhã)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 1,
+    "lat": 41.14659,
+    "lon": -8.5851,
+    "address": "Rua do Freixo 1495, 4300-220 Porto",
+    "dishes": [
+      "Prato do dia",
+      "Bacalhau à Margarida (sexta)",
+      "Rancho (segunda)",
+      "Bucho"
+    ],
+    "note": "Tasca antiga perto de Campanhã com pratos diários. O menu completo, com sopa, prato, bebida, sobremesa e café, ronda os 9,50 € segundo a imprensa.",
+    "sources": [
+      "https://versa.iol.pt/tasca-da-badalhoca/restaurante/nao-percas-a-esperanca-ainda-podes-comer-por-menos-de-10-euros-nestas-5-tascas-emblematicas-do-porto/20260501/69f32fc5d34edcee7c63a168",
+      "https://www.timeout.pt/porto/pt/restaurantes/buraquinho-do-freixo"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Salta o Muro",
+    "city": "Matosinhos",
+    "region": "Porto",
+    "type": "peixe",
+    "price": 2,
+    "lat": 41.18252,
+    "lon": -8.69456,
+    "address": "Rua Heróis de França 386, 4450-155 Matosinhos",
+    "dishes": [
+      "Peixe grelhado do dia",
+      "Marisco"
+    ],
+    "note": "Casa familiar na rua dos grelhados de Matosinhos, com peixe fresco grelhado e doses grandes. Se for sozinho, o peixe inteiro é muito.",
+    "rating": 4.6,
+    "reviews": 1703,
+    "ratingSource": "https://wanderlog.com/place/details/1465566",
+    "sources": [
+      "https://wanderlog.com/place/details/1465566"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Lage Senhor do Padrão",
+    "city": "Matosinhos",
+    "region": "Porto",
+    "type": "peixe",
+    "price": 2,
+    "lat": 41.18158,
+    "lon": -8.69372,
+    "address": "Rua Heróis de França 516, 4450-159 Matosinhos",
+    "dishes": [
+      "Sardinhas",
+      "Robalo grelhado",
+      "Rodovalho grelhado",
+      "Choco grelhado"
+    ],
+    "note": "Grelhados com pedra e madeira na Heróis de França, preços razoáveis e vinho acessível. Muito procurada: chegue cedo ou reserve.",
+    "rating": 4.7,
+    "reviews": 6233,
+    "ratingSource": "https://wanderlog.com/place/details/210328",
+    "bookAhead": true,
+    "sources": [
+      "https://wanderlog.com/place/details/210328"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Tito II",
+    "city": "Matosinhos",
+    "region": "Porto",
+    "type": "peixe",
+    "price": 2,
+    "lat": 41.18315,
+    "lon": -8.69488,
+    "address": "Rua Heróis de França 321, 4450-718 Matosinhos",
+    "dishes": [
+      "Rodovalho grelhado",
+      "Linguado",
+      "Peixe grelhado"
+    ],
+    "note": "Peixaria-restaurante clássica de Matosinhos, com o peixe trinchado à mesa e grelhado à porta. Preços elogiados pelos clientes.",
+    "rating": 4.6,
+    "reviews": 4287,
+    "ratingSource": "https://wanderlog.com/place/details/2496556",
+    "sources": [
+      "https://wanderlog.com/place/details/2496556"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "A Badalhoca do Fredo",
+    "city": "Matosinhos",
+    "region": "Porto",
+    "type": "sandes",
+    "price": 1,
+    "lat": 41.18548,
+    "lon": -8.69551,
+    "address": "Rua de São Pedro 81, 4450-262 Matosinhos",
+    "dishes": [
+      "Sandes de presunto",
+      "Presunto com queijo da Serra",
+      "Espadal rosé"
+    ],
+    "note": "Taberna de vinho e petiscos da família da Tasca da Badalhoca. Sandes de presunto ao balcão, com espadal. Só aceitam dinheiro.",
+    "rating": 4.6,
+    "reviews": 1128,
+    "ratingSource": "https://wanderlog.com/place/details/3109007",
+    "cashOnly": true,
+    "sources": [
+      "https://wanderlog.com/place/details/3109007",
+      "https://www.timeout.pt/porto/pt/restaurantes/a-badalhoca-do-fredo"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "A Badalhoca do Fredo",
+    "city": "Vila do Conde",
+    "region": "Porto",
+    "type": "sandes",
+    "price": 1,
+    "lat": 41.35306,
+    "lon": -8.74303,
+    "address": "Rua de São Bento 29, 4480-759 Vila do Conde",
+    "dishes": [
+      "Sandes de presunto",
+      "Presunto e ovo",
+      "Alheira e ovo",
+      "Espadal"
+    ],
+    "note": "Sucursal da Tasca da Badalhoca, com bancos feitos de pipas e clientes habituais ao balcão. Sandes de presunto e de alheira com ovo; abre à semana e ao sábado.",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/a-badalhoca-do-fredo"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Taberna São Pedro",
+    "city": "Vila Nova de Gaia (Afurada)",
+    "region": "Porto",
+    "type": "peixe",
+    "price": 2,
+    "lat": 41.14404,
+    "lon": -8.64618,
+    "address": "Rua de Costa Goodolfim 42, 4400-607 Vila Nova de Gaia",
+    "dishes": [
+      "Peixe grelhado",
+      "Marisco",
+      "Creme brulée"
+    ],
+    "note": "Casa de família na Afurada, com peixe grelhado na brasa e vinhos a bom preço. Tem esplanada; há filas nas horas de ponta.",
+    "rating": 4.3,
+    "reviews": 3540,
+    "ratingSource": "https://wanderlog.com/place/details/2112729",
+    "sources": [
+      "https://wanderlog.com/place/details/2112729"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Adega O Portista",
+    "city": "Vila Nova de Gaia (Afurada)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 1,
+    "lat": 41.13973,
+    "lon": -8.64272,
+    "approx": true,
+    "address": "Rua da Fonte 120, 4400-463 Vila Nova de Gaia",
+    "dishes": [
+      "Bifana",
+      "Salsichas",
+      "Prato do dia"
+    ],
+    "note": "Adega de bairro na Afurada, com bifanas e petiscos baratos. Pelos relatos, só serve comida em dias úteis; ao fim de semana é sobretudo bebida.",
+    "rating": 4.6,
+    "reviews": 425,
+    "ratingSource": "https://wanderlog.com/place/details/3277281",
+    "sources": [
+      "https://wanderlog.com/place/details/3277281"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Zé das Letras",
+    "city": "Póvoa de Varzim",
+    "region": "Porto",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.38573,
+    "lon": -8.76496,
+    "approx": true,
+    "address": "Rua Gomes de Amorim 126, 4490-641 Póvoa de Varzim",
+    "dishes": [
+      "Pescada à poveira",
+      "Bolinhos de bacalhau",
+      "Bacalhau assado na brasa",
+      "Rojões"
+    ],
+    "note": "Antiga venda e casa de pasto no bairro velho da Póvoa. Cozinha de peixe e tacho, rabanadas à poveira; conta média de 20 €.",
+    "rating": 4.5,
+    "reviews": 805,
+    "ratingSource": "https://wanderlog.com/place/details/2738826",
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-o-ze-das-letras-na-povoa-de-varzim-e-uma-escola-de-bem-comer/18132455",
+      "https://wanderlog.com/place/details/2738826"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "A Margarida",
+    "city": "Matosinhos (Leça da Palmeira)",
+    "region": "Porto",
+    "type": "regional",
+    "price": 2,
+    "lat": 41.18833,
+    "lon": -8.70238,
+    "address": "Rua do Castelo 59, 4450-632 Leça da Palmeira",
+    "dishes": [
+      "Açorda de camarão",
+      "Arroz de marisco",
+      "Cabidela",
+      "Filetes de pescada"
+    ],
+    "note": "Casa de cozinha tradicional há mais de duas décadas, com toalhas engomadas e a dona Margarida ao fogão. A açorda de camarão no pão tostado é o ex-líbris.",
+    "rating": 4.6,
+    "reviews": 586,
+    "ratingSource": "https://wanderlog.com/place/details/2599467",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+      "https://wanderlog.com/place/details/2599467"
+    ],
+    "confidence": "medium"
+  }
+]

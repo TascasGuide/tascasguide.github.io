@@ -1,0 +1,88 @@
+{
+  "drop": [
+    "Tito II|Matosinhos",
+    "Adega O Portista|Vila Nova de Gaia",
+    "Adega do Sossego|Melgaço",
+    "Restaurante Tia Isabel|Braga",
+    "O Velho|Almeida",
+    "Taska Quim Barbeiro|Vidago",
+    "Taberna do Coelho|Amarante",
+    "Tasca das Alminhas|Amarante",
+    "Tasca do Zéquinha|Mesão Frio"
+  ],
+  "patch": {
+    "A Viela (Adega A Viela)|Porto": {
+      "name": "Adega A Viela"
+    },
+    "Adega Alfredo Portista|Porto": {
+      "note": "Tasca com cerca de 90 anos, toda em azul e branco do FC Porto, perto de São Bento. Petiscos ao balcão e almoço no primeiro andar."
+    },
+    "O Buraco|Porto": {
+      "note": "Casa de comida caseira junto ao Bolhão, de doses fartas e rabanada de sobremesa. Costuma estar cheia: vai cedo."
+    },
+    "Salta o Muro|Matosinhos": {
+      "note": "Casa familiar na rua dos grelhados de Matosinhos, com peixe fresco na brasa e doses grandes. Se fores sozinho, um peixe inteiro é muito."
+    },
+    "Lage Senhor do Padrão|Matosinhos": {
+      "note": "Grelhados na Heróis de França, com preços razoáveis e vinho acessível. Muito procurada: chega cedo ou reserva."
+    },
+    "Casa de Pasto Maria de Perre|Viana do Castelo": {
+      "note": "Casa de pasto antiga no centro histórico, de cozinha minhota e doses grandes. O cabrito e o serviço são o que os clientes mais elogiam."
+    },
+    "Taberna Trovador|Guimarães": {
+      "bookAhead": true
+    },
+    "Adega Sabino|Melgaço": {
+      "note": "Casa de cozinha minhota no centro da vila. Na época, de janeiro a abril, serve lampreia do rio Minho."
+    },
+    "Cruz Sobral|Braga": {
+      "note": "Casa da mesma família desde 1926, com forno a lenha e azulejos, no Campo das Hortas.",
+      "dishes": [
+        "Assados no forno a lenha",
+        "Bacalhau à Braga",
+        "Arroz de pato",
+        "Papas de sarrabulho"
+      ]
+    },
+    "Bem-me-quer|Braga": {
+      "note": "Antiga casa de pasto junto ao Arco da Porta Nova, com serviço de mesa à moda de casa."
+    },
+    "Bar Monte Aloia|Tui": {
+      "note": "Bar de merendas no parque natural do Monte Aloia, com comida caseira, raciones grandes e preços baixos.",
+      "country": "Espanha",
+      "approx": true
+    },
+    "Café 2000|Sabugal": {
+      "note": "Café-restaurante do Sabugal conhecido pelas bifanas com cebola caramelizada. Refeição farta sem gastar muito."
+    },
+    "Domingos Ambrósio|Sabugal": {
+      "bookAhead": true
+    },
+    "O Borges|Seia": {
+      "bookAhead": true
+    },
+    "A Tasquinha de São Lourenço|Murtosa": {
+      "note": "Tasquinha de bairro com pratos do dia fartos e preços baixos: meio frango de churrasco por 3,75 €. Comida simples, sala acolhedora."
+    },
+    "O Abel|Bragança": {
+      "approx": true
+    },
+    "Vasco da Gama|Vinhais": {
+      "approx": true
+    },
+    "Tasca do Açougue|Montalegre": {
+      "bookAhead": true,
+      "address": "Terreiro do Açougue, 5470-250 Montalegre"
+    },
+    "Tasca do João|Amarante": {
+      "bookAhead": true,
+      "note": "Tasca desde 1976, famosa pelos petiscos e pelo verde. Cozido, cabrito e cabidela só por encomenda: avisa antes."
+    },
+    "Restaurante Típico do Mezio|Castro Daire": {
+      "approx": true
+    },
+    "Restaurante Lombada|Bragança": {
+      "approx": true
+    }
+  }
+}
