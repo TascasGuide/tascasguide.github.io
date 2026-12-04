@@ -35,7 +35,12 @@ const projects: Project[] = BROWSERS.flatMap((browserName) =>
         browserName,
         viewport: { width: size.width, height: size.height },
         hasTouch: mobile,
-        ...(browserName === "firefox" ? {} : { isMobile: mobile }),
+        ...(browserName === "firefox"
+          ? // Headless Firefox has no WebGL on a machine without a graphics card (a CI runner, a
+            // container), and the map never starts. With a window on a virtual display
+            // (`xvfb-run`) it draws in software: E2E_FIREFOX_HEADED=1 asks for that.
+            { headless: process.env["E2E_FIREFOX_HEADED"] !== "1" }
+          : { isMobile: mobile }),
       },
     };
   }),

@@ -68,9 +68,12 @@ jobs:
         run: |
           curl --fail --silent --retry 40 --retry-delay 3 --retry-all-errors -o /dev/null http://localhost:8080/
           curl --fail --silent --retry 40 --retry-delay 3 --retry-all-errors -o /dev/null "http://localhost:3001/reviews?select=id&limit=1"
-      - run: pnpm exec playwright test
+      # Firefox needs a window on a virtual display to draw the map on a runner with no
+      # graphics card; Chrome and WebKit stay headless.
+      - run: xvfb-run --auto-servernum --server-args="-screen 0 1920x1200x24" pnpm exec playwright test
         env:
           E2E_WORKERS: 4
+          E2E_FIREFOX_HEADED: 1
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
