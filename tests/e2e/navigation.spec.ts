@@ -74,16 +74,25 @@ test("the guide opens in the light theme even on a device set to dark", async ({
   await expect(barColour).toHaveAttribute("content", "#101214");
 });
 
-test("a visitor who had the old automatic theme gets the light one", async ({ page }) => {
+test("a visitor who had an older dark or automatic theme stored gets reset to light once", async ({
+  page,
+}) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await page.addInitScript(() => {
-    window.localStorage.setItem(
-      "tascas-do-norte:v1",
-      JSON.stringify({ route: [], saved: [], visited: [], theme: "auto" }),
-    );
+    if (!window.localStorage.getItem("tascas-do-norte:v1")) {
+      window.localStorage.setItem(
+        "tascas-do-norte:v1",
+        JSON.stringify({ route: [], saved: [], visited: [], theme: "dark" }),
+      );
+    }
   });
   await openApp(page);
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  // Switching back to dark after migration persists normally across reloads.
+  await page.getByRole("button", { name: "Mudar para tema escuro" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
 });
 
 test("install invitation dismisses and the About install button consumes the browser prompt", async ({

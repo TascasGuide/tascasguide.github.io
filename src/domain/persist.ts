@@ -20,6 +20,12 @@ export const EMPTY_STORED: Stored = { saved: [], visited: [], route: [], theme: 
 
 export const STORAGE_KEY = "tascas-do-norte:v1";
 
+/**
+ * Bumped when the default theme changed to light, so returning visitors who previously had "dark"
+ * stored from the old auto-dark era start fresh in light mode once without losing their lists.
+ */
+export const THEME_VERSION = 2;
+
 const idList = z.array(z.string().max(120)).max(500).catch([]);
 
 const storedSchema = z.object({
@@ -27,6 +33,7 @@ const storedSchema = z.object({
   visited: idList,
   route: idList,
   theme: z.enum(THEMES).catch("light"),
+  themeV: z.number().int().optional().catch(undefined),
 });
 
 /**
@@ -44,14 +51,15 @@ export function parseStored(raw: string | null, knownIds: ReadonlySet<string>): 
   const parsed = storedSchema.safeParse(json);
   if (!parsed.success) return { ...EMPTY_STORED };
   const clean = (ids: string[]): string[] => [...new Set(ids)].filter((id) => knownIds.has(id));
+  const theme: Theme = parsed.data.themeV === THEME_VERSION ? parsed.data.theme : "light";
   return {
     saved: clean(parsed.data.saved),
     visited: clean(parsed.data.visited),
     route: clean(parsed.data.route),
-    theme: parsed.data.theme,
+    theme,
   };
 }
 
 export function serializeStored(stored: Stored): string {
-  return JSON.stringify(stored);
+  return JSON.stringify({ ...stored, themeV: THEME_VERSION });
 }

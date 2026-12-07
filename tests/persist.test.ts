@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest";
 import type { Stored } from "../src/domain/persist.ts";
-import { EMPTY_STORED, parseStored, serializeStored } from "../src/domain/persist.ts";
+import {
+  EMPTY_STORED,
+  parseStored,
+  serializeStored,
+  THEME_VERSION,
+} from "../src/domain/persist.ts";
 
 const knownIds = new Set(["casa-a", "casa-b"]);
 
@@ -23,6 +28,7 @@ describe("parseStored", () => {
       visited: ["casa-b", "casa-b", "removed-place"],
       route: ["removed-place", "casa-a", "removed-place"],
       theme: "dark",
+      themeV: THEME_VERSION,
     });
 
     expect(parseStored(raw, knownIds)).toEqual({
@@ -45,6 +51,22 @@ describe("parseStored", () => {
       saved: ["casa-a"],
       visited: [],
       route: ["casa-b"],
+      theme: "light",
+    });
+  });
+
+  it("resets a pre-migration stored dark theme to light once without discarding lists", () => {
+    const raw = JSON.stringify({
+      saved: ["casa-a"],
+      visited: ["casa-b"],
+      route: ["casa-a"],
+      theme: "dark",
+    });
+
+    expect(parseStored(raw, knownIds)).toEqual({
+      saved: ["casa-a"],
+      visited: ["casa-b"],
+      route: ["casa-a"],
       theme: "light",
     });
   });

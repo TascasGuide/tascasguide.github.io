@@ -326,7 +326,7 @@ test("dark theme keeps text readable @layout", async ({ page }, testInfo) => {
   await page.addInitScript(() => {
     window.localStorage.setItem(
       "tascas-do-norte:v1",
-      JSON.stringify({ route: [], saved: [], visited: [], theme: "dark" }),
+      JSON.stringify({ route: [], saved: [], visited: [], theme: "dark", themeV: 2 }),
     );
   });
   await openApp(page, `#/casa/${HOUSE}`);
