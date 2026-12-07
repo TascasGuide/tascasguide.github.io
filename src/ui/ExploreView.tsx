@@ -1,5 +1,5 @@
 import { useSignal } from "@preact/signals";
-import { ArrowRight, Search, Shuffle, SlidersHorizontal, X } from "lucide-preact";
+import { ArrowRight, Plus, Search, Shuffle, SlidersHorizontal, X } from "lucide-preact";
 import { useEffect, useRef } from "preact/hooks";
 import { communityEnabled } from "../api/community.ts";
 import { EDITION, monthLabel, PLACES, REGION_COUNT, REGIONS, TOWN_COUNT } from "../data/index.ts";
@@ -255,6 +255,8 @@ function FilterBar() {
 function ResultList() {
   const f = filters.value;
   const items = results.value;
+  // A search that found nothing becomes the name of the house to suggest.
+  const query = f.q.trim();
   const here = userLocation.value;
   const active = activeCount(f);
   const showKm = f.sort === "near" && here !== null;
@@ -333,25 +335,25 @@ function ResultList() {
             {boundsOnly.value ? " dentro da zona visível do mapa" : ""}. Tira um filtro ou procura
             por outra terra.
           </p>
-          {communityEnabled && (
-            <p>
-              Conheces uma casa que devia estar aqui?{" "}
-              <Link to={{ view: "suggest" }} class="textlink">
-                Sugere-a
+          {communityEnabled && <p>Conheces uma casa que devia estar aqui? Diz-nos qual.</p>}
+          <div class="actions">
+            {communityEnabled && (
+              <Link to={{ view: "suggest", prefill: query || undefined }} class="btn btn--primary">
+                <Plus size={16} strokeWidth={2.5} aria-hidden="true" />
+                {query ? `Sugerir «${query}»` : "Sugerir uma casa"}
               </Link>
-              .
-            </p>
-          )}
-          <button
-            type="button"
-            class="btn"
-            onClick={() => {
-              boundsOnly.value = false;
-              resetFilters();
-            }}
-          >
-            Ver todas as casas
-          </button>
+            )}
+            <button
+              type="button"
+              class="btn"
+              onClick={() => {
+                boundsOnly.value = false;
+                resetFilters();
+              }}
+            >
+              Ver todas as casas
+            </button>
+          </div>
         </div>
       )}
     </section>

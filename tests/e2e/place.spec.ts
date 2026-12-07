@@ -71,6 +71,36 @@ test("house ficha shows unrated, special, cash, booking and approximate-location
   await expect(detail(page).locator(".notices")).toContainText("Convém marcar mesa antes de ir.");
 });
 
+test("house ficha shows the closing day, a tap-to-call number and the lunch-only notice", async ({
+  page,
+}) => {
+  const lunch = place("a-bateira-aveiro");
+  expect(lunch.lunchOnly).toBe(true);
+  await openHouse(page, lunch.id);
+  const practical = detail(page).locator(".detail__practical");
+  await expect(practical).toContainText(`Folga: ${lunch.closedDays}`);
+  const dial = `tel:${(lunch.phone ?? "").replace(/\s+/g, "")}`;
+  await expect(
+    practical.getByRole("link", { name: lunch.phone ?? "", exact: true }),
+  ).toHaveAttribute("href", dial);
+  const call = detail(page).getByRole("link", { name: `Ligar para ${lunch.name}: ${lunch.phone}` });
+  await expect(call).toHaveAttribute("href", dial);
+  await expect(call).toHaveText("Ligar");
+  await expect(call).not.toHaveAttribute("target", "_blank");
+  await expect(detail(page).locator(".notices")).toContainText("Só almoços. Não serve jantares.");
+
+  const everyDay = place("florencio-guimaraes");
+  expect(everyDay.closedDays).toBe("Todos os dias");
+  await openHouse(page, everyDay.id);
+  await expect(detail(page).locator(".detail__practical")).toContainText("Aberto todos os dias");
+  await expect(detail(page)).not.toContainText("Só almoços.");
+
+  const noPhone = place("tasca-do-castelo-trancoso");
+  await openHouse(page, noPhone.id);
+  await expect(detail(page).locator(".detail__practical")).toHaveCount(0);
+  await expect(detail(page).getByRole("link", { name: /^Ligar para/ })).toHaveCount(0);
+});
+
 test("house ficha external actions have safe, correct Google Maps and WhatsApp links", async ({
   page,
 }) => {

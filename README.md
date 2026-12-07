@@ -1,7 +1,7 @@
 # Tascas do Norte
 
 A pocket guide to cheap, traditional places to eat from Coimbra northwards, plus a few across
-the Galician border: 225 houses in 99 towns.
+the Galician border: 224 houses in 100 towns.
 
 - **Explore**: search, filters, a map, "near me", saved and visited lists.
 - **Routes**: six ready-made routes and a builder for your own, with Google Maps and GPX export.

@@ -59,9 +59,10 @@ export function AboutView() {
 
       <h2 class="label">Antes de ir</h2>
       <p>
-        Muitas destas casas são pequenas, só abrem ao almoço, fecham para férias sem aviso e algumas
-        só aceitam dinheiro. Confirma o horário no Google Maps — o botão em cada ficha leva-te lá —
-        antes de fazer quilómetros.
+        Muitas destas casas são pequenas e fecham para férias sem aviso. Sempre que os conseguimos
+        confirmar, a morada, o telefone, o dia de folga e os avisos de «só almoços» e «só dinheiro»
+        estão na ficha de cada casa. Ainda assim, confirma o horário no Google Maps — o botão em
+        cada ficha leva-te lá — antes de fazer quilómetros.
       </p>
 
       <h2 class="label">Rotas e distâncias</h2>
@@ -94,6 +95,11 @@ export function AboutView() {
             . Lemos tudo antes de publicar. Fica guardado o nome ou alcunha que indicares, a nota e
             o texto; o contacto que deixares numa sugestão serve só para te respondermos e nunca é
             publicado. Não há contas nem rastreio.
+          </p>
+          <p>
+            <Link to={{ view: "suggest" }} class="btn">
+              Sugerir uma casa
+            </Link>
           </p>
         </>
       )}

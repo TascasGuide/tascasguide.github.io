@@ -269,10 +269,50 @@ async function checkShell(page: Page): Promise<void> {
   }
 }
 
+/** Brand, section links, "Sugerir" and the theme switch sit on one row, side by side. */
+async function checkMasthead(page: Page): Promise<void> {
+  const size = page.viewportSize();
+  if (!size) throw new Error("no viewport");
+  const masthead = page.locator(".masthead");
+  const parts = [
+    page.locator(".brand"),
+    ...(isPhone(page) ? [] : [page.locator(".nav--top")]),
+    masthead.getByRole("link", { name: "Sugerir", exact: true }),
+    masthead.locator(".icon-btn"),
+  ];
+  const boxes = [];
+  for (const part of parts) {
+    const box = await part.boundingBox();
+    expect(box, "masthead part is drawn").not.toBeNull();
+    if (box) boxes.push(box);
+  }
+  const bar = await masthead.boundingBox();
+  for (const [index, box] of boxes.entries()) {
+    expect(box.x, "masthead part starts inside the window").toBeGreaterThanOrEqual(-1);
+    expect(box.x + box.width, "masthead part ends inside the window").toBeLessThanOrEqual(
+      size.width + 1,
+    );
+    if (bar) {
+      expect(box.y, "masthead part stays on the bar").toBeGreaterThanOrEqual(bar.y - 8);
+      expect(box.y + box.height).toBeLessThanOrEqual(bar.y + bar.height + 8);
+    }
+    const next = boxes[index + 1];
+    if (next) {
+      expect(box.x + box.width, "masthead parts do not overlap").toBeLessThanOrEqual(next.x + 1);
+    }
+  }
+  // The name of the guide stays on one line.
+  const name = await page.locator(".brand__name").boundingBox();
+  expect(name?.height ?? 0, "the guide's name does not wrap").toBeLessThan(40);
+  const sideways = await masthead.evaluate((el) => el.scrollWidth - el.clientWidth);
+  expect(sideways, "the masthead does not scroll sideways").toBeLessThanOrEqual(1);
+}
+
 async function auditScreen(page: Page, testInfo: TestInfo, screen: Screen): Promise<void> {
   await openApp(page, screen.hash);
   await screen.prepare?.(page);
   await checkShell(page);
+  await checkMasthead(page);
   await snapshot(page, testInfo, screen.name);
   const audit = await page.evaluate(auditInPage, screen.root ?? ".panel__scroll");
   if (audit.smallTargets.length > 0) {

@@ -60,6 +60,11 @@ export const placeSchema = z.strictObject({
   approx: z.literal(true).optional(),
   /** Street address, where we have one. */
   address: z.string().min(1).optional(),
+  /** For tap-to-call: country code, then groups of digits, e.g. "+351 222 001 234". */
+  phone: z
+    .string()
+    .regex(/^\+(?:351|34) \d{3} \d{3} \d{3}$/)
+    .optional(),
   dishes: z.array(z.string().min(1)).min(1).max(5),
   note: z.string().min(1),
   /** Google Maps rating and review count on the `checked` date. */
@@ -67,7 +72,12 @@ export const placeSchema = z.strictObject({
   reviews: z.number().int().positive().optional(),
   special: z.literal(true).optional(),
   cashOnly: z.literal(true).optional(),
+  /** Serves lunch only: closed in the evening on every day it opens. */
+  lunchOnly: z.literal(true).optional(),
   bookAhead: z.literal(true).optional(),
+  /** Weekly closing day(s) in Portuguese ("Domingo", "Segunda e terça"), or "Todos os dias"
+      when the hours were checked and the house opens every day. */
+  closedDays: z.string().min(1).max(120).optional(),
   /** Month the entry was last verified, as YYYY-MM. */
   checked: z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/),
   sources: z.array(z.url()).min(1).optional(),
@@ -102,4 +112,17 @@ export const placeListSchema = z.array(placeSchema).superRefine((places, ctx) =>
 /** Town name without the parish suffix: "Braga (Celeirós)" → "Braga". */
 export function townOf(place: Pick<Place, "city">): string {
   return place.city.replace(/\s*\(.*\)\s*$/, "");
+}
+
+/** "tel:+351222001234": the number as dialled, without the spacing. */
+export function telHref(phone: string): string {
+  return `tel:${phone.replace(/\s+/g, "")}`;
+}
+
+/** "Folga: Domingo", or "Aberto todos os dias" for a house with no closing day. */
+export function scheduleLabel(closedDays: string): string {
+  const everyDay = "Todos os dias";
+  return closedDays.startsWith(everyDay)
+    ? `Aberto todos os dias${closedDays.slice(everyDay.length)}`
+    : `Folga: ${closedDays}`;
 }

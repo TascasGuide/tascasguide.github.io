@@ -15,7 +15,7 @@ export type Loc =
   | { view: "moto"; plan: Plan }
   | { view: "road"; id: string }
   | { view: "saved" }
-  | { view: "suggest" }
+  | { view: "suggest"; prefill?: string | undefined }
   | { view: "about" };
 
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
@@ -86,7 +86,11 @@ export function parseHash(hash: string): Loc {
   if (head === "moto" && ID_PATTERN.test(tail)) return { view: "road", id: tail };
   if (head === "moto") return { view: "moto", plan: queryToPlan(query) };
   if (head === "guardados") return { view: "saved" };
-  if (head === "sugerir") return { view: "suggest" };
+  if (head === "sugerir") {
+    // A search that found nothing hands its words over as the name of the house to suggest.
+    const prefill = (new URLSearchParams(query).get("q") ?? "").trim().slice(0, 80).trim();
+    return prefill === "" ? { view: "suggest" } : { view: "suggest", prefill };
+  }
   if (head === "sobre") return { view: "about" };
   return { view: "explore", filters: queryToFilters(query) };
 }
@@ -115,8 +119,10 @@ export function toHash(loc: Loc): string {
       return `#/moto/${loc.id}`;
     case "saved":
       return "#/guardados";
-    case "suggest":
-      return "#/sugerir";
+    case "suggest": {
+      const prefill = loc.prefill?.trim() ?? "";
+      return prefill === "" ? "#/sugerir" : `#/sugerir?${new URLSearchParams({ q: prefill })}`;
+    }
     case "about":
       return "#/sobre";
   }

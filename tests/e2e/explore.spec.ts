@@ -240,9 +240,10 @@ test("Explore empty results explain the problem, link to suggestions and reset",
     page.getByText("Nenhuma casa corresponde a esta combinação", { exact: false }),
   ).toBeVisible();
   await expect(page.getByRole("button", { name: "Abrir uma casa ao acaso" })).toBeDisabled();
-  await page.getByRole("link", { name: "Sugere-a", exact: true }).click();
-  await expectHash(page, "#/sugerir");
+  await page.getByRole("link", { name: "Sugerir «zzzz-no-such-house»", exact: true }).click();
+  await expectHash(page, "#/sugerir?q=zzzz-no-such-house");
   await expect(page.getByRole("heading", { name: "Sugerir uma casa" })).toBeVisible();
+  await expect(page.getByLabel("Nome da casa")).toHaveValue("zzzz-no-such-house");
   await openApp(page, "#/?q=zzzz-no-such-house");
   await page.getByRole("button", { name: "Ver todas as casas" }).click();
   await expectResultCount(ALL, page);

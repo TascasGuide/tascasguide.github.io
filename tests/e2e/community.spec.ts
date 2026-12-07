@@ -1,7 +1,7 @@
 import type { Locator, Page, Route } from "@playwright/test";
 import { monthOf } from "../../src/domain/community.ts";
 import { approveReviews, reviewsBy, suggestionsFrom, suggestionsNamed } from "./support/db.ts";
-import { API_URL, expect, openApp, test } from "./support/app.ts";
+import { API_URL, expect, nav, openApp, test } from "./support/app.ts";
 import { detail, expectHash, fieldError, openHouse, place, uniqueName } from "./support/guide.ts";
 
 const CORS = {
@@ -468,6 +468,83 @@ test("the Explore colophon is an entry point to the suggestion form", async ({ p
   await expect(page.getByRole("heading", { name: "Sugerir uma casa" })).toBeVisible();
 });
 
+test("the masthead Sugerir link opens the form and lights itself up, not Sobre", async ({
+  page,
+}) => {
+  await openApp(page);
+  const suggest = page.locator(".masthead").getByRole("link", { name: "Sugerir", exact: true });
+  await expect(suggest).toBeVisible();
+  await expect(suggest).not.toHaveAttribute("aria-current", "page");
+  await suggest.click();
+  await expectHash(page, "#/sugerir");
+  await expect(page.getByRole("heading", { name: "Sugerir uma casa" })).toBeVisible();
+  await expect(suggest).toHaveAttribute("aria-current", "page");
+  await expect(nav(page).getByRole("link", { name: "Sobre", exact: true })).not.toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+  await expect(nav(page).locator('[aria-current="page"]')).toHaveCount(0);
+
+  await nav(page).getByRole("link", { name: "Sobre", exact: true }).click();
+  await expectHash(page, "#/sobre");
+  await expect(suggest).not.toHaveAttribute("aria-current", "page");
+  await expect(nav(page).getByRole("link", { name: "Sobre", exact: true })).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+  await page.locator(".page").getByRole("link", { name: "Sugerir uma casa", exact: true }).click();
+  await expectHash(page, "#/sugerir");
+});
+
+test("a search that finds nothing pre-fills the name of the house to suggest", async ({ page }) => {
+  await mockTable(page, "suggestions");
+  await openApp(page);
+  await page
+    .getByRole("searchbox", { name: "Procurar casa, terra ou prato" })
+    .fill("Bem Haja Velho");
+  await expect(page.getByText("Nada por aqui.", { exact: true })).toBeVisible();
+  const cta = page.getByRole("link", { name: "Sugerir «Bem Haja Velho»", exact: true });
+  await expect(cta).toHaveAttribute("href", "#/sugerir?q=Bem+Haja+Velho");
+  await cta.click();
+  await expectHash(page, "#/sugerir?q=Bem+Haja+Velho");
+  await expect(textField(page, "Nome da casa")).toHaveValue("Bem Haja Velho");
+  await expect(textField(page, "Terra")).toHaveValue("");
+
+  // The masthead link starts a clean form, and a shared link pre-fills on a fresh load too.
+  await page.locator(".masthead").getByRole("link", { name: "Sugerir", exact: true }).click();
+  await expectHash(page, "#/sugerir");
+  await expect(textField(page, "Nome da casa")).toHaveValue("");
+  await openApp(page, "#/sugerir?q=Tasca%20do%20Z%C3%A9");
+  await expect(textField(page, "Nome da casa")).toHaveValue("Tasca do Zé");
+});
+
+test("an invalid suggestion focuses the first field in error and links its message", async ({
+  page,
+}) => {
+  await mockTable(page, "suggestions");
+  await openApp(page, "#/sugerir?q=Casa%20Boa");
+  await page.getByRole("button", { name: "Enviar sugestão" }).click();
+  const town = textField(page, "Terra");
+  await expect(town).toBeFocused();
+  await expect(town).toHaveAttribute("aria-invalid", "true");
+  await expect(town).toHaveAttribute("aria-describedby", "suggest-town-error");
+  await expect(page.locator("#suggest-town-error")).toHaveText("Diz-nos em que terra fica.");
+  await expect(page.locator("#suggest-town-error")).toHaveAttribute("role", "alert");
+  await expect(textField(page, "Nome da casa")).not.toHaveAttribute("aria-invalid", "true");
+
+  await textField(page, "Nome da casa").fill("");
+  await page.getByRole("button", { name: "Enviar sugestão" }).click();
+  await expect(textField(page, "Nome da casa")).toBeFocused();
+
+  await fillSuggestion(page, {
+    name: "Casa Boa",
+    town: "Braga",
+    why: "Comida caseira a bom preço e balcão sempre cheio.",
+  });
+  await page.getByRole("button", { name: "Enviar sugestão" }).click();
+  await expect(page.getByText("Recebido. Obrigado.", { exact: true })).toBeFocused();
+});
+
 /* ---------- "Assinalar erro ou fecho" ---------- */
 
 function reportTrigger(page: Page) {
@@ -510,7 +587,7 @@ test("a real correction report validates, is sent as a private suggestion and sa
   await kind.selectOption({ label: "Outra coisa" });
   await submit.click();
   await expect(fieldError(page, "Conta o que está errado, em duas linhas.")).toBeVisible();
-  await textField(form, "O que viste (opcional)").fill("Fechado para obras até à primavera.");
+  await textField(form, "O que viste").fill("Fechado para obras até à primavera.");
   await textField(form, "Email ou telefone, se quiseres resposta (opcional)").fill(contact);
 
   const responsePromise = page.waitForResponse(

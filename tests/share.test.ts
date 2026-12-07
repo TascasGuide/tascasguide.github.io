@@ -299,6 +299,8 @@ describe("share page content", () => {
     expect(body).toContain(`<p>${escapeHtml(xico!.note)}</p>`);
     expect(body).toContain("<h2>O que pedir</h2>");
     expect(body).toContain("<li>Rojões</li><li>Salpicão de Cinfães</li>");
+    expect(body).toContain("<p>Telefone: +351 225 370 514.</p>");
+    expect(body).toContain("<p>Folga: Domingo.</p>");
     expect(body).toContain('<a href="../../#/casa/x">Continuar para o guia</a>');
     // The redirect for people still comes first, in the head.
     expect(html.indexOf("location.replace")).toBeLessThan(html.indexOf("<body>"));
@@ -325,6 +327,20 @@ describe("share page content", () => {
     expect(
       placeShareContent({ ...base, price: 1, address: "Rua Direita, 4" }).paragraphs,
     ).toContain("Morada: Rua Direita, 4.");
+    expect(
+      placeShareContent({
+        ...base,
+        price: 1,
+        phone: "+351 253 000 000",
+        closedDays: "Todos os dias",
+        lunchOnly: true,
+      }).paragraphs,
+    ).toEqual(
+      expect.arrayContaining(["Telefone: +351 253 000 000.", "Aberto todos os dias. Só almoços."]),
+    );
+    expect(placeShareContent({ ...base, price: 1, closedDays: "Segunda" }).paragraphs).toContain(
+      "Folga: Segunda.",
+    );
     expect(
       placeShareContent({ ...base, city: "Tui", region: "Galiza", price: 1 }).paragraphs[0],
     ).toBe("Tasca e petiscos em Tui, Galiza, Espanha.");

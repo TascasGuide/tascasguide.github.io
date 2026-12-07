@@ -6,6 +6,7 @@ import {
   Map as MapIcon,
   MessageCircle,
   Navigation,
+  Phone,
   Route,
   Share2,
 } from "lucide-preact";
@@ -19,7 +20,14 @@ import { nearestTo } from "../domain/geo.ts";
 import { clockOf, groupMessage, whatsAppUrl } from "../domain/moto.ts";
 import { mapsDirectionsToUrl, mapsSearchUrl } from "../domain/route.ts";
 import type { Place } from "../domain/schema.ts";
-import { formatPriceRange, PRICE_BAND, townOf, TYPE_LABEL } from "../domain/schema.ts";
+import {
+  formatPriceRange,
+  PRICE_BAND,
+  scheduleLabel,
+  telHref,
+  townOf,
+  TYPE_LABEL,
+} from "../domain/schema.ts";
 import {
   base,
   boundsOnly,
@@ -138,6 +146,21 @@ export function PlaceDetail({ place }: { place: Place }) {
           )}
         </p>
         {place.address && <p class="detail__address">{place.address}</p>}
+        {(place.closedDays || place.phone) && (
+          <p class="detail__practical">
+            {place.closedDays && <span>{scheduleLabel(place.closedDays)}</span>}
+            {place.closedDays && place.phone && (
+              <span class="sep" aria-hidden="true">
+                /
+              </span>
+            )}
+            {place.phone && (
+              <a class="textlink" href={telHref(place.phone)}>
+                {place.phone}
+              </a>
+            )}
+          </p>
+        )}
         {place.special && <span class="tag tag--yellow">Experiência diferente</span>}
       </header>
 
@@ -189,8 +212,13 @@ export function PlaceDetail({ place }: { place: Place }) {
         </ul>
       </section>
 
-      {(place.cashOnly || place.bookAhead || place.approx) && (
+      {(place.lunchOnly || place.cashOnly || place.bookAhead || place.approx) && (
         <ul class="notices">
+          {place.lunchOnly && (
+            <li>
+              <b>Só almoços.</b> Não serve jantares.
+            </li>
+          )}
           {place.cashOnly && (
             <li>
               <b>Só dinheiro.</b> Não contes com multibanco.
@@ -218,6 +246,16 @@ export function PlaceDetail({ place }: { place: Place }) {
           <Navigation size={16} aria-hidden="true" />
           Direções
         </a>
+        {place.phone && (
+          <a
+            class="btn"
+            href={telHref(place.phone)}
+            aria-label={`Ligar para ${place.name}: ${place.phone}`}
+          >
+            <Phone size={16} aria-hidden="true" />
+            Ligar
+          </a>
+        )}
         <a
           class="btn"
           href={whatsAppUrl(note)}

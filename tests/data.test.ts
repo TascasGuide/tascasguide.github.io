@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import raw from "../src/data/places.json";
 import { ROUTES } from "../src/data/routes.ts";
 import type { Place } from "../src/domain/schema.ts";
-import { placeListSchema, placeSchema } from "../src/domain/schema.ts";
+import { placeListSchema, placeSchema, scheduleLabel, telHref } from "../src/domain/schema.ts";
 
 function makePlace(overrides: Partial<Place> = {}): Place {
   return {
@@ -50,6 +50,44 @@ describe("places dataset", () => {
 
     expect(places.filter((place) => place.priceRange).length).toBeGreaterThanOrEqual(215);
     expect(places.filter((place) => place.sources).length).toBeGreaterThanOrEqual(220);
+  });
+
+  it("drops the houses found permanently closed and keeps the newest one", () => {
+    const ids = new Set(raw.map((place) => place.id));
+
+    expect(ids.has("tasca-dino-baiao")).toBe(false);
+    expect(ids.has("tasquinha-do-queiros-coimbra")).toBe(false);
+    expect(ids.has("bem-haja-nelas")).toBe(true);
+    expect(raw).toHaveLength(224);
+  });
+
+  it("has an address, a phone and the closing day for nearly every house", () => {
+    const places = placeListSchema.parse(raw);
+
+    expect(places.filter((place) => place.address).length).toBe(places.length);
+    expect(places.filter((place) => place.phone).length).toBeGreaterThanOrEqual(220);
+    expect(places.filter((place) => place.closedDays).length).toBeGreaterThanOrEqual(210);
+  });
+
+  it("formats every phone for tap-to-call with its country code", () => {
+    const places = placeListSchema.parse(raw);
+    const bad = places.filter(
+      (place) =>
+        place.phone !== undefined &&
+        !(place.country === "Espanha" ? /^\+34 / : /^\+351 /).test(place.phone),
+    );
+
+    expect(bad.map((place) => place.id)).toEqual([]);
+    for (const place of places) {
+      if (place.phone) expect(telHref(place.phone)).toMatch(/^tel:\+\d{11,12}$/);
+    }
+  });
+
+  it("marks only the audited cash-only and lunch-only houses", () => {
+    const places = placeListSchema.parse(raw);
+
+    expect(places.filter((place) => place.cashOnly)).toHaveLength(23);
+    expect(places.filter((place) => place.lunchOnly)).toHaveLength(9);
   });
 
   it("has unique place ids", () => {
@@ -126,9 +164,56 @@ describe("place schema invariants", () => {
     expect(placeSchema.safeParse(makePlace({ priceRange: [12, 18] })).success).toBe(true);
   });
 
+  it("accepts only spaced international phone numbers from Portugal and Spain", () => {
+    expect(placeSchema.safeParse(makePlace({ phone: "+351 222 001 234" })).success).toBe(true);
+    expect(placeSchema.safeParse(makePlace({ phone: "+34 986 123 456" })).success).toBe(true);
+    expect(placeSchema.safeParse(makePlace({ phone: "222 001 234" })).success).toBe(false);
+    expect(placeSchema.safeParse(makePlace({ phone: "+351222001234" })).success).toBe(false);
+    expect(placeSchema.safeParse(makePlace({ phone: "+33 1 23 45 67 89" })).success).toBe(false);
+  });
+
+  it("allows lunchOnly only as true and closedDays only as a short phrase", () => {
+    expect(placeSchema.safeParse(makePlace({ lunchOnly: true })).success).toBe(true);
+    expect(placeSchema.safeParse({ ...makePlace(), lunchOnly: false }).success).toBe(false);
+    expect(placeSchema.safeParse(makePlace({ closedDays: "Domingo" })).success).toBe(true);
+    expect(placeSchema.safeParse(makePlace({ closedDays: "" })).success).toBe(false);
+    expect(placeSchema.safeParse(makePlace({ closedDays: "x".repeat(121) })).success).toBe(false);
+  });
+
+  it("keeps closedDays free of researcher notes and inverted 'todos os dias' clauses", () => {
+    const bad = raw
+      .filter((place) => {
+        const value = place.closedDays;
+        if (!value) return false;
+        const lower = value.toLowerCase();
+        return (
+          lower.includes("confirmar") ||
+          (lower.includes("todos os dias") && !value.startsWith("Todos os dias"))
+        );
+      })
+      .map((place) => `${place.id}: ${place.closedDays}`);
+    expect(bad).toEqual([]);
+  });
+
   it("rejects unknown keys", () => {
     const candidate = { ...makePlace(), unexpected: "not allowed" };
 
     expect(placeSchema.safeParse(candidate).success).toBe(false);
+  });
+});
+
+describe("practical helpers", () => {
+  it("dials the number without its spacing", () => {
+    expect(telHref("+351 222 001 234")).toBe("tel:+351222001234");
+    expect(telHref("+34 986 123 456")).toBe("tel:+34986123456");
+  });
+
+  it("says when a house closes, or that it opens every day", () => {
+    expect(scheduleLabel("Domingo")).toBe("Folga: Domingo");
+    expect(scheduleLabel("Domingo e segunda")).toBe("Folga: Domingo e segunda");
+    expect(scheduleLabel("Todos os dias")).toBe("Aberto todos os dias");
+    expect(scheduleLabel("Todos os dias (segunda encerra ao jantar)")).toBe(
+      "Aberto todos os dias (segunda encerra ao jantar)",
+    );
   });
 });

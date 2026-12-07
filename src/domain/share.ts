@@ -10,7 +10,7 @@
 import type { Plan } from "./moto.ts";
 import { planToQuery } from "./moto.ts";
 import type { Place } from "./schema.ts";
-import { formatPriceRange, PRICE_BAND, TYPE_LABEL, townOf } from "./schema.ts";
+import { formatPriceRange, PRICE_BAND, scheduleLabel, TYPE_LABEL, townOf } from "./schema.ts";
 import type { Loc } from "./url.ts";
 
 /** The same slug rule as `parseHash` in url.ts: ids travel in paths, so they must be safe. */
@@ -130,7 +130,18 @@ export interface ShareContent {
 
 type SharePlace = Pick<
   Place,
-  "name" | "city" | "region" | "type" | "dishes" | "note" | "price" | "priceRange" | "address"
+  | "name"
+  | "city"
+  | "region"
+  | "type"
+  | "dishes"
+  | "note"
+  | "price"
+  | "priceRange"
+  | "address"
+  | "phone"
+  | "closedDays"
+  | "lunchOnly"
 >;
 
 /** "distrito do Porto", "distrito da Guarda", "distrito de Braga"; Galiza is across the border. */
@@ -177,6 +188,12 @@ export function placeShareContent(place: SharePlace): ShareContent {
     : `${"€".repeat(place.price)} (${PRICE_BAND[place.price]} por pessoa, sem vinho)`;
   const paragraphs = [`${TYPE_LABEL[place.type]} ${where}.`];
   if (place.address) paragraphs.push(`Morada: ${place.address}.`.replace(/\.\.$/, "."));
+  if (place.phone) paragraphs.push(`Telefone: ${place.phone}.`);
+  const hours = [
+    place.closedDays ? `${scheduleLabel(place.closedDays)}.` : "",
+    place.lunchOnly ? "Só almoços." : "",
+  ].filter(Boolean);
+  if (hours.length > 0) paragraphs.push(hours.join(" "));
   paragraphs.push(`Preço: ${price}.`, place.note);
   return {
     heading: place.name,

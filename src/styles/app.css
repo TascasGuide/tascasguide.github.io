@@ -227,6 +227,7 @@ button.textlink {
 .app {
   height: 100dvh;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto auto minmax(0, 1fr);
 }
 
@@ -315,6 +316,44 @@ button.textlink {
 
 .nav__item sup {
   color: var(--blue);
+}
+
+/* "+ Sugerir": a small ruled box in the masthead, like a stamp on the cover of the guide. */
+.masthead__suggest {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 11px 0 8px;
+  border: 1.5px solid var(--ink);
+  color: var(--ink);
+  font-stretch: 75%;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  flex: none;
+}
+
+.masthead__suggest:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.masthead__suggest[aria-current="page"] {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--on-blue);
+}
+
+/* The drawn box stays small; the area that takes a press is 44px tall. */
+.masthead__suggest::after {
+  content: "";
+  position: absolute;
+  inset: -6px 0;
 }
 
 .icon-btn {
@@ -984,6 +1023,11 @@ input[type="checkbox"]:checked {
   margin-top: 18px;
 }
 
+.empty .btn {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
 .empty p:not(.empty__title) {
   max-width: 44ch;
   color: var(--ink-2);
@@ -1108,6 +1152,18 @@ input[type="checkbox"]:checked {
   margin-top: 3px;
   font-size: 13.5px;
   color: var(--muted);
+}
+
+.detail__practical {
+  margin-top: 5px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.detail__practical .textlink {
+  white-space: nowrap;
 }
 
 .detail__head .tag {
@@ -2283,6 +2339,17 @@ textarea.input {
   font: 700 12px/1.2 var(--sans);
 }
 
+/* Small laptops and tablets held sideways: the header keeps every link on one row. */
+@media (max-width: 1100px) {
+  .masthead {
+    gap: 18px;
+  }
+
+  .nav--top {
+    gap: 18px;
+  }
+}
+
 /* ---------- Phones and small tablets ---------- */
 
 @media (max-width: 860px) {
@@ -2301,7 +2368,13 @@ textarea.input {
   }
 
   .masthead {
+    gap: 10px;
     padding-right: 10px;
+  }
+
+  .brand {
+    gap: 10px;
+    min-width: 0;
   }
 
   .brand__name {
@@ -2621,6 +2694,39 @@ textarea.input {
 
 /* The smallest phones: the three ways in keep their words and lose their arrows. */
 @media (max-width: 380px) {
+  .masthead {
+    gap: 6px;
+    padding-left: 12px;
+    padding-right: 4px;
+  }
+
+  .brand {
+    gap: 7px;
+  }
+
+  .brand .tile {
+    width: 24px;
+    height: 24px;
+  }
+
+  .brand__name {
+    font-size: 19px;
+  }
+
+  .masthead__suggest {
+    padding: 0 8px 0 6px;
+    gap: 3px;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+
+  .nav--tabs .nav__item {
+    min-width: 0;
+    font-size: 10px;
+    font-stretch: 75%;
+    letter-spacing: 0.02em;
+  }
+
   .start {
     padding: 0 10px;
   }
@@ -2693,7 +2799,8 @@ textarea.input {
   .planner,
   .install,
   .form,
-  .masthead .icon-btn {
+  .masthead .icon-btn,
+  .masthead__suggest {
     display: none !important;
   }
 

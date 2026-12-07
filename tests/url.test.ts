@@ -117,8 +117,41 @@ describe("toHash", () => {
     "#/rotas/minha",
     "#/rotas/minha?s=o-copinhos-braganca,tasca-noz-braganca",
     "#/guardados",
+    "#/sugerir",
+    "#/sugerir?q=Bem-Haja",
+    "#/sugerir?q=Bem+Haja",
+    "#/sugerir?q=Casa+%C2%ABXico%C2%BB+%26+Filhos",
     "#/sobre",
   ])("round-trips the canonical hash %s", (hash) => {
     expect(toHash(parseHash(hash))).toBe(hash);
+  });
+});
+
+describe("suggest pre-fill", () => {
+  it("reads the name to suggest from q, trimmed", () => {
+    expect(parseHash("#/sugerir")).toEqual({ view: "suggest" });
+    expect(parseHash("#/sugerir?q=Bem+Haja")).toEqual({ view: "suggest", prefill: "Bem Haja" });
+    expect(parseHash("#/sugerir?q=%20%20Bem-Haja%20")).toEqual({
+      view: "suggest",
+      prefill: "Bem-Haja",
+    });
+  });
+
+  it("leaves prefill out when q is empty or only spaces", () => {
+    expect(parseHash("#/sugerir?q=")).toStrictEqual({ view: "suggest" });
+    expect(parseHash("#/sugerir?q=%20%20")).toStrictEqual({ view: "suggest" });
+    expect(parseHash("#/sugerir?x=1")).toStrictEqual({ view: "suggest" });
+  });
+
+  it("clips a pre-filled name to 80 characters", () => {
+    const long = "a".repeat(120);
+    expect(parseHash(`#/sugerir?q=${long}`)).toEqual({ view: "suggest", prefill: "a".repeat(80) });
+  });
+
+  it("writes the plain address when there is nothing to pre-fill", () => {
+    expect(toHash({ view: "suggest" })).toBe("#/sugerir");
+    expect(toHash({ view: "suggest", prefill: undefined })).toBe("#/sugerir");
+    expect(toHash({ view: "suggest", prefill: "   " })).toBe("#/sugerir");
+    expect(toHash({ view: "suggest", prefill: " Bem Haja " })).toBe("#/sugerir?q=Bem+Haja");
   });
 });

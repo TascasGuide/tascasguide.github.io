@@ -6,6 +6,7 @@ import {
   Map as MapIcon,
   Moon,
   Motorbike,
+  Plus,
   Route,
   Sun,
 } from "lucide-preact";
@@ -16,6 +17,7 @@ import { ROAD_BY_ID } from "../data/roads.ts";
 import { ROUTE_BY_ID } from "../data/routes.ts";
 import type { Loc } from "../domain/url.ts";
 import type { BaseLoc, Section } from "../state/store.ts";
+import { communityEnabled } from "../api/community.ts";
 import {
   base,
   closePlace,
@@ -66,9 +68,10 @@ const SECTIONS: { key: Section; label: string; icon: ComponentChildren }[] = [
 ];
 
 function NavLinks({ withIcons }: { withIcons: boolean }) {
-  // A house that is no longer in the guide belongs to no section: nothing is highlighted.
+  // A house that is no longer in the guide belongs to no section: nothing is highlighted. The
+  // suggestion form has its own button in the masthead, so it does not light up "Sobre" either.
   const missing = loc.value.view === "place" && !PLACE_BY_ID.has(loc.value.id);
-  const current = missing ? null : sectionOf(base.value.view);
+  const current = missing || base.value.view === "suggest" ? null : sectionOf(base.value.view);
   const savedCount = saved.value.length;
   return (
     <>
@@ -103,6 +106,19 @@ function Masthead() {
       <nav class="nav nav--top" aria-label="Secções">
         <NavLinks withIcons={false} />
       </nav>
+      {communityEnabled && (
+        <Link
+          to={{ view: "suggest" }}
+          class="masthead__suggest"
+          aria-current={base.value.view === "suggest" ? "page" : undefined}
+          onClick={() => {
+            mobileMapOpen.value = false;
+          }}
+        >
+          <Plus size={15} strokeWidth={2.5} aria-hidden="true" />
+          <span>Sugerir</span>
+        </Link>
+      )}
       <button
         type="button"
         class="icon-btn"
@@ -137,7 +153,8 @@ function BaseView({ at }: { at: BaseLoc }) {
     case "saved":
       return <SavedView />;
     case "suggest":
-      return <SuggestView />;
+      // Keyed by the pre-filled name, so arriving from another failed search starts a fresh form.
+      return <SuggestView key={at.prefill ?? ""} prefill={at.prefill} />;
     case "about":
       return <AboutView />;
   }
