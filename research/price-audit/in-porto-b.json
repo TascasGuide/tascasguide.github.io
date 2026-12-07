@@ -1,0 +1,399 @@
+[
+ {
+  "id": "taberna-da-maninha-valongo",
+  "name": "Taberna da Maninha",
+  "city": "Valongo",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Francesinha",
+   "petiscos"
+  ]
+ },
+ {
+  "id": "casa-das-bifanas-valongo",
+  "name": "Casa das Bifanas",
+  "city": "Valongo",
+  "region": "Porto",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Bifanas",
+   "sopa de molho de bifana",
+   "codorniz"
+  ]
+ },
+ {
+  "id": "a-tasquinha-do-silva-povoa-de-varzim",
+  "name": "A Tasquinha do Silva",
+  "city": "Póvoa de Varzim (Aguçadoura)",
+  "region": "Porto",
+  "type": "peixe",
+  "price": 2,
+  "dishes": [
+   "Amêijoas",
+   "peixe",
+   "marisco"
+  ]
+ },
+ {
+  "id": "adega-da-vila-vila-do-conde",
+  "name": "Adega da Vila",
+  "city": "Vila do Conde",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "tapas",
+   "vinho a copo"
+  ]
+ },
+ {
+  "id": "reliquia-vila-do-conde",
+  "name": "Relíquia",
+  "city": "Vila do Conde",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Alheira",
+   "sangria",
+   "pratos portugueses"
+  ]
+ },
+ {
+  "id": "tasca-ginasio-santo-tirso",
+  "name": "Tasca Ginásio",
+  "city": "Santo Tirso",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "vinho"
+  ]
+ },
+ {
+  "id": "bodeguita-do-bom-retiro-marco-de-canaveses",
+  "name": "Bodeguita do Bom Retiro",
+  "city": "Marco de Canaveses",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Tapas",
+   "petiscos",
+   "vinhos"
+  ]
+ },
+ {
+  "id": "murca-no-porto-porto",
+  "name": "Murça No Porto",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Pratos transmontanos",
+   "vitela"
+  ]
+ },
+ {
+  "id": "casa-expresso-porto",
+  "name": "Casa Expresso",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "sandes",
+  "price": 1,
+  "address": "Praça de Carlos Alberto 73, 4050-158 Porto",
+  "dishes": [
+   "Sandes de rojões",
+   "Sandes de panado de porco",
+   "Fígado de cebolada",
+   "Feijoada ao almoço"
+  ],
+  "sources": [
+   "https://www.timeout.pt/porto/pt/restaurantes/as-melhores-tascas-no-porto",
+   "https://wanderlog.com/place/details/1177484"
+  ]
+ },
+ {
+  "id": "o-golfinho-porto",
+  "name": "O Golfinho",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "cachorro",
+  "price": 1,
+  "address": "Rua de Sá de Noronha 137, 4050-526 Porto",
+  "dishes": [
+   "Francesinha",
+   "Prego no prato",
+   "Cachorro especial",
+   "Bacalhau à Brás"
+  ],
+  "sources": [
+   "https://www.timeout.pt/porto/pt/restaurantes/as-melhores-tascas-no-porto",
+   "https://wanderlog.com/place/details/1378456"
+  ]
+ },
+ {
+  "id": "adega-a-viela-porto",
+  "name": "Adega A Viela",
+  "city": "Porto (Campanhã)",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "address": "Travessa de Miraflor 15, 4300-430 Porto",
+  "dishes": [
+   "Bife da casa com batata frita e arroz",
+   "Tripas enfarinhadas",
+   "Morcela frita",
+   "Pudim de ovos"
+  ],
+  "sources": [
+   "https://www.timeout.pt/porto/pt/restaurantes/as-melhores-tascas-no-porto",
+   "https://wanderlog.com/place/details/4551590"
+  ]
+ },
+ {
+  "id": "adega-alfredo-portista-porto",
+  "name": "Adega Alfredo Portista",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "address": "Rua do Cativo 14, 4000-098 Porto",
+  "dishes": [
+   "Bifana",
+   "Bolinhos de bacalhau",
+   "Bucho",
+   "Panados e fígado"
+  ],
+  "sources": [
+   "https://www.timeout.pt/porto/pt/restaurantes/sente-se-a-mesa-aqui-prova-se-o-verdadeiro-porto",
+   "https://wanderlog.com/place/details/4551612"
+  ]
+ },
+ {
+  "id": "taberna-santo-antonio-porto",
+  "name": "Taberna Santo António",
+  "city": "Porto (Miragaia)",
+  "region": "Porto",
+  "type": "regional",
+  "price": 1,
+  "address": "Rua das Virtudes 32, 4050-630 Porto",
+  "dishes": [
+   "Rissóis",
+   "Pataniscas de bacalhau",
+   "Vitela estufada",
+   "Tripas à moda do Porto"
+  ],
+  "sources": [
+   "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+   "https://versa.iol.pt/tasca-da-badalhoca/restaurante/nao-percas-a-esperanca-ainda-podes-comer-por-menos-de-10-euros-nestas-5-tascas-emblematicas-do-porto/20260501/69f32fc5d34edcee7c63a168",
+   "https://wanderlog.com/place/details/400335"
+  ]
+ },
+ {
+  "id": "o-buraco-porto",
+  "name": "O Buraco",
+  "city": "Porto (Bolhão)",
+  "region": "Porto",
+  "type": "regional",
+  "price": 2,
+  "address": "Rua do Bolhão 95, 4000-112 Porto",
+  "dishes": [
+   "Empadão de vitela",
+   "Arroz de pato",
+   "Tripas à moda do Porto",
+   "Sardinhas com arroz de feijão"
+  ],
+  "sources": [
+   "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+   "https://wanderlog.com/place/details/487044"
+  ]
+ },
+ {
+  "id": "republica-dos-cachorros-porto",
+  "name": "República dos Cachorros",
+  "city": "Porto (Baixa)",
+  "region": "Porto",
+  "type": "cachorro",
+  "price": 1,
+  "address": "Rua de Santo André 28, 4000-033 Porto",
+  "dishes": [
+   "Cachorrinho",
+   "Francesinha",
+   "Batatas fritas"
+  ],
+  "sources": [
+   "https://wanderlog.com/place/details/1287805",
+   "https://www.timeout.com/porto/restaurants/best-cachorrinhos-in-porto"
+  ]
+ },
+ {
+  "id": "buraquinho-do-freixo-porto",
+  "name": "Buraquinho do Freixo",
+  "city": "Porto (Campanhã)",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "address": "Rua do Freixo 1495, 4300-220 Porto",
+  "dishes": [
+   "Prato do dia",
+   "Bacalhau à Margarida (sexta)",
+   "Rancho (segunda)",
+   "Bucho"
+  ],
+  "sources": [
+   "https://versa.iol.pt/tasca-da-badalhoca/restaurante/nao-percas-a-esperanca-ainda-podes-comer-por-menos-de-10-euros-nestas-5-tascas-emblematicas-do-porto/20260501/69f32fc5d34edcee7c63a168",
+   "https://www.timeout.pt/porto/pt/restaurantes/buraquinho-do-freixo"
+  ]
+ },
+ {
+  "id": "salta-o-muro-matosinhos",
+  "name": "Salta o Muro",
+  "city": "Matosinhos",
+  "region": "Porto",
+  "type": "peixe",
+  "price": 2,
+  "address": "Rua Heróis de França 386, 4450-155 Matosinhos",
+  "dishes": [
+   "Peixe grelhado do dia",
+   "Marisco"
+  ],
+  "sources": [
+   "https://wanderlog.com/place/details/1465566"
+  ]
+ },
+ {
+  "id": "lage-senhor-do-padrao-matosinhos",
+  "name": "Lage Senhor do Padrão",
+  "city": "Matosinhos",
+  "region": "Porto",
+  "type": "peixe",
+  "price": 2,
+  "address": "Rua Heróis de França 516, 4450-159 Matosinhos",
+  "dishes": [
+   "Sardinhas",
+   "Robalo grelhado",
+   "Rodovalho grelhado",
+   "Choco grelhado"
+  ],
+  "sources": [
+   "https://wanderlog.com/place/details/210328"
+  ]
+ },
+ {
+  "id": "a-badalhoca-do-fredo-matosinhos",
+  "name": "A Badalhoca do Fredo",
+  "city": "Matosinhos",
+  "region": "Porto",
+  "type": "sandes",
+  "price": 1,
+  "address": "Rua de São Pedro 81, 4450-262 Matosinhos",
+  "dishes": [
+   "Sandes de presunto",
+   "Presunto com queijo da Serra",
+   "Espadal rosé"
+  ],
+  "sources": [
+   "https://wanderlog.com/place/details/3109007",
+   "https://www.timeout.pt/porto/pt/restaurantes/a-badalhoca-do-fredo"
+  ]
+ },
+ {
+  "id": "a-badalhoca-do-fredo-vila-do-conde",
+  "name": "A Badalhoca do Fredo",
+  "city": "Vila do Conde",
+  "region": "Porto",
+  "type": "sandes",
+  "price": 1,
+  "address": "Rua de São Bento 29, 4480-759 Vila do Conde",
+  "dishes": [
+   "Sandes de presunto",
+   "Presunto e ovo",
+   "Alheira e ovo",
+   "Espadal"
+  ],
+  "sources": [
+   "https://www.timeout.pt/porto/pt/restaurantes/a-badalhoca-do-fredo"
+  ]
+ },
+ {
+  "id": "taberna-sao-pedro-vila-nova-de-gaia",
+  "name": "Taberna São Pedro",
+  "city": "Vila Nova de Gaia (Afurada)",
+  "region": "Porto",
+  "type": "peixe",
+  "price": 2,
+  "address": "Rua de Costa Goodolfim 42, 4400-607 Vila Nova de Gaia",
+  "dishes": [
+   "Peixe grelhado",
+   "Marisco",
+   "Creme brulée"
+  ],
+  "sources": [
+   "https://wanderlog.com/place/details/2112729"
+  ]
+ },
+ {
+  "id": "ze-das-letras-povoa-de-varzim",
+  "name": "Zé das Letras",
+  "city": "Póvoa de Varzim",
+  "region": "Porto",
+  "type": "regional",
+  "price": 2,
+  "address": "Rua Gomes de Amorim 126, 4490-641 Póvoa de Varzim",
+  "dishes": [
+   "Pescada à poveira",
+   "Bolinhos de bacalhau",
+   "Bacalhau assado na brasa",
+   "Rojões"
+  ],
+  "sources": [
+   "https://www.jn.pt/evasoes/artigo/prato-do-dia-o-ze-das-letras-na-povoa-de-varzim-e-uma-escola-de-bem-comer/18132455",
+   "https://wanderlog.com/place/details/2738826"
+  ]
+ },
+ {
+  "id": "a-margarida-matosinhos",
+  "name": "A Margarida",
+  "city": "Matosinhos (Leça da Palmeira)",
+  "region": "Porto",
+  "type": "regional",
+  "price": 2,
+  "address": "Rua do Castelo 59, 4450-632 Leça da Palmeira",
+  "dishes": [
+   "Açorda de camarão",
+   "Arroz de marisco",
+   "Cabidela",
+   "Filetes de pescada"
+  ],
+  "sources": [
+   "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+   "https://wanderlog.com/place/details/2599467"
+  ]
+ },
+ {
+  "id": "tasca-do-joao-amarante",
+  "name": "Tasca do João",
+  "city": "Amarante (Padronelo)",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 2,
+  "address": "Rua Santo André 1185, 4600-704 Padronelo, Amarante",
+  "dishes": [
+   "Cabrito assado no forno a lenha",
+   "Cozido à portuguesa",
+   "Cabidela",
+   "Arroz de lampreia"
+  ],
+  "sources": [
+   "https://www.rotadoromanico.com/en/Experiences/where-to-eat/tasca-do-joao/",
+   "https://wanderlog.com/place/details/2719726"
+  ]
+ }
+]

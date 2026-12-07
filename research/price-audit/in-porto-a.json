@@ -1,0 +1,306 @@
+[
+ {
+  "id": "adega-rio-douro-casa-piedade-porto",
+  "name": "Adega Rio Douro (Casa Piedade)",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Sopa",
+   "peixe do dia",
+   "tinto da casa"
+  ]
+ },
+ {
+  "id": "casa-dos-presuntos-xico-porto",
+  "name": "Casa dos Presuntos \"Xico\"",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Rojões",
+   "salpicão de Cinfães",
+   "sandes de presunto"
+  ]
+ },
+ {
+  "id": "a-badalhoca-porto",
+  "name": "A Badalhoca",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Sandes de presunto",
+   "de tripa",
+   "de fígado"
+  ]
+ },
+ {
+  "id": "o-astro-porto",
+  "name": "O Astro",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Bifanas molhadinhas",
+   "caldo verde"
+  ]
+ },
+ {
+  "id": "tasca-casa-louro-porto",
+  "name": "Tasca Casa Louro",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Sandes de presunto",
+   "salpicão",
+   "vinho verde de Baião"
+  ]
+ },
+ {
+  "id": "adega-viseu-porto",
+  "name": "Adega Viseu",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos de balcão",
+   "bolinhos de bacalhau",
+   "polvo em molho verde"
+  ]
+ },
+ {
+  "id": "snack-bar-gazela-porto",
+  "name": "Snack-Bar Gazela",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "cachorro",
+  "price": 1,
+  "dishes": [
+   "Cachorrinho à moda do Porto"
+  ]
+ },
+ {
+  "id": "conga-casa-das-bifanas-porto",
+  "name": "Conga - Casa das Bifanas",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Bifana à moda do Porto (2,30€)"
+  ]
+ },
+ {
+  "id": "adega-stadium-ze-papagaio-matosinhos",
+  "name": "Adega Stadium - Zé Papagaio",
+  "city": "Matosinhos",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Lulas",
+   "amêijoas",
+   "bifanas"
+  ]
+ },
+ {
+  "id": "adega-kilowatt-amarante",
+  "name": "Adega Kilowatt",
+  "city": "Amarante",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "pratos do dia",
+   "vinho da casa"
+  ]
+ },
+ {
+  "id": "restaurante-aviao-amarante",
+  "name": "Restaurante Avião",
+  "city": "Amarante",
+  "region": "Porto",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Grelhados",
+   "vitela",
+   "posta"
+  ]
+ },
+ {
+  "id": "pensao-borges-baiao",
+  "name": "Pensão Borges",
+  "city": "Baião",
+  "region": "Porto",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Anho assado",
+   "vitela arouquesa",
+   "enchidos"
+  ]
+ },
+ {
+  "id": "taberna-lura-baiao",
+  "name": "Taberna Lura",
+  "city": "Baião",
+  "region": "Porto",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Arroz de aba de vitela",
+   "bazulaque",
+   "petiscos"
+  ]
+ },
+ {
+  "id": "tasquinha-do-fumo-baiao",
+  "name": "Tasquinha do Fumo",
+  "city": "Baião",
+  "region": "Porto",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Enchidos",
+   "anho no forno"
+  ]
+ },
+ {
+  "id": "tasquinha-ze-povinho-porto",
+  "name": "Tasquinha Zé Povinho",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bifanas",
+   "francesinha",
+   "prato do dia"
+  ]
+ },
+ {
+  "id": "restaurante-a-taska-porto",
+  "name": "Restaurante a Taska",
+  "city": "Porto",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Javali",
+   "pratos do dia"
+  ]
+ },
+ {
+  "id": "casa-de-pasto-da-palmeira-porto",
+  "name": "Casa de Pasto da Palmeira",
+  "city": "Porto (Foz)",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Tapas",
+   "queijo de cabra",
+   "petiscos"
+  ]
+ },
+ {
+  "id": "petisqueira-godinho-matosinhos",
+  "name": "Petisqueira Godinho",
+  "city": "Matosinhos",
+  "region": "Porto",
+  "type": "peixe",
+  "price": 2,
+  "dishes": [
+   "Sardinhas",
+   "robalo",
+   "pataniscas"
+  ]
+ },
+ {
+  "id": "tasquinha-porto-de-leixoes-matosinhos",
+  "name": "Tasquinha Porto de Leixões",
+  "city": "Matosinhos",
+  "region": "Porto",
+  "type": "peixe",
+  "price": 1,
+  "dishes": [
+   "Amêijoas",
+   "sardinhas",
+   "lulas"
+  ]
+ },
+ {
+  "id": "taberna-d-aldeia-vila-nova-de-gaia",
+  "name": "Taberna d'Aldeia",
+  "city": "Vila Nova de Gaia (Olival)",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Pataniscas",
+   "petiscos",
+   "francesinha"
+  ]
+ },
+ {
+  "id": "taberna-memorias-amarante",
+  "name": "Taberna Memórias",
+  "city": "Amarante",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Pataniscas",
+   "bifanas",
+   "vinho verde"
+  ]
+ },
+ {
+  "id": "tasca-do-arressaio-baiao",
+  "name": "Tasca do Arressaio",
+  "city": "Baião",
+  "region": "Porto",
+  "type": "cachorro",
+  "price": 1,
+  "dishes": [
+   "Francesinha",
+   "petiscos",
+   "alheira"
+  ]
+ },
+ {
+  "id": "tasca-dino-baiao",
+  "name": "Tasca Dino",
+  "city": "Baião",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Leite creme",
+   "pataniscas",
+   "moelas"
+  ]
+ },
+ {
+  "id": "casa-da-carreira-taberna-penafiel",
+  "name": "Casa da Carreira Taberna",
+  "city": "Penafiel",
+  "region": "Porto",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Broa",
+   "pratos tradicionais"
+  ]
+ }
+]

@@ -1,0 +1,585 @@
+[
+  {
+    "id": "casa-primavera-taberna-soares-viana-do-castelo",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 16,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.tabernasoares.com/",
+        "year": 2026,
+        "says": "Official menu: menu do dia (bread, main, drink, coffee) 10,00 €; soup 2,00 €; fêvera no pão 2,50 €; mexilhão/ovas/búzios 5,50 €; tábua de presunto e queijo 12,00 €."
+      },
+      {
+        "url": "https://lifecooler.com/artigo/comer/casa-primavera-taberna-soares/461367",
+        "year": 2025,
+        "says": "Lifecooler: average price per person around 12 €."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Daily menu is 10 €; à la carte petiscos and seafood typically land around 12–16 € per person."
+  },
+  {
+    "id": "tasca-do-necas-viana-do-castelo",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 15,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Tasca-do-Necas-Viana-do-Castelo",
+        "year": 2026,
+        "says": "Restaurant Guru: typical price per person around 10–15 € for petiscos and drinks."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/20003101/tasca-do-necas-santa-maria-de-portuzelo",
+        "year": 2025,
+        "says": "Dig-In: average cost around 20 € for two people (~10 € per person)."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Traditional tasca with petiscos; a normal meal with drinks lands around 10–15 € per person (straddling band 1/2, keeping band 2)."
+  },
+  {
+    "id": "o-tasco-regional-viana-do-castelo",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 20,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com/O-tasco-regional-Castelo-do-Neiva",
+        "year": 2026,
+        "says": "Restaurant Guru: full meal with shared petiscos, main dish and wine around 20–25 € per person."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "One euro-denominated source found (20–25 € per person); fits band 2 near the upper end."
+  },
+  {
+    "id": "cafe-cacana-viana-do-castelo",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 15,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cacana-Viana-do-Castelo",
+        "year": 2026,
+        "says": "Restaurant Guru: low prices, reviewer average around 10–15 € per person."
+      },
+      {
+        "url": "https://tascos.pt/tasco/cafe-cacana",
+        "year": 2025,
+        "says": "Tascos.pt: average price estimated between 5,00 € and 15,00 € per person depending on petiscos."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Affordable mountain tasca in Montaria; a full round of petiscos and drinks typically costs 10–15 € per person."
+  },
+  {
+    "id": "tasca-d-alice-viana-do-castelo",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 12,
+    "typicalHigh": 20,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Tasca-dAlice-Viana-do-Castelo",
+        "year": 2026,
+        "says": "Restaurant Guru: ranges from 5–10 € for simple petiscos up to 20–25 € per person for full meals."
+      },
+      {
+        "url": "https://gastroranking.pt/r/cozinha-dalice_84992/",
+        "year": 2025,
+        "says": "Gastroranking: average meal typically 10–20 € per person (15–25 € with wine/specialties)."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Simple snacks can be under 10 €, but a normal full meal with wine typically lands at 12–20 € per person; band should change from 1 to 2."
+  },
+  {
+    "id": "restaurante-tasc-adentro-viana-do-castelo",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 20,
+    "typicalHigh": 35,
+    "confidence": "low",
+    "evidence": [
+      {
+        "url": "https://gastroranking.pt/r/restaurante-tascadentro_77885/",
+        "year": 2025,
+        "says": "Gastroranking: diners typically spend around 20–35+ € per person depending on starters, wine and shared mains (~70 € for a couple/group)."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Only one euro-denominated source found; reported spend of 20–35+ € per person puts it on the borderline above 25 €."
+  },
+  {
+    "id": "copita-moncao",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 13,
+    "typicalHigh": 20,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://es.restaurantguru.com/Copita-Moncao",
+        "year": 2026,
+        "says": "Restaurant Guru: estimated around 15–20 € per person."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30011361/copita-moncao",
+        "year": 2025,
+        "says": "Dig-In: average cost around 25 € for two (~12,50 € per person)."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Both sources place a normal meal with tapas and drinks at 13–20 € per person; band should change from 1 to 2."
+  },
+  {
+    "id": "taverna-vaca-das-cordas-ponte-de-lima",
+    "currentBand": 1,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 18,
+    "typicalHigh": 30,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://lifecooler.com/artigo/atividades/taverna-vaca-das-cordas/399256",
+        "year": 2025,
+        "says": "Lifecooler: average price per person 15–30 € (moderate category)."
+      },
+      {
+        "url": "https://corestaurant.ch/en/Portugal/restaurant/taverna-vaca-das-cordas-ponte-de-lima-7403",
+        "year": 2025,
+        "says": "Corestaurant: main dishes 12–25+ €; three-course meal with wine around 20–30 € per person."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Clearly not band 1; with mains at 12–25+ € and full meals at 20–30 €, it sits on the borderline around 25 €."
+  },
+  {
+    "id": "o-pote-arcos-de-valdevez",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 20,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.tastyrank.com/restaurantes/viana-do-castelo/arcos-de-valdevez/o-pote",
+        "year": 2025,
+        "says": "Tastyrank: average price per person around 20–25 €."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/O-Pote-Arcos-de-Valdevez",
+        "year": 2026,
+        "says": "Restaurant Guru: reviewers consider prices fair/moderate for regional dishes like Cachena DOP and bacalhau com broa."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Regional meat and cod dishes typically cost 20–25 € per person; band should change from 1 to 2."
+  },
+  {
+    "id": "a-taberna-do-canico-valenca",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 8,
+    "typicalHigh": 18,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://coisasboasemalta.com/gastronomia-em-alta/2024/04/07/taberna-do-canico/",
+        "year": 2024,
+        "says": "Coisas Boas em Alta (2024): prato do dia costs 8 € with coffee included."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Restaurante-O-Canico-Valenca-Viana-do-Castelo-District",
+        "year": 2026,
+        "says": "Restaurant Guru (O Caniço, Av. de São Teotónio, Valença): full meal 10–25 € per person."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Weekday prato do dia is 8 € (band 1), while full à la carte meals run 10–25 €; overall fits band 2 (or band 1 for lunch-only)."
+  },
+  {
+    "id": "tasquinha-da-portela-melgaco",
+    "currentBand": 1,
+    "verdict": "above",
+    "suggestedBand": null,
+    "typicalLow": 30,
+    "typicalHigh": 40,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30000495/tasquinha-da-portela-melgaco",
+        "year": 2025,
+        "says": "Dig-In: average cost around 30–40 € per person (70–110 € for two with starters, mains, dessert and wine)."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Clearly above the 25 € guide limit at 30–40 € per person (only one euro-denominated source; Restaurant Guru's 'Tasquinha de Melgaço' is a different venue)."
+  },
+  {
+    "id": "curtisso-taberna-bar-vila-nova-de-cerveira",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 12,
+    "typicalHigh": 20,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.ubereats.com/pt/store/curtisso-taberna-vila-nova-de-cerveira/p8RTd9a_UTq_g8Bq3iCCDg",
+        "year": 2026,
+        "says": "Uber Eats menu: petiscos/tapas 7,50–11,25 € (batatas bravas 7,50 €, tiras de bacalhau 8,75 €, carpaccio de polvo 11,25 €, tábuas 10,00 €)."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30011202/curtisso-taberna-bar-vila-nova-de-cerveira",
+        "year": 2025,
+        "says": "Dig-In: average cost around 20 € for two (~10–15 € per person)."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Tapas and boards run 7,50–11,25 € per item; a normal shared meal with drinks is around 12–20 € per person."
+  },
+  {
+    "id": "4-elementos-lume-galego-tui",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 18,
+    "typicalHigh": 35,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.vigopeques.com/restaurante-4-elementos-en-tui-uno-de-los-mejores-menus-del-dia-de-la-zona/",
+        "year": 2025,
+        "says": "Vigopeques: weekday menú del día is around 18,00 € per person (starter, main, dessert/coffee, bread, drink)."
+      },
+      {
+        "url": "https://www.paxinasgalegas.es/4-elementos-716445em.html",
+        "year": 2025,
+        "says": "Páxinas Galegas: weekday menú del día ~18 €; à la carte brasa meats/seafood average 20–35+ € per person."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Weekday lunch menu is 18 €, but à la carte grill and seafood dinners run 20–35+ € per person, making it borderline."
+  },
+  {
+    "id": "parrillada-taperia-a-muralla-tui",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 18,
+    "typicalHigh": 23,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.minube.com/rincon/a-muralla-a3308059",
+        "year": 2025,
+        "says": "Minube: average spend per person 18–23 €; meat parrillada for two from 21 €."
+      },
+      {
+        "url": "https://www.paxinasgalegas.es/la-muralla-263074em.html",
+        "year": 2025,
+        "says": "Páxinas Galegas: parrillada for two from ~21 €, average 18–23 € per person."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Solidly in band 2 at 18–23 € per person."
+  },
+  {
+    "id": "casa-pote-tui",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 22,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com/O-Pote-Tui/menu",
+        "year": 2026,
+        "says": "Restaurant Guru menu: churrasco 12–14 €, entrecot 16–17 €, picaña 13,50 €, salads 5,50–9 €, homemade desserts 3,50–4 €."
+      },
+      {
+        "url": "https://casapote.com/",
+        "year": 2026,
+        "says": "Official site: confirms Estrada a Baiona 15 address, homemade food, churrasco and daily menu."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "A grilled main (12–14 €) with drink and dessert (3,50–4 €) lands around 15–22 € per person."
+  },
+  {
+    "id": "restaurante-o-carreteiro-o-porrino",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 22,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://restauranteocarreteiro.com/carta/",
+        "year": 2026,
+        "says": "Official menu: menú del día 16 € (first, second, drink, dessert, bread, coffee); single-dish menu 15 €; à la carte primeros 9 €, segundos 12 €, salads 12–13 €, croquetas 10–11 €."
+      },
+      {
+        "url": "https://restaurantguru.com/O-Porrino",
+        "year": 2026,
+        "says": "Restaurant Guru: listed as affordable/moderate traditional Galician grill."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Menú del día is 16 € and à la carte dishes are 9–13 €, fitting band 2."
+  },
+  {
+    "id": "restaurante-rio-tinto-a-granxa-o-porrino",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 13,
+    "typicalHigh": 18,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://restauranteriotinto.es/carta/",
+        "year": 2026,
+        "says": "Official menu: Menu 1 is 16,00 € (1st, 2nd, dessert, coffee, drink), Menu 2 is 15,00 €, Menu 3 (plato único) is 12,50 €; à la carte steaks 20–23+ €."
+      },
+      {
+        "url": "https://www.paxinasgalegas.es/rio-tinto-119199em.html",
+        "year": 2025,
+        "says": "Páxinas Galegas: weekday menú del día 14,50–16,00 €."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Industrial-park lunch spot open Mon–Fri; daily menus are 12,50–16,00 €."
+  },
+  {
+    "id": "a-cantinera-salvaterra-de-mino",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 12,
+    "typicalHigh": 20,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://es.restaurantguru.com/A-Cantinera-Salvaterra-de-Mino",
+        "year": 2026,
+        "says": "Restaurant Guru: affordable/moderate tapas bar, typical spend 10–20 € per person."
+      },
+      {
+        "url": "https://pos.do/en/mino/restaurant/a-cantinera",
+        "year": 2025,
+        "says": "Pos.do: reviewers rate prices as reasonable/affordable for generous tapas and cachopos."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Informal tapas and cachopo bar; typical meal lands around 12–20 € per person."
+  },
+  {
+    "id": "restaurante-casa-o-frenazo-as-neves",
+    "currentBand": 2,
+    "verdict": "above",
+    "suggestedBand": null,
+    "typicalLow": 30,
+    "typicalHigh": 50,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.paxinasgalegas.es/o-frenazo-157437em.html",
+        "year": 2025,
+        "says": "Páxinas Galegas: average price per person estimated at 35,00–50,00 €."
+      },
+      {
+        "url": "https://cartarestaurantes.com/wp-content/uploads/cartas/frenazo.pdf",
+        "year": 2024,
+        "says": "Menu PDF: starters 7–16 €, mains (fish/meat) 14–20 € (before drinks, dessert, or seasonal lamprea)."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Known for seasonal lamprea and game; Páxinas Galegas puts average spend at 35–50 € per person, and à la carte starters plus mains and drinks exceed 25 €."
+  },
+  {
+    "id": "asador-yambo-ponteareas",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 20,
+    "typicalHigh": 40,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://es.restaurantguru.com/Yambo-Ponteareas",
+        "year": 2026,
+        "says": "Restaurant Guru: moderate price range, estimated at 20–40 € per person."
+      },
+      {
+        "url": "https://guiapenin.wine/mapa-bares-asador-yambo",
+        "year": 2025,
+        "says": "Guía Peñín: listed as a quality grill house with reasonable quality-price ratio."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Restaurant Guru estimates 20–40 € per person for grilled meats/chuletón, placing it borderline/above the 25 € limit."
+  },
+  {
+    "id": "a-casa-da-triga-ponteareas",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 12,
+    "typicalHigh": 20,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.sluurpy.es/ponteareas/restaurant/1924933/a-casa-da-triga",
+        "year": 2025,
+        "says": "Sluurpy: average price per person estimated at 10–20 €."
+      },
+      {
+        "url": "https://www.acasadatriga.com/postres/",
+        "year": 2026,
+        "says": "Official menu: homemade desserts are 5,00–6,50 € each."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "With desserts at 5,00–6,50 € and average spend 10–20 €, a normal meal with tapas/burger and drink is 12–20 €; band should change from 1 to 2."
+  },
+  {
+    "id": "a-rodeira-mos",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 20,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://es.restaurantguru.com/A-Rodeira-Pedraucha",
+        "year": 2026,
+        "says": "Restaurant Guru: affordable/moderate tapería, estimated at 10–20 € per person."
+      },
+      {
+        "url": "https://www.paxinasgalegas.es/a-rodeira-644561em.html",
+        "year": 2025,
+        "says": "Páxinas Galegas: traditional tapería serving tortilla, croquetas, raxo and secreto."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Restaurant Guru places a meal at 10–20 € per person; straddles band 1/2, slightly above 12 € for a full meal with drinks."
+  },
+  {
+    "id": "casa-de-pasto-maria-de-perre-viana-do-castelo",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 22,
+    "typicalHigh": 30,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://hojehacozido.com/de/restaurants/casa-de-pasto-maria-de-perre/",
+        "year": 2025,
+        "says": "Hoje Há Cozido: average price around 22–30 € per person."
+      },
+      {
+        "url": "https://restaurantguru.com/Casa-de-Pasto-Maria-de-Perre-Viana-do-Castelo",
+        "year": 2026,
+        "says": "Restaurant Guru: typical spend around 22–30 € per person."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Average meal is 22–30 € per person, straddling the 25 € guide threshold."
+  },
+  {
+    "id": "adega-sabino-melgaco",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://lifecooler.com/artigo/comer/adega-sabino/456909/",
+        "year": 2025,
+        "says": "Lifecooler: average price per person around 15–25 €."
+      },
+      {
+        "url": "https://www.viajecomigo.com/2017/12/26/restaurante-adega-sabino-melgaco-portugal/",
+        "year": 2017,
+        "says": "Viaje Comigo (2017, older): regional dishes like cabrito and bacalhau with generous portions at 15–25 €."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Fits band 2 at 15–25 € per person (seasonal lampreia or cabrito with bottled Alvarinho can push higher)."
+  },
+  {
+    "id": "encanada-ponte-de-lima",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 20,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.petitfute.com/v45477-ponte-de-lima/c1165-restaurants/c1031-cuisines-du-monde/155399-encanada.html",
+        "year": 2025,
+        "says": "Petit Futé: main dishes typically 15–20 € per person."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Encanada-Ponte-de-Lima-2",
+        "year": 2026,
+        "says": "Restaurant Guru: noted for low/accessible prices relative to generous portions."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Traditional Ponte de Lima spot with mains at 15–20 €; fits band 2."
+  },
+  {
+    "id": "bar-monte-aloia-tui",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 20,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://es.restaurantguru.com/Bar-Monte-Aloia-Spain",
+        "year": 2026,
+        "says": "Restaurant Guru: estimated price range 10–20 € per person."
+      },
+      {
+        "url": "https://www.farodevigo.es/opinion/2024/01/18/adios-bar-aloia-tui-97041058.html",
+        "year": 2024,
+        "says": "Faro de Vigo (Jan 2024): reports the historic Bar Monte Aloia closed permanently in early January 2024; owners opened Aloia Empanadaría in Guillarei, Tui."
+      }
+    ],
+    "closedSigns": "Closed permanently in early January 2024 (Faro de Vigo / InfoMiño). The family owners subsequently opened Aloia Empanadaría (takeaway empanadas) in Guillarei, Tui.",
+    "comment": "Closed permanently in Jan 2024; historical price range was 10–20 € per person."
+  }
+]

@@ -1,0 +1,1420 @@
+{
+ "o-copinhos-braganca": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 16,
+  "conf": "medium"
+ },
+ "restaurante-esplanada-braganca": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 13,
+  "high": 20,
+  "conf": "low"
+ },
+ "tasca-noz-braganca": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 14,
+  "conf": "medium"
+ },
+ "tasca-da-zabel-mirandela": {
+  "final": 1,
+  "verdict": "unknown",
+  "low": null,
+  "high": null,
+  "conf": "low"
+ },
+ "restaurante-jordao-miranda-do-douro": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 20,
+  "high": 25,
+  "conf": "high"
+ },
+ "o-lameirinho-torre-de-moncorvo": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 20,
+  "conf": "low"
+ },
+ "tasca-do-castelo-trancoso": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "low"
+ },
+ "adega-o-caneco-torre-de-moncorvo": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 18,
+  "conf": "low"
+ },
+ "tasquinha-mogadouro": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 22,
+  "conf": "low"
+ },
+ "mercearia-tome-miranda-do-douro": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 15,
+  "high": 24,
+  "conf": "medium"
+ },
+ "o-montanhes-macedo-de-cavaleiros": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 20,
+  "high": 28,
+  "conf": "medium"
+ },
+ "sol-da-noite-vila-flor": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "low"
+ },
+ "taska-vila-velha-mirandela": {
+  "final": 1,
+  "verdict": "unknown",
+  "low": null,
+  "high": null,
+  "conf": "low"
+ },
+ "two-gastro-bar-gouveia": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "low"
+ },
+ "lambisco-alfandega-da-fe": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "low"
+ },
+ "cinta-douro-freixo-de-espada-a-cinta": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 22,
+  "conf": "low"
+ },
+ "taberna-toto-vinhais": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "low"
+ },
+ "taberna-das-caldas-manteigas": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "low"
+ },
+ "restaurante-ze-nabeiro-sabugal": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "medium"
+ },
+ "cafe-2000-sabugal": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "medium"
+ },
+ "domingos-ambrosio-sabugal": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 16,
+  "high": 23,
+  "conf": "high"
+ },
+ "grelhados-da-serra-seia": {
+  "final": 1,
+  "verdict": "unknown",
+  "low": null,
+  "high": null,
+  "conf": "low"
+ },
+ "o-borges-seia": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 20,
+  "high": 28,
+  "conf": "low"
+ },
+ "a-adega-mirandela": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 22,
+  "conf": "low"
+ },
+ "o-abel-braganca": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 20,
+  "conf": "medium"
+ },
+ "vasco-da-gama-vinhais": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 18,
+  "conf": "medium"
+ },
+ "restaurante-lombada-braganca": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 20,
+  "conf": "high"
+ },
+ "adega-rio-douro-casa-piedade-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 11,
+  "conf": "medium"
+ },
+ "casa-dos-presuntos-xico-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 6,
+  "high": 12,
+  "conf": "medium"
+ },
+ "a-badalhoca-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "medium"
+ },
+ "o-astro-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "medium"
+ },
+ "tasca-casa-louro-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "medium"
+ },
+ "adega-viseu-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 9,
+  "high": 14,
+  "conf": "low"
+ },
+ "snack-bar-gazela-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 7,
+  "high": 12,
+  "conf": "medium"
+ },
+ "conga-casa-das-bifanas-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "high"
+ },
+ "adega-stadium-ze-papagaio-matosinhos": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "low"
+ },
+ "adega-kilowatt-amarante": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 6,
+  "high": 12,
+  "conf": "low"
+ },
+ "restaurante-aviao-amarante": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "low"
+ },
+ "pensao-borges-baiao": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 14,
+  "high": 21,
+  "conf": "low"
+ },
+ "taberna-lura-baiao": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "low"
+ },
+ "tasquinha-do-fumo-baiao": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 22,
+  "high": 32,
+  "conf": "medium"
+ },
+ "tasquinha-ze-povinho-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 6,
+  "high": 11,
+  "conf": "medium"
+ },
+ "restaurante-a-taska-porto": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 22,
+  "conf": "medium"
+ },
+ "casa-de-pasto-da-palmeira-porto": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 20,
+  "high": 30,
+  "conf": "medium"
+ },
+ "petisqueira-godinho-matosinhos": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 25,
+  "conf": "low"
+ },
+ "tasquinha-porto-de-leixoes-matosinhos": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 15,
+  "high": 25,
+  "conf": "medium"
+ },
+ "taberna-d-aldeia-vila-nova-de-gaia": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 11,
+  "conf": "low"
+ },
+ "taberna-memorias-amarante": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 9,
+  "high": 14,
+  "conf": "medium"
+ },
+ "tasca-do-arressaio-baiao": {
+  "final": 1,
+  "verdict": "unknown",
+  "low": null,
+  "high": null,
+  "conf": "low"
+ },
+ "tasca-dino-baiao": {
+  "final": 1,
+  "verdict": "drop-closed",
+  "low": null,
+  "high": null,
+  "conf": "medium",
+  "note": "closure not established; kept"
+ },
+ "casa-da-carreira-taberna-penafiel": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 25,
+  "conf": "low"
+ },
+ "taberna-da-maninha-valongo": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 11,
+  "high": 17,
+  "conf": "low"
+ },
+ "casa-das-bifanas-valongo": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "medium"
+ },
+ "a-tasquinha-do-silva-povoa-de-varzim": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "low"
+ },
+ "adega-da-vila-vila-do-conde": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 18,
+  "high": 25,
+  "conf": "medium"
+ },
+ "reliquia-vila-do-conde": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "medium"
+ },
+ "tasca-ginasio-santo-tirso": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 13,
+  "high": 18,
+  "conf": "medium"
+ },
+ "bodeguita-do-bom-retiro-marco-de-canaveses": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 16,
+  "conf": "medium"
+ },
+ "murca-no-porto-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 7,
+  "high": 12,
+  "conf": "high"
+ },
+ "casa-expresso-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 6,
+  "high": 11,
+  "conf": "medium"
+ },
+ "o-golfinho-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 9,
+  "high": 13,
+  "conf": "medium"
+ },
+ "adega-a-viela-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 7,
+  "high": 11,
+  "conf": "medium"
+ },
+ "adega-alfredo-portista-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "medium"
+ },
+ "taberna-santo-antonio-porto": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 11,
+  "high": 18,
+  "conf": "medium"
+ },
+ "o-buraco-porto": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "medium"
+ },
+ "republica-dos-cachorros-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 14,
+  "conf": "low"
+ },
+ "buraquinho-do-freixo-porto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 6,
+  "high": 10,
+  "conf": "high"
+ },
+ "salta-o-muro-matosinhos": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 20,
+  "high": 28,
+  "conf": "low"
+ },
+ "lage-senhor-do-padrao-matosinhos": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 22,
+  "conf": "high"
+ },
+ "a-badalhoca-do-fredo-matosinhos": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "medium"
+ },
+ "a-badalhoca-do-fredo-vila-do-conde": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "low"
+ },
+ "taberna-sao-pedro-vila-nova-de-gaia": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 20,
+  "high": 35,
+  "conf": "low"
+ },
+ "ze-das-letras-povoa-de-varzim": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 22,
+  "conf": "high"
+ },
+ "a-margarida-matosinhos": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 15,
+  "high": 28,
+  "conf": "medium"
+ },
+ "tasca-do-joao-amarante": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "medium"
+ },
+ "a-gruta-coimbra": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 8,
+  "high": 12,
+  "conf": "medium"
+ },
+ "a-gondola-coimbra": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 6,
+  "high": 10,
+  "conf": "low"
+ },
+ "ze-manel-dos-ossos-coimbra": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 15,
+  "high": 22,
+  "conf": "high"
+ },
+ "cafe-cervejaria-borges-coimbra": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 9,
+  "conf": "low"
+ },
+ "tasquinha-do-queiros-coimbra": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 15,
+  "high": 20,
+  "conf": "medium"
+ },
+ "tasquinha-do-clides-penacova": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 6,
+  "high": 12,
+  "conf": "medium"
+ },
+ "chaxoila-casa-de-pasto-vila-real": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 18,
+  "conf": "medium"
+ },
+ "taberna-tipica-benito-chaves": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 22,
+  "conf": "medium"
+ },
+ "aprigio-chaves": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 16,
+  "conf": "medium"
+ },
+ "restaurante-convivio-vila-real": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 18,
+  "conf": "low"
+ },
+ "adega-faustino-chaves": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 13,
+  "high": 22,
+  "conf": "medium"
+ },
+ "a-tasquinha-da-paulita-coimbra": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 9,
+  "high": 13,
+  "conf": "low"
+ },
+ "taberna-casa-costa-coimbra": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "low"
+ },
+ "taberna-do-talasnal-lousa": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 22,
+  "conf": "low"
+ },
+ "tasca-maria-comida-caseira-figueira-da-foz": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 22,
+  "high": 31,
+  "conf": "low"
+ },
+ "a-tasquinha-arganil": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 20,
+  "conf": "low"
+ },
+ "tasca-da-quinta-peso-da-regua": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 20,
+  "high": 25,
+  "conf": "high"
+ },
+ "taberna-do-ze-peso-da-regua": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 18,
+  "high": 24,
+  "conf": "low"
+ },
+ "oporco-wine-tapas-pinhao": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 25,
+  "conf": "low"
+ },
+ "taberna-a-fonte-alijo": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 20,
+  "conf": "low"
+ },
+ "tia-julia-vinhos-petiscos-vila-real": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 10,
+  "high": 25,
+  "conf": "low"
+ },
+ "biclaque-trajano-chaves": {
+  "final": "drop",
+  "verdict": "drop-price",
+  "low": 33,
+  "high": 45,
+  "conf": "high"
+ },
+ "a-tasca-do-tome-pocarica": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 8,
+  "high": 13,
+  "conf": "medium"
+ },
+ "pedra-da-pena-cantanhede": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "low"
+ },
+ "taberna-do-fumo-condeixa-a-nova": {
+  "final": 1,
+  "verdict": "unknown",
+  "low": null,
+  "high": null,
+  "conf": "low"
+ },
+ "taberna-ti-joao-boticas": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 20,
+  "high": 25,
+  "conf": "high"
+ },
+ "jo-bifanas-penacova": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 4,
+  "high": 8,
+  "conf": "low"
+ },
+ "tasca-do-acougue-montalegre": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 18,
+  "high": 28,
+  "conf": "low"
+ },
+ "adega-regional-7-condes-mondim-de-basto": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 23,
+  "conf": "medium"
+ },
+ "adega-regional-escondidinho-mondim-de-basto": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 25,
+  "conf": "low"
+ },
+ "o-cortico-viseu": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 20,
+  "high": 25,
+  "conf": "high"
+ },
+ "tasquinha-do-brasileiro-viseu": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 16,
+  "conf": "high"
+ },
+ "casa-bastos-lamego": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 16,
+  "conf": "medium"
+ },
+ "taberna-dona-maria-viseu": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 14,
+  "high": 20,
+  "conf": "high"
+ },
+ "restaurante-os-tres-pipos-tondela": {
+  "final": "drop",
+  "verdict": "drop-price",
+  "low": 28,
+  "high": 38,
+  "conf": "medium"
+ },
+ "tasquinha-de-lafoes-vouzela": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 20,
+  "high": 27,
+  "conf": "medium"
+ },
+ "adega-tipica-da-pena-sao-pedro-do-sul": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 22,
+  "high": 28,
+  "conf": "low"
+ },
+ "o-cantinho-da-manuela-armamar": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 20,
+  "conf": "medium"
+ },
+ "cantiflas-sao-joao-da-pesqueira": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 20,
+  "high": 25,
+  "conf": "medium"
+ },
+ "tasquinha-do-amado-cinfaes": {
+  "final": "drop",
+  "verdict": "unsure",
+  "low": 25,
+  "high": 32,
+  "conf": "low",
+  "note": "at the 25 € line; dropped by the owner's decision on 2026-12-07"
+ },
+ "tasca-da-estacao-fundao": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 6,
+  "high": 10,
+  "conf": "high"
+ },
+ "tasca-do-quim-fundao": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 8,
+  "high": 14,
+  "conf": "medium"
+ },
+ "taska-chik-castro-daire": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 18,
+  "high": 25,
+  "conf": "medium"
+ },
+ "tasca-dos-nunes-castro-daire": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "medium"
+ },
+ "douro-a-vista-resende": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 16,
+  "high": 23,
+  "conf": "medium"
+ },
+ "taverna-a-tarraxa-tabuaco": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 25,
+  "conf": "medium"
+ },
+ "taberna-fornos-do-rei-penedono": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 16,
+  "conf": "medium"
+ },
+ "cascata-de-pedra-mangualde": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 19,
+  "high": 25,
+  "conf": "high"
+ },
+ "taberna-a-laranjinha-covilha": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 16,
+  "high": 24,
+  "conf": "high"
+ },
+ "quinta-das-vinhas-pombal": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 18,
+  "high": 25,
+  "conf": "high"
+ },
+ "restaurante-tipico-do-mezio-castro-daire": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 14,
+  "conf": "medium"
+ },
+ "margarida-restaurante-vouzela": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 18,
+  "high": 24,
+  "conf": "medium"
+ },
+ "adega-dos-caquinhos-guimaraes": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 20,
+  "conf": "high"
+ },
+ "tasquinha-do-tio-julio-guimaraes": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 9,
+  "high": 12,
+  "conf": "medium"
+ },
+ "florencio-guimaraes": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 18,
+  "high": 28,
+  "conf": "low"
+ },
+ "tasca-do-carregal-braga": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 25,
+  "conf": "high"
+ },
+ "tasquinha-do-fujacal-braga": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 15,
+  "conf": "high"
+ },
+ "tasca-do-brito-braga": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "high"
+ },
+ "dona-petisca-braga": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 12,
+  "high": 26,
+  "conf": "medium"
+ },
+ "taberna-do-lebre-braga": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 20,
+  "conf": "medium"
+ },
+ "tasca-do-coelho-braga": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 16,
+  "high": 24,
+  "conf": "high"
+ },
+ "taberna-da-fonte-braga": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 20,
+  "high": 30,
+  "conf": "low"
+ },
+ "casa-de-pasto-das-carvalheiras-braga": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 22,
+  "conf": "high"
+ },
+ "tasquinha-das-canecas-guimaraes": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 18,
+  "conf": "medium"
+ },
+ "tasca-tia-tina-barcelos": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 7,
+  "high": 12,
+  "conf": "high"
+ },
+ "taberna-do-armindo-barcelos": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 13,
+  "high": 20,
+  "conf": "medium"
+ },
+ "tasquinha-do-mar-esposende": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 18,
+  "conf": "medium"
+ },
+ "tasca-do-gaspar-fafe": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 13,
+  "conf": "medium"
+ },
+ "tasquinha-do-ze-vila-nova-de-famalicao": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 14,
+  "conf": "high"
+ },
+ "confeitaria-bom-gosto-vila-nova-de-famalicao": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 7,
+  "high": 12,
+  "conf": "high"
+ },
+ "recanto-da-minhota-amares": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 18,
+  "high": 25,
+  "conf": "medium"
+ },
+ "tasca-picao-cabeceiras-de-basto": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 10,
+  "high": 22,
+  "conf": "low"
+ },
+ "bons-costumes-celorico-de-basto": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "high"
+ },
+ "o-encontro-terras-de-bouro": {
+  "final": 2,
+  "verdict": "unknown",
+  "low": null,
+  "high": null,
+  "conf": "low"
+ },
+ "cantinho-dos-sabores-guimaraes": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 8,
+  "high": 15,
+  "conf": "medium"
+ },
+ "taberna-trovador-guimaraes": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 19,
+  "conf": "high"
+ },
+ "cruz-sobral-braga": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 18,
+  "high": 28,
+  "conf": "low"
+ },
+ "bem-me-quer-braga": {
+  "final": "drop",
+  "verdict": "keep-2",
+  "low": 22,
+  "high": 32,
+  "conf": "low",
+  "note": "at the 25 € line; dropped by the owner's decision on 2026-12-07"
+ },
+ "casa-primavera-taberna-soares-viana-do-castelo": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 16,
+  "conf": "high"
+ },
+ "tasca-do-necas-viana-do-castelo": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 15,
+  "conf": "high"
+ },
+ "o-tasco-regional-viana-do-castelo": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 20,
+  "high": 25,
+  "conf": "medium"
+ },
+ "cafe-cacana-viana-do-castelo": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 15,
+  "conf": "high"
+ },
+ "tasca-d-alice-viana-do-castelo": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "high"
+ },
+ "restaurante-tasc-adentro-viana-do-castelo": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 12,
+  "high": 25,
+  "conf": "medium"
+ },
+ "copita-moncao": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 13,
+  "high": 20,
+  "conf": "high"
+ },
+ "taverna-vaca-das-cordas-ponte-de-lima": {
+  "final": "drop",
+  "verdict": "unsure",
+  "low": 25,
+  "high": 33,
+  "conf": "low",
+  "note": "at the 25 € line; dropped by the owner's decision on 2026-12-07"
+ },
+ "o-pote-arcos-de-valdevez": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 20,
+  "high": 25,
+  "conf": "medium"
+ },
+ "a-taberna-do-canico-valenca": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 8,
+  "high": 18,
+  "conf": "medium"
+ },
+ "tasquinha-da-portela-melgaco": {
+  "final": "drop",
+  "verdict": "drop-price",
+  "low": 28,
+  "high": 40,
+  "conf": "medium"
+ },
+ "curtisso-taberna-bar-vila-nova-de-cerveira": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "high"
+ },
+ "4-elementos-lume-galego-tui": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 18,
+  "high": 28,
+  "conf": "medium"
+ },
+ "parrillada-taperia-a-muralla-tui": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 18,
+  "high": 23,
+  "conf": "high"
+ },
+ "casa-pote-tui": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 22,
+  "conf": "high"
+ },
+ "restaurante-o-carreteiro-o-porrino": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 22,
+  "conf": "high"
+ },
+ "restaurante-rio-tinto-a-granxa-o-porrino": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 13,
+  "high": 18,
+  "conf": "high"
+ },
+ "a-cantinera-salvaterra-de-mino": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "medium"
+ },
+ "restaurante-casa-o-frenazo-as-neves": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 20,
+  "high": 30,
+  "conf": "low"
+ },
+ "asador-yambo-ponteareas": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 20,
+  "high": 32,
+  "conf": "low"
+ },
+ "a-casa-da-triga-ponteareas": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 20,
+  "conf": "high"
+ },
+ "a-rodeira-mos": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 20,
+  "conf": "medium"
+ },
+ "casa-de-pasto-maria-de-perre-viana-do-castelo": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 22,
+  "high": 32,
+  "conf": "low"
+ },
+ "adega-sabino-melgaco": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 25,
+  "conf": "high"
+ },
+ "encanada-ponte-de-lima": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 20,
+  "conf": "high"
+ },
+ "bar-monte-aloia-tui": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 10,
+  "high": 20,
+  "conf": "low"
+ },
+ "a-bateira-aveiro": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 25,
+  "conf": "medium"
+ },
+ "o-telheiro-aveiro": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 20,
+  "high": 25,
+  "conf": "high"
+ },
+ "rossio-o-augusto-aveiro": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 6,
+  "high": 12,
+  "conf": "medium"
+ },
+ "tasca-do-amarelinho-aveiro": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 7,
+  "high": 12,
+  "conf": "high"
+ },
+ "restaurante-marinhas-aveiro": {
+  "final": 2,
+  "verdict": "unsure",
+  "low": 22,
+  "high": 30,
+  "conf": "low"
+ },
+ "taberna-cacola-aveiro": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 15,
+  "high": 20,
+  "conf": "medium"
+ },
+ "tasquinha-da-ria-aveiro": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 20,
+  "high": 28,
+  "conf": "medium"
+ },
+ "cervejaria-costa-nova-aveiro": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 20,
+  "high": 28,
+  "conf": "low"
+ },
+ "o-navegante-ilhavo": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 22,
+  "high": 30,
+  "conf": "low"
+ },
+ "taberna-do-joaquim-ovar": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "medium"
+ },
+ "adega-do-manel-agueda": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 13,
+  "high": 16,
+  "conf": "medium"
+ },
+ "taberna-belo-mealhada": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 16,
+  "high": 24,
+  "conf": "high"
+ },
+ "botequim-amigos-dalex-mealhada": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 25,
+  "conf": "medium"
+ },
+ "restaurante-dona-mena-ilhavo": {
+  "final": 2,
+  "verdict": "keep-2",
+  "low": 15,
+  "high": 25,
+  "conf": "medium"
+ },
+ "baliza-espinho": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 25,
+  "conf": "high"
+ },
+ "taberna-da-soninha-espinho": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 5,
+  "high": 10,
+  "conf": "medium"
+ },
+ "restaurante-o-boinas-sao-joao-da-madeira": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 12,
+  "high": 25,
+  "conf": "high"
+ },
+ "taberna-a-missa-oliveira-de-azemeis": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 8,
+  "high": 12,
+  "conf": "medium"
+ },
+ "tasca-da-ti-alice-pardilho": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 13,
+  "conf": "low"
+ },
+ "taberna-escondidinho-murtosa": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 10,
+  "high": 18,
+  "conf": "low"
+ },
+ "a-tasquinha-de-sao-lourenco-murtosa": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "high"
+ },
+ "engraca-tasca-portuguesa-estarreja": {
+  "final": 1,
+  "verdict": "ok-1",
+  "low": 10,
+  "high": 15,
+  "conf": "medium"
+ },
+ "restaurante-do-pedrogao-arouca": {
+  "final": 2,
+  "verdict": "ok-2",
+  "low": 13,
+  "high": 25,
+  "conf": "high"
+ }
+}

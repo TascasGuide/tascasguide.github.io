@@ -1,0 +1,133 @@
+[
+  {
+    "name": "Adega Regional Tatana",
+    "city": "Paços de Ferreira (Carvalhosa)",
+    "verdict": "reject",
+    "rejectReason": "too-dear",
+    "open2026": { "url": "https://gastroranking.pt/r/adega-regional-tatana_41221/", "says": "Google reviews shown on GastroRanking dated 23 Setembro 2026, 27 Agosto 2026, 14 Julho 2026 (real visit dates), e.g. \"Entradas, bife com batata frita, e sobremesa... aconselho reservar, pois pode nao ter mesa\"" },
+    "priceLow": 20,
+    "priceHigh": 28,
+    "band": 2,
+    "priceEvidence": [
+      { "url": "https://mesapp.pt/app/restaurant/ovt-0a59d038-f300-4d12-95c1-70d9ea54f919", "year": 2026, "says": "Mesa directory: \"cerca de 23 € por pessoa (20 a 25 €)\" (directory range, weak)" },
+      { "url": "https://cardapio.menu/restaurants/pacos-de-ferreira/adega-regional-tatana", "year": 2026, "says": "Reviews: \"Preço por pessoa: €25–30\" (19.10.2026, jantar, nacos de vitela) and \"Preço por pessoa: €20–25\" (08.10.2026, jantar, entradas, sobremesa). cardapio.menu dates may be import dates." },
+      { "url": "https://bellaciao.pt/restaurante/adega-regional-tatana/", "year": 2026, "says": "\"menu de grupo, cujo preço tem variado ao longo dos anos entre os 17,50€ e os 25€ por pessoa, um valor que inclui... bebida à discrição\" (undated article; the fixed price includes wine, which the guide excludes)" },
+      { "url": "https://restaurantguru.com/Adega-Regional-Tatana-Pacos-de-Ferreira", "year": 2026, "says": "Search-tool extract only (page not fetchable): range €9 to €22, reviews \"€20–25 for dinner and €15–20 for lunch\"; page marked about 400 days old" }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Rampa da Escola, São Roque, Carvalhosa, Paços de Ferreira, Porto, 4590-063, Portugal",
+    "comment": "Open and real, but every current reviewer figure is 20–25 € or 25–30 € for dinner (Mesa 20–25 €, mean 23 €), and the group menu runs up to 25 € with wine included. A normal meal sits at or above the 25 € limit, so it straddles; reject as too dear. The proposer's \"Tascos 10–20 €\" is an undated directory range."
+  },
+  {
+    "name": "Micas Casa Campos",
+    "city": "Trofa (Covelas)",
+    "verdict": "unsure",
+    "rejectReason": "",
+    "open2026": { "url": "https://gastroranking.pt/r/micas-casa-campos_41403/", "says": "Google reviews shown on GastroRanking dated 23 Outubro 2026 (\"Cabidela incrível e bom atendimento!\"), 18 Outubro 2026 (\"O melhor polvo à lagareiro...\"), 27 Julho 2026; cardapio.menu reviews 13.10.2026 and 12.10.2026 (\"Perdiz estufada, um dos pratos que esta casa tem por encomenda\")" },
+    "priceLow": 15,
+    "priceHigh": 20,
+    "band": 2,
+    "priceEvidence": [
+      { "url": "http://www.portoenorte.pt/pt/onde-comer/micas-casa-campos/", "year": 2026, "says": "\"Preço médio por pessoa: 15 Euros\" (tourism board listing, undated; the © 2026 is the site footer)" },
+      { "url": "https://tascos.pt/tasco/casa-campos-micas", "year": 2026, "says": "\"Preço €15,0 - 20,0\" (directory, undated)" },
+      { "url": "https://restaurantguru.com/Casa-Campos-Restaurante-Trofa", "year": 2026, "says": "Search-tool extract only (page returns 503 to automated fetch): one reviewer \"€10–15\" per person, page range €15–20; neither dated" },
+      { "url": "https://www.onoticiasdatrofa.pt/micas-restaurante-campos-vive-tradicao-de-s-goncalo-ha-mais-de-um-seculo/", "year": 2018, "says": "Press article of 20 Jan 2018: ementa \"feijoada, rojões, cozido à portuguesa, caldo de nabos e arroz de grelos\", \"com preços entre os quatro e os 25 euros\" (too old to count)" }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Micas Casa Campos, Travessa da Revolta, Covelas, Trofa, Porto, 4785-062, Portugal",
+    "fixes": { "approx": false },
+    "comment": "Exists and is clearly open (Oct 2026 Google reviews), and OSM has the house itself exactly at the proposed point, so the \"approx\" flag can go. But I found no menu and no dated 2024–26 reviewer figure: all price evidence is undated directory data (12.50–20 €), and the only press menu is from 2018. If the editor accepts the directory consensus, use 15–20 € band 2; I could not settle it from a dated euro figure."
+  },
+  {
+    "name": "Restaurante Tradição Antiga",
+    "city": "Maia (Vermoim)",
+    "verdict": "unsure",
+    "rejectReason": "",
+    "open2026": { "url": "https://os-melhores-restaurantes.pt/maia/restaurantes/9322-tradicao-antiga.html", "says": "Review 15/07/2026: \"Paramos a caminho da Galiza e foi uma ótima descoberta... bacalhau... secreto e francesinha... bons preços\"; review 12/06/2026: \"bife folhado... Uma dose deu para 5 pessoas\"; cardapio.menu page updated 29.11.2026 (2202 reviews)" },
+    "priceLow": 10,
+    "priceHigh": 15,
+    "band": 2,
+    "priceEvidence": [
+      { "url": "https://os-melhores-restaurantes.pt/maia/restaurantes/9322-tradicao-antiga.html", "year": 2024, "says": "Review of 07/04/2024: \"Bom atendimento e comida boa ao Sábado valor pago foi 10€ aproximadamente por pessoa\"" },
+      { "url": "https://mesapp.pt/app/restaurant/ovt-4e1f28c3-edfc-457e-9175-ff1868cfcd61", "year": 2026, "says": "Mesa directory: \"cerca de 13 € por pessoa (10 a 15 €)\" (weak)" },
+      { "url": "https://pt.restaurantguru.com/Tradicao-Antiga-Maia", "year": 2026, "says": "Search-tool extract only: page range €10–15 but \"uma avaliação recente indica Price per person: €20–25\"; not dated" }
+    ],
+    "coordsOk": false,
+    "reverseGeocode": "Proposed point 41.23094,-8.61346: Rua Altino Coelho, Vermoim, Maia, 4470-471 (wrong stretch; the house's postcode 4470-180 is ~1 km north). The house's own site and os-melhores-restaurantes both give 41.2391,-8.6205: Rua Altino Coelho, Pinta, Maia, 4470-180.",
+    "fixes": {
+      "lat": 41.23911,
+      "lon": -8.62048,
+      "address": "Rua Altino Coelho 570, 4470-180 Vermoim, Maia",
+      "dishes": ["Bife folhado", "Francesinha", "Bacalhau", "Arroz de pato"],
+      "note": "Restaurante familiar em Vermoim, com doses fartas de comida caseira: bife folhado, bacalhau, francesinha e arroz de pato. Estacionamento gratuito na rua."
+    },
+    "comment": "Open in 2026 and traditional (family house, big portions, \"Pratos típicos da região\"), but the price is not settled: one 2024 reviewer paid ~10 €, Mesa says 10–15 €, while Restaurant Guru also shows a recent 20–25 € figure. No menu found. Coordinates must be corrected (proposed point is ~1 km from the house). \"Posta à Tradição\" is not supported by any source I saw."
+  },
+  {
+    "name": "Tasca 31",
+    "city": "Amarante",
+    "verdict": "unsure",
+    "rejectReason": "",
+    "open2026": { "url": "https://soko.fyi/pt/venues/tasca-31-67uhyd", "says": "Soko page \"Atualizado a 18 de outubro de 2026\", 4.5 (64) reviews, open 09:00–22:00 except Quarta-feira; Wanderlog snapshot (Google) shows 58 reviews and \"businessStatus\": OPERATIONAL. Only circumstantial: I found no dated 2026 review or post (Tripadvisor reviews seen via search are all August 2025)." },
+    "priceLow": 10,
+    "priceHigh": 15,
+    "band": 2,
+    "priceEvidence": [
+      { "url": "https://mesapp.pt/app/restaurant/ovt-0e839194-772d-4333-965a-1eef60361996", "year": 2026, "says": "Mesa directory: \"cerca de 13 € por pessoa (10 a 15 €)\" (weak, only euro figure found)" },
+      { "url": "https://wanderlog.com/place/details/10198443", "year": 2025, "says": "Wanderlog summary of Google reviews: \"generous portions of cheeses, cured meats, and sandwiches at honest prices\" (no euro figure)" }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Proposed point 41.26865,-8.07642: Farmácia da Ponte, Rua 31 de Janeiro, Amarante, 4600-043 (~85 m west of the Google place). Google place per Soko and Wanderlog: 41.26837,-8.07543, on Rua 31 de Janeiro, 4600-043.",
+    "fixes": { "lat": 41.26837, "lon": -8.07543, "address": "Rua 31 de Janeiro 7, 4600-043 Amarante" },
+    "rating": 4.4,
+    "reviews": 58,
+    "ratingSource": "https://wanderlog.com/place/details/10198443",
+    "comment": "Door number 7 (4600-043) is confirmed by Soko, Wanderlog (Google place) and Mesa. The dishes are supported by Wanderlog (prego com queijo da Serra, huevos rotos, camarão, bifana, queijos e enchidos). But I found no dated 2026 review/post and no euro figure other than Mesa's 10–15 € directory range, so I cannot call it open-2026 with price evidence. Mind the namesake \"Rua 31\" (cardapio.menu, different phone) on the same street. \"Junto à N15\" in the note is not supported by any source I saw."
+  },
+  {
+    "name": "Restaurante Ramirinho 2",
+    "city": "Penafiel (Marecos)",
+    "verdict": "reject",
+    "rejectReason": "no-price-evidence",
+    "open2026": { "url": "https://gastroranking.pt/r/restaurante-ramirinho-2_81784/", "says": "Google reviews shown on GastroRanking dated 20 Outubro 2026, 11 Outubro 2026, 4 Outubro 2026, e.g. \"Boa comida... Muita qualidade e preços razoáveis\" and \"O preço acessível para a grande maioria dos restaurantes\" (no euro figures)" },
+    "priceEvidence": [
+      { "url": "https://www.allaboutportugal.pt/pt/penafiel/restaurantes/ramirinho", "year": 2026, "says": "\"12,50€\" is the page of the original Ramirinho (EN106, 93, 4560-221 Marecos), not of number 2 at Rua de Vila Verde 226; it cannot support number 2" }
+    ],
+    "coordsOk": false,
+    "reverseGeocode": "Proposed point 41.1834,-8.30058: OSM POI \"Restaurante Ramirinho 2\", Vila Verde, Penafiel, 4560-221 (about 45 m from the building). OSM building \"Restaurante Ramirinho 2, 226, Rua de Vila Verde\" is at 41.18301,-8.30068.",
+    "fixes": { "lat": 41.18301, "lon": -8.30068, "address": "Rua de Vila Verde 226, 4560-221 Marecos, Penafiel" },
+    "rating": 4.4,
+    "reviews": 3492,
+    "ratingSource": "https://extensionembed.wanderlog.com/place/details/2761159",
+    "comment": "Real, busy and open (GastroRanking Google reviews to Oct 2026), and a second room of the same family house, not a group: Rota do Românico says it is \"Owned by the managers of the famous Casa Ramirinho\", same phone 255 725 314, and the Facebook page is \"restauranteramirinho1e2\". But I found no euro figure for number 2 at all: the 12,50 € is the sibling's directory entry, the Restaurant Guru \"15–20 €\" quoted by the proposer could not be confirmed (page blocked, search returned nothing), and the Rota do Românico PT URL cited by the proposer returns \"page not found\". Reviews only say \"preços razoáveis\". If a menu or a dated reviewer figure turns up it could be re-proposed (note: ~3,500 Google reviews, event/wedding scale). If re-proposed, use the Wanderlog Google figures 4.4 / 3492 (also GastroRanking: Google 3538, 8.8/10) and the OSM point above."
+  },
+  {
+    "name": "Adega O Pinto",
+    "city": "Baião (Campelo)",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": { "url": "https://os-melhores-restaurantes.pt/baiao/restaurantes/3662-restaurante-adega-o-pinto.html", "says": "Reviews 19/09/2026 (\"Atendimento fantástico, comida muito saborosa e bem servido\"), 23/08/2026 (\"O anho estava muito bom\"); GastroRanking Google reviews 04 Agosto 2026 and 06 Junho 2026 (\"Excelente atendimento ideal para o prato do dia\")" },
+    "priceLow": 8,
+    "priceHigh": 14,
+    "band": 1,
+    "priceEvidence": [
+      { "url": "https://mesapp.pt/app/restaurant/ovt-37f30875-6c30-4c17-99b8-7a837d3ce0d4", "year": 2026, "says": "Mesa directory: \"cerca de 13 € por pessoa (10 a 15 €)\" (weak)" },
+      { "url": "https://pt.restaurantguru.com/Pinto-and-Costa-Servicos-de-Restauracao-Campelo", "year": 2026, "says": "Search-tool extract only: profile range €5–10 per person, one review €10–15; not dated" },
+      { "url": "https://os-melhores-restaurantes.pt/baiao/restaurantes/3662-restaurante-adega-o-pinto.html", "year": 2023, "says": "Review 17/06/2023, group of 15: \"Pedimos um grelhado misto para todos... Preço em conta\"; 2018–19 reviewers report a full meal at €6 (too old to count); 13/05/2024: \"Há um menu do dia de segunda a sábado\"" }
+    ],
+    "coordsOk": false,
+    "reverseGeocode": "Proposed point 41.1652,-8.03376: Rua de Camões, Passos, Baião, 4640-158 (~700 m north of the house's postcode area). The house's postcode 4640-147 is at Rota do Românico's point 41.159745,-8.036626 and os-melhores-restaurantes' 41.1597594,-8.0365868: Policlínica de Baião, 238, Rua de Camões, 4640-147, Campelo e Ovil, Baião.",
+    "fixes": {
+      "lat": 41.15976,
+      "lon": -8.03659,
+      "approx": true,
+      "price": 1,
+      "dishes": ["Anho", "Feijoada", "Grelhado misto", "Prato do dia"],
+      "note": "Casa de pasto simples no centro de Baião, com prato do dia de segunda a sábado e grelhados. Paga-se em dinheiro; estacionamento difícil à porta."
+    },
+    "rating": 4.3,
+    "reviews": 201,
+    "ratingSource": "https://gastroranking.pt/r/restaurante-adega-o-pinto_64230/",
+    "comment": "Real, open (Sept 2026 reviews), traditional and clearly cheap, with every source between 6 and 15 € per person; so even with no menu or dated euro figure, 25 € is out of reach. Price evidence is directory-grade (Mesa 10–15 €, Guru 5–10 €), not a menu, so confidence is medium. The proposed point is about 700 m up Rua de Camões from the house's postcode, so use the Rota do Românico point (street level, \"approx\"). The Google rating is GastroRanking's 8.6/10 for 201 Google reviews, read as 4.3 (Guru extract also says 4.3). \"cashOnly\" rests on the All About Portugal \"Dinheiro\" tag only."
+  }
+]

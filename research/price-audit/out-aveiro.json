@@ -1,0 +1,526 @@
+[
+  {
+    "id": "a-bateira-aveiro",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/A-Bateira-Aveiro",
+        "year": 2026,
+        "says": "Restaurant Guru: average spending 10–25 € per person depending on portions and drinks."
+      },
+      {
+        "url": "https://www.trip.com/restaurant/portugal/aveiro/detail/a-bateira-34893146/",
+        "year": 2025,
+        "says": "Trip.com: fair and reasonable prices for generous home-style portions compared to canal-side spots."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Traditional tasca in Aveiro with generous portions; 10–25 € per person fits band 2."
+  },
+  {
+    "id": "o-telheiro-aveiro",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 20,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://skip.menu/at/73618-adega-tpica-o-telheiro",
+        "year": 2025,
+        "says": "Skip.menu: average cost around 20–25 € per person; very generous portions (half-portions often feed two)."
+      },
+      {
+        "url": "https://www.petitfute.es/v45453-aveiro/c1165-restaurants/c1031-cuisines-du-monde/156694-restaurante-o-telheiro.html",
+        "year": 2025,
+        "says": "Petit Futé: estimated 20–25 € per person."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/O-Telheiro-Aveiro",
+        "year": 2026,
+        "says": "Restaurant Guru: homemade desserts generally under 3 €; affordable house wine."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Sits at the upper end of band 2 (20–25 € per person), though half-portions keep costs down."
+  },
+  {
+    "id": "rossio-o-augusto-aveiro",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 6,
+    "typicalHigh": 12,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://soko.fyi/pt/venues/cervejaria-restaurante-rossio-o-augusto-edb8as",
+        "year": 2025,
+        "says": "Soko.fyi: budget-friendly (€) traditional cervejaria."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/O-Augusto-Aveiro",
+        "year": 2026,
+        "says": "Restaurant Guru: counter-style prego in papo-seco and snacks typically under 10–15 €."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Iconic counter-style prego and beer spot; a prego and drink fit band 1, though ordering seafood starters at a table raises the bill."
+  },
+  {
+    "id": "tasca-do-amarelinho-aveiro",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 7,
+    "typicalHigh": 12,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://food.bolt.eu/en/839-aveiro/p/94165-tasca-do-amarelinho/",
+        "year": 2026,
+        "says": "Bolt Food menu: bifana / grilled pork sandwich 5,20 €, soup of the day 3,00 €, pão 0,70 €."
+      },
+      {
+        "url": "https://www.ubereats.com/pt/store/tasca-do-amarelinho/nlAdIxbjQJqJQNCcn8HBKg",
+        "year": 2026,
+        "says": "Uber Eats menu: caldo verde 3,00 €, bacalhau com natas 10,00 €, ovos rotos 12,00 €."
+      },
+      {
+        "url": "https://tascadoamarelinho.com/menu/",
+        "year": 2026,
+        "says": "Own website: doce de ovos dessert cup 1,50 €."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "A bifana or pork sandwich with soup and drink is easily 8–11 €, squarely in band 1."
+  },
+  {
+    "id": "restaurante-marinhas-aveiro",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 16,
+    "typicalHigh": 32,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Aveiro/picks/aveiro-seafood-restaurant-cheap-good",
+        "year": 2026,
+        "says": "Restaurant Guru: price range 16–32 € per person depending on seafood or mains ordered."
+      },
+      {
+        "url": "https://glovoapp.com/pt/pt/aveiro/stores/restaurante-marinhas-avr",
+        "year": 2026,
+        "says": "Glovo menu: signature Arroz de Polvo com Gambas listed at 48,50 € (shared portion for two)."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Signature shared octopus-and-prawn rice is 48,50 € (~24 € per person before drinks or starters), putting a full meal on the 25–32 € borderline."
+  },
+  {
+    "id": "taberna-cacola-aveiro",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 20,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com/Taberna-Cacola-Aveiro",
+        "year": 2026,
+        "says": "Restaurant Guru: price range 5–20 €; most customer reviews indicate an average full meal of 15–20 € per person."
+      },
+      {
+        "url": "https://gastroranking.pt/r/taberna-cacola-patio-das-cantigas_51660/",
+        "year": 2025,
+        "says": "GastroRanking: praised for generous portions and good value."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Traditional grill and meat dishes in Vilar; 15–20 € per person fits band 2."
+  },
+  {
+    "id": "tasquinha-da-ria-aveiro",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 18,
+    "typicalHigh": 30,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Tasquinha-da-Ria-Aveiro/menu",
+        "year": 2026,
+        "says": "Restaurant Guru menu: grilled squid 15,50 €, fish of the day 16,00 €, polvo à lagareiro 20,50 €, arroz de polvo 25,00 €; 2-person seafood rice/caldeirada 42,50–45,00 €; desserts 5,00–5,50 €."
+      },
+      {
+        "url": "https://www.ubereats.com/pt/store/tasquinha-da-ria/YQAdGRJ4SWGFZGeDtKfRGQ",
+        "year": 2026,
+        "says": "Uber Eats menu: francesinha 13,10 €, starters 3,50–12,00 € (choco frito 7,80 €, enguias fritas 12,00 €)."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "With seafood mains at 16–25 € (or 21–23 € per person for shared rice) plus drinks and starters, a normal meal often lands around 22–30 €."
+  },
+  {
+    "id": "cervejaria-costa-nova-aveiro",
+    "currentBand": 1,
+    "verdict": "above",
+    "suggestedBand": null,
+    "typicalLow": 25,
+    "typicalHigh": 45,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cervejaria-Costa-Nova-Aveiro",
+        "year": 2026,
+        "says": "Restaurant Guru: estimated average price 25–30 € per person (up to 25–45 € with mains and wine); moderate €€ tier."
+      },
+      {
+        "url": "https://www.wanderlog.com/place/details/4437412/cervejaria-costa-nova",
+        "year": 2025,
+        "says": "Wanderlog: chef-curated menu (Chef João Pedro Carneiro) with steaks, seafood curry, and lobster salad."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Currently marked band 1, but this is a chef-run restaurant where a normal meal costs 25–45 € per person, above the guide's 25 € ceiling."
+  },
+  {
+    "id": "o-navegante-ilhavo",
+    "currentBand": 2,
+    "verdict": "above",
+    "suggestedBand": null,
+    "typicalLow": 25,
+    "typicalHigh": 45,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/O-Navegante-Ilhavo",
+        "year": 2026,
+        "says": "Restaurant Guru: €€€–€€€€ tier, typical price 25–45 € per person; free-flow starter buffet with sparkling wine."
+      },
+      {
+        "url": "https://gastroranking.pt/restaurantes/aveiro/ilhavo/",
+        "year": 2025,
+        "says": "GastroRanking: average price around 30–45 € per person."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Known for its starter buffet and bacalhau/fish mains, with typical bills of 25–45 € per person—clearly above the 25 € limit."
+  },
+  {
+    "id": "taberna-do-joaquim-ovar",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 15,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/osm-n7033970203",
+        "year": 2025,
+        "says": "Mesapp: average price 10–15 € per person, budget/moderate traditional Portuguese tavern."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Taberna-Dom-Joaquim-Ovar",
+        "year": 2026,
+        "says": "Restaurant Guru: traditional home-style dishes (pataniscas, caldo verde, stews) at tavern prices."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Reported at 10–15 € per person; sits right on the 12 € boundary between bands 1 and 2."
+  },
+  {
+    "id": "adega-do-manel-agueda",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 13,
+    "typicalHigh": 16,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30008550/adega-do-manel-agueda",
+        "year": 2025,
+        "says": "Dig-in.pt: average cost around 30 € for two people (~15 € per person); serves daily specials."
+      },
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_N-nu68-yG7PVqZQVN1mmuAadPKRiboeSMYXxasvutCUYDAiioLr7QVFAsRnr0pAt1Rx5zQBP6j0Myzf2dSAhlT5nz_lxcrOVrFD19xLUjMpFGa02UhO1WbeKNo1m1K586mOaCNgff0T0vDA==",
+        "year": 2026,
+        "says": "Restaurant Guru: classified as budget/accessible traditional Portuguese grill and home-style cooking."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "At ~15 € per person (30 € for two), this fits band 2 better than band 1."
+  },
+  {
+    "id": "taberna-belo-mealhada",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 16,
+    "typicalHigh": 24,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXJq-dncLkJD-RwB9ykXnUn5be6PrUUGh8SCNukt2sxLybv_lGttwCwsYUn7j6BenZ7thYm0RVuhr3HvdP-x99KyOUL1nnXItJD8IOSHvB6TeSJuf-oyhelDDkdawV_sLanB29igsbinCrl12Usvo19b7VtUh-g_EUnfH4n8EXvk1TT4yrifA==",
+        "year": 2025,
+        "says": "Alista.pt menu: barriguinha de leitão 18,50 €, black pork secretos 17,00 €, bife da vazia 14,90 €, arroz de cabidela 15,50 €."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/cafe-belo-Portugal",
+        "year": 2026,
+        "says": "Restaurant Guru: praised for good value traditional petiscos and grilled meats."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Mains are 14,90–18,50 €, so a full meal with drink and coffee lands around 16–24 € (band 2)."
+  },
+  {
+    "id": "botequim-amigos-dalex-mealhada",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 12,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Amigos-Dalex-Mealhada",
+        "year": 2026,
+        "says": "Restaurant Guru: estimated 10–15 € per person for francesinha and snacks."
+      },
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvxxlHzlQyfninHbIC3JWVWOYbeGy4DJwOIAnZlgXf6IJQs_FlGeaUJBlLuwHWAkNQwKB9UiEzFknJ5jjPr4ftP5IEXWrU4-xhxNUsZ01xmsonFb9SWS8gPNsEi3SvwSsVJpeKaDFtCNFfIGw==",
+        "year": 2025,
+        "says": "GastroRanking: indicative 20–30 € per person for a full meal."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Sources split between 10–15 € (francesinha/snack) and 20–30 € (full meal with drinks/petiscos); band 2 is more accurate than band 1."
+  },
+  {
+    "id": "restaurante-dona-mena-ilhavo",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 15,
+    "typicalHigh": 30,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Dona-Mena-Vale-de-Ilhavo",
+        "year": 2026,
+        "says": "Restaurant Guru: average price per person ranges 15–20 € to 25–30 € depending on starters, cozido à portuguesa, and drinks."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Single-source evidence spans 15–30 € per person, straddling the 25 € limit."
+  },
+  {
+    "id": "baliza-espinho",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 12,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.visit.espinho.pt/pt/turismo/baliza/",
+        "year": 2025,
+        "says": "Visit Espinho: average price 10–25 € per person for grilled meats, posta de vitela, and fish."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Restaurante-Baliza-Espinho",
+        "year": 2026,
+        "says": "Restaurant Guru: moderate/accessible pricing for churrasco, roast chicken, and francesinha."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "With grilled meats and traditional mains averaging 10–25 € per person, band 2 fits better than band 1."
+  },
+  {
+    "id": "taberna-da-soninha-espinho",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 5,
+    "typicalHigh": 10,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Taberna-da-Soninha-Espinho",
+        "year": 2026,
+        "says": "Restaurant Guru: budget-friendly tavern, typical cost 5–10 € per person for tapas, soups, and daily plates."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Traditional Espinho tavern at 5–10 € per person, clearly band 1."
+  },
+  {
+    "id": "restaurante-o-boinas-sao-joao-da-madeira",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 12,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.thefork.com/restaurant/restaurante-o-boinas-r732232/menu",
+        "year": 2026,
+        "says": "TheFork menu: executive lunch menu 12 €; à la carte mains 14,90–19,00 € (crocante de bacalhau 15,90 €, bochecha de porco 17,00 €, arroz de cabrito 18,90 €), desserts 3,90–6,90 €."
+      },
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWhmJdvf4V0Y3Ic7NWAmZ3offzpRdCJSw0z2yWKyEPHPkkfttCEEvl5Mx7N64Fasme7S7o_ywbv5IAvnuwofpmlNuxETblAFV_LGkMRykLOOB21IRlKd-V2XFZqvg==",
+        "year": 2025,
+        "says": "Localo: confirms 12 € lunch menu."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Weekday lunch menu is 12 €, but normal à la carte dinner mains are 15–19 € (20–25 € with drink/dessert); band 2 reflects typical full-menu dining."
+  },
+  {
+    "id": "taberna-a-missa-oliveira-de-azemeis",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 8,
+    "typicalHigh": 12,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.ubereats.com/pt-en/store/taberna-a-missa/KlaAKt1-QJ682umnQz6l9w",
+        "year": 2026,
+        "says": "Uber Eats menu: moelas 4,72 €, rojões 7,08 €, pataniscas 7,08 €, choco frito 8,85 €, pica-pau/ovos rotos 10,62 €."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Oliveira-de-Azemeis",
+        "year": 2026,
+        "says": "Restaurant Guru: well-rated traditional petiscos and soups spot."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Delivery menu petiscos are 4,70–10,60 € (typically slightly cheaper in-house), keeping a normal meal around 8–12 €."
+  },
+  {
+    "id": "tasca-da-ti-alice-pardilho",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 13,
+    "confidence": "low",
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30009192/tasca-da-ti-alice-murtosa",
+        "year": 2025,
+        "says": "Dig-in.pt: average cost estimated at 25 € for two people (~12,50 € per person) for traditional tasca petiscos."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Single source indicates ~12,50 € per person, right on the band 1 ceiling."
+  },
+  {
+    "id": "taberna-escondidinho-murtosa",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 18,
+    "confidence": "low",
+    "evidence": [
+      {
+        "url": "https://www.allaboutportugal.pt/pt/murtosa/restaurantes/taberna-o-escondidinho",
+        "year": 2025,
+        "says": "AllAboutPortugal: traditional dishes and petiscos starting from around 8 €."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/O-Escondidinho-Murtosa",
+        "year": 2026,
+        "says": "Restaurant Guru: democratic/budget-to-moderate prices for daily specials (diárias) and fish/seafood."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Daily specials are cheap, while fish and seafood dishes push a full meal into the lower half of band 2."
+  },
+  {
+    "id": "a-tasquinha-de-sao-lourenco-murtosa",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 15,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30009183/a-tasquinha-sao-lourenco-murtosa",
+        "year": 2025,
+        "says": "Dig-in.pt: average cost around 20 € for two people (~10 € per person)."
+      },
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-78af3678-227d-4b76-b1e0-58618449d1bd",
+        "year": 2025,
+        "says": "Mesapp: average 10–15 € per person for daily specials and churrasco."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Around 10–15 € per person (20 € for two), consistent with band 1."
+  },
+  {
+    "id": "engraca-tasca-portuguesa-estarreja",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 15,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://gastroranking.pt/r/engraca-tasca-portuguesa_75237/",
+        "year": 2025,
+        "says": "GastroRanking: lists EN 109 n.º 59, Fermelã (also referred to as Tasquinha da Graça / Engraça) with traditional home-style dishes."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Aveiro/picks/aveiro-tasca",
+        "year": 2026,
+        "says": "Restaurant Guru (Tasquinha da Graça, Fermelã): average price 10–15 € per person for pataniscas, rancho, and bifanas."
+      }
+    ],
+    "closedSigns": "Note: same address (EN 109 n.º 59, Fermelã) and phone also appear under the name Tasquinha da Graça.",
+    "comment": "Traditional roadside tasca at ~10–15 € per person, consistent with band 1."
+  },
+  {
+    "id": "restaurante-do-pedrogao-arouca",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 13,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "http://portoenorte.pt/pt/onde-comer/restaurante-do-pedrogao/",
+        "year": 2024,
+        "says": "Porto e Norte: indicative average price 13,00 € per person; reservation only."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Restaurante-do-Pedrogao-Portugal",
+        "year": 2026,
+        "says": "Restaurant Guru: recent visitor reviews place a full meal around 20–25 € per person."
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Reservation-only mountain house in Moldes; recent reviews put it at 20–25 € per person, fitting band 2."
+  }
+]

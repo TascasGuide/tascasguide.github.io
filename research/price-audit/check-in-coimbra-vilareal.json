@@ -1,0 +1,337 @@
+[
+ {
+  "id": "ze-manel-dos-ossos-coimbra",
+  "name": "Zé Manel dos Ossos",
+  "city": "Coimbra",
+  "region": "Coimbra",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Ossos",
+   "feijão",
+   "cabrito"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 28,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/515137",
+     "year": 2026,
+     "says": "Google review, Jul 9, 2026 (4 diners at lunch: couvert, negritos, feijoada de javali, ossos, dessert, queijadas, 2 bottles of Dão + waters): €35/pax. Another Google review (Aug 25, 2026): feijoada with chips, ribs and house wine, 'really simple, tasty and very reasonable' (no figure)."
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/coimbra-1/ze-manel-dos-ossos",
+     "year": 2026,
+     "says": "Review dated 29.07.2026 on the page: two people ate well and in abundance for less than 30 € (address Beco do Forno 12). cardapio dates may be import dates."
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g189143-d1074962-Reviews-Ze_Manel_dos_Ossos-Coimbra_Coimbra_District_Central_Portugal.html",
+     "year": 2026,
+     "says": "Tripadvisor (seen only as search-result text; page returns 403): price range €10–20; a visit dated November 2026 says about 30 € per person and found it too much; another review about 25 € per person; a half portion of wild boar 16–18 € called pricey."
+    },
+    {
+     "url": "https://lifecooler.com/artigo/comer/restaurante-z-manel-dos-ossos/332122",
+     "year": null,
+     "says": "Directory (Beco do Forno 12, phone 239823790): average price 12.50, undated."
+    },
+    {
+     "url": "https://wanderlog.com/place/details/515137",
+     "year": null,
+     "says": "Search-result summary of travel guides: about €7–10, €12–20 and €25–45 per person depending on wine and courses (could not reproduce on the page itself)."
+    }
+   ],
+   "closedSigns": "Hotel Oslo Coimbra blog post dated 28/11/2025 (https://www.hoteloslo-coimbra.pt/en/rui-manel-dos-ossos-between-memory-and-the-future-in-coimbras-downtown/) says that Rui Ferreira, who 'for many years worked next door at the iconic Zé Manel dos Ossos', is opening his own restaurant 'Rui Manel dos Ossos' in Beco do Forno ('a new chapter ... is about to begin') and that 'Beco do Forno now holds both the old and the new'. It does not say Zé Manel closed or that its kitchen team moved; it describes one former cook opening a neighbouring place. Zé Manel still shows Google reviews from Jun–Aug 2026, one warning that a nearby restaurant with a similar name is run by a former worker.",
+   "comment": "A shared meal with house wine lands around 20–28 €; diners who order bottles of wine and several dishes pay about 35 €, and a meia dose is enough for one person. Sources straddle the 25 € line, hence borderline."
+  }
+ },
+ {
+  "id": "tasquinha-do-queiros-coimbra",
+  "name": "Tasquinha do Queirós",
+  "city": "Coimbra",
+  "region": "Coimbra",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Sopa 2,50€",
+   "pratos do dia"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "unknown",
+   "typicalLow": null,
+   "typicalHigh": null,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://pt.restaurantguru.com/Keresumpedaco-Tasquinha-do-Queiroz-Coimbra",
+     "year": null,
+     "says": "Restaurant Guru 'Keresumpedaço - Tasquinha do Queiróz', Rua Daniel Rodrigues 98, Coimbra (search-result summary): most recent review about nine years old, trouble reaching it by phone or email; no price figures."
+    }
+   ],
+   "closedSigns": "Restaurant Guru's listing shows its newest review as about nine years old, and a sister listing 'A Nova Tasquinha' at the same address is marked permanently closed (search-result summary, page not opened).",
+   "comment": "No euro figure found in any route tried (Restaurant Guru, cardapio.menu, Wanderlog, web search); the house may no longer operate."
+  }
+ },
+ {
+  "id": "tasca-maria-comida-caseira-figueira-da-foz",
+  "name": "Tasca Maria - Comida Caseira",
+  "city": "Figueira da Foz",
+  "region": "Coimbra",
+  "address": null,
+  "type": "peixe",
+  "dishes": [
+   "Arroz de marisco",
+   "caldeirada",
+   "vinho"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 22,
+   "typicalHigh": 32,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g189146-d14175121-Reviews-Tasca_Maria-Figueira_da_Foz_Coimbra_District_Central_Portugal.html",
+     "year": null,
+     "says": "Tripadvisor (search-result text; page returns 403): price range $$–$$$; one reviewer: 'seafood rice for two (cost 62€)', about 31 € each; another: well-prepared food 'however high price for a dinner for two'; portions big enough for two, extra charge for sharing."
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2717892",
+     "year": null,
+     "says": "Wanderlog (R. Dr. Francisco António Diniz 38, Google 4.6 from 759 reviews): summary praises 'good quality-price relation' but notes an extra charge for sharing portions; some reviewers complain about high prices; no euro figures on the page."
+    },
+    {
+     "url": "https://tripaligner.com/countries/portugal-38/destinations/figueira-da-foz-1290/places/tasca-maria-14175121",
+     "year": null,
+     "says": "Listed as 'mid-range', no euro figure."
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/figueira-da-foz/tasca-maria",
+     "year": 2024,
+     "says": "cardapio.menu (page updated 25.11.2026): reviews dated 2024 praise food and atmosphere, one dislikes the sharing surcharge; no price figures."
+    }
+   ],
+   "closedSigns": "Restaurant Guru pages carry a 'may be permanently closed' label (search-result summary, page not opened), but Wanderlog/cardapio.menu pages were refreshed in late 2026 and a Google rating of 4.6 from 759 reviews is shown; treat as unconfirmed.",
+   "comment": "Seafood and fish cooking, with a shared seafood rice at about 31 € per person in the one euro figure seen: clearly not band 1. A normal meal probably lands near 22–32 €, so borderline; the figures are undated and thin."
+  }
+ },
+ {
+  "id": "tasca-da-quinta-peso-da-regua",
+  "name": "Tasca da Quinta",
+  "city": "Peso da Régua",
+  "region": "Vila Real",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Tapas",
+   "costelinhas",
+   "torta de maçã"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 30,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://restaurantguru.com/Tasca-da-Quinta-Peso-da-Regua",
+     "year": null,
+     "says": "Restaurant Guru 'Tasca da Quinta', R. do Marquês de Pombal 42 R/C, Peso da Régua, rating 4.8 from about 1,755 reviews (search-result summary; page later blocked): sources disagree, one gives €20–30 per person, another €45–50."
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1028273-d6909572-Reviews-Tasca_da_Quinta-Peso_Da_Regua_Vila_Real_District_Northern_Portugal.html",
+     "year": null,
+     "says": "Tripadvisor (search-result text; page returns 403): price range $$–$$$; one undated review of a group paid 22 € in total for a bottle of wine, bread, a mushroom dish and dessert; others call prices fair or a little high but worth it."
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/peso-da-regua/tasca-da-quinta-1",
+     "year": 2026,
+     "says": "cardapio.menu (Rua Marques de Pombal 42, page updated 09.10.2026): menu is a list of tapas (cogumelos, escabeche de codorniz, pimentos e cavala, desfeijada de bacalhau, morcela, bacalhau); no prices on the page."
+    },
+    {
+     "url": "https://spinach.guide/venues/tasca-da-quinta-41165/",
+     "year": null,
+     "says": "Spinach tier $$, no euro figure."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "A small tapas-and-wine room: with a few tapas, a main and wine per person the likely bill is 20–30 €, and the 45–50 € figure probably reflects bottles and several dishes. Sources straddle the 25 € line, hence borderline; nothing is dated."
+  }
+ },
+ {
+  "id": "tia-julia-vinhos-petiscos-vila-real",
+  "name": "Tia Júlia Vinhos & Petiscos",
+  "city": "Vila Real (Ponte Mouçós)",
+  "region": "Vila Real",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Alheira",
+   "grelhadas",
+   "lareira"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "ok-1",
+   "typicalLow": 8,
+   "typicalHigh": 12,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://lifecooler.com/artigo/comer/restaurante-tia-jlia-vinhos-petiscos/382839",
+     "year": null,
+     "says": "Directory (Rua Principal Ponte Mouçós 379, 5000-355 Vila Real, tel 259326400): average price 10, undated; specialities bacalhau na brasa, cabrito, arroz de cabidela."
+    },
+    {
+     "url": "https://wanderlog.com/place/details/9688249/restaurantes-tia-julia-vinhos--petiscos",
+     "year": null,
+     "says": "Wanderlog: same address, Google 4.9 from 255 reviews; family-run, free starters, 'Tia Júlia' aged 90; the page is flagged 'Temporarily Closed'; no price figures."
+    },
+    {
+     "url": "https://www.tripadvisor.pt/Restaurant_Review-g1019574-d34074751-Reviews-Tia_Julia_Vinhos_Petiscos-Vila_Real_Vila_Real_District_Northern_Portugal.html",
+     "year": null,
+     "says": "Tripadvisor profile (search-result text; page not opened): bookings only, no price seen."
+    }
+   ],
+   "closedSigns": "Wanderlog marks the place 'Temporarily Closed' (page fetched Dec 2026); no reason or date given.",
+   "comment": "Only one price indication, a single undated directory figure of 10; no restaurant-guru or review figure found. It would put the house in band 1, not 2, but needs a second source and a check that it is open."
+  }
+ },
+ {
+  "id": "biclaque-trajano-chaves",
+  "name": "Biclaque Trajano",
+  "city": "Chaves",
+  "region": "Vila Real",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Polvo",
+   "alheira",
+   "entradas"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "above",
+   "typicalLow": 35,
+   "typicalHigh": 45,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://biclaque-trajano.pt/wp-content/uploads/2026/07/PT.-carta-trajano-inverno-26-DIGITAL.pdf",
+     "year": 2026,
+     "says": "Own menu, winter 2026 (uploaded Jul 2026): couvert 5 €; starters 8–18 € (croquetes de pato 8, bacalhau 16, tábua 18); mains pernil de porco 22, bochecha de porco 23, magret de pato 25, osso buco 26, costela maronesa 27, polvo e arroz 28, costeleta de novilho 52; desserts 7–10; soft drinks 2,20; beer 2,30–3,30; coffee 1,50."
+    },
+    {
+     "url": "https://www.tripadvisor.pt/Restaurant_Review-g315901-d24049917-Reviews-Biclaque_Trajano-Chaves_Vila_Real_District_Northern_Portugal.html",
+     "year": null,
+     "says": "Tripadvisor Portugal (search-result text): price range 25 € – 100 €, €€€€."
+    },
+    {
+     "url": "https://restaurantguru.com/Biclaque-Trajano-Chaves",
+     "year": null,
+     "says": "Restaurant Guru (search-result summary; page later blocked): Largo Santa Maria Madalena 6 R/C, price range €20–40 per person, rating 4.9 from 760 reviews."
+    },
+    {
+     "url": "https://wanderlog.com/place/details/3147275",
+     "year": null,
+     "says": "Wanderlog summary: some reviewers find prices slightly high but worth it for the quality; sells regional products on site."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "A main at 22–28 € alone passes the 25 € line; with a dessert, a drink and coffee a normal meal is about 35 €, 45 € with a starter. It is also part of a small restaurant group, not a tasca: Biclaque X (Lisbon) and Biclaque Origens (Ribeira de Pena) show up in search results, and its own menu mentions its own farm, wine label and a documentary. Does not belong in the guide."
+  }
+ },
+ {
+  "id": "taberna-ti-joao-boticas",
+  "name": "Taberna Ti João",
+  "city": "Boticas",
+  "region": "Vila Real",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Pratos transmontanos",
+   "vinho"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 28,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://restaurantguru.com/Taberna-Ti-Joao-Beca",
+     "year": 2026,
+     "says": "Restaurant Guru page opened (updated Oct 20, 2026; Rua do Lameirão 1, Boticas): price range per person €20–25. Google reviewers shown: dinner '27 days ago' price per person €25–30; lunch 'a month ago' €20–25 (relative dates, so 2026)."
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/boticas/taberna-ti-joao",
+     "year": null,
+     "says": "cardapio.menu page (Rua do Lameirão 1, updated 26.09.2026): drinks menu only (coffee 1 €, beer 0,33 3 €, water 2–4 €, house red 4 €); a review snippet seen in search results gives dinner €20–25 per person."
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g2199643-d15010877-Reviews-Taberna_Ti_Joao-Boticas_Vila_Real_District_Northern_Portugal.html",
+     "year": null,
+     "says": "Tripadvisor (search-result text; page returns 403): price range $15–$25 on the English page, €€–€€€ on the Portuguese page; reviewers call the price low for the quality."
+    },
+    {
+     "url": "https://lifecooler.com/artigo/comer/taberna-ti-joo/461326",
+     "year": null,
+     "says": "Directory (Rua do Lameirão 1, tel 938272698): average price 15, undated."
+    },
+    {
+     "url": "https://www.restaurantji.com/pt/boticas/taberna-ti-jo-o-/comments/",
+     "year": null,
+     "says": "First-pass note, not re-opened (site blocks scripts): reviews of about 18 € with bottled wine and desserts and a 25 € fixed price."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Settled: a normal meal is not clearly above 25 €; the page's own range is 20–25 € and lunches are 20–25 €, but dinners are reported at 25–30 €. The 30–40 € Tripadvisor review from the first pass could not be re-checked (Tripadvisor blocks scripts), so it carries no weight here. About 20–28 € in 2026 sits at the edge of the guide's promise and well above band 1 (this house is open only Fri evening, Sat, Sun lunch)."
+  }
+ },
+ {
+  "id": "tasca-do-acougue-montalegre",
+  "name": "Tasca do Açougue",
+  "city": "Montalegre",
+  "region": "Vila Real",
+  "address": "Terreiro do Açougue, 5470-250 Montalegre",
+  "type": "tasca",
+  "dishes": [
+   "Posta barrosã",
+   "Presunto, salpicão e alheira",
+   "Polvo grelhado"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 30,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://restaurantguru.com/Tasca-do-Acougue-Montalegre",
+     "year": 2026,
+     "says": "Restaurant Guru page opened (updated Nov 6, 2026; Terreiro do Açougue 7, Montalegre): price range per person €20–35. Google reviewers shown: lunch '€25–30', dinner '€20–25' (both 'a month ago', so 2026)."
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g226944-d4734670-Reviews-Tasca_do_Acougue-Montalegre_Vila_Real_District_Northern_Portugal.html",
+     "year": null,
+     "says": "Tripadvisor (search-result text; page returns 403): price $$–$$$, 4.3 from 459 reviews; one review paid 34 € for four people for petiscos (alheira, moelas, picadinho) and found it fair; another says the price is very high for the small portions and cash only; both undated."
+    },
+    {
+     "url": "https://wanderlog.com/place/details/3044380",
+     "year": null,
+     "says": "A Wanderlog review quoted in search text: '61 euro' for 4 people with 3 courses each and wine (about 15 € each), undated and probably old. The page I opened lists only praise for presunto, alheira and posta barrosã."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Recent (2026) Google bands are 25–30 € at lunch and 20–25 € at dinner, against older reports of about 8–15 € each; petiscos alone are cheaper than a barrosã steak meal. Prices appear to have risen, so this is borderline now, not band 2."
+  }
+ }
+]

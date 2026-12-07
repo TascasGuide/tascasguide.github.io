@@ -119,9 +119,9 @@ export const ROUTES: readonly CuratedRoute[] = [
         title: "Viana, Ponte de Lima, Arcos e Melgaço",
         stops: [
           "tasca-d-alice-viana-do-castelo",
-          "taverna-vaca-das-cordas-ponte-de-lima",
+          "encanada-ponte-de-lima",
           "o-pote-arcos-de-valdevez",
-          "tasquinha-da-portela-melgaco",
+          "adega-sabino-melgaco",
           "copita-moncao",
         ],
       },
@@ -151,7 +151,7 @@ export const ROUTES: readonly CuratedRoute[] = [
         stops: [
           "chaxoila-casa-de-pasto-vila-real",
           "taberna-ti-joao-boticas",
-          "biclaque-trajano-chaves",
+          "adega-faustino-chaves",
           "taberna-tipica-benito-chaves",
         ],
       },

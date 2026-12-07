@@ -1,0 +1,727 @@
+[
+ {
+  "id": "o-copinhos-braganca",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 16,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://pt.restaurantguru.com/O-Copinhos-Braganca",
+    "year": null,
+    "says": "Restaurant Guru (seen only as a search-result snippet; page itself blocked to me): 'Price per person: €10-15'"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/restaurante-o-copinhos-10039.html",
+    "year": 2025,
+    "says": "Reviewer, Jul 2025: tapas and water for two cost €30 (about €15 each)"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/restaurante-o-copinhos-10039.html",
+    "year": 2022,
+    "says": "Reviewer, Mar 2022: 'tudo por 11 (onze) euros' (weak, old)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Tapas-style casa de pasto; about 15 € per person in 2025 with water, so it sits at the top of the 10–15 € bracket. Band 2 is the safer reading; the old first-pass cardapio figure could not be re-verified (the page text drops the number)."
+ },
+ {
+  "id": "restaurante-esplanada-braganca",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 13,
+  "typicalHigh": 20,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://os-melhores-restaurantes.pt/restaurante-esplanada-5654.html",
+    "year": 2023,
+    "says": "Reviewer, Aug 2023: dinner for two for €27 with meat too big to finish between them (about €13.5 each)"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/restaurante-esplanada-5654.html",
+    "year": 2023,
+    "says": "Reviewer, Mar 2023: 'o preço ronda os 20 euros' (per person, meat-based meal)"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/restaurante-esplanada-5654.html",
+    "year": 2021,
+    "says": "Reviewer, Sep 2021: 'posta da casa, 12 €' (weak, old)"
+   },
+   {
+    "url": "https://nz.trip.com/restaurant/portugal/braganca/detail/restaurante-esplanada-34974884",
+    "year": null,
+    "says": "Trip.com listing (Av. das Cantarias 80) shows €12, meaning unexplained (kept from first pass)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Address matches (Av. das Cantarias). Only 2021–2023 reviews found, all pointing at roughly 13–20 € for a meat meal; nothing from 2024–2026."
+ },
+ {
+  "id": "tasca-noz-braganca",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 10,
+  "typicalHigh": 14,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/A-Noz-Bar-Braganca",
+    "year": null,
+    "says": "Restaurant Guru (search snippet; page blocked to me): estimated €10–15 per person; Tripadvisor tier $$–$$$"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/braganca-1/tasca-noz",
+    "year": 2026,
+    "says": "Reviewer: three people paid 34 € including coffee (about 11 € each); budget tier '$'; another reviewer: bacalhau 'a um preço muito acessível'"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Two indications roughly agree (about 11 € paid; a 10–15 € bracket), so the meal sits at the top of band 1 and the bracket touches band 2. Dates on cardapio.menu may be import dates, so the year is uncertain."
+ },
+ {
+  "id": "tasca-da-zabel-mirandela",
+  "currentBand": 1,
+  "verdict": "unknown",
+  "suggestedBand": null,
+  "typicalLow": null,
+  "typicalHigh": null,
+  "confidence": "low",
+  "evidence": [],
+  "closedSigns": "",
+  "comment": "The house exists (Mirandela market square, Junta de Freguesia listing, Facebook page, arroz de cabidela on Tuesdays) but I found no euro figure on any page I could open or search (Junta, Facebook, cardapio.menu, os-melhores-restaurantes, Restaurant Guru, Tripadvisor via search). The Tascas do Norte guide's own site shows up in results; it is not evidence."
+ },
+ {
+  "id": "restaurante-jordao-miranda-do-douro",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 20,
+  "typicalHigh": 25,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://os-melhores-restaurantes.pt/jordao-9687.html",
+    "year": 2026,
+    "says": "Reviewer, Aug 2026: two people, four drinks, one main, dessert, decaf coffee = €50 (about €25 each); another, Mar 2026: 'menu fixo de €25', rice with seafood and bacalhau"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/miranda-do-douro/jordao-3",
+    "year": 2024,
+    "says": "Google reviewer, Jul 2024 (also on OMR as Mar 2024): 'preço por pessoa 25€!'"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/jordao-9687.html",
+    "year": 2023,
+    "says": "Reviewers, Oct 2023: weekend/Sunday special menu €18,50 (3 starters, 3 mains)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Identity: both pages carry phone 273 095 618 (os-melhores-restaurantes 'Jordão', cardapio 'Cafe Jordão'), and Restaurant Guru's search snippet describes a traditional Rua Abade Baçal restaurant; the input has no address so I could not check street. Normal meal is a fixed menu around 18,50–25 € in 2023–2026, now at about 25 € per person with drinks, so on the 25 € line."
+ },
+ {
+  "id": "o-lameirinho-torre-de-moncorvo",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 20,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/3671524/café-lameirinho",
+    "year": null,
+    "says": "Wanderlog 'Café Lameirinho', Cabanas de Baixo, tel 279 979 411: price tier 2 of 4, no euro figure; house specialty 'peixinhos do rio' fried fish with tomato rice"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/torre-de-moncorvo/cafe-lameirinho",
+    "year": null,
+    "says": "cardapio.menu: 'menu muito limitado, focado em peixe frito'; no prices given"
+   },
+   {
+    "url": "https://restaurantguru.com/Cafe-Lameirinho-Portugal",
+    "year": null,
+    "says": "Restaurant Guru 'Café Lameirinho' (search snippet; page blocked to me): price per person €15–20 for lunch; another listing €10–15"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g8699306-d21225996-Reviews-Cafe_Lameirinho-Cabanas_de_Baixo_Braganca_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor review: 65 € for a salad and fried fish for two adults and two children, judged too expensive"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Probably the same house: Café Lameirinho at Cabanas de Baixo (Torre de Moncorvo municipality) serves fried river fish with rice or fish migas, matching the input dishes, but the input has no address so identity is not certain. Prices come only from brackets and one family bill (about 16 € per head), so treat as weak."
+ },
+ {
+  "id": "tasca-do-castelo-trancoso",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 10,
+  "typicalHigh": 15,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://pt.restaurantguru.com/Tasca-do-Castelo-Trancoso",
+    "year": null,
+    "says": "Restaurant Guru (search snippet; page blocked to me): €10–15 per person; phone 961 427 882 (matches os-melhores-restaurantes listing, Trancoso)"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/tasca-do-castelo-429.html",
+    "year": null,
+    "says": "Listing confirms the house in Trancoso; no euro figures in its reviews"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Single bracket, undated, straddling the 12 € line; no menu prices found."
+ },
+ {
+  "id": "adega-o-caneco-torre-de-moncorvo",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 18,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://pt.restaurantguru.com/Taberna-O-Caneco-Torre-de-Moncorvo",
+    "year": null,
+    "says": "Restaurant Guru 'Taberna O Caneco' (search snippet; address may not be identical, so identity not certain): daily menu 12 €, €10–15 per person"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g3175266-d26127068-Reviews-Adega_o_caneco-Torre_de_Moncorvo_Braganca_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor 'Adega o Caneco' (Rua Constantino): price tier $$–$$$; one review says the dish of the day was advertised at 12 € and the bill came to 25 € for a single course"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "A 12 € daily menu plus drink and coffee already tops band 1, and one review reports a much higher bill. The Restaurant Guru page may be the same house under 'Taberna' but I could not confirm it."
+ },
+ {
+  "id": "tasquinha-mogadouro",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 10,
+  "typicalHigh": 22,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://os-melhores-restaurantes.pt/a-tasquinha-15701.html",
+    "year": 2023,
+    "says": "Reviewer, Dec 2023: '10€ o prato do dia que inclui sopa, pão, comida, bebida, sobremesa e café'"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/a-tasquinha-15701.html",
+    "year": 2023,
+    "says": "Reviewer, May 2023: dessert, bread, a beer, 500 ml carafe of red and coffee, 23,5 € in all (number of diners not stated)"
+   },
+   {
+    "url": "https://restaurantguru.com/A-Tasquinha-Mogadouro",
+    "year": null,
+    "says": "Restaurant Guru (search snippet; page blocked to me): €20–30 per person; Tripadvisor tier $$–$$$, reviews quoting a lunch menu 8,50 €"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Weekday set lunch is about 8,50–10 € all-in, but à la carte and the aggregators point to about 20 € or more, so the two disagree. Judged on what most visitors seem to pay, band 2 is the safer reading; cardapio.menu lists it as '$'."
+ },
+ {
+  "id": "mercearia-tome-miranda-do-douro",
+  "currentBand": 1,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 15,
+  "typicalHigh": 30,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/miranda-do-douro-municipality/mercearia-tome",
+    "year": 2025,
+    "says": "Google reviewers Mar–Apr 2025: preço por pessoa €15–20 (lunch, twice); €10–15 (dinner)"
+   },
+   {
+    "url": "https://restaurantguru.com/Restaurante-Ze-Carlos-Miranda-do-Douro-Municipality",
+    "year": null,
+    "says": "Restaurant Guru (search snippet): €30–35 per person for dinner; Tripadvisor tier $$–$$$, one review 93 € for three people with a 20 € wine"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/mercearia-tome-21796.html",
+    "year": 2018,
+    "says": "Reviewers 2016–2018: menu do dia 14 € (old, weak); phone 273 431 061 matches Wanderlog"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Sources disagree across the 25 € line: cardapio.menu 10–20 € in 2025 versus Restaurant Guru 30–35 € for dinner. It now seems to be a modern petiscos/contemporary place, so the old 14 € menu is not representative."
+ },
+ {
+  "id": "o-montanhes-macedo-de-cavaleiros",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 20,
+  "typicalHigh": 30,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/macedo-de-cavaleiros/montanhes",
+    "year": 2024,
+    "says": "Google reviewer Oct 2024, lunch: preço por pessoa €25–30"
+   },
+   {
+    "url": "https://restaurantguru.com/O-Montanhes-Macedo-de-Cavaleiros",
+    "year": null,
+    "says": "Restaurant Guru (search snippet): €15–30 per person; user-added menu (about four years old) shows meat mains about 22–28 €, octopus about 39 €"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/o-montanhes-2383.html",
+    "year": 2022,
+    "says": "Reviewer Apr 2022: a veal chop 19 €, 'outros restaurantes ... muito mais económicos'; Apr 2023: fish for two plus wine 19 €"
+   },
+   {
+    "url": "https://www.visitportugal.com/es/node/187337",
+    "year": null,
+    "says": "Visit Portugal indicative tier '$ (0–10 €)' — looks stale, not used"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Recent bracket (2024) is 25–30 € and the menu mains alone run 22–28 €, so a normal meal is around 20–30 €; Visit Portugal's '$' tier does not fit."
+ },
+ {
+  "id": "sol-da-noite-vila-flor",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 10,
+  "typicalHigh": 15,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://os-melhores-restaurantes.pt/sol-da-noite-17574.html",
+    "year": 2021,
+    "says": "Reviewer Sep 2021: hake fillets and veal bitoque 'a 8 e 9 € cada' (one dish each; weak, old)"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/vila-flor/sol-da-noite",
+    "year": 2024,
+    "says": "Google reviewer, Sep 2024, dinner: preço por pessoa €10–15; another review: 'bons preços'"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "A single dish was 8–9 € in 2021, so with drink and coffee a meal today is about 12–14 €: right on the line between band 1 and 2. Kept at band 1 because the evidence does not clearly cross it."
+ },
+ {
+  "id": "taska-vila-velha-mirandela",
+  "currentBand": 1,
+  "verdict": "unknown",
+  "suggestedBand": null,
+  "typicalLow": null,
+  "typicalHigh": null,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/mirandela/taska-vila-velha",
+    "year": 2024,
+    "says": "cardapio.menu reviews (2023–2024) call prices 'muito acessíveis' but give no figures"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurants-g2360351-Mirandela_Braganca_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor (via search): tier €€–€€€ for 3 reviews; no per-person amount"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Own site (taskavilavelha.com) has no menu or prices; no euro figure found on cardapio.menu, os-melhores-restaurantes, Tripadvisor or Restaurant Guru. Careful: 'A Taska' (Rua de Santo António, 'up to €9') is a different place."
+ },
+ {
+  "id": "two-gastro-bar-gouveia",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 20,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g652091-d26102663-Reviews-TWOgastro_BAR-Gouveia_Guarda_District_Central_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor TWOgastro BAR, Gouveia: price range (10 € – 20 €), rating 4.7; Restaurant Guru shows '€€' (via search snippets)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "One bracket (10–20 €) from Tripadvisor via a search snippet, which I could not open; no menu prices found. A review notes the bar has changed location."
+ },
+ {
+  "id": "lambisco-alfandega-da-fe",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 5,
+  "typicalHigh": 10,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Lambisco-Alfandega-da-Fe",
+    "year": null,
+    "says": "Restaurant Guru (search snippet): price per person €5–10 (meal type 'Other'); address Tv. da Praça"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/alfandega-da-fe/lambisco-a-nossa-casa",
+    "year": null,
+    "says": "cardapio.menu 'Lambisco A Nossa Casa' (Travessa da Praça 31): budget tier '$'"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/lambisco-11020.html",
+    "year": 2026,
+    "says": "Reviewer Oct 2026: a beer for €3"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Snack-and-petiscos bar; one bracket (5–10 €) and a '$' tier agree but no menu prices were found."
+ },
+ {
+  "id": "cinta-douro-freixo-de-espada-a-cinta",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 22,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-cinta-d-ouro/457250",
+    "year": null,
+    "says": "Lifecooler: Preço Médio 12.00 (currency and year not stated)"
+   },
+   {
+    "url": "https://bellaciao.pt/restaurante/cintadouro-actividades-turisticas-lda/",
+    "year": null,
+    "says": "Pricing described as 'moderado', good value"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/freixo-de-espada-a-cinta/cinta-d-ouro-2",
+    "year": 2025,
+    "says": "Google reviewer Jan 2025, lunch: preço por pessoa €10–15; budget tier '$'"
+   },
+   {
+    "url": "https://restaurantguru.com/Cinta-D-Ouro-Freixo-de-Espada-A-Cinta",
+    "year": null,
+    "says": "Restaurant Guru 'Cintadouro – Actividades Turísticas Lda' (search snippet; same house per bellaciao.pt): €20–25 per person"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Sources disagree between 10–15 € (a 2025 lunch) and 20–25 € (Restaurant Guru, undated), without crossing 25 €; the Lifecooler 12 is undated. It looks more like band 2 than band 1."
+ },
+ {
+  "id": "taberna-toto-vinhais",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 10,
+  "typicalHigh": 15,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Taberna-Toto-Vinhais",
+    "year": null,
+    "says": "Restaurant Guru (search snippet): €10–15 per person; R. José Morais Charmendo 29, tel 968 138 802 (same phone as the os-melhores-restaurantes listing)"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/vinhais/taberna-toto",
+    "year": 2025,
+    "says": "Google reviewers Jan 2025: €10–15 (take-away) and €20–25 (lunch); but this page shows Vasco da Gama's address, so the 20–25 may belong to another place"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Bracket 10–15 € straddles the 12 € line and one cardapio.menu entry says 20–25 €, with address mix-up; kept band 1 because the evidence does not clearly cross it."
+ },
+ {
+  "id": "taberna-das-caldas-manteigas",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 10,
+  "typicalHigh": 15,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://os-melhores-restaurantes.pt/taberna-das-caldas-954.html",
+    "year": 2022,
+    "says": "Reviewer Sep 2022: starters, mains, drinks, dessert, coffee 'menos de 15 € por pessoa; só prato ronda os 8 €'"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/taberna-das-caldas-954.html",
+    "year": 2023,
+    "says": "Reviewer Jan 2023: meal for two under 40 €; Nov 2021: feijoca dose 7 €"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Only 2021–2023 reviews found, all fitting 10–15 € per person with a full meal; prices will have risen since."
+ },
+ {
+  "id": "restaurante-ze-nabeiro-sabugal",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 20,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://bellaciao.pt/restaurante/restaurante-ze-nabeiro/",
+    "year": null,
+    "says": "Fixed price with unlimited meat: about 12 € (pork) to about 20 € (mixed)"
+   },
+   {
+    "url": "https://lifecooler.com/artigo/dormir/restaurante-z-nabeiro/418709",
+    "year": null,
+    "says": "Lifecooler: average 10 (looks outdated)"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/sabugal/ze-nabeiro",
+    "year": 2024,
+    "says": "Reviewer Apr 2024: 'preço de 17 € já com café e xiripiti'; another (undated): prices 'de 10 € a 14 €' with bread, salad and cheese"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Rodízio format; address (Rua das Hortas 9, Soito) matches. The 2024 bill of 17 € with coffee and a digestif fits the 12–20 € range."
+ },
+ {
+  "id": "cafe-2000-sabugal",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 5,
+  "typicalHigh": 10,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Restaurante-Cafe-2000-Sabugal",
+    "year": null,
+    "says": "Restaurant Guru (search snippet): 'Casa das Bifanas 2000', R. do Emigrante 28 (same address as input): price range per person €5–10"
+   },
+   {
+    "url": "https://pt.restaurantguru.com/amp/Restaurante-Cafe-2000-Sabugal",
+    "year": null,
+    "says": "Restaurant Guru 'Café 2000', R. do Emigrante 28: average price up to €9"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/cafe-2000-14696.html",
+    "year": null,
+    "says": "Listing confirms the café in Sabugal (postcode 6320-371); no euro figures in reviews"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Both Restaurant Guru listings share the input street address and agree; same aggregator, undated, no menu photo found."
+ },
+ {
+  "id": "domingos-ambrosio-sabugal",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 18,
+  "typicalHigh": 27,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://os-melhores-restaurantes.pt/restaurante-domingos-ambrosio-2407.html",
+    "year": 2026,
+    "says": "Reviewer Jul 2026 (address Rua Dr. João Lopes 26 matches input): about 45 € for two with soup, main, drinks and dessert (about 22 € each)"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/restaurante-domingos-ambrosio-2407.html",
+    "year": 2022,
+    "says": "Reviewers 2021–2022: full menu with starter, main and dessert for 10 € / 10,50 € (weekday menu, older)"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/sabugal/domingos-ambrosio",
+    "year": 2023,
+    "says": "Google reviewers Sep 2023, lunch: €15–20 and €25–30 per person (starters and roast kid); page address is Cerdeira do Côa, so identity is less certain"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "A weekday menu was about 10 € in 2021–22, but a normal à la carte meal now costs about 22 € per person (2026) and specialties such as roast kid push it to 25–30 €. Sits on the upper edge of band 2."
+ },
+ {
+  "id": "grelhados-da-serra-seia",
+  "currentBand": 1,
+  "verdict": "unknown",
+  "suggestedBand": null,
+  "typicalLow": null,
+  "typicalHigh": null,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g7161766-d7694435-Reviews-Grelhados_Da_Serra-Sabugueiro_Guarda_District_Central_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor (Rua Barreiro, Sabugueiro): tier '$'; one review: not worth 30 € for two (undated); a 2018 review: 'not very expensive'"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/3224011/grelhados-da-serra",
+    "year": null,
+    "says": "Wanderlog: price tier 2 of 4, 'great prices, huge portions'; no euro figure"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Only weak tiers and one undated '30 € for two' remark; no usable euro per-person figure. The cardapio.menu 'Grelhados da Serra' pages are for other addresses (Covilhã, Seia) and were not used."
+ },
+ {
+  "id": "o-borges-seia",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 18,
+  "typicalHigh": 26,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-o-borges/336192",
+    "year": null,
+    "says": "Lifecooler: Preço Médio 16.00 (currency and year not stated)"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/borges-2858.html",
+    "year": 2024,
+    "says": "Reviewer Feb 2024: '+/-25 € pessoa'"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/borges-2858.html",
+    "year": 2022,
+    "says": "Reviewer Apr 2022: individual doses 'cabrito para 1 pessoa 20 €; naco 19 €'; 2021: a main 18 € (cheapest 11 €); 2020: 35 € for two with two starters, wine, mains, dessert"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Identity: Travessa do Funchal 7 1º, postcode 6270-517 (Lifecooler) matches the os-melhores-restaurantes listing 'Borges' (first-floor, historic centre); input postcode differs slightly. Recent figure is about 25 € per person, so on the 25 € line."
+ },
+ {
+  "id": "a-adega-mirandela",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 22,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://www.allaboutportugal.pt/pt/mirandela/restaurantes/a-adega",
+    "year": null,
+    "says": "Lists 15.00 € (not clear whether per person)"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/mirandela/a-adega-3",
+    "year": null,
+    "says": "Reviewer: prices a bit above typical restaurants, good value"
+   },
+   {
+    "url": "https://restaurantguru.com/A-Adega-Mirandela",
+    "year": null,
+    "says": "Restaurant Guru (search snippet): about €15–25 per person (another Restaurant Guru listing shows €10–15 and an old update date); phone 278 263 330"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/1094980/a-adega",
+    "year": null,
+    "says": "Wanderlog: price tier 2 of 4"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Brackets of 10–25 € from Restaurant Guru plus the undated 15 € on allaboutportugal; nothing from a dated menu or a recent reviewer."
+ },
+ {
+  "id": "o-abel-braganca",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 20,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-o-abel/379186",
+    "year": null,
+    "says": "Lifecooler: Preço Médio 13.00 (unit/year not stated)"
+   },
+   {
+    "url": "https://au.trip.com/travel-guide/foods/Gimonde-139236-restaurant/Restaurante%20O%20Abel-43649307",
+    "year": null,
+    "says": "Trip.com shows AU$25 (unclear meaning)"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/o-abel-883.html",
+    "year": 2023,
+    "says": "Reviewer Jul 2023: 'comemos por menos de 20 € por pessoa'; Apr 2023: '15–20 euros por pessoa' for a grill meal; Sep 2023: paid 46 € (diners not stated)"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/1094970/o-abel",
+    "year": null,
+    "says": "Wanderlog: price tier 2 of 4; phone 273 382 555 matches os-melhores-restaurantes"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Short grill menu (entrecôte, chops, lamb) with sides included; two 2023 reviewers give about 15–20 € per person. No 2024–2026 figure found."
+ },
+ {
+  "id": "vasco-da-gama-vinhais",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 18,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://os-melhores-restaurantes.pt/vasco-da-gama-1494.html",
+    "year": 2026,
+    "says": "Reviewer Aug 2026: lamb chops 18 € (one dish)"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/vasco-da-gama-1494.html",
+    "year": 2023,
+    "says": "Reviewers 2023: posta for two with ice cream and coffees 30 €; half posta plus alheira, dessert, wine and coffee for two 28 €; seven people 69 €"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/2822360/vasco-da-gama",
+    "year": null,
+    "says": "Wanderlog (phone 937 314 251 matches; header wrongly says Ourense): no price tier given"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/vinhais/vasco-da-gama-7",
+    "year": 2026,
+    "says": "cardapio.menu: budget tier '$'; reviewer 'pagámos muito pouco' (no figure); menu on the page is generic and not usable"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Posta/lamb house with no printed menu; 2023 bills work out at about 10–15 € per person, but a 2026 dish alone was 18 €, so a normal meal is now about 14–18 €. Suggest band 2."
+ },
+ {
+  "id": "restaurante-lombada-braganca",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 20,
+  "confidence": "high",
+  "evidence": [
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-lombada/451325",
+    "year": null,
+    "says": "Lifecooler: average 20.00"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/restaurante-lombada-4750.html",
+    "year": 2023,
+    "says": "Reviewer Aug 2023: 8 adults and 3 girls ate for 'pouco mais de 200 €' with drinks (about 18 € per head); Oct 2021: 17 € per person for butelo"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/braganca-1/lombada-2",
+    "year": 2026,
+    "says": "Google reviewers: Jan 2026 €15–20 per person (lunch); Oct 2025 €10–15 (lunch)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Four indications 2021–2026 all land at 10–20 €, mostly 15–20 €. Address (Babe) matches input."
+ }
+]

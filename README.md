@@ -1,7 +1,7 @@
 # Tascas do Norte
 
 A pocket guide to cheap, traditional places to eat from Coimbra northwards, plus a few across
-the Galician border: 203 houses in 93 towns.
+the Galician border: 225 houses in 99 towns.
 
 - **Explore**: search, filters, a map, "near me", saved and visited lists.
 - **Routes**: six ready-made routes and a builder for your own, with Google Maps and GPX export.
@@ -134,7 +134,7 @@ until each app re-fetches (WhatsApp is the slowest).
 | `src/ui/`              | Preact views and the MapLibre map.                                                                                  |
 | `db/migrations/`       | SQL migrations, applied by `db/migrate.ts` and tracked in `schema_migrations`.                                      |
 | `tests/`               | Vitest unit tests; `tests/integration/` runs the SQL rules against a real PostgreSQL.                               |
-| `research/`            | Raw research and the one-off merge script behind the December 2026 additions.                                       |
+| `research/`            | Raw research and the merge scripts behind the December 2026 additions; `price-audit/` is the price check.           |
 
 ## Editing the guide
 

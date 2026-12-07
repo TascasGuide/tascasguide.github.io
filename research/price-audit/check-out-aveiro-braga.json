@@ -1,0 +1,180 @@
+[
+  {
+    "id": "restaurante-marinhas-aveiro",
+    "guideBand": 2,
+    "verdict": "unsure",
+    "typicalLow": 22,
+    "typicalHigh": 30,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      { "url": "https://observador.pt/2026/06/12/do-arroz-de-polvo-ao-veterano-nos-tachos-o-que-faz-de-um-restaurante-em-aveiro-o-melhor-tasco-portugues/", "year": 2026, "says": "Observador (June 2026, page read): arroz de polvo 46 € 'para duas pessoas, ou mais uma'; carapauzinhos 3,5 €; espetada terra e mar 56 € for two; meat is about a third of sales." },
+      { "url": "https://observador.pt/2026/06/10/tasca-de-aveiro-e-eleita-a-melhor-do-pais-o-arroz-de-polvo-com-camarao-do-marinhas-destacou-se-entre-os-120-inscritos-no-concurso-tascando/", "year": 2026, "says": "Search extract: won the 2026 Tascando contest (best tasca in the country) with arroz de polvo com gambas; manager says raising prices would lose customers." },
+      { "url": "https://wanderlog.com/place/details/2694470/restaurante-marinhas", "year": 2026, "says": "Wanderlog page: business status OPERATIONAL (no prices or reviewer figures found)." }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "The signature rice is about 23 € per person if two share it (46 € in the June 2026 press piece; the first pass's 48,50 € was a Glovo delivery price), so a meal with drink and coffee lands around 26–30 €, and cheaper dishes exist. I found no reviewer-stated bill or Google bracket for this house, so I cannot say a normal meal clearly exceeds 25 €: it is not a safe drop on price evidence, but not clearly inside the limit either."
+  },
+  {
+    "id": "tasquinha-da-ria-aveiro",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 20,
+    "typicalHigh": 28,
+    "confidence": "medium",
+    "open": "open",
+    "evidence": [
+      { "url": "https://cardapio.menu/restaurants/aveiro/tasquinha-da-ria", "year": 2026, "says": "Google-style reviewer brackets on cardapio.menu: 'Preço por pessoa' €15–20 (31 Aug 2026, 'preços muito justos'), €25–30 (23 Sep 2026, dinner), €20–25 (24 Oct 2026)." },
+      { "url": "https://wanderlog.com/place/details/3096066/tasquinha-da-ria", "year": 2026, "says": "Wanderlog Google reviews May–Jul 2026: 'affordable', 'prices surprisingly good'; seafood platter for two with salad and potatoes." },
+      { "url": "https://pt.restaurantguru.com/Tasquinha-da-Ria-Aveiro/menu", "year": 2026, "says": "First-pass figure, not re-read by me (Restaurant Guru blocked): mains 15,50–25,00 €, shared rice 42,50–45,00 €." }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Three dated 2026 reviewer brackets span 15–30 € and centre on 20–25 €. A main at 16–20 € with a drink and coffee fits inside 25 €; only the shared seafood rice or a starter-plus-dessert dinner pushes towards 30 €."
+  },
+  {
+    "id": "cervejaria-costa-nova-aveiro",
+    "guideBand": 1,
+    "verdict": "keep-2",
+    "typicalLow": 20,
+    "typicalHigh": 28,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      { "url": "https://os-melhores-restaurantes.pt/aveiro/restaurantes/15840-cervejaria-costa-nova.html", "year": 2023, "says": "Reviewer 8 Jul 2023: '90 € para 3 pessoas, 1 entrada, 3 pratos principais, sobremesa, café, água, refrigerante e cerveja' (about 30 € each, all-in). Reviewer Jan 2023: steak 16 €. Reviewer Jul 2023: fried squid 12 €. Reviewer Aug 2022: fish fillet 18 €, prego de lombinho 14 €." },
+      { "url": "https://cardapio.menu/restaurants/aveiro/cervejaria-costa-nova", "year": 2026, "says": "Reviews dated 27–28 Aug 2026 show it trading; reviewer Apr 2024 says 'tudo a um preço muito razoável'; budget tag '$'. No euro brackets in the reviews I could read." },
+      { "url": "https://www.publico.pt/2020/08/14/fugas/noticia/cervejaria-costa-nova-aveiro-bom-prato-dentro-1927606", "year": 2020, "says": "Search extract (page itself blocked): Público 2020 listed tortilha 6 €, gambas 7 €, filetes de pescada 14 €, bife cortador 14 €. Old, weak evidence." },
+      { "url": "https://wanderlog.com/place/details/1438866/cervejaria-costa-nova", "year": 2026, "says": "Wanderlog page: OPERATIONAL, 4.6 from 271 Google reviews; no prices." }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "The first pass's 25–45 € came from an aggregator estimate (and GastroRanking's 45–60 € should be ignored). Reviewer-stated mains are 12–18 € (2022–23), so main plus dessert, drink and coffee is roughly 24–28 €, and one 2023 table of three paid 30 € each with a starter and beer. Not clearly above 25 €, but the current guide band 1 is too low; band 2 at the top edge. I found no current menu."
+  },
+  {
+    "id": "o-navegante-ilhavo",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 22,
+    "typicalHigh": 30,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      { "url": "https://os-melhores-restaurantes.pt/ilhavo/restaurantes/19344-o-navegante.html", "year": 2022, "says": "Reviewer Aug 2022 (Spanish): 'Por 25 € por persona cenamos de maravilla' with Douro wine and dessert; reviewer Jun 2022: '60 € para prato principal, vinho, sobremesa e chá' (number of people not stated); Feb 2023: 'preço um pouco acima da média'; Mar 2018: 'preços a partir de 15 € por pessoa, mesa de entradas em self service e oferta da casa'." },
+      { "url": "https://os-melhores-restaurantes.pt/ilhavo/restaurantes/19344-o-navegante.html", "year": 2026, "says": "Reviewers 6 and 23 Aug 2026: 'preço muito razoável', complimentary starters ('aperitivos de cortesia'); chef suggestions for two people listed on the menu. One Mar 2024 reviewer was charged 10 € for bread, butter and olives he had not ordered." },
+      { "url": "https://restaurantguru.com/O-Navegante-Ilhavo", "year": 2026, "says": "Search extract (page blocked): 'Price per person €30–35' on one reviewer entry, and 'price range per person €20–30' elsewhere on the page; page described as about 2 years old." },
+      { "url": "https://wanderlog.com/place/details/2747772/restaurante-o-navegante", "year": 2026, "says": "Wanderlog: 'reasonable prices', free starters from a round table, business status OPERATIONAL, Google review dated 13 Aug 2026." }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Starters are complimentary in most reviews (a few diners were still charged for bread and olives), so the buffet does not add to the bill. Dated figures run from 23–25 € per person (2022, and a Mar 2025 line I saw only in a search summary) to a 30–35 € reviewer bracket from Restaurant Guru; that is borderline at worst, not clearly above 25 €, and I found no menu with prices. Do not drop on the aggregator brackets."
+  },
+  {
+    "id": "restaurante-dona-mena-ilhavo",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 15,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "open": "not-checked",
+    "evidence": [
+      { "url": "https://cardapio.menu/restaurants/vale-de-ilhavo/dona-mena", "year": 2024, "says": "Reviewer brackets, Feb–Mar 2024: €15–20 (26 Feb), €20–25 (5 Mar, lunch, cozido no pão), €15–20 (9 Mar), €5–10 (13 Mar)." },
+      { "url": "https://pt.restaurantguru.com/Dona-Mena-Vale-de-Ilhavo", "year": 2026, "says": "First-pass figure, not re-read by me: price per person from €15–20 up to €25–30 depending on starters, cozido and drinks." }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "All four dated reviewer brackets I could read are at or below 25 €; the 25–30 € case is a full cozido with starters. Evidence is from 2024, so it is medium confidence; I did not check whether it is still open."
+  },
+  {
+    "id": "florencio-guimaraes",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 18,
+    "typicalHigh": 28,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      { "url": "https://cardapio.menu/restaurants/guimaraes/florencio", "year": 2026, "says": "Reviews 23 Aug to 3 Nov 2026 show it trading; 17 Oct 2026 reviewer: 'os preços são muito ra[zoáveis]' (text cut off); several 'prato do dia' options at lunch. No euro brackets read." },
+      { "url": "https://restaurantguru.com/Florencio-Guimaraes", "year": 2026, "says": "Search extract (page blocked): one dinner reviewer €35–40 per person, but another range on the same page €9–21; Tripadvisor snippets (undated): about 30 € each with starters, sparkling wine, cabrito and dessert; about 20 € each; 33 € total for two with cabrito, soup, salad, water, dessert." },
+      { "url": "https://lifecooler.com/artigo/comer/restaurante-florncio/332086", "year": 2024, "says": "Search extract: Lifecooler average price 15,00 (currency and date not stated). Old, weak." }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Sources scatter from 15 € to 35–40 € per person, and the high figures are for a celebratory cabrito dinner with starters and sparkling wine. Everyday lunch dishes and the 20–33 € reports suggest 18–28 €, so it stays in the guide on weak evidence; a menu with prices would settle it."
+  },
+  {
+    "id": "dona-petisca-braga",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 12,
+    "typicalHigh": 26,
+    "confidence": "medium",
+    "open": "open",
+    "evidence": [
+      { "url": "https://newinbraga.nit.pt/comida/dona-petisca-agora-tem-francesinha-genuina-e-o-melhor-pao-de-lo-para-comer-a-colher", "year": 2026, "says": "NiT, 1 Jan 2026 (page read): francesinha 13 €, bifanas 7,95 €, sandes de pernil 7 €, moelas 8,50 €. I could not find the '15–30 € per person' figure the first pass quoted from this article." },
+      { "url": "https://os-melhores-restaurantes.pt/braga/restaurantes/16727-dona-petisca.html", "year": 2026, "says": "Reviewer 12 Aug 2026: meal for 4 cost 125 € including two passion-fruit sangrias (about 27 € each after the sangrias); Jan 2024: 'comer em Braga por apenas 10 €' (caldo verde and bifana); 10 Jun 2026: 'preços razoáveis'; Jan 2024: 'preços um pouco excessivos'." },
+      { "url": "https://www.ubereats.com/pt/store/dona-petisca/indOZRf-SH-cZeqSkrt6Sg", "year": 2026, "says": "First-pass Uber Eats figures (delivery pricing, not re-read): bifanas 6,75–10,75 €, sandes 9,50–11,75 €, francesinha 19 €." }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "A bifana or sandes with a drink is 10–14 €, a francesinha meal with drink and coffee about 20 €, and a table that orders sharing boards and sangrias reached about 27–31 € each. The ordinary meal is within 25 €. Open: reviews dated up to 28 Aug 2026."
+  },
+  {
+    "id": "taberna-da-fonte-braga",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 20,
+    "typicalHigh": 30,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      { "url": "https://app.joinbitte.com/menu/taberna-da-fonte", "year": 2026, "says": "Own digital menu (page read, undated): tapas 6–15 € (ovos rotos 10,50, gambas ao alho 15, queijo curado 6,50); mains naco 21,50, naco com brie 23, picanha 20, bacalhau 20,50, polvo 23,50, lasanha de legumes 16, entrecôte 600 g 37; couvert 5,10; desserts 4,75–9,50; Coca-Cola 2,50, water 1,75, 20 cl glass 1,50." },
+      { "url": "https://wanderlog.com/place/details/889213", "year": 2026, "says": "Wanderlog Google reviews: 13 Jul 2026 and 13 Aug 2025 reviewers describe sharing small plates ('about 7 dishes'); no bill figures found." }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "One main at 20–23 € plus a soft drink and coffee is about 25–27 €, and 3–4 shared tapas come to a similar amount; adding the 5,10 € couvert or a dessert reaches 30 €. That makes it borderline, not clearly above 25 €, and I found no reviewer bill or Google bracket to confirm."
+  },
+  {
+    "id": "tasca-picao-cabeceiras-de-basto",
+    "guideBand": 1,
+    "verdict": "keep-2",
+    "typicalLow": 10,
+    "typicalHigh": 22,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      { "url": "https://cardapio.menu/restaurants/cachada/tasca-do-picao", "year": 2026, "says": "Reviewer dated 19 Oct 2026: 'duas pratos enormes, pão, azeitonas, vinho, sobremesas e cafés ... custou-nos apenas 20,00 €' (two diners, about 10 € each); reviews up to 23 Oct 2026; budget tag '$$ - $$$'." },
+      { "url": "https://restaurantguru.com/Restaurante-Tasca-Picao-Portugal", "year": 2026, "says": "Search extract (page blocked): price range up to €9 per person and one visitor entry €15–20 for lunch; Tripadvisor snippets: a stew meal at 27 € per person, a full meal 20 €, an all-you-can-eat beef dinner 15 €, one at 12 €." }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Ordinary meals are reported at about 10–20 € per person and only the cozido reaches about 27 €, so it is not above the limit. Whether it belongs in band 1 or 2 depends on what readers order: a normal meal looks closer to 12–20 €, so band 2 is safer, but evidence is thin."
+  },
+  {
+    "id": "cruz-sobral-braga",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 18,
+    "typicalHigh": 28,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      { "url": "https://restaurantguru.com/Cruz-Sobral-Braga", "year": 2022, "says": "Search extract (page blocked, listing about 4 years old): price range per person €9–21, one reviewer €25–30." },
+      { "url": "https://lifecooler.com/artigo/comer/restaurante-cruz-sobral/330674/", "year": 2024, "says": "Search extract: Lifecooler 'Preço Médio 22,00' (currency and date not stated)." },
+      { "url": "https://cardapio.menu/restaurants/braga/cruz-sobral", "year": 2025, "says": "Reviews dated 30 Nov 2025 (two tour-group lunches) and Nov 2023; page updated Jan 2026; no euro brackets." },
+      { "url": "https://www.comerciocomhistoria.gov.pt/en/?p=42858", "year": 2026, "says": "Search extract: historic business (founded 1926), Campo das Hortas 7-8, phone 253 616 648; no closure notice found." }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "I found no menu with prices or a recent reviewer bill. The weak figures (9–21 € listed, 22 € average, one 25–30 € review) place a normal meal around 20–28 €, which does not support removing it. No sign of closure; the latest review I saw was Nov 2025."
+  },
+  {
+    "id": "bem-me-quer-braga",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 22,
+    "typicalHigh": 32,
+    "confidence": "low",
+    "open": "temporarily-closed",
+    "evidence": [
+      { "url": "https://os-melhores-restaurantes.pt/braga/restaurantes/9134-restaurante-bem-me-quer.html", "year": 2023, "says": "Reviewer 1 Oct 2023: 'Bacalhau Bem-me-quer ... pudim de sobremesa ... bom café ... 44 € por 2 pessoas' (22 € each, no wine mentioned). Aug 2023: bacalhau 'excelente, mas caro'. 31 Mar 2024: 12 € charged for bread and starters. 5 Sep 2026: 'pricing felt a bit steep ... not a cheap Portuguese restaurant' (no figure)." },
+      { "url": "https://restaurantguru.com/Bem-me-quer-Braga", "year": 2020, "says": "Search extract (page blocked, metadata about 6 years old): price range €20–45 per person; one dinner reviewer €30–35." },
+      { "url": "https://www.guiarepsol.com/pt/fichas/restaurante/bem-me-quer-pt405383/", "year": 2026, "says": "Search extract (page blocked): 'preço a partir de' 35–60 €, not stated per person; Guia Repsol brackets run high." },
+      { "url": "https://wanderlog.com/place/details/1183638/restaurante-bem-me-quer", "year": 2026, "says": "Wanderlog page (read): shows 'Temporarily Closed', price tier '$$ affordable'; embedded Google status CLOSED_TEMPORARILY, undated." },
+      { "url": "https://restaurantebemmequer.eatbu.com/", "year": 2026, "says": "Own eatbu page (read): no menu or prices, only hours (closed Thursday) and booking; says 'Pode encomendar para levar'." }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Price: the only reviewer-stated bill I found is 44 € for two with bacalhau, dessert and coffee (2023), with 2024–2026 reviews calling it dear but giving no figure, and the 35–60 € Repsol bracket is weak; a normal meal looks like 22–32 € not clearly above 25 €. Status: Google's 'temporarily closed' flag has no date, while os-melhores-restaurantes shows reviews on 15 May, 4 May and 5 Sep 2026, so it was trading this autumn; a phone call to 253 262 095 would settle whether it has reopened."
+  }
+]

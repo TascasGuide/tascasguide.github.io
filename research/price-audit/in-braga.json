@@ -1,0 +1,351 @@
+[
+ {
+  "id": "adega-dos-caquinhos-guimaraes",
+  "name": "Adega dos Caquinhos",
+  "city": "Guimarães",
+  "region": "Braga",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Comida de panela",
+   "receitas da avó"
+  ]
+ },
+ {
+  "id": "tasquinha-do-tio-julio-guimaraes",
+  "name": "Tasquinha do Tio Júlio",
+  "city": "Guimarães",
+  "region": "Braga",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Pregos no pão",
+   "cachorros"
+  ]
+ },
+ {
+  "id": "florencio-guimaraes",
+  "name": "Florêncio",
+  "city": "Guimarães (Azurém)",
+  "region": "Braga",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Assados no forno a lenha"
+  ]
+ },
+ {
+  "id": "tasca-do-carregal-braga",
+  "name": "Tasca do Carregal",
+  "city": "Braga (Morreira)",
+  "region": "Braga",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Moelas",
+   "bolinhos de bacalhau",
+   "feijoada transmontana",
+   "cachaço assado"
+  ]
+ },
+ {
+  "id": "tasquinha-do-fujacal-braga",
+  "name": "Tasquinha do Fujacal",
+  "city": "Braga",
+  "region": "Braga",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Bacalhau à Braga",
+   "papas de sarrabulho",
+   "rancho",
+   "pica no chão"
+  ]
+ },
+ {
+  "id": "tasca-do-brito-braga",
+  "name": "Tasca do Brito",
+  "city": "Braga",
+  "region": "Braga",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Cozinha minhota",
+   "menu executivo"
+  ]
+ },
+ {
+  "id": "dona-petisca-braga",
+  "name": "Dona Petisca",
+  "city": "Braga",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Petiscos minhotos"
+  ]
+ },
+ {
+  "id": "taberna-do-lebre-braga",
+  "name": "Taberna do Lebre",
+  "city": "Braga (Celeirós)",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Petiscos",
+   "pratos de tasca"
+  ]
+ },
+ {
+  "id": "tasca-do-coelho-braga",
+  "name": "Tasca do Coelho",
+  "city": "Braga",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Moelas",
+   "pato com arroz"
+  ]
+ },
+ {
+  "id": "taberna-da-fonte-braga",
+  "name": "Taberna da Fonte",
+  "city": "Braga",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Entrecôte",
+   "tapas",
+   "sangria"
+  ]
+ },
+ {
+  "id": "casa-de-pasto-das-carvalheiras-braga",
+  "name": "Casa de Pasto das Carvalheiras",
+  "city": "Braga",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Tapas",
+   "petiscos",
+   "pratos do dia"
+  ]
+ },
+ {
+  "id": "tasquinha-das-canecas-guimaraes",
+  "name": "Tasquinha das Canecas",
+  "city": "Guimarães",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bifanas",
+   "moelas",
+   "prato do dia"
+  ]
+ },
+ {
+  "id": "tasca-tia-tina-barcelos",
+  "name": "Tasca Tia Tina",
+  "city": "Barcelos",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bacalhau",
+   "bifanas",
+   "pataniscas"
+  ]
+ },
+ {
+  "id": "taberna-do-armindo-barcelos",
+  "name": "Taberna do Armindo",
+  "city": "Barcelos",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Cabidela",
+   "bacalhau",
+   "polvo"
+  ]
+ },
+ {
+  "id": "tasquinha-do-mar-esposende",
+  "name": "Tasquinha do Mar",
+  "city": "Esposende",
+  "region": "Braga",
+  "type": "cachorro",
+  "price": 1,
+  "dishes": [
+   "Francesinha",
+   "prato do dia"
+  ]
+ },
+ {
+  "id": "tasca-do-gaspar-fafe",
+  "name": "Tasca do Gaspar",
+  "city": "Fafe",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bacalhau",
+   "vitela",
+   "vinhos"
+  ]
+ },
+ {
+  "id": "tasquinha-do-ze-vila-nova-de-famalicao",
+  "name": "Tasquinha do Zé",
+  "city": "Vila Nova de Famalicão",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bola de carne",
+   "cozido"
+  ]
+ },
+ {
+  "id": "confeitaria-bom-gosto-vila-nova-de-famalicao",
+  "name": "Confeitaria Bom Gosto",
+  "city": "Vila Nova de Famalicão",
+  "region": "Braga",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Croissant com panado",
+   "croissants"
+  ]
+ },
+ {
+  "id": "recanto-da-minhota-amares",
+  "name": "Recanto da Minhota",
+  "city": "Amares",
+  "region": "Braga",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Costelinha",
+   "pratos minhotos"
+  ]
+ },
+ {
+  "id": "tasca-picao-cabeceiras-de-basto",
+  "name": "Tasca Picão",
+  "city": "Cabeceiras de Basto",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Vitela",
+   "vinho da casa"
+  ]
+ },
+ {
+  "id": "bons-costumes-celorico-de-basto",
+  "name": "Bons Costumes",
+  "city": "Celorico de Basto (Carvalho)",
+  "region": "Braga",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Cabrito",
+   "entradas",
+   "sobremesas"
+  ]
+ },
+ {
+  "id": "o-encontro-terras-de-bouro",
+  "name": "O Encontro",
+  "city": "Terras de Bouro",
+  "region": "Braga",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Pataniscas de bacalhau",
+   "rabanadas"
+  ]
+ },
+ {
+  "id": "cantinho-dos-sabores-guimaraes",
+  "name": "Cantinho dos Sabores",
+  "city": "Guimarães",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 1,
+  "address": "Rua Francisco Agra 33, 4800-157 Guimarães",
+  "dishes": [
+   "Prato do dia",
+   "Picadinho",
+   "Sopa de legumes",
+   "Fígado"
+  ],
+  "sources": [
+   "https://bellaciao.pt/restaurante/cantinho-dos-sabores/",
+   "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district"
+  ]
+ },
+ {
+  "id": "taberna-trovador-guimaraes",
+  "name": "Taberna Trovador",
+  "city": "Guimarães",
+  "region": "Braga",
+  "type": "tasca",
+  "price": 2,
+  "address": "Largo do Trovador 10, 4810-451 Guimarães",
+  "dishes": [
+   "Bochechas de porco estufadas",
+   "Moelas",
+   "Espetada de vitela",
+   "Sopa de tomate com arroz"
+  ],
+  "sources": [
+   "https://wanderlog.com/list/geoCategory/21130/best-cheap-eats-in-guimaraes",
+   "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district",
+   "https://dicadeportugal.com/?p=353"
+  ]
+ },
+ {
+  "id": "cruz-sobral-braga",
+  "name": "Cruz Sobral",
+  "city": "Braga",
+  "region": "Braga",
+  "type": "regional",
+  "price": 2,
+  "address": "Campo das Hortas 7, 4700-210 Braga",
+  "dishes": [
+   "Assados no forno a lenha",
+   "Bacalhau à Braga",
+   "Arroz de pato",
+   "Papas de sarrabulho"
+  ],
+  "sources": [
+   "https://tablejourney.com/portugal/braga/restaurants/cruz-sobral/",
+   "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district"
+  ]
+ },
+ {
+  "id": "bem-me-quer-braga",
+  "name": "Bem-me-quer",
+  "city": "Braga",
+  "region": "Braga",
+  "type": "regional",
+  "price": 2,
+  "address": "Campo das Hortas 6, 4700-210 Braga",
+  "dishes": [
+   "Papas de sarrabulho",
+   "Rojões",
+   "Bacalhau"
+  ],
+  "sources": [
+   "https://www.guiarepsol.com/es/fichas/bem-me-quer-pt405383/",
+   "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district"
+  ]
+ }
+]

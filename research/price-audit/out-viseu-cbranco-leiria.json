@@ -1,0 +1,498 @@
+[
+  {
+    "id": "o-cortico-viseu",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 20,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cortico-Viseu",
+        "year": 2026,
+        "says": "Restaurant Guru: average price per person 20–25 €"
+      },
+      {
+        "url": "https://ondevamosjantar.com/o-cortico-viseu/",
+        "year": 2025,
+        "says": "Average price per person around 22 € including meal and wine"
+      },
+      {
+        "url": "https://www.trip.com/restaurant/portugal/viseu/detail/cortio-46338786/",
+        "year": 2025,
+        "says": "Reviewer estimates typically 20–35 € per person depending on starters and Dão wine"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "A normal meal without bottled wine sits around 20–25 €, though adding starters and Dão wine can push it to 30–35 €."
+  },
+  {
+    "id": "tasquinha-do-brasileiro-viseu",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 16,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://olaviseu.pt/onde-comer/?lang=en",
+        "year": 2025,
+        "says": "Average price per person 10–15 €"
+      },
+      {
+        "url": "https://wanderlog.com/ms/place/details/2702155/tasquinha-do-brasileiro",
+        "year": 2025,
+        "says": "Lunch / pratos do dia typically 11–16 € per person"
+      },
+      {
+        "url": "https://www.dig-in.pt/r/20034865/tasquinha-do-brasileiro-viseu-santa-maria-de-viseu",
+        "year": 2024,
+        "says": "Estimated average ~20 € for two (~10 € per person)"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Sits near the band 1/2 boundary; weekday lunch plates are 11–16 €, fitting band 2."
+  },
+  {
+    "id": "casa-bastos-lamego",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 16,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Casa-Bastos-Lamego",
+        "year": 2026,
+        "says": "Restaurant Guru: average price per person 10–15 €"
+      },
+      {
+        "url": "https://wanderlog.com/place/details/2881893/casa-bastos",
+        "year": 2025,
+        "says": "Budget to moderate, ~10–20 € per person for daily menus and traditional dishes"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Everyday meals are ~10–16 €, with some traditional stews or festive dishes costing more."
+  },
+  {
+    "id": "taberna-dona-maria-viseu",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 14,
+    "typicalHigh": 20,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Taberna-Dona-Maria-Viseu/menu",
+        "year": 2026,
+        "says": "Menu prices: Bife de Porco 11 €, Bife de Frango 12 €, Francesinhas 12–15 €, Bife de Vitela 14 €, Bacalhau à Taberna 17 €"
+      },
+      {
+        "url": "https://www.ubereats.com/pt-en/store/taberna-d-maria/Ett5jcNIVceaBInjBugWxQ",
+        "year": 2026,
+        "says": "Main dishes listed at 11–17 € (e.g. Bife de Porco 11 €, Francesinha de Vitela 15 €, Bacalhau à Taberna 17 €)"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Main dishes alone are 11–17 €, so a normal sit-down meal with drink and coffee costs 14–20 € (band 2, not band 1)."
+  },
+  {
+    "id": "restaurante-os-tres-pipos-tondela",
+    "currentBand": 2,
+    "verdict": "above",
+    "suggestedBand": null,
+    "typicalLow": 28,
+    "typicalHigh": 35,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://guide.michelin.com/pt/pt_PT/article/features/os-restaurantes-mais-baratos-da-selecao-do-guia-michelin-em-portugal",
+        "year": 2025,
+        "says": "Michelin Bib Gourmand selection: reference meal (couvert, starter, main) ~35 € per person"
+      },
+      {
+        "url": "https://www.continuandoaprocura.com/restaurante-3-pipos/",
+        "year": 2025,
+        "says": "Complete meal for two ~65–75 € (30–35 € per person); individual mains 18–25 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Michelin Bib Gourmand restaurant; a normal meal typically costs 28–35 € per person, above the 25 € guide limit."
+  },
+  {
+    "id": "tasquinha-de-lafoes-vouzela",
+    "currentBand": 1,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 20,
+    "typicalHigh": 35,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://gastroranking.pt/restaurantes/viseu/vouzela/",
+        "year": 2025,
+        "says": "GastroRanking: average price 30–45 € per person"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Tasquinha-de-Lafoes-Vouzela/menu",
+        "year": 2026,
+        "says": "Restaurant Guru: €€–€€€ tier, typically 15–30 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Sources disagree across the 25 € line (15–30 € vs 30–45 €), and it is well above its current band 1 listing."
+  },
+  {
+    "id": "adega-tipica-da-pena-sao-pedro-do-sul",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 22,
+    "typicalHigh": 28,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.thefork.co.uk/restaurant/adega-tipica-da-pena-r843749/menu",
+        "year": 2026,
+        "says": "TheFork average price ~25 €; mains 14–26.50 € (pork 14–14.50 €, cozido 16.50 €, veal steak 19 €, cabrito 24.50 €), desserts 3.80–4.70 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Only one full-menu source found; with mains at 14–24.50 € plus bread/drink/coffee, a normal meal lands around 22–28 €."
+  },
+  {
+    "id": "o-cantinho-da-manuela-armamar",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 20,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://dourovinhateiro.com/index.php/de/local/o-cantinho-da-manuela",
+        "year": 2025,
+        "says": "Average price per person 15–20 €"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/O-Cantinho-Da-Manuela-Armamar",
+        "year": 2026,
+        "says": "Restaurant Guru: € price tier, reviewers note fair prices"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Average 15–20 € per person puts it in band 2 rather than band 1."
+  },
+  {
+    "id": "cantiflas-sao-joao-da-pesqueira",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 20,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cantiflas-Sao-Joao-da-Pesqueira",
+        "year": 2026,
+        "says": "Restaurant Guru: average cost per person 20–25 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Only one euro-figure source found; 20–25 € per person is clearly band 2, not band 1."
+  },
+  {
+    "id": "tasquinha-do-amado-cinfaes",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 23,
+    "typicalHigh": 32,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com/Tasquinha-do-Amado-Cinfaes",
+        "year": 2026,
+        "says": "Restaurant Guru: average cost per person 25–35 €"
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30009864/tasquinha-do-amado-cinfaes",
+        "year": 2024,
+        "says": "Estimated ~45 € for two (~22.50 € per person), €€ tier"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Arouquesa beef cuts push the average to 23–32 € per person, straddling the 25 € limit."
+  },
+  {
+    "id": "tasca-da-estacao-fundao",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 6,
+    "typicalHigh": 10,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.nit.pt/comida/restaurantes/a-sandes-de-bacalhau-desta-tasca-no-fundao-custa-350e-e-e-a-mais-viajada-do-pais",
+        "year": 2024,
+        "says": "NiT: € price tier, average under 10 € per person; famous fried cod sandwich 3.50 €"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Tasca-Da-Estacao-Fundao",
+        "year": 2026,
+        "says": "Restaurant Guru: € budget tier for sandwiches and petiscos"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Classic sandwich and petiscos counter well under 12 € per person."
+  },
+  {
+    "id": "tasca-do-quim-fundao",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 8,
+    "typicalHigh": 14,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com/Tasca-do-QUIM-Fundao",
+        "year": 2026,
+        "says": "Restaurant Guru: € budget tier, 10–25 € depending on petiscos vs full meal"
+      },
+      {
+        "url": "https://wanderboat.ai/restaurants/portugal/fund%C3%A3o/tasca-do-quim/Pxw9RrmDRWKtaXKErgZa3A",
+        "year": 2025,
+        "says": "Budget € tier; reviewer example ~16 € for two (~8 € per person) for simple meals"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Simple meals and petiscos run ~8–12 € per person, though fuller meals with multiple dishes can reach 15–20 €."
+  },
+  {
+    "id": "taska-chik-castro-daire",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 18,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Taska-Chik-Restaurante-Castro-Daire",
+        "year": 2026,
+        "says": "Restaurant Guru: 10–30 € range, typical spend ~22–25 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Only one euro-figure source found; ~22–25 € per person for steaks and risottos belongs in band 2 rather than band 1."
+  },
+  {
+    "id": "tasca-dos-nunes-castro-daire",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 15,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Tasca-Dos-Nunes-87-Castro-Daire",
+        "year": 2026,
+        "says": "Restaurant Guru: € budget tier, estimated 10–15 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Only one source found; sits near the 12 € boundary at 10–15 € per person."
+  },
+  {
+    "id": "douro-a-vista-resende",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 16,
+    "typicalHigh": 23,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.timeout.pt/porto/pt/restaurantes/douro-a-vista",
+        "year": 2024,
+        "says": "Time Out: specialty wood-oven roast anho 15 € half-dose / 30 € full dose"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Douro-a-Vista-Resende-Viseu-District",
+        "year": 2026,
+        "says": "Restaurant Guru: € / moderate tier, hearty traditional dishes"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "A half-dose of roast anho (15 €) plus drink and coffee puts a normal meal around 18–22 €."
+  },
+  {
+    "id": "taverna-a-tarraxa-tabuaco",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://wanderboat.ai/restaurants/portugal/tabua%C3%A7o/taverna-a-tarraxa/8LWDW9pGRRWfBfFjPikBbw",
+        "year": 2025,
+        "says": "Average 15–30 € per person"
+      },
+      {
+        "url": "https://restaurantguru.com/Tarraxa-Portugal",
+        "year": 2026,
+        "says": "Restaurant Guru: €–€€ tier, good value for petiscos and regional dishes"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Above band 1 (15–25 € typical, up to 30 € with fuller petiscos spreads); move to band 2."
+  },
+  {
+    "id": "taberna-fornos-do-rei-penedono",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 16,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://gastroranking.pt/r/fornos-do-rei-taberna-medieval_61657/",
+        "year": 2025,
+        "says": "Weekday lunch menu (couvert, soup, main, dessert, drink, coffee) ~10.50 €"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Fornos-Do-Rei-Taberna-Medieval-Penedono",
+        "year": 2026,
+        "says": "Restaurant Guru: €–€€ tier, reasonable prices"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Weekday lunch menu is 10.50 € (band 1), though à la carte meat dishes at dinner cost more."
+  },
+  {
+    "id": "cascata-de-pedra-mangualde",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 19,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.cascatadepedra.pt/Ementas/carta/",
+        "year": 2026,
+        "says": "Official menu: soup 2.50 €, half-dose mains 17–19 € (Arroz de Pato 17 €, Posta/Nacos 18 €, Cabrito 19 €; full doses 32–34.50 €)"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Cascata-de-Pedra-Mangualde",
+        "year": 2026,
+        "says": "Restaurant Guru: €€ moderate tier"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "With half-dose mains at 17–19 € plus drink and coffee, a normal meal is 20–24 €."
+  },
+  {
+    "id": "taberna-a-laranjinha-covilha",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 16,
+    "typicalHigh": 24,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.thefork.de/restaurant/taberna-a-laranjinha-r632463",
+        "year": 2026,
+        "says": "TheFork: average price ~20 € per person; tábuas 9–14 €"
+      },
+      {
+        "url": "https://www.thefork.es/restaurante/taberna-a-laranjinha-r632463/menu",
+        "year": 2026,
+        "says": "Menu prices: Pastel de Molho ~6 €, Brás de Alheira ~14 €, Javali / Pernil de Borrego ~19.50 €, desserts 5–5.50 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Mains are 14–19.50 € and average spend is ~20 € per person, clearly band 2 rather than band 1."
+  },
+  {
+    "id": "quinta-das-vinhas-pombal",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 18,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Quinta-das-Vinhas-Pombal",
+        "year": 2026,
+        "says": "Restaurant Guru: average cost per person 20–25 €"
+      },
+      {
+        "url": "https://www.igogpsuadviser.com/pt/igo/quinta-das-vinhas-restaurante-pombal-especialidades-picanha-cabrito-bacalhau-ideal-para-jantares-de-grupo-batizados-casamentos",
+        "year": 2025,
+        "says": "Meals starting from 15 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": ""
+  },
+  {
+    "id": "restaurante-tipico-do-mezio-castro-daire",
+    "currentBand": 2,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 14,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://lifecooler.com/artigo/comer/restaurante-tipico-do-mezio/459861/",
+        "year": 2022,
+        "says": "Lifecooler: average price ~12.00 € per person"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Restaurante-Tipico-Do-Mezio-Castro-Daire",
+        "year": 2026,
+        "says": "Restaurant Guru: € budget tier, reasonable prices and generous half-doses"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Budget association-run mountain restaurant; Lifecooler figure (12 €) is older, though Restaurant Guru still lists it as €."
+  },
+  {
+    "id": "margarida-restaurante-vouzela",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 18,
+    "typicalHigh": 24,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30008147/margarida-restaurante-vouzela",
+        "year": 2024,
+        "says": "Dig-in: average ~45 € for two (~22.50 € per person)"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Margarida-Vouzela",
+        "year": 2026,
+        "says": "Restaurant Guru: €–€€ tier, fair prices and generous portions"
+      }
+    ],
+    "closedSigns": "",
+    "comment": ""
+  }
+]

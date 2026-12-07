@@ -1,0 +1,393 @@
+[
+ {
+  "id": "restaurante-tasc-adentro-viana-do-castelo",
+  "name": "Restaurante Tasc'Adentro",
+  "city": "Viana do Castelo",
+  "region": "Viana do Castelo",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Polvo",
+   "bacalhau",
+   "sobremesas"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 35,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://gastroranking.pt/r/restaurante-tascadentro_77885/",
+     "year": 2025,
+     "says": "Gastroranking: diners typically spend around 20–35+ € per person depending on starters, wine and shared mains (~70 € for a couple/group)."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Only one euro-denominated source found; reported spend of 20–35+ € per person puts it on the borderline above 25 €."
+  }
+ },
+ {
+  "id": "taverna-vaca-das-cordas-ponte-de-lima",
+  "name": "Taverna Vaca das Cordas",
+  "city": "Ponte de Lima",
+  "region": "Viana do Castelo",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Bacalhau",
+   "picanha"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 30,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://lifecooler.com/artigo/atividades/taverna-vaca-das-cordas/399256",
+     "year": 2025,
+     "says": "Lifecooler: average price per person 15–30 € (moderate category)."
+    },
+    {
+     "url": "https://corestaurant.ch/en/Portugal/restaurant/taverna-vaca-das-cordas-ponte-de-lima-7403",
+     "year": 2025,
+     "says": "Corestaurant: main dishes 12–25+ €; three-course meal with wine around 20–30 € per person."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Clearly not band 1; with mains at 12–25+ € and full meals at 20–30 €, it sits on the borderline around 25 €."
+  }
+ },
+ {
+  "id": "tasquinha-da-portela-melgaco",
+  "name": "Tasquinha Da Portela",
+  "city": "Melgaço (Portela)",
+  "region": "Viana do Castelo",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Bacalhau",
+   "broa",
+   "alvarinho"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "above",
+   "typicalLow": 30,
+   "typicalHigh": 40,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dig-in.pt/r/30000495/tasquinha-da-portela-melgaco",
+     "year": 2025,
+     "says": "Dig-In: average cost around 30–40 € per person (70–110 € for two with starters, mains, dessert and wine)."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Clearly above the 25 € guide limit at 30–40 € per person (only one euro-denominated source; Restaurant Guru's 'Tasquinha de Melgaço' is a different venue)."
+  }
+ },
+ {
+  "id": "4-elementos-lume-galego-tui",
+  "name": "4 Elementos Lume Galego",
+  "city": "Tui",
+  "region": "Galiza",
+  "address": null,
+  "type": "carne",
+  "dishes": [
+   "Carne na brasa",
+   "menu do dia"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 35,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vigopeques.com/restaurante-4-elementos-en-tui-uno-de-los-mejores-menus-del-dia-de-la-zona/",
+     "year": 2025,
+     "says": "Vigopeques: weekday menú del día is around 18,00 € per person (starter, main, dessert/coffee, bread, drink)."
+    },
+    {
+     "url": "https://www.paxinasgalegas.es/4-elementos-716445em.html",
+     "year": 2025,
+     "says": "Páxinas Galegas: weekday menú del día ~18 €; à la carte brasa meats/seafood average 20–35+ € per person."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Weekday lunch menu is 18 €, but à la carte grill and seafood dinners run 20–35+ € per person, making it borderline."
+  }
+ },
+ {
+  "id": "restaurante-casa-o-frenazo-as-neves",
+  "name": "Restaurante Casa O Frenazo",
+  "city": "As Neves",
+  "region": "Galiza",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Carne",
+   "pratos galegos"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "above",
+   "typicalLow": 30,
+   "typicalHigh": 50,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.paxinasgalegas.es/o-frenazo-157437em.html",
+     "year": 2025,
+     "says": "Páxinas Galegas: average price per person estimated at 35,00–50,00 €."
+    },
+    {
+     "url": "https://cartarestaurantes.com/wp-content/uploads/cartas/frenazo.pdf",
+     "year": 2024,
+     "says": "Menu PDF: starters 7–16 €, mains (fish/meat) 14–20 € (before drinks, dessert, or seasonal lamprea)."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Known for seasonal lamprea and game; Páxinas Galegas puts average spend at 35–50 € per person, and à la carte starters plus mains and drinks exceed 25 €."
+  }
+ },
+ {
+  "id": "asador-yambo-ponteareas",
+  "name": "Asador Yambo",
+  "city": "Ponteareas",
+  "region": "Galiza",
+  "address": null,
+  "type": "carne",
+  "dishes": [
+   "Carne no asador",
+   "grelhados"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 40,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://es.restaurantguru.com/Yambo-Ponteareas",
+     "year": 2026,
+     "says": "Restaurant Guru: moderate price range, estimated at 20–40 € per person."
+    },
+    {
+     "url": "https://guiapenin.wine/mapa-bares-asador-yambo",
+     "year": 2025,
+     "says": "Guía Peñín: listed as a quality grill house with reasonable quality-price ratio."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Restaurant Guru estimates 20–40 € per person for grilled meats/chuletón, placing it borderline/above the 25 € limit."
+  }
+ },
+ {
+  "id": "casa-de-pasto-maria-de-perre-viana-do-castelo",
+  "name": "Casa de Pasto Maria de Perre",
+  "city": "Viana do Castelo",
+  "region": "Viana do Castelo",
+  "address": "Rua de Viana 118, 4900-326 Viana do Castelo",
+  "type": "regional",
+  "dishes": [
+   "Bacalhau à Maria de Perre",
+   "Cabrito assado",
+   "Costeletão na tábua",
+   "Caldo verde"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 22,
+   "typicalHigh": 30,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://hojehacozido.com/de/restaurants/casa-de-pasto-maria-de-perre/",
+     "year": 2025,
+     "says": "Hoje Há Cozido: average price around 22–30 € per person."
+    },
+    {
+     "url": "https://restaurantguru.com/Casa-de-Pasto-Maria-de-Perre-Viana-do-Castelo",
+     "year": 2026,
+     "says": "Restaurant Guru: typical spend around 22–30 € per person."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Average meal is 22–30 € per person, straddling the 25 € guide threshold."
+  }
+ },
+ {
+  "id": "bar-monte-aloia-tui",
+  "name": "Bar Monte Aloia",
+  "city": "Tui (Monte Aloia)",
+  "region": "Galiza",
+  "address": "Parque Natural Monte Aloia s/n, 36700 Tui",
+  "type": "tasca",
+  "dishes": [
+   "Menú do día",
+   "Pulpo",
+   "Empanada",
+   "Churrasco"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "ok-2",
+   "typicalLow": 10,
+   "typicalHigh": 20,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://es.restaurantguru.com/Bar-Monte-Aloia-Spain",
+     "year": 2026,
+     "says": "Restaurant Guru: estimated price range 10–20 € per person."
+    },
+    {
+     "url": "https://www.farodevigo.es/opinion/2024/01/18/adios-bar-aloia-tui-97041058.html",
+     "year": 2024,
+     "says": "Faro de Vigo (Jan 2024): reports the historic Bar Monte Aloia closed permanently in early January 2024; owners opened Aloia Empanadaría in Guillarei, Tui."
+    }
+   ],
+   "closedSigns": "Closed permanently in early January 2024 (Faro de Vigo / InfoMiño). The family owners subsequently opened Aloia Empanadaría (takeaway empanadas) in Guillarei, Tui.",
+   "comment": "Closed permanently in Jan 2024; historical price range was 10–20 € per person."
+  }
+ },
+ {
+  "id": "restaurante-os-tres-pipos-tondela",
+  "name": "Restaurante Os Três Pipos",
+  "city": "Tondela",
+  "region": "Viseu",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Cabrito",
+   "polvo",
+   "pudim"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "above",
+   "typicalLow": 28,
+   "typicalHigh": 35,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://guide.michelin.com/pt/pt_PT/article/features/os-restaurantes-mais-baratos-da-selecao-do-guia-michelin-em-portugal",
+     "year": 2025,
+     "says": "Michelin Bib Gourmand selection: reference meal (couvert, starter, main) ~35 € per person"
+    },
+    {
+     "url": "https://www.continuandoaprocura.com/restaurante-3-pipos/",
+     "year": 2025,
+     "says": "Complete meal for two ~65–75 € (30–35 € per person); individual mains 18–25 €"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Michelin Bib Gourmand restaurant; a normal meal typically costs 28–35 € per person, above the 25 € guide limit."
+  }
+ },
+ {
+  "id": "tasquinha-de-lafoes-vouzela",
+  "name": "Tasquinha de Lafões",
+  "city": "Vouzela",
+  "region": "Viseu",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Vitela de Lafões",
+   "migas",
+   "forno"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 35,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://gastroranking.pt/restaurantes/viseu/vouzela/",
+     "year": 2025,
+     "says": "GastroRanking: average price 30–45 € per person"
+    },
+    {
+     "url": "https://pt.restaurantguru.com/Tasquinha-de-Lafoes-Vouzela/menu",
+     "year": 2026,
+     "says": "Restaurant Guru: €€–€€€ tier, typically 15–30 € per person"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Sources disagree across the 25 € line (15–30 € vs 30–45 €), and it is well above its current band 1 listing."
+  }
+ },
+ {
+  "id": "adega-tipica-da-pena-sao-pedro-do-sul",
+  "name": "Adega Típica da Pena",
+  "city": "São Pedro do Sul (Aldeia da Pena)",
+  "region": "Viseu",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Cabrito",
+   "vitela",
+   "grelhados"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 22,
+   "typicalHigh": 28,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.thefork.co.uk/restaurant/adega-tipica-da-pena-r843749/menu",
+     "year": 2026,
+     "says": "TheFork average price ~25 €; mains 14–26.50 € (pork 14–14.50 €, cozido 16.50 €, veal steak 19 €, cabrito 24.50 €), desserts 3.80–4.70 €"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Only one full-menu source found; with mains at 14–24.50 € plus bread/drink/coffee, a normal meal lands around 22–28 €."
+  }
+ },
+ {
+  "id": "tasquinha-do-amado-cinfaes",
+  "name": "Tasquinha do Amado",
+  "city": "Cinfães",
+  "region": "Viseu",
+  "address": null,
+  "type": "carne",
+  "dishes": [
+   "Arouquesa",
+   "tomahawk",
+   "t-bone"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 23,
+   "typicalHigh": 32,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://restaurantguru.com/Tasquinha-do-Amado-Cinfaes",
+     "year": 2026,
+     "says": "Restaurant Guru: average cost per person 25–35 €"
+    },
+    {
+     "url": "https://www.dig-in.pt/r/30009864/tasquinha-do-amado-cinfaes",
+     "year": 2024,
+     "says": "Estimated ~45 € for two (~22.50 € per person), €€ tier"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Arouquesa beef cuts push the average to 23–32 € per person, straddling the 25 € limit."
+  }
+ }
+]

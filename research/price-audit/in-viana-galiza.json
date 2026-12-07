@@ -1,0 +1,354 @@
+[
+ {
+  "id": "casa-primavera-taberna-soares-viana-do-castelo",
+  "name": "Casa Primavera - Taberna Soares",
+  "city": "Viana do Castelo",
+  "region": "Viana do Castelo",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Dois pratos do dia",
+   "vinho em jarras pintadas à mão"
+  ]
+ },
+ {
+  "id": "tasca-do-necas-viana-do-castelo",
+  "name": "Tasca do Necas",
+  "city": "Viana do Castelo (Portuzelo)",
+  "region": "Viana do Castelo",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Pratos do dia",
+   "rojões"
+  ]
+ },
+ {
+  "id": "o-tasco-regional-viana-do-castelo",
+  "name": "O Tasco Regional",
+  "city": "Viana do Castelo (Castelo do Neiva)",
+  "region": "Viana do Castelo",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Petiscos e vinhos",
+   "tábuas de enchidos"
+  ]
+ },
+ {
+  "id": "cafe-cacana-viana-do-castelo",
+  "name": "Café Caçana",
+  "city": "Viana do Castelo (Montaria)",
+  "region": "Viana do Castelo",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Cozido à portuguesa",
+   "pratos de tasca"
+  ]
+ },
+ {
+  "id": "tasca-d-alice-viana-do-castelo",
+  "name": "Tasca d'Alice",
+  "city": "Viana do Castelo",
+  "region": "Viana do Castelo",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Sopa",
+   "peixe do dia"
+  ]
+ },
+ {
+  "id": "restaurante-tasc-adentro-viana-do-castelo",
+  "name": "Restaurante Tasc'Adentro",
+  "city": "Viana do Castelo",
+  "region": "Viana do Castelo",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Polvo",
+   "bacalhau",
+   "sobremesas"
+  ]
+ },
+ {
+  "id": "copita-moncao",
+  "name": "Copita",
+  "city": "Monção",
+  "region": "Viana do Castelo",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Tapas",
+   "petiscos",
+   "alvarinho"
+  ]
+ },
+ {
+  "id": "taverna-vaca-das-cordas-ponte-de-lima",
+  "name": "Taverna Vaca das Cordas",
+  "city": "Ponte de Lima",
+  "region": "Viana do Castelo",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bacalhau",
+   "picanha"
+  ]
+ },
+ {
+  "id": "o-pote-arcos-de-valdevez",
+  "name": "O Pote",
+  "city": "Arcos de Valdevez",
+  "region": "Viana do Castelo",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Cachena",
+   "broa",
+   "alheira"
+  ]
+ },
+ {
+  "id": "a-taberna-do-canico-valenca",
+  "name": "A Taberna do Caniço",
+  "city": "Valença",
+  "region": "Viana do Castelo",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bacalhau",
+   "menu do dia",
+   "sobremesas"
+  ]
+ },
+ {
+  "id": "tasquinha-da-portela-melgaco",
+  "name": "Tasquinha Da Portela",
+  "city": "Melgaço (Portela)",
+  "region": "Viana do Castelo",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Bacalhau",
+   "broa",
+   "alvarinho"
+  ]
+ },
+ {
+  "id": "curtisso-taberna-bar-vila-nova-de-cerveira",
+  "name": "Curt’isso Taberna Bar",
+  "city": "Vila Nova de Cerveira",
+  "region": "Viana do Castelo",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Sangria",
+   "nachos",
+   "tapas"
+  ]
+ },
+ {
+  "id": "4-elementos-lume-galego-tui",
+  "name": "4 Elementos Lume Galego",
+  "city": "Tui",
+  "region": "Galiza",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Carne na brasa",
+   "menu do dia"
+  ]
+ },
+ {
+  "id": "parrillada-taperia-a-muralla-tui",
+  "name": "Parrillada-Tapería A Muralla",
+  "city": "Tui",
+  "region": "Galiza",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Parrillada",
+   "pimentos de Padrón",
+   "tomate"
+  ]
+ },
+ {
+  "id": "casa-pote-tui",
+  "name": "Casa Pote",
+  "city": "Tui",
+  "region": "Galiza",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Churrasco",
+   "menu do dia"
+  ]
+ },
+ {
+  "id": "restaurante-o-carreteiro-o-porrino",
+  "name": "Restaurante O Carreteiro",
+  "city": "O Porriño",
+  "region": "Galiza",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Carne",
+   "menu do dia",
+   "sobremesas"
+  ]
+ },
+ {
+  "id": "restaurante-rio-tinto-a-granxa-o-porrino",
+  "name": "Restaurante Río Tinto A Granxa",
+  "city": "O Porriño",
+  "region": "Galiza",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Grelhados",
+   "menu do dia"
+  ]
+ },
+ {
+  "id": "a-cantinera-salvaterra-de-mino",
+  "name": "A Cantinera",
+  "city": "Salvaterra de Miño",
+  "region": "Galiza",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Cachopo",
+   "tostas"
+  ]
+ },
+ {
+  "id": "restaurante-casa-o-frenazo-as-neves",
+  "name": "Restaurante Casa O Frenazo",
+  "city": "As Neves",
+  "region": "Galiza",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Carne",
+   "pratos galegos"
+  ]
+ },
+ {
+  "id": "asador-yambo-ponteareas",
+  "name": "Asador Yambo",
+  "city": "Ponteareas",
+  "region": "Galiza",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Carne no asador",
+   "grelhados"
+  ]
+ },
+ {
+  "id": "a-casa-da-triga-ponteareas",
+  "name": "A Casa da Triga",
+  "city": "Ponteareas",
+  "region": "Galiza",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Pinchos",
+   "vermute",
+   "tapas"
+  ]
+ },
+ {
+  "id": "a-rodeira-mos",
+  "name": "A Rodeira",
+  "city": "Mos",
+  "region": "Galiza",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Tortilha",
+   "croquetes",
+   "tapas"
+  ]
+ },
+ {
+  "id": "casa-de-pasto-maria-de-perre-viana-do-castelo",
+  "name": "Casa de Pasto Maria de Perre",
+  "city": "Viana do Castelo",
+  "region": "Viana do Castelo",
+  "type": "regional",
+  "price": 2,
+  "address": "Rua de Viana 118, 4900-326 Viana do Castelo",
+  "dishes": [
+   "Bacalhau à Maria de Perre",
+   "Cabrito assado",
+   "Costeletão na tábua",
+   "Caldo verde"
+  ],
+  "sources": [
+   "https://wanderlog.com/place/details/249733/casa-de-pasto-maria-de-perre",
+   "https://bellaciao.pt/restaurante/casa-de-pasto-maria-de-perre/",
+   "https://lifecooler.com/artigo/comer/casa-de-pasto-maria-de-perre/356017"
+  ]
+ },
+ {
+  "id": "adega-sabino-melgaco",
+  "name": "Adega Sabino",
+  "city": "Melgaço",
+  "region": "Viana do Castelo",
+  "type": "regional",
+  "price": 2,
+  "address": "Largo Hermenegildo Solheiro 46, 4960-551 Melgaço",
+  "dishes": [
+   "Bacalhau com broa",
+   "Naco",
+   "Bifes",
+   "Lampreia do Minho (em época)"
+  ],
+  "sources": [
+   "https://discovermelgaco.pt/wp-content/uploads/2023/12/Brochura_LRMm_2026.pdf",
+   "https://extensionembed.wanderlog.com/place/details/2553035",
+   "https://lifecooler.com/artigo/atividades/adega-sabino/456909"
+  ]
+ },
+ {
+  "id": "encanada-ponte-de-lima",
+  "name": "Encanada",
+  "city": "Ponte de Lima",
+  "region": "Viana do Castelo",
+  "type": "regional",
+  "price": 2,
+  "address": "Largo Doutor António Magalhães, Mercado Municipal Loja 8, 4990-110 Ponte de Lima",
+  "dishes": [
+   "Bolinhos de bacalhau",
+   "Rojões",
+   "Lampreia do Lima (em época)"
+  ],
+  "sources": [
+   "https://www.cm-pontedelima.pt/cmpontedelima/uploads/writer_file/document/7651/epocabaixa_2025_2026_restaurantes_aderentes.pdf",
+   "https://wanderlog.com/list/geoCategory/186032/best-cheap-eats-in-ponte-de-lima",
+   "https://lifecooler.com/artigo/comer/restaurante-encanada/331809/"
+  ]
+ },
+ {
+  "id": "bar-monte-aloia-tui",
+  "name": "Bar Monte Aloia",
+  "city": "Tui (Monte Aloia)",
+  "region": "Galiza",
+  "type": "tasca",
+  "price": 1,
+  "address": "Parque Natural Monte Aloia s/n, 36700 Tui",
+  "dishes": [
+   "Menú do día",
+   "Pulpo",
+   "Empanada",
+   "Churrasco"
+  ],
+  "sources": [
+   "https://gastroranking.es/r/bar-monte-aloia_25198/",
+   "https://wanderlog.com/list/geoCategory/200696/where-to-eat-best-restaurants-in-tui"
+  ]
+ }
+]

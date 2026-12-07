@@ -1,0 +1,348 @@
+[
+  {
+    "id": "restaurante-tasc-adentro-viana-do-castelo",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 12,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://os-melhores-restaurantes.pt/viana-do-castelo/restaurantes/29432-restaurante-tasca-dentro.html",
+        "year": 2026,
+        "says": "Reviewer (Jul 2026): half portions are generous and the bill came to 25 € per person. Another (2026): two coffees, a bacalhau dish, clams, bread, a cider and two beers for about 43 € in total. Earlier reviewers: 2024 lunch menu 8,50 € (soup, main, bread, coffee); 2023: 45 € for two with two dishes, two desserts and drinks."
+      },
+      {
+        "url": "https://gastroranking.pt/r/restaurante-tascadentro_77885/",
+        "year": 2026,
+        "says": "Page is for 'TascA'dentro', Largo João Tomás da Costa 23. Google reviews to 31 Oct 2026 praise generous portions. One reviewer (Sep 2026) paid 70 € for a naco with a good wine list and thought it poor value; party size not stated. The page shows no GastroRanking price band."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "A weekday lunch menu costs 8-10 € and a normal à la carte dinner comes to about 22-25 € per person with the half portions most people order. The first pass's 20-35+ € came from a single GastroRanking summary and not from a bill; the only 70 € bill has no party size. Keep in band 2, with lunch cheaper and dinner at the top of the range."
+  },
+  {
+    "id": "taverna-vaca-das-cordas-ponte-de-lima",
+    "guideBand": 1,
+    "verdict": "unsure",
+    "typicalLow": 25,
+    "typicalHigh": 33,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://os-melhores-restaurantes.pt/taverna-vaca-das-cordas-4793.html",
+        "year": 2026,
+        "says": "Reviewer (Mar 2026): water, two soft drinks, soup, bread, alheira and a picanha to share, bill 72 € (party size not stated, probably two). Older reviewers (2022-23): bacalhau à Isabelinha for two 40 €, octopus for two 46 €, a posta for two 40 €. Many reviews up to 15 Sep 2026."
+      },
+      {
+        "url": "https://www.ondevamosjantar.com/taverna-vaca-das-cordas-ponte-de-lima/",
+        "year": 2025,
+        "says": "Blog review (year not shown): 'Preço Médio: 25€ pessoa (com vinho)', tagged 21-30 €, and says the final bill was less than expected."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/2553088",
+        "year": 2026,
+        "says": "Wanderlog summary: 'expect somewhat higher prices compared to other local options'. Address R. Beato Francisco Pacheco 38, Ponte de Lima."
+      },
+      {
+        "url": "https://restaurantguru.com/Taverna-Vaca-das-Cordas-Ponte-de-Lima",
+        "year": 2026,
+        "says": "Search extract only (page blocked): range 20-40 € per person, with Google reviewer entries of 25-30 € and 35-40 €. A Tripadvisor extract says about 25 € per person without starters."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "Band 1 is certainly wrong. The usual dishes are priced for two at 40-46 €, which is 20-23 € each before a starter, drink, dessert and coffee, so a normal meal looks like 25-33 €. I could not open a current menu, so I cannot call it clearly above 25 €; a current carta would settle it."
+  },
+  {
+    "id": "tasquinha-da-portela-melgaco",
+    "guideBand": 1,
+    "verdict": "drop-price",
+    "typicalLow": 28,
+    "typicalHigh": 40,
+    "confidence": "medium",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/melgaco-2/tasquinha-portela",
+        "year": 2025,
+        "says": "Page is for Tasquinha Portela, M1144-1, 4960 Melgaço, tel +351 968 825 682. Reviewer (18 Jan 2025, lunch): 'Preço por pessoa: €30–35'. Another reviewer says the naco is enough for two people not very hungry."
+      },
+      {
+        "url": "https://os-melhores-restaurantes.pt/portela/restaurantes/800-tasquinha-da-portela.html",
+        "year": 2026,
+        "says": "Reviewer 31 Oct 2026: 'O preço, cerca de 50 euros por pessoa, pode ser considerado excessivo'. Reviewers 2021-2023: 25 € per person (2021), T-bone 35 € (2023). One Mar 2024 reviewer says about 20 € per person for cod, picanha and sirloin, and that no menu is handed out."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/2553048/tasquinha-da-portela",
+        "year": 2025,
+        "says": "Same house (Portela 4960-263, same phone 968 825 682), $$. Google reviewer Sep 2025: glass of wine, octopus, cod, cod starters and dessert came to 89 € (party size not stated)."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30000495/tasquinha-da-portela-melgaco",
+        "year": 2025,
+        "says": "Not re-read: the page did not return text to my fetch. First-pass figure 30-40 € per person, left as unverified."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "The pages are about the right house: cardapio and Wanderlog share phone 968 825 682 and the Portela/Paderne address, and Restaurant Guru's 'Tasquinha de Melgaço' is a different place. Two recent reviewer figures (30-35 € in 2025 and about 50 € in Oct 2026) put a normal meal above 25 €; the only low figure is one 20 € review from Mar 2024. Sources are not unanimous, hence medium confidence."
+  },
+  {
+    "id": "4-elementos-lume-galego-tui",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 18,
+    "typicalHigh": 28,
+    "confidence": "medium",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://www.vigopeques.com/restaurante-4-elementos-en-tui-uno-de-los-mejores-menus-del-dia-de-la-zona/",
+        "year": 2026,
+        "says": "Mon-Fri menú ejecutivo 18 €: aperitivo, 3 starters to choose, 3 mains, 3 desserts, bread, one drink and coffee. Open Mon-Sun 13:00-16:00, address Tr.ª Santo Domingo 20, Tui."
+      },
+      {
+        "url": "https://www.paxinasgalegas.es/4-elementos-716445em.html",
+        "year": 2025,
+        "says": "Not re-read by me; first-pass figures quoted as 18 € weekday menu and 20-35+ € à la carte brasa."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "The 18 € weekday menu is a complete meal with drink and coffee, so most visitors, who come at lunch, pay well under 25 €. Grill and seafood à la carte can reach 28 € or more, but that is the exception, not the norm. Keep in band 2; I found no à la carte price list to narrow the top of the range."
+  },
+  {
+    "id": "restaurante-casa-o-frenazo-as-neves",
+    "guideBand": 2,
+    "verdict": "unsure",
+    "typicalLow": 20,
+    "typicalHigh": 30,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://www.paginasamarillas.es/f/as-neves/restaurante-casa-o-frenazo_008055626_000000001.html",
+        "year": 2025,
+        "says": "Directory (owner-supplied, undated): 'Precio medio: 35,00 €' and 'Precio menú del día: 12,00 €'. Calle La Esperanza 9, 'La casa de la lamprea'."
+      },
+      {
+        "url": "https://gastroranking.es/r/o-frenazo_79088/",
+        "year": 2026,
+        "says": "Google reviews to 14 Nov 2026 praise a game menu and 'menú abundante'; no prices on the page. A search extract of another GastroRanking review (Jan 2026) says a very complete menú del día cost 22,5 €."
+      },
+      {
+        "url": "https://rutaculinaria.com/restaurante-en-as-neves-restaurante-casa-o-frenazo-62362",
+        "year": 2025,
+        "says": "Google reviewers (dates not shown): game menu 35 €; 'menú de 10,00 €' (older); starter lamprea rellena 8 €; lamprea portion about 150 € in season; house wine 9 €."
+      },
+      {
+        "url": "https://www.paxinasgalegas.es/o-frenazo-157437em.html",
+        "year": 2025,
+        "says": "Directory bracket 35-50 € (owner-supplied, undated); no reviewers on that page."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "The first pass's cartarestaurantes menu PDF is for a different restaurant: a Málaga-style 'El Frenazo' (Estepona clams, Bilbao-style cod), created in 2020, so its 7-20 € prices do not apply here. The remaining evidence is a mix of a 10-22,5 € menú del día and 26-35 € for a game menu or à la carte, and the 35-50 € directory brackets are owner-set. I cannot say most visitors pay over 25 €; a current carta or a 2025-26 bill would settle it."
+  },
+  {
+    "id": "asador-yambo-ponteareas",
+    "guideBand": 2,
+    "verdict": "unsure",
+    "typicalLow": 20,
+    "typicalHigh": 32,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://www.paxinasgalegas.es/yambo-638637em.html",
+        "year": 2025,
+        "says": "Directory (owner-supplied): price 20-30 €; grill house, bacalao a la brasa the specialty; San Roque s/n, Ponteareas."
+      },
+      {
+        "url": "https://gastroranking.es/r/asador-yambo_290765/",
+        "year": 2026,
+        "says": "Google reviews to 1 Dec 2026 (score 9,8 from 194): group of 14 on a closed-price dinner menu, 'relación calidad-precio muy buena'. No per-person figure."
+      },
+      {
+        "url": "https://es.restaurantguru.com/Yambo-Ponteareas",
+        "year": 2026,
+        "says": "Search extract only (page blocked): reviewer brackets of 20-30 € and 30-40 €. The same search also turned up a directory with house menus from 14 to 30 € and a blog estimating 20-30 € for food alone, 30-60 € with dishes and drinks."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "Every source puts a normal meal right at the 25 € line (20-30 €), and I found no menu with chuletón or fish prices to settle which side most visitors fall on. Nothing supports dropping it for price."
+  },
+  {
+    "id": "casa-de-pasto-maria-de-perre-viana-do-castelo",
+    "guideBand": 2,
+    "verdict": "unsure",
+    "typicalLow": 22,
+    "typicalHigh": 32,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/249733/casa-de-pasto-maria-de-perre",
+        "year": 2025,
+        "says": "Google reviewer Jul 2025: 'portions advertised for one person are enough for two'; table starters (butter, olives, pâté, bread) are charged separately and add 8-10 €. Another (May 2025): two people, fish dish plus soups, 'cheaper than expected with a half bottle of wine'."
+      },
+      {
+        "url": "https://bellaciao.pt/restaurante/casa-de-pasto-maria-de-perre/",
+        "year": 2026,
+        "says": "Blog summary: price level medium; a meal for two with starters, mains, desserts and wine 'pode rondar os 75 euros'."
+      },
+      {
+        "url": "https://hojehacozido.com/de/restaurants/casa-de-pasto-maria-de-perre/",
+        "year": 2025,
+        "says": "Lists 'Portion: €22.00' for the Sunday cozido. This is the price of one dish, not an average per person."
+      },
+      {
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g189185-d2092788-Reviews-Casa_de_Pasto_Maria_de_Perre-Viana_do_Castelo_Viana_do_Castelo_District_Northern_.html",
+        "year": 2025,
+        "says": "Search extract only (page needs JavaScript): reviewers report 22 € per person ('excessive'), 73 € for two with starters, wine and desserts, and 230 € for six with a 48 € bottle. Restaurant Guru extract: range 15-35 € per person."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "The first pass's '22-30 € average' seems to rest in part on the 22 € cozido portion from Hoje Há Cozido, which is a dish price. Real reviewer bills work out to about 25-35 € per person with wine and 22-30 € without it, with portions often shared between two. That straddles the line and I could not find a menu to say which side most visitors are on."
+  },
+  {
+    "id": "bar-monte-aloia-tui",
+    "guideBand": 1,
+    "verdict": "keep-2",
+    "typicalLow": 10,
+    "typicalHigh": 20,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://www.infominho.com/adios-al-querido-bar-del-monte-aloia-53011.html",
+        "year": 2024,
+        "says": "InfoMiño, 'Adiós al querido bar del Monte Aloia': the family that ran the bar at the park's summit leaves; a later note says the holder left voluntarily and the concession did not expire. The same event as the Faro de Vigo item the first pass cited (that page returned HTTP 406, so I could not read it)."
+      },
+      {
+        "url": "https://gastroranking.es/r/bar-monte-aloia_25198/",
+        "year": 2026,
+        "says": "Page for Parque Natural Monte Aloia, tel 638 89 24 56, Google 9/10 from 985 reviews. Google reviews dated Jun-Sep 2026: 'menú del día de buena calidad y buen precio… en un parque natural' (Aug 2026), 'chuletón de cachena y bacalao a la brasa para compartir', 'cerveza y Coca-Cola y nos sirvió una tapa'. GastroRanking's 30-45 € figure ignored."
+      },
+      {
+        "url": "https://www.todobares.com/bar/bar-monte-aloia-tui/",
+        "year": 2026,
+        "says": "Listed as open now, Mon and Wed-Sun 11:00-22:00 (Sun 21:00), closed Tuesday; Parque Natural Monte Aloia s/n. TodoBares price bracket 0-30 €."
+      },
+      {
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g1064053-d3606771-Reviews-Bar_Monte_Aloia-Tui_Province_of_Pontevedra_Galicia.html",
+        "year": 2025,
+        "says": "Search extract only (page needs JavaScript): a Mar 2025 review mentions a daily menu at 12 € and that it is open again Tue-Sun 12-20h; the listing header says CLOSED."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "The Faro de Vigo item is about the park bar, so the closure is real for the family that ran it until 15 Jan 2024, but the park premises seem to have reopened under someone else: Google reviews from 2026 describe a working menú del día, tapas and a chuletón. I could not name the new operator or find a dated announcement. Prices look like about 12 € for the menu and 15-20 € à la carte, but the entry's dishes (pulpo, empanada, churrasco) may be the old family's and should be re-checked."
+  },
+  {
+    "id": "restaurante-os-tres-pipos-tondela",
+    "guideBand": 2,
+    "verdict": "drop-price",
+    "typicalLow": 28,
+    "typicalHigh": 38,
+    "confidence": "medium",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://www.3pipos.pt/menu-especial-de-natal-e-ano-novo",
+        "year": 2026,
+        "says": "Own site, Christmas 2026 take-away list: mains for 2 people: bacalhau com broa 46 €, polvo à lagareiro 55 €, cabrito 50 €, vitela à moda de Lafões 44 €, bochechinha 44 €. That is 22-27,50 € per person for the main alone."
+      },
+      {
+        "url": "https://www.continuandoaprocura.com/restaurante-3-pipos/",
+        "year": 2025,
+        "says": "Blog, 31 Aug 2025: couvert, two mains (bochechinha and lagarada de bacalhau), one dessert, wine and two coffees came to 69,70 € for two."
+      },
+      {
+        "url": "https://bellaciao.pt/restaurante/os-tres-pipos/",
+        "year": 2026,
+        "says": "Aggregator text: price 'a rondar os 40 euros por pessoa'. The same page calls the restaurant permanently closed, which is wrong: 3pipos.pt is taking Christmas 2026 orders."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "A main alone costs about 22-27 € per person on the house's own list, and the blog's full meal for two came to about 35 € each with wine, roughly 28-30 € without it. Add couvert, dessert and coffee and a normal meal lands near 30-38 €. I could not open the Michelin article, and older figures of 19-25 € (JN, a 2015 blog) are undated or old, so I leave them out."
+  },
+  {
+    "id": "tasquinha-de-lafoes-vouzela",
+    "guideBand": 1,
+    "verdict": "keep-2",
+    "typicalLow": 20,
+    "typicalHigh": 27,
+    "confidence": "medium",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/vouzela/tasquinha-de-lafoes",
+        "year": 2026,
+        "says": "Two reviewers (21 Aug and 15 Aug 2026), both lunch: 'Preço por pessoa: €20–25', recommending entradas à Tasquinha and posta de vitela."
+      },
+      {
+        "url": "https://os-melhores-restaurantes.pt/vouzela/restaurantes/6478-tasquinha-de-lafoes.html",
+        "year": 2024,
+        "says": "Reviewer, after Nov 2023: group of 8, 'pagámos cerca de 27€/pessoa', wine medium to high. Another (2021): about 20 € per person."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/3214810",
+        "year": 2025,
+        "says": "Google reviewer Jul 2025: charged 17,50 € for a dish quoted at 10 €, port 6 € not 4 €, potatoes 6,50 € extra. Reviewer 2022: one cod main shared by two, a bottle of wine and dessert, 'very reasonably priced'."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Real reviewer figures are 20-25 € at lunch and 27 € for a group with wine, clearly not 30-45 € (the GastroRanking figure I set aside). It is over 12 € so band 1 is wrong. The July 2025 review warns that side dishes and drinks cost extra, so a careless order can push a bill past 25 €."
+  },
+  {
+    "id": "adega-tipica-da-pena-sao-pedro-do-sul",
+    "guideBand": 2,
+    "verdict": "unsure",
+    "typicalLow": 22,
+    "typicalHigh": 28,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://www.thefork.pt/restaurante/adega-tipica-da-pena-r843749/menu",
+        "year": 2025,
+        "says": "Search extract only (page needs JavaScript): TheFork average about 25 € excluding drinks; grilled cabrito 24,50 €; roast cabrito or veal for at least 4 people 18,50 €. First pass lists mains 14-26,50 € and desserts 3,80-4,70 €."
+      },
+      {
+        "url": "https://www.tripadvisor.pt/ShowUserReviews-g1466995-d6813355-r818717161-Restaurante_Adega_Tipica_Da_Pena-Sao_Pedro_do_Sul_Viseu_District_Northern_Portu.html",
+        "year": 2025,
+        "says": "Search extract only: a reviewer reports almost 50 € per person after wine, the cheapest bottle 11 €. The restaurant's own price page (adegatipicadapenarestaurante.com/precarios) is suspended and could not be read."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "With pork at about 14 €, cozido 16,50 € and veal 19 €, a main plus dessert, drink and coffee is 22-27 €, but TheFork's 25 € average excludes drinks and one reviewer paid far more with wine. I could not open a menu myself, so this stays on the line, with evidence neither for dropping nor for a clear keep."
+  },
+  {
+    "id": "tasquinha-do-amado-cinfaes",
+    "guideBand": 2,
+    "verdict": "unsure",
+    "typicalLow": 25,
+    "typicalHigh": 32,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://os-melhores-restaurantes.pt/cinfaes/restaurantes/6034-tasquinha-do-amado.html",
+        "year": 2023,
+        "says": "2023 reviewers: about 40 € per person (5 diners ordering for 4, no desserts); 60 € for two, tap water 2,50 €; 'preço acima da média, duas pessoas sem entradas nem sobremesas quase 50 €', steak and bacalhau 15 € on old menus now 18,50 €; one dish 19,50 €. A 2020 reviewer: about 22 € per person."
+      },
+      {
+        "url": "https://os-melhores-restaurantes.pt/cinfaes/restaurantes/6034-tasquinha-do-amado.html",
+        "year": 2026,
+        "says": "Reviews to 19 Oct 2026 with no per-person figure: 'o valor, um pouco acima da média, justifica-se' (Sep 2026); 'o preço da carne é um pouco alto' (Aug 2026)."
+      },
+      {
+        "url": "https://restaurantguru.com/Tasquinha-do-Amado-Cinfaes",
+        "year": 2026,
+        "says": "Search extract only (page blocked): range 25-50 € per person, with reviewer entries of 20-25 € and 25-30 €. JN column extract: average 24 € (undated)."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "The best figures I have are two to four years old and suggest 25-30 € per person without wine (more with it), and 2026 reviewers say it is above average without giving numbers. Dig-In's 22,50 € per person is a model estimate. I could not settle it; a 2025-26 menu or two recent bills would."
+  }
+]

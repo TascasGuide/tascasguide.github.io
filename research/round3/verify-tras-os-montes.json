@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Curva 24",
+    "city": "Vila Real",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-entre-petiscos-e-especialidades-ha-um-percurso-perfeito-a-fazer-no-curva-24-em-vila-real/18094050",
+      "says": "JN/Evasões, 11 de junho, 2026: \"Está-se muito bem e come-se ainda melhor no Curva 24, em Vila Real.\" Horário: \"Das 12h às 14h30 e das 19h às 23h, de terça a sábado; até às 14h30 ao domingo\". cardapio.menu (última atualização 27.11.2026) mostra avaliações datadas de out. 2026."
+    },
+    "priceLow": 12,
+    "priceHigh": 18,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-entre-petiscos-e-especialidades-ha-um-percurso-perfeito-a-fazer-no-curva-24-em-vila-real/18094050",
+        "year": 2026,
+        "says": "Preço médio: 13 euros (crítico fala de petiscos, bifinhos de presunto com arroz de feijão, bacalhau à Curva)"
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Curva 24, Rua Dom Manuel Vieira de Matos, Torreslar, Vila Real, 5000-253 (amenity=restaurant, name Curva 24)",
+    "fixes": {
+      "address": "Avenida da Europa, Edifício Tulipa II, Lote 31, Entrada A, r/c esq., Loja 1, 5000-557 Vila Real"
+    },
+    "rating": 4.5,
+    "reviews": 414,
+    "ratingSource": "https://wanderlog.com/place/details/2994249/curva-24",
+    "comment": "Address and point agree: the point is the OSM node 'Curva 24' inside Edifício Tulipa II (OSM places that building at 41.29843,-7.73198 on Avenida da Europa; Nominatim names the side street Rua Dom Manuel Vieira de Matos only because it is a corner). Only the street name was missing from the address. Restaurant Guru's 15–25 € figure could not be reproduced (no RG page surfaced, JN's 13 € is the only euro figure I opened), so priceHigh 18 is the proposer's reading."
+  },
+  {
+    "name": "Adega Regional Passos Perdidos",
+    "city": "Vila Real (Vilarinho de Samardã)",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-um-passo-de-vila-real-sabores-autenticos-e-receitas-fundadoras-sao-revelados-nos-passos-perdidos/18064244",
+      "says": "JN/Evasões, 20 de março, 2026: \"O restaurante Adega Regional Passos Perdidos, em Vilarinho de Samardã, junto a Vila Real...\"; \"Das 12h às 14h30 e das 19h às 22h30, de terça a sábado. até às 14h30 ao domingo\"."
+    },
+    "priceLow": 16,
+    "priceHigh": 22,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-um-passo-de-vila-real-sabores-autenticos-e-receitas-fundadoras-sao-revelados-nos-passos-perdidos/18064244",
+        "year": 2026,
+        "says": "Preço médio: 18 euros"
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Adega Regional Passos Perdidos, Rua da Coutada, Benagouro, Adoufe e Vilarinho de Samardã, Vila Real, 5000-781 (amenity=restaurant)",
+    "fixes": {
+      "note": "Adega rústica em Vilarinho de Samardã, a poucos km de Vila Real. Cozinha transmontana: enchidos na grelha, rojões, vitela com arroz de castanhas e bacalhau com broa."
+    },
+    "rating": 4.6,
+    "reviews": 521,
+    "ratingSource": "https://wanderlog.com/place/details/2729218/adega-regional-passos-perdidos",
+    "comment": "Exists, open (JN Mar 2026), point is the house itself, all four dishes are in the JN article. Fix: the 'perto da N2' claim is not in any source I opened, so drop nearRoad N2 unless checked on a map. Price rests on JN's 18 € alone (Restaurant Guru 20–25 € not reproducible; a Lifecooler snippet showed 'Preço Médio: 25.00', undated and unlabelled), so keep the proposed 16–22 but treat it as thin."
+  },
+  {
+    "name": "O Refúgio da Campeã",
+    "city": "Vila Real (Campeã)",
+    "verdict": "reject",
+    "rejectReason": "no-price-evidence",
+    "open2026": {
+      "url": "https://www.appoki.net/en/artista/concertinas-capitaes-do-marao/",
+      "says": "\"In June 2026, they performed at the Santo António festival at Café Restaurante o Refúgio da Campeã.\" (only a concert listing)"
+    },
+    "priceEvidence": [],
+    "coordsOk": true,
+    "reverseGeocode": "O Refúgio da Campeã, 6, Rua da Estrada Nacional (Trás do Vale), Campeã, Vila Real, 5000-071 (amenity=restaurant)",
+    "comment": "The house exists in OSM at the proposed point and was active in June 2026 (concert listing), but I found no menu, no dated review and no euro figure anywhere: dourovinhateiro.com's page is OSM-derived with 'Ainda sem avaliações', Restaurant Guru returned 403 and several searches surfaced no RG, Tripadvisor, Wanderlog or Facebook page for it. The proposer's 10–20 € came from a search extract I could not reproduce; also a café-restaurant, so the 'type' and dishes are unsourced."
+  },
+  {
+    "name": "Restaurante Gato Preto",
+    "city": "Peso da Régua",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-carne-e-pura-e-garantida-seducao-no-gato-preto-em-peso-da-regua/18109037",
+      "says": "JN/Evasões, 23 de julho, 2026: \"O restaurante Gato Preto, na Régua, conta com mais de 30 anos de existência... sem qualquer preocupação de estatuto\"; \"Das 12h às 15h e das 19h às 22h, de quarta a domingo; até às 15h à segunda\"."
+    },
+    "priceLow": 12,
+    "priceHigh": 18,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-carne-e-pura-e-garantida-seducao-no-gato-preto-em-peso-da-regua/18109037",
+        "year": 2026,
+        "says": "Preço médio: 17€"
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Gato Preto, Avenida de João Franco, Peso da Régua e Godim, Peso da Régua, 5050-282 (amenity=restaurant); Nominatim name search gives the same point 41.16136,-7.79070",
+    "fixes": {
+      "address": "Avenida João Franco, 5050-282 Peso da Régua",
+      "note": "Casa clássica da Régua com mais de 30 anos, sem preocupação de estatuto. Pernil assado, alheira frita com ovo, bacalhau à Narcisa e misto de porco."
+    },
+    "rating": 4.2,
+    "reviews": 882,
+    "ratingSource": "https://wanderlog.com/place/details/2727874/restaurante-gato-preto",
+    "comment": "Dishes all in the JN piece. Fixes: 'junto ao cais' is in no source I opened, remove it; postal code 5050-226 is unsourced (OSM has the house at 5050-282, JN gives only the avenue). Price: JN 17 € is the only dated euro figure; Restaurant Guru 10–15 € not reproducible, Lifecooler snippet 'Preço Médio 13.00' undated."
+  },
+  {
+    "name": "Tio Manel",
+    "city": "Peso da Régua",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://wanderlog.com/place/details/2038612/tio-manel",
+      "says": "Wanderlog, Google reviews dated Oct 10, 2026, Sep 19, 2026, Sep 16, 2026 (\"You can't make a reservation, but worth the wait if they are busy... good value\"); cardapio.menu reviews 22.10.2026 and 18.10.2026."
+    },
+    "priceLow": 12,
+    "priceHigh": 20,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/peso-da-regua/churrasqueira-tio-manel",
+        "year": 2026,
+        "says": "Reviews dated 02.09.2026 and 02.10.2026: \"Preço por pessoa: €10–15\" (lunch and dinner); page last updated 17.01.2026. Review dates there may be import dates."
+      },
+      {
+        "url": "https://restaurantguru.com/Churrasqueira-Tio-Manel-Peso-da-Regua",
+        "year": 2026,
+        "says": "Search extract only (page returns 503 to curl): average bill about €10–20, individual reviews €15–20 for lunch, €20–25 for dinner."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Tio Manel, Rua da Ferreirinha, Olival Basto, Peso da Régua e Godim, 5050-223 (amenity=restaurant)",
+    "fixes": {
+      "priceHigh": 20,
+      "dishes": [
+        "Posta de vitela na grelha",
+        "Bacalhau na grelha",
+        "Bitoque",
+        "Bolo de laranja húmido"
+      ]
+    },
+    "rating": 4.6,
+    "reviews": 1399,
+    "ratingSource": "https://wanderlog.com/place/details/2038612/tio-manel",
+    "comment": "The 24–25 € upper end is not supported: cardapio shows 10–15 € per person and the RG extract averages 10–20 €, with the 20–25 € mentions being dinners; keep 12–20 (band 2). 'Alheira com ovo estrelado' and 'batata a murro' appear in none of the pages I read; Time Out (Aug 2024) names posta de vitela, costeletas, bitoques and the bolo de laranja húmido, Wanderlog names grilled cod and bitoque, so use the fixed dishes."
+  },
+  {
+    "name": "Restaurante O Lavrador",
+    "city": "Chaves",
+    "verdict": "unsure",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://os-melhores-restaurantes.pt/chaves/restaurantes/4471-o-lavrador.html",
+      "says": "Aggregated Google review dated 31/10/2026: \"O nosso restaurante de eleição em Chaves! ... Desta vez, deliciámo-nos com o churrasco de vitela e a vitela no forno\"; Wanderlog Google reviews Sep 20 and Oct 7, 2026. The same directory page nonetheless carries a 'Temporariamente encerrado' label."
+    },
+    "priceLow": 15,
+    "priceHigh": 20,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://www.pai.pt/paginas/46566-restaurante-regional-o-lavrador",
+        "year": "undated",
+        "says": "Preços das Refeições: 10€ a 25€ (undated directory)"
+      },
+      {
+        "url": "https://os-melhores-restaurantes.pt/chaves/restaurantes/4471-o-lavrador.html",
+        "year": 2023,
+        "says": "Google review 16/10/2023 (translated): 4 pessoas com bebida, pão e sobremesas ... 54€; one review 2020: \"O preço rondou os 15€ por pessoa\"; 2020: bacalhau Narcisa \"para dois custa 18,50€\"; a 04/04/2024 review calls the prices \"caro\" with no figure."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Restaurante O Lavrador, Rua de Dom Afonso III, Madalena e Samaiões, Chaves, 5400-027 (amenity=restaurant)",
+    "rating": 4.4,
+    "reviews": 1440,
+    "ratingSource": "https://wanderlog.com/place/details/1099975/o-lavrador",
+    "comment": "No euro figure from 2024–2026: the 10–25 € on pai.pt is undated, own site has no prices, the Restaurant Guru figures (20–25 and 10–15) are search extracts only, and the freshest concrete numbers I opened are 2023 (about 13.50 € per head for four with drinks and dessert) and 2020. Dishes are shared (one dose feeds two) and the site's dish list supports the proposed dishes, 86 seats and private car park are on its own site. If the editor accepts the undated/older figures, 12–20 € band 2 is the honest range, not 24; resolve the 'Temporariamente encerrado' flag first."
+  },
+  {
+    "name": "Restaurante Típico D. Roberto",
+    "city": "Bragança (Gimonde)",
+    "verdict": "reject",
+    "rejectReason": "not-a-fit",
+    "open2026": {
+      "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-ha-fumeiro-verdadeiro-no-d-roberto-em-braganca/18134796",
+      "says": "JN/Evasões, 8 de outubro, 2026: \"O restaurante D. Roberto, em Gimonde, Bragança, é uma joia da restauração genuinamente transmontana... fundado em 1935\"; \"Das 9h às 22h30, todos os dias\"; \"Preço médio: 22€\"."
+    },
+    "priceLow": 22,
+    "priceHigh": 29,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-ha-fumeiro-verdadeiro-no-d-roberto-em-braganca/18134796",
+        "year": 2026,
+        "says": "Preço médio: 22€"
+      },
+      {
+        "url": "https://amontesinho.pt/restaurante-tipico-dom-roberto/ementa-restaurante-d-roberto/",
+        "year": 2026,
+        "says": "Ementa (site 2026, undated menu): Posta à D. Roberto 18€, Cordeiro Bragançano DOP assado 17,50€, Javali assado na brasa 16€, Bife c/ presunto 14€; Sopa 3€, sobremesas 5€, Água/Coca-cola/cerveja 2€, Café 1€."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "D. Roberto, Rua do Cabo, Gimonde, Bragança, 5300-553 (amenity=restaurant)",
+    "rating": 4.0,
+    "reviews": 844,
+    "ratingSource": "https://wanderlog.com/place/details/2564715/restaurante-típico-d-roberto",
+    "comment": "It is the restaurant of 'Grupo A.Montesinho' (footer of amontesinho.pt), a tourism group whose site sells 'Casas & Eco-Resort', apartments, camping, events at Quinta das Covas and a pork-breeding museum, with 50+ person group service and awards on the wall: a group-owned destination restaurant, not a local tasca. Price also straddles 25 €: a typical main is 16–18 €, plus soup 3 or dessert 5, drink 2 and coffee 1 gives about 22–26 € (24 € only with soup and no dessert), and JN's average is 22 €."
+  },
+  {
+    "name": "Tasquinha do Matias",
+    "city": "Tarouca (Gouviães)",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-comida-de-forno-e-pote-na-tasquinha-do-matias-em-tarouca/18106084",
+      "says": "JN/Evasões, 14 de julho, 2026: \"A Tasquinha do Matias, em Ucanha, concelho de Tarouca, é o reduto gastronómico a que todos vamos em alegre romaria\"; \"Das 12h às 14h30 e das 19h às 21h30. Encerra segunda e jantar de domingo, terça e quarta.\""
+    },
+    "priceLow": 15,
+    "priceHigh": 22,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-comida-de-forno-e-pote-na-tasquinha-do-matias-em-tarouca/18106084",
+        "year": 2026,
+        "says": "Preço médio: 17€"
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Tasquinha do Matias, Rua da Ponte, Gouviães, Tarouca, Viseu (amenity=restaurant)",
+    "fixes": {
+      "note": "Tasquinha junto à Ponte da Ucanha, a casa dos milhos no pote, servidos em pote de ferro de três pés. Reserva obrigatória: telefonar antes de ir.",
+      "dishes": [
+        "Milhos no pote",
+        "Marrã assada no forno",
+        "Cozido à portuguesa",
+        "Iscas fritas com cebolada"
+      ]
+    },
+    "rating": 4.5,
+    "reviews": 1406,
+    "ratingSource": "https://wanderlog.com/place/details/2552881",
+    "comment": "All four dishes are in the JN article; casadosino.pt/guia/onde-comer says \"Reserva obrigatória. Não aparecer sem telefonar\", so bookAhead is supported. JN names the village Ucanha, OSM/Wanderlog give Gouviães: keep Gouviães in the address and consider 'Tarouca (Ucanha)'. Price rests on JN's 17 € only (RG 17–25 not reproducible; Wanderlog just says 'great prices'), and the 22 upper end is the proposer's reading; the house also has a 'chef' in the article but is a plain tasquinha, so I judge it a fit. I added the Google 4.5 / 1406 that the proposer left out."
+  }
+]

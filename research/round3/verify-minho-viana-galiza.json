@@ -1,0 +1,218 @@
+[
+  {
+    "name": "O Tasco",
+    "city": "Ponte da Barca",
+    "verdict": "reject",
+    "rejectReason": "no-price-evidence",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/o-tasco-7_81640/",
+      "says": "Google reviews shown on GastroRanking dated 03 Novembro 2026 ('Restaurante típico português rural...') and 27 Outubro 2026; also 16/09/2026: 'Caro para o que oferece'."
+    },
+    "priceEvidence": [],
+    "coordsOk": true,
+    "reverseGeocode": "O Tasco, Rua Estrada Vila Virides, São Mamede, Cuide de Vila Verde, Ponte da Barca, 4980-798 (OSM POI named O Tasco at exactly the proposed point)",
+    "comment": "Open and real, but the only price evidence is a Restaurant Guru extract that I could not open (blocked) and no euro figure appears on the GastroRanking, Porto e Norte or Facebook pages I opened; a 16/09/2026 reviewer calls it dear, and a search-engine summary hinting at a 25 € bacalhau could not be found on any page, so it is not used. Address is also inconsistent (Porto e Norte says EN 3, OSM postcode 4980-798 vs proposed 4980-356); 'cabidela' is not in any source I saw."
+  },
+  {
+    "name": "Adega do Lagar",
+    "city": "Vila Nova de Cerveira (Covas)",
+    "verdict": "unsure",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/cafe-restaurante-adega-do-lagar_68830/",
+      "says": "Google reviews dated 21 Agosto 2026 ('Doses generosas'), 10 Agosto 2026 ('grelha a carvão... preços fantásticos. Reserve com antecedência') and 14 Junho 2026 ('Estacionamento disponível para carros e motos')."
+    },
+    "priceLow": 10,
+    "priceHigh": 15,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://bussola-pt.com/303770/cafe-restaurante-adega-do-lagar",
+        "year": 2018,
+        "says": "Review dated 06/14/2018: 'Hemos comido un plato del día por 13 euros' (entrecosto + leite creme)."
+      },
+      {
+        "url": "https://bussola-pt.com/303770/cafe-restaurante-adega-do-lagar",
+        "year": 2020,
+        "says": "Review dated 06/14/2020: 'El cocido todos los jueves... Con cafe, vino de la casa y postre casero 7.5€' (import dates, undated visit)."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Restaurante Adega do Lagar, EN 301, Ponte, Covas, Vila Nova de Cerveira, 4920-041 (OSM POI, same as proposed point)",
+    "fixes": {
+      "dishes": [
+        "Carnes na grelha a carvão",
+        "pratos de tacho",
+        "cozido à portuguesa (quintas-feiras)"
+      ],
+      "note": "Adega de aldeia em Covas, num antigo lagar de azeite, com grelha a carvão e pratos de tacho. Estacionamento para carros e motas."
+    },
+    "rating": 4.5,
+    "reviews": 275,
+    "ratingSource": "https://www.sluurpy.com/pt/vila-nova-de-cerveira/restaurant/2208767/ad%C3%A9ga-do-lagar",
+    "comment": "Genuine, open, traditional and cheap-sounding, but the only euro figures I could open are from 2018 and 2020 (no 2024–2026 figure; Restaurant Guru would not open). Sluurpy labels 4.5 / 275 as Google's but the page was updated 05/06/2025 and GastroRanking now shows 358 Google reviews, so the count is stale; 'picanha' appears in no source I saw."
+  },
+  {
+    "name": "Churrasqueira Do Mercado",
+    "city": "Caminha (Vila Praia de Âncora)",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://os-melhores-restaurantes.pt/vila-praia-de-ancora/restaurantes/11371-churrasqueira-do-mercado.html",
+      "says": "Reviews dated 14/10/2026 ('escondido em uma rua lateral perto do mercado municipal... provavelmente mais frequentado por moradores locais... valeu muito a pena o preço') and 15/08/2026; GastroRanking shows Google review 22 Novembro 2026."
+    },
+    "priceLow": 9,
+    "priceHigh": 14,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://os-melhores-restaurantes.pt/vila-praia-de-ancora/restaurantes/11371-churrasqueira-do-mercado.html",
+        "year": 2024,
+        "says": "Review 16/02/2024: 'Pagámos 20€ por 2 porções de frango, 2 cervejas, 2 cafés e 1 sobremesa.'"
+      },
+      {
+        "url": "https://os-melhores-restaurantes.pt/vila-praia-de-ancora/restaurantes/11371-churrasqueira-do-mercado.html",
+        "year": 2023,
+        "says": "Review 23/07/2023: 'frango, costela e chouriço crioulo com batata e arroz... Preço 10€ por pessoa'; 30/07/2023: 57 € for 6 people with drinks, dessert and coffee (café 0,85 €)."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Churrasqueira do Mercado, Rua 5 de Outubro, Vila Praia de Âncora, Caminha, 4910-456 (OSM POI, same as proposed point)",
+    "fixes": {
+      "priceLow": 9,
+      "priceHigh": 14,
+      "dishes": [
+        "Frango no churrasco",
+        "grelhado misto",
+        "picanha",
+        "bife de novilho"
+      ],
+      "note": "Churrasqueira de bairro perto do mercado municipal de Vila Praia de Âncora: frango e grelhados na brasa, doses fartas, casa de locais. Cozinha fecha cedo, por volta das 14h."
+    },
+    "rating": 4.3,
+    "reviews": 880,
+    "ratingSource": "https://wanderlog.com/place/details/3602764/churrasqueira-do-mercado",
+    "comment": "Passes with only one 2024 euro figure (about 10 € per person) backed by 2023 and 2020 ones; no 2025–2026 figure, so band 1 should be treated as medium confidence and the 'grelhado misto' for two is around 22–25 € per older reviews. Sluurpy's 4.3 / 602 Google figure is from 05/06/2025; Wanderlog (also © 2025) labels 4.3 'From Google' with 880 reviews, so I give that. Sluurpy lists postcode 4910-386, OSM 4910-456."
+  },
+  {
+    "name": "O Vidoeiro",
+    "city": "Melgaço (Lamas de Mouro)",
+    "verdict": "reject",
+    "rejectReason": "too-dear",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/o-vidoeiro_38743/",
+      "says": "Google reviews dated 22 Agosto 2026 ('Acabamos de almoçar neste restaurante...') and 17 Junho 2026 ('Aconselho o bacalhau à Vidoeiro')."
+    },
+    "priceLow": 15,
+    "priceHigh": 27,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://qrvidoeiro.pt/pt.html",
+        "year": 2026,
+        "says": "Ementa (undated, no year on page): Sopa do Dia 2,50€; Bitoque 10,50€; Fêveras de Porco 10,50€; Alheira 10,50€; Filetes de Pescada 15,00€; Bife Misto 15,50€; Posta de Salmão 18,00€; Naco de Vitela 22,00€; Bacalhau à Vidoeiro (1 pessoa) 22,00€; (2 pessoas) 42,00€. No desserts, drinks or coffee listed."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "EM 202, Lamas de Mouro, Castro Laboreiro e Lamas de Mouro, Melgaço, 4960-170 (house not in OSM; street level only, approx stays true)",
+    "comment": "Menu has cheap mains (10.50 € bitoque, fêveras, alheira) but the dish reviewers recommend, bacalhau à Vidoeiro, is 22 € alone, so with soup, a drink and coffee a normal meal is about 27 €, and 15–21 € for the cheaper mains: it straddles 25 €. The menu page carries no date, and I found no dated per-person figure (a search summary of Tripadvisor said 16–20 € but I could not open it)."
+  },
+  {
+    "name": "Café Bar Cubano",
+    "city": "Lobios",
+    "verdict": "accept",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.es/r/cafe-bar-cubano_190129/",
+      "says": "Google reviews dated 09 Noviembre 2026 ('Comi un plato combinado...'), 17 y 15 y 11 Octubre 2026; Sluurpy page updated 13/06/2026 'ABIERTO AHORA'."
+    },
+    "priceLow": 13,
+    "priceHigh": 16,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.es/r/cafe-bar-cubano_190129/",
+        "year": 2026,
+        "says": "Google review by Filipe Fernandes, 08 Octubre 2026: '14 € por un menú completo que incluye entrante, plato principal, bebida, postre y café.'"
+      },
+      {
+        "url": "https://www.sluurpy.es/lobios/restaurant/1942797/caf%C3%A9-bar-cubano",
+        "year": 2023,
+        "says": "Review 2023-08-12: 'Tienen un menú de 12€ y 13€ en fin de semana muy completo.'"
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Café Bar Cubano, OU-312, Cruces, Zapateiros, Lobios, Ourense, 32870 (OSM POI at the proposed point; Nominatim es search gives 41.89979,-8.08347)",
+    "rating": 4.2,
+    "reviews": 634,
+    "ratingSource": "https://www.sluurpy.es/lobios/restaurant/1942797/caf%C3%A9-bar-cubano",
+    "comment": "Small family bar with a daily menú (traditional food, local clientele per reviews), 14 € all-in in October 2026, 12–13 € in 2023. Sluurpy labels 4.2 / 634 as Google (updated 13/06/2026); GastroRanking now shows 789 Google reviews at 8.6/10. Dishes croquetas, carne al caldeiro, mejillones are in Oct 2026 Google reviews; Lobios sits on the OU-312 'Estrada de Portugal' (street name), but I did not measure the distance to the border."
+  },
+  {
+    "name": "Os Foxos",
+    "city": "Salvaterra de Miño",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.es/r/os-foxos-2_192993/",
+      "says": "Google review dated 06 Noviembre 2026 by Amanda Nobre ('Buen precio y calidad...' and a 17-person celebration)."
+    },
+    "priceLow": 14,
+    "priceHigh": 22,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.es/r/os-foxos-2_192993/",
+        "year": 2026,
+        "says": "Google review 06 Noviembre 2026: 'tabla de quesos y jamón, plato del día, postre y café para 3 personas. Media botella de vino y refrescos por 42 €.'"
+      },
+      {
+        "url": "https://www.osfoxos.es/nuestra-carta.html",
+        "year": 2026,
+        "says": "Carta (undated): Churrasco de cerdo 13,90€, Churrasco mixto 15,00€, Pescada del pincho 14,90€, Empanada casera 4,50€, Flan de huevo casero 4,10€; menú del día mentioned but no price shown."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Os Foxos, Cantarrán, Lourido, Salvaterra de Miño, Pontevedra, 36455 (OSM POI at the proposed point; the house's own address is Cantalarana, Fornelos)",
+    "fixes": {
+      "priceHigh": 22,
+      "note": "Asador galego de aldeia perto de Monção: churrasco na brasa, empanada caseira e menú del día. Também faz banquetes, com espaço para grupos."
+    },
+    "rating": 4.3,
+    "reviews": 417,
+    "ratingSource": "https://www.sluurpy.es/salvaterra-de-mi%C3%B1o/restaurant/1938527/os-foxos",
+    "comment": "Real and open; a churrasco mixto (15 €) with dessert, drink and coffee comes to about 22 €, so raise priceHigh from 19 to 22 (still under 25 €); the 42 €/3 review includes shared tabla and wine. It is partly an event venue (playground, weddings), so fit is medium; Sluurpy labels 4.3 / 417 as Google (page dated 05/06/2025; GastroRanking now shows 494). 'Mesmo junto à fronteira' is not supported by any page I opened; the house is in Salvaterra de Miño on the Galician bank, and the distance to the border was not measured, so the fixed note says only 'perto de Monção'."
+  },
+  {
+    "name": "Casa Zapatillas",
+    "city": "Verín",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.es/r/restaurante-casa-zapatillas_24354/",
+      "says": "Google review 22 Mayo 2026 by Santi ('tienen menú del día a 14 euros con bebida dos platos y postre'); Tripadvisor reviews 26 and 25 Junio 2026 shown on the same page."
+    },
+    "priceLow": 14,
+    "priceHigh": 18,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.es/r/restaurante-casa-zapatillas_24354/",
+        "year": 2026,
+        "says": "Google review 22 Mayo 2026: 'menú del día a 14 euros con bebida dos platos y postre (caseros) o café... lentejas y trucha y de postre arroz con leche.'"
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Casa Zapatillas, 34, Avenida Luis Espada, Verín, Ourense, 32600 (OSM POI at the proposed point)",
+    "fixes": {
+      "dishes": [
+        "Menú del día",
+        "croquetas",
+        "jarrete asado",
+        "flan de queso"
+      ],
+      "note": "Casa familiar de Verín aberta em 1967, com menú del día caseiro a 14 € (dois pratos, sobremesa, bebida e café) e jarrete asado como especialidade."
+    },
+    "comment": "Family restaurant open since 1967 (own site), menú del día 14 € in May 2026 from one Google review only, so single recent figure; I found no source for 'estacionamento gratuito em frente' so it is dropped from the note. Distance from Verín to the Portuguese border was not measured here; Verín is the Galician town on the Chaves side. Google rating: only GastroRanking's 8.6/10 from 1244 reviews, no 5-star figure, so rating left out."
+  }
+]

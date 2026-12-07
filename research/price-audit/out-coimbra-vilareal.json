@@ -1,0 +1,792 @@
+[
+ {
+  "id": "a-gruta-coimbra",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 8,
+  "typicalHigh": 12,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/coimbra-1/a-gruta-7",
+    "year": 2026,
+    "says": "cardapio.menu (address R. Cap. Luís Gonzaga 42, Coimbra): review dated 09.07.2026 on the page praises a menu 'por cerca de 8,5 €' with drink, soup, couvert, main course and coffee. (cardapio dates may be import dates.)"
+   },
+   {
+    "url": "https://restaurantguru.com/Restaurante-A-Gruta-Coimbra-2",
+    "year": null,
+    "says": "Restaurant Guru listing (seen as a search-result summary; the page itself was later blocked): same address, price range per person €10–15, rating 4.2 from 207 reviews."
+   },
+   {
+    "url": "https://www.restaurantji.com/pt/coimbra/restaurante-a-gruta-/comments/",
+    "year": null,
+    "says": "Reviewers call it homemade, affordable food; no euro figures (first-pass entry, not re-opened: site returns 403 to scripts)."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Right house (R. Cap. Luís Gonzaga 42). A full menu at about 8,5 € and a 10–15 € range support band 1. The 11 € prato do dia in the guide is consistent but was not itself confirmed."
+ },
+ {
+  "id": "a-gondola-coimbra",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 6,
+  "typicalHigh": 10,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Restaurante-Gondola-Coimbra",
+    "year": null,
+    "says": "Restaurant Guru listing 'Restaurante Gôndola', R. Infante Dom Henrique 418, Coimbra (seen as a search-result summary; page later blocked): price range per person €5–10; a Portuguese-language Restaurant Guru page praises its cozido à portuguesa."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Only one indication (Restaurant Guru range, undated). The guide gives no address, so identity rests on name, town and the cozido match. cardapio.menu's 'Gôndola' is a different house in Bragança and was not used."
+ },
+ {
+  "id": "ze-manel-dos-ossos-coimbra",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 18,
+  "typicalHigh": 28,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/515137",
+    "year": 2026,
+    "says": "Google review, Jul 9, 2026 (4 diners at lunch: couvert, negritos, feijoada de javali, ossos, dessert, queijadas, 2 bottles of Dão + waters): €35/pax. Another Google review (Aug 25, 2026): feijoada with chips, ribs and house wine, 'really simple, tasty and very reasonable' (no figure)."
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/coimbra-1/ze-manel-dos-ossos",
+    "year": 2026,
+    "says": "Review dated 29.07.2026 on the page: two people ate well and in abundance for less than 30 € (address Beco do Forno 12). cardapio dates may be import dates."
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g189143-d1074962-Reviews-Ze_Manel_dos_Ossos-Coimbra_Coimbra_District_Central_Portugal.html",
+    "year": 2026,
+    "says": "Tripadvisor (seen only as search-result text; page returns 403): price range €10–20; a visit dated November 2026 says about 30 € per person and found it too much; another review about 25 € per person; a half portion of wild boar 16–18 € called pricey."
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-z-manel-dos-ossos/332122",
+    "year": null,
+    "says": "Directory (Beco do Forno 12, phone 239823790): average price 12.50, undated."
+   },
+   {
+    "url": "https://wanderlog.com/place/details/515137",
+    "year": null,
+    "says": "Search-result summary of travel guides: about €7–10, €12–20 and €25–45 per person depending on wine and courses (could not reproduce on the page itself)."
+   }
+  ],
+  "closedSigns": "Hotel Oslo Coimbra blog post dated 28/11/2025 (https://www.hoteloslo-coimbra.pt/en/rui-manel-dos-ossos-between-memory-and-the-future-in-coimbras-downtown/) says that Rui Ferreira, who 'for many years worked next door at the iconic Zé Manel dos Ossos', is opening his own restaurant 'Rui Manel dos Ossos' in Beco do Forno ('a new chapter ... is about to begin') and that 'Beco do Forno now holds both the old and the new'. It does not say Zé Manel closed or that its kitchen team moved; it describes one former cook opening a neighbouring place. Zé Manel still shows Google reviews from Jun–Aug 2026, one warning that a nearby restaurant with a similar name is run by a former worker.",
+  "comment": "A shared meal with house wine lands around 20–28 €; diners who order bottles of wine and several dishes pay about 35 €, and a meia dose is enough for one person. Sources straddle the 25 € line, hence borderline."
+ },
+ {
+  "id": "cafe-cervejaria-borges-coimbra",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 5,
+  "typicalHigh": 9,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://pt.restaurantguru.com/Borges-Coimbra-2",
+    "year": null,
+    "says": "Restaurant Guru 'Café Borges', Av. Marnoco e Sousa, Coimbra (seen as a search-result summary; page later blocked): a reviewer says the bifana now costs €3.50 while other Coimbra cafés charge €2.50; regulars praise 'modest prices'; rating 3.4 from 367 reviews."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "One undated indication: a bifana at 3,50 € means two sandwiches and a drink come to about 8–9 €. The guide lists it as 'Café Cervejaria Borges' with no address, so identity with this Av. Marnoco e Sousa café is likely but not confirmed."
+ },
+ {
+  "id": "tasquinha-do-queiros-coimbra",
+  "currentBand": 2,
+  "verdict": "unknown",
+  "suggestedBand": null,
+  "typicalLow": null,
+  "typicalHigh": null,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://pt.restaurantguru.com/Keresumpedaco-Tasquinha-do-Queiroz-Coimbra",
+    "year": null,
+    "says": "Restaurant Guru 'Keresumpedaço - Tasquinha do Queiróz', Rua Daniel Rodrigues 98, Coimbra (search-result summary): most recent review about nine years old, trouble reaching it by phone or email; no price figures."
+   }
+  ],
+  "closedSigns": "Restaurant Guru's listing shows its newest review as about nine years old, and a sister listing 'A Nova Tasquinha' at the same address is marked permanently closed (search-result summary, page not opened).",
+  "comment": "No euro figure found in any route tried (Restaurant Guru, cardapio.menu, Wanderlog, web search); the house may no longer operate."
+ },
+ {
+  "id": "tasquinha-do-clides-penacova",
+  "currentBand": 2,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 6,
+  "typicalHigh": 12,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/penacova/tasquinha-do-clides",
+    "year": 2025,
+    "says": "R. da Palmeira 13, Penacova. Reviews dated 20.06.2025 and 03.06.2025: price per person €5–10; 17.05.2025: lunch, €10–15 (cardapio dates may be import dates)."
+   },
+   {
+    "url": "https://restaurantguru.com/Cantinho-do-Clides-Penacova",
+    "year": null,
+    "says": "Restaurant Guru listing 'Tasquinha do Clides' (search-result summary; page later blocked): same address, price per person €5–10, rating 4.5 from 206 reviews."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Two routes agree on 5–10 € with a few lunches up to 15 €. Evidence points to band 1, not the 2 the guide has now."
+ },
+ {
+  "id": "chaxoila-casa-de-pasto-vila-real",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 18,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/vila-real-1/chaxoila",
+    "year": 2026,
+    "says": "Review dated 10.09.2026 on the page: dinner, price per person €15–20 (EN2 Borralha). Earlier first-pass note: other reviews 10–15 €. (cardapio dates may be import dates.)"
+   },
+   {
+    "url": "https://www.visitportugal.com/pt-pt/content/casa-de-pasto-chaxoila",
+    "year": null,
+    "says": "Visit Portugal: indicative price $$ (10–20 €), undated."
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/casa-de-pasto-chaxoila/356353",
+    "year": null,
+    "says": "Directory: average price 12, undated."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Sources agree on roughly 10–20 €; only one figure is dated (2026), and Restaurant Guru gave no price in what I saw."
+ },
+ {
+  "id": "taberna-tipica-benito-chaves",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 22,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/1099957",
+    "year": 2023,
+    "says": "Google review dated May 30, 2023: 35,6 € for 2 main courses, wine, 2 desserts and 2 coffees (about 18 € each). Reviews of Dec 14, 2025 and Sep 30, 2026 describe solid traditional food, no figures."
+   },
+   {
+    "url": "https://restaurantguru.com/Taberna-Benito-Chaves",
+    "year": null,
+    "says": "Restaurant Guru 'Taberna Benito' (search-result summary; page later blocked): price range per person €9–22, rating 4.4 from about 3,500 reviews."
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/chaves-1/taberna-tipica-benito",
+    "year": 2026,
+    "says": "Review dated 21.08.2026 complains a cod dish at 12 € was too dear, raw and salty and says the place 'used to be good and is now expensive' (cardapio dates may be import dates)."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "About 15–22 € for a full meal with wine. Addresses differ between pages (R. dos Ferradores on Wanderlog/Restaurant Guru, Rua Cândido Sotto Mayor 68 on cardapio.menu), so it is the same Chaves tavern by name but the street is not fully settled."
+ },
+ {
+  "id": "aprigio-chaves",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 16,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Restaurante-Aprigio-Chaves",
+    "year": null,
+    "says": "Restaurant Guru 'Restaurante Aprígio', Largo Trás do Calvário 5, Chaves, phone +351 276 321 053 (search-result summary; page later blocked): typical spend about €10–15 per person, rating 4.4 from 781 reviews, cozido à portuguesa and cod mentioned."
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-aprgio/356351",
+    "year": null,
+    "says": "Directory (Bairro Trás do Calvário, 5400-148 Chaves, tel 276321053): average price 15, undated."
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/chaves-1/aprigio",
+    "year": null,
+    "says": "cardapio.menu: Largo Tras Do Calvario 5, Chaves, phone +351276321053, rating 4.4 from 3,011 reviews; text speaks of 'preços justos'; no euro figure."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Identity settled: the same phone number (276 321 053) and the Largo/Bairro Trás do Calvário address appear on Restaurant Guru, Lifecooler and cardapio.menu. The 'Rua do Sol' address from the first pass did not reappear. Two undated figures (10–15 and 15 €) put it at the bottom of band 2."
+ },
+ {
+  "id": "restaurante-convivio-vila-real",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 18,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Restaurante-Convivio-Vila-Real",
+    "year": null,
+    "says": "Restaurant Guru 'Restaurante Convívio', Vila Real, phone +351 259 323 807, site restauranteconvivio.pt (search-result summary; page later blocked): price range about €6–20 per person; fish soup, seafood and monkfish praised; one reviewer complains menu and website prices differ."
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-convvio/410336",
+    "year": null,
+    "says": "Directory (Recta de Mateus, 5000-281 Vila Real, tel 259323807): average price 15, undated. Same phone as Restaurant Guru."
+   },
+   {
+    "url": "https://sg.trip.com/restaurant/vila-real-1951121/",
+    "year": null,
+    "says": "Trip.com tier '$' only."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Same house on both sites (matching phone). The two undated figures (6–20 and 15 €) fit band 2, but the range is wide and nothing is dated. Reviews mention seafood and fish soup more than transmontano dishes."
+ },
+ {
+  "id": "adega-faustino-chaves",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 13,
+  "typicalHigh": 22,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Adega-Faustino-Chaves",
+    "year": null,
+    "says": "Restaurant Guru 'Adega Faustino', Travessa Cândido dos Reis, Chaves (search-result summary; page later blocked): price range about €15–25 per person; grilled steaks, tapas, caldo verde; rating 4.8 (Google 4.1 from about 1,760)."
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/adega-faustino/335536",
+    "year": null,
+    "says": "Directory (Travessa do Cândido Reis, 5400-423 Chaves, tel 276322142): average price 13, undated."
+   },
+   {
+    "url": "https://www.visitportugal.com/pt-pt/NR/exeres/A130D81F-8E20-4B22-B678-6DA2C6BEDDC4",
+    "year": null,
+    "says": "Visit Portugal: indicative price $$ (10–20 €), undated."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Three undated sources roughly agree on 13–20 €, with Restaurant Guru reaching 25 €; none says 'with wine'. Best read as the middle-upper part of band 2."
+ },
+ {
+  "id": "a-tasquinha-da-paulita-coimbra",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 9,
+  "typicalHigh": 13,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/A-Tasquinha-Coimbra-5",
+    "year": null,
+    "says": "Restaurant Guru 'A Tasquinha da Paulita', R. da Moeda 35, Coimbra, 4.8 from 410 reviews (search-result summary; page later blocked): price range €10–15 per person; the Portuguese page quotes 'Menu a 10 euros com sopa, vinho, prato principal, sobremesa e cafezinho'."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Single source (one Restaurant Guru listing, undated): a 10 € full menu with soup, wine, main, dessert and coffee supports band 1. 'Taberna da Paulinha' (R. da Moeda 53, menu 6,5 € with wine on cardapio.menu) is a different house and was not counted."
+ },
+ {
+  "id": "taberna-casa-costa-coimbra",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 10,
+  "typicalHigh": 15,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Casa-Costa-Coimbra",
+    "year": null,
+    "says": "Restaurant Guru 'Taberna Casa Costa', R. Augusto Filipe Simões, Coimbra, rating 4.4 from 533 reviews (search-result summary; page later blocked): typical spend about €10–15 per person; cod, monkfish and cozido praised."
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/coimbra-1/restaurante-taberna-casa-costa",
+    "year": null,
+    "says": "cardapio.menu: Rua Filipe Simões 3, 3000-186 Coimbra, page updated 22.04.2026; no usable price (menu shows only pizza, mousse, sangria)."
+   },
+   {
+    "url": "https://www.guiarepsol.com/es/fichas/solete/taberna-casa-costa-pt405342/",
+    "year": 2025,
+    "says": "Guía Repsol Soletes 2025 lists it (Rua Filipe Simões 3), chanfana à beirã; no prices."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Only one price indication (10–15 €, undated). It straddles the 12 € line, so band 2 would also fit; kept at 1 because the range starts at 10 €."
+ },
+ {
+  "id": "taberna-do-talasnal-lousa",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 22,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Taberna-Talasnal-Lousa",
+    "year": null,
+    "says": "Restaurant Guru 'Taberna e Restaurante do Talasnal', Talasnal, Lousã, phone +351 918 212 523 (search-result summary; page later blocked): one listing gives €9–22 per person; chanfana, chestnut soup, bacalhau com broa; rating 4.4 from 858 reviews."
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g1769086-d25247864-Reviews-Talasnal-Lousa_Coimbra_District_Central_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor 'Talasnal' (search-result text; page returns 403): same phone, no prices; a group of 12 mentions a tourist menu."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Only one price indication, a wide 9–22 € range. The 25 € per person quoted for 'Quelho da Lena' belongs to a different Talasnal restaurant and was not used."
+ },
+ {
+  "id": "tasca-maria-comida-caseira-figueira-da-foz",
+  "currentBand": 1,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 22,
+  "typicalHigh": 32,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g189146-d14175121-Reviews-Tasca_Maria-Figueira_da_Foz_Coimbra_District_Central_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor (search-result text; page returns 403): price range $$–$$$; one reviewer: 'seafood rice for two (cost 62€)', about 31 € each; another: well-prepared food 'however high price for a dinner for two'; portions big enough for two, extra charge for sharing."
+   },
+   {
+    "url": "https://wanderlog.com/place/details/2717892",
+    "year": null,
+    "says": "Wanderlog (R. Dr. Francisco António Diniz 38, Google 4.6 from 759 reviews): summary praises 'good quality-price relation' but notes an extra charge for sharing portions; some reviewers complain about high prices; no euro figures on the page."
+   },
+   {
+    "url": "https://tripaligner.com/countries/portugal-38/destinations/figueira-da-foz-1290/places/tasca-maria-14175121",
+    "year": null,
+    "says": "Listed as 'mid-range', no euro figure."
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/figueira-da-foz/tasca-maria",
+    "year": 2024,
+    "says": "cardapio.menu (page updated 25.11.2026): reviews dated 2024 praise food and atmosphere, one dislikes the sharing surcharge; no price figures."
+   }
+  ],
+  "closedSigns": "Restaurant Guru pages carry a 'may be permanently closed' label (search-result summary, page not opened), but Wanderlog/cardapio.menu pages were refreshed in late 2026 and a Google rating of 4.6 from 759 reviews is shown; treat as unconfirmed.",
+  "comment": "Seafood and fish cooking, with a shared seafood rice at about 31 € per person in the one euro figure seen: clearly not band 1. A normal meal probably lands near 22–32 €, so borderline; the figures are undated and thin."
+ },
+ {
+  "id": "a-tasquinha-arganil",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 10,
+  "typicalHigh": 20,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/arganil/tasqinha",
+    "year": 2026,
+    "says": "Rua Jornal de Arganil, Arganil. Review dated 27.09.2026: lunch, price per person €5–10; review dated 24.08.2026: dinner, €15–20 (cardapio dates may be import dates)."
+   },
+   {
+    "url": "https://restaurantguru.com/Tasquinha-Arganil",
+    "year": null,
+    "says": "Restaurant Guru 'A Tasquinha', Rua Jornal de Arganil (search-result summary; page later blocked): reviewers estimate €15–20 and €25–30 per person; 'prices are modest'; rating 3.1 from 366 reviews."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Lunch can be 5–10 €, dinner mostly 15–20 €, with one 25–30 € estimate; the 10–15 / 35–40 € reviews seen earlier belong to a different 'A Tasquinha' in Peso da Régua. Judged by what most visitors pay, it sits in band 2, not 1."
+ },
+ {
+  "id": "tasca-da-quinta-peso-da-regua",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 20,
+  "typicalHigh": 30,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Tasca-da-Quinta-Peso-da-Regua",
+    "year": null,
+    "says": "Restaurant Guru 'Tasca da Quinta', R. do Marquês de Pombal 42 R/C, Peso da Régua, rating 4.8 from about 1,755 reviews (search-result summary; page later blocked): sources disagree, one gives €20–30 per person, another €45–50."
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g1028273-d6909572-Reviews-Tasca_da_Quinta-Peso_Da_Regua_Vila_Real_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor (search-result text; page returns 403): price range $$–$$$; one undated review of a group paid 22 € in total for a bottle of wine, bread, a mushroom dish and dessert; others call prices fair or a little high but worth it."
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/peso-da-regua/tasca-da-quinta-1",
+    "year": 2026,
+    "says": "cardapio.menu (Rua Marques de Pombal 42, page updated 09.10.2026): menu is a list of tapas (cogumelos, escabeche de codorniz, pimentos e cavala, desfeijada de bacalhau, morcela, bacalhau); no prices on the page."
+   },
+   {
+    "url": "https://spinach.guide/venues/tasca-da-quinta-41165/",
+    "year": null,
+    "says": "Spinach tier $$, no euro figure."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "A small tapas-and-wine room: with a few tapas, a main and wine per person the likely bill is 20–30 €, and the 45–50 € figure probably reflects bottles and several dishes. Sources straddle the 25 € line, hence borderline; nothing is dated."
+ },
+ {
+  "id": "taberna-do-ze-peso-da-regua",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 18,
+  "typicalHigh": 24,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g1028273-d28009227-Reviews-Taberna_Do_Ze-Peso_Da_Regua_Vila_Real_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor (search-result text; page returns 403): Rua Branca Martinho, 5050-253; price range $$–$$$ from 12 reviews; one reviewer calls a 17,5 € dish too expensive for the quality and says the chalkboard holds about 10 dishes served with white rice and chips; another praises generous portions."
+   },
+   {
+    "url": "https://restaurantguru.com/Taberna-do-Ze-Peso-da-Regua",
+    "year": null,
+    "says": "Restaurant Guru 'Taberna do Zé', R. Branca Martinho, rating 4.9, cash only (search-result summary; no price range was shown)."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "One dish price (17,5 €) from one undated review; adding a drink and coffee gives roughly 20–24 €. The guide's band 1 looks too low, but this is thin. cardapio.menu's 'Taberna do Zé' is in São João da Madeira and was not used."
+ },
+ {
+  "id": "oporco-wine-tapas-pinhao",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 25,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/alijo/o-por-co",
+    "year": null,
+    "says": "cardapio.menu 'Óporco', Rua António Manuel Saraiva 65-A: a review calls it 'um lugar pequeno no centro de Pinhão' and says two beers, a cheese-and-cold-cuts board and two espressos came to 'apenas 20 EUR' (review undated); another review calls prices reasonable."
+   },
+   {
+    "url": "https://restaurantguru.com/O-Por-Co-Pinhao",
+    "year": null,
+    "says": "Restaurant Guru 'O'Porco - Wine & Tapas Bar', R. António Manuel Saraiva, Pinhão, phone +351 254 096 760, rating 4.8 from about 650 votes (search-result summary; page later blocked): price roughly €15–35 per person depending on the review."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Identity confirmed: same street (Rua António Manuel Saraiva) on both sites, and a cardapio review places it in the centre of Pinhão. A small plates-and-wine bar: about 10 € each for a light board and drinks, 20–25 € for a fuller dinner with wine; the top of Restaurant Guru's range reaches 35 €. The 2023/2024 lunch figures cited in the first pass did not reappear on the page I opened."
+ },
+ {
+  "id": "taberna-a-fonte-alijo",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 20,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://pt.restaurantguru.com/Taberna-a-Fonte-Portugal",
+    "year": null,
+    "says": "Restaurant Guru 'Taberna a Fonte', R. Central 27, phone +351 259 648 113 (search-result summary; page later blocked): typical price €15–20 per person, Google 4.6, Restaurant Guru 4.1 from 329 reviews."
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g7385797-d7303580-Reviews-Restaurante_Taberna_a_Fonte-Santa_Eugenia_Alijo_Vila_Real_District_Northern_Port.html",
+    "year": null,
+    "says": "Tripadvisor (search-result text; page returns 403): Rua Central 27, Santa Eugénia (Alijó); price $$–$$$ from 29 reviews; one review paid 44 € and found it cheap for the amount of food (number of diners not stated)."
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/taberna-a-fonte/461323",
+    "year": null,
+    "says": "Directory: Rua Central 27, 5070-411 Santa Eugénia, tel 259648113; no price shown."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Same house on three sites (Rua Central 27, tel 259648113, in the Santa Eugénia parish of Alijó). One range of 15–20 € and a vague '$$–$$$', both undated: the guide's band 1 looks too low."
+ },
+ {
+  "id": "tia-julia-vinhos-petiscos-vila-real",
+  "currentBand": 2,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 8,
+  "typicalHigh": 12,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-tia-jlia-vinhos-petiscos/382839",
+    "year": null,
+    "says": "Directory (Rua Principal Ponte Mouçós 379, 5000-355 Vila Real, tel 259326400): average price 10, undated; specialities bacalhau na brasa, cabrito, arroz de cabidela."
+   },
+   {
+    "url": "https://wanderlog.com/place/details/9688249/restaurantes-tia-julia-vinhos--petiscos",
+    "year": null,
+    "says": "Wanderlog: same address, Google 4.9 from 255 reviews; family-run, free starters, 'Tia Júlia' aged 90; the page is flagged 'Temporarily Closed'; no price figures."
+   },
+   {
+    "url": "https://www.tripadvisor.pt/Restaurant_Review-g1019574-d34074751-Reviews-Tia_Julia_Vinhos_Petiscos-Vila_Real_Vila_Real_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor profile (search-result text; page not opened): bookings only, no price seen."
+   }
+  ],
+  "closedSigns": "Wanderlog marks the place 'Temporarily Closed' (page fetched Dec 2026); no reason or date given.",
+  "comment": "Only one price indication, a single undated directory figure of 10; no restaurant-guru or review figure found. It would put the house in band 1, not 2, but needs a second source and a check that it is open."
+ },
+ {
+  "id": "biclaque-trajano-chaves",
+  "currentBand": 1,
+  "verdict": "above",
+  "suggestedBand": null,
+  "typicalLow": 35,
+  "typicalHigh": 45,
+  "confidence": "high",
+  "evidence": [
+   {
+    "url": "https://biclaque-trajano.pt/wp-content/uploads/2026/07/PT.-carta-trajano-inverno-26-DIGITAL.pdf",
+    "year": 2026,
+    "says": "Own menu, winter 2026 (uploaded Jul 2026): couvert 5 €; starters 8–18 € (croquetes de pato 8, bacalhau 16, tábua 18); mains pernil de porco 22, bochecha de porco 23, magret de pato 25, osso buco 26, costela maronesa 27, polvo e arroz 28, costeleta de novilho 52; desserts 7–10; soft drinks 2,20; beer 2,30–3,30; coffee 1,50."
+   },
+   {
+    "url": "https://www.tripadvisor.pt/Restaurant_Review-g315901-d24049917-Reviews-Biclaque_Trajano-Chaves_Vila_Real_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor Portugal (search-result text): price range 25 € – 100 €, €€€€."
+   },
+   {
+    "url": "https://restaurantguru.com/Biclaque-Trajano-Chaves",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary; page later blocked): Largo Santa Maria Madalena 6 R/C, price range €20–40 per person, rating 4.9 from 760 reviews."
+   },
+   {
+    "url": "https://wanderlog.com/place/details/3147275",
+    "year": null,
+    "says": "Wanderlog summary: some reviewers find prices slightly high but worth it for the quality; sells regional products on site."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "A main at 22–28 € alone passes the 25 € line; with a dessert, a drink and coffee a normal meal is about 35 €, 45 € with a starter. It is also part of a small restaurant group, not a tasca: Biclaque X (Lisbon) and Biclaque Origens (Ribeira de Pena) show up in search results, and its own menu mentions its own farm, wine label and a documentary. Does not belong in the guide."
+ },
+ {
+  "id": "a-tasca-do-tome-pocarica",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 8,
+  "typicalHigh": 13,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/cantanhede-1/a-tasca-do-tome",
+    "year": 2025,
+    "says": "Rua Conselheiro Ferreira Freire 24, 3060-502: review dated 04.01.2025, dinner, price per person €10–15, petiscos and good Bairrada wine (cardapio dates may be import dates)."
+   },
+   {
+    "url": "https://pt.restaurantguru.com/A-TASCA-do-TOME-Cantanhede",
+    "year": null,
+    "says": "Restaurant Guru 'A Tasca do Tomé', R. Conselheiro Ferreira Freire 52 (search-result summary; page later blocked): one listing shows €5–10 per person, another €10–15; meals only by advance order."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Three figures from two sites all fall between 5 and 15 €, so band 1. The street number differs (24 vs 52) but the street and postcode match."
+ },
+ {
+  "id": "pedra-da-pena-cantanhede",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 5,
+  "typicalHigh": 10,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Pedra-da-Pena-Portugal",
+    "year": null,
+    "says": "Restaurant Guru 'Pedra da Pena', Estr. Nacional 234 60, 3060-521 Cantanhede, phone +351 969 457 517, 4.8 from 148 reviews (search-result summary; page later blocked): price range €5–10 per person; listed as a bar with coffee and quick service."
+   },
+   {
+    "url": "https://www.tripadvisor.pt/Restaurant_Review-g1719246-d27420475-Reviews-Pedra_Da_Pena-Cantanhede_Coimbra_District_Central_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor Portugal (search-result text): same address and phone, no reviews and no price tier."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "One indication only (Restaurant Guru 5–10 €). The page describes a café/bar rather than a place for full regional meals, so a petiscos meal may cost more."
+ },
+ {
+  "id": "taberna-do-fumo-condeixa-a-nova",
+  "currentBand": 1,
+  "verdict": "unknown",
+  "suggestedBand": null,
+  "typicalLow": null,
+  "typicalHigh": null,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://pt.restaurantguru.com/Taberna-do-Fumo-Condeixa-a-Nova/menu",
+    "year": null,
+    "says": "Restaurant Guru menu page (search-result summary; page later blocked): ranked #2 of 60 restaurants in Condeixa-a-Nova, phone +351 936 921 996, menu uploaded by users about a year ago; no price or address in the text seen."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Routes tried: Restaurant Guru (listing and menu), cardapio.menu, Wanderlog and three web searches. No euro figure surfaced anywhere, so the verdict stays unknown."
+ },
+ {
+  "id": "taberna-ti-joao-boticas",
+  "currentBand": 1,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 20,
+  "typicalHigh": 28,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Taberna-Ti-Joao-Beca",
+    "year": 2026,
+    "says": "Restaurant Guru page opened (updated Oct 20, 2026; Rua do Lameirão 1, Boticas): price range per person €20–25. Google reviewers shown: dinner '27 days ago' price per person €25–30; lunch 'a month ago' €20–25 (relative dates, so 2026)."
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/boticas/taberna-ti-joao",
+    "year": null,
+    "says": "cardapio.menu page (Rua do Lameirão 1, updated 26.09.2026): drinks menu only (coffee 1 €, beer 0,33 3 €, water 2–4 €, house red 4 €); a review snippet seen in search results gives dinner €20–25 per person."
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g2199643-d15010877-Reviews-Taberna_Ti_Joao-Boticas_Vila_Real_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor (search-result text; page returns 403): price range $15–$25 on the English page, €€–€€€ on the Portuguese page; reviewers call the price low for the quality."
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/taberna-ti-joo/461326",
+    "year": null,
+    "says": "Directory (Rua do Lameirão 1, tel 938272698): average price 15, undated."
+   },
+   {
+    "url": "https://www.restaurantji.com/pt/boticas/taberna-ti-jo-o-/comments/",
+    "year": null,
+    "says": "First-pass note, not re-opened (site blocks scripts): reviews of about 18 € with bottled wine and desserts and a 25 € fixed price."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Settled: a normal meal is not clearly above 25 €; the page's own range is 20–25 € and lunches are 20–25 €, but dinners are reported at 25–30 €. The 30–40 € Tripadvisor review from the first pass could not be re-checked (Tripadvisor blocks scripts), so it carries no weight here. About 20–28 € in 2026 sits at the edge of the guide's promise and well above band 1 (this house is open only Fri evening, Sat, Sun lunch)."
+ },
+ {
+  "id": "jo-bifanas-penacova",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 4,
+  "typicalHigh": 8,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/penacova/jo-bifanas",
+    "year": 2026,
+    "says": "cardapio.menu (Rua Conselheiro Barjona de Freitas, Penacova): review dated 06.07.2026: 'uma refeição rápida por menos de 5€, está no sítio certo' (cardapio dates may be import dates)."
+   },
+   {
+    "url": "https://wanderlog.com/place/details/3664298/restaurante-jó-bifanas",
+    "year": null,
+    "says": "Wanderlog (Google 4.8 from 844 reviews): small café in an arcade, reviewers praise good-value bifana sandwiches; no euro figure."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "A quick meal under 5 € is the only figure; a sandwich or two plus a drink should stay under 8–10 €. Addresses differ (the guide and cardapio give Rua Conselheiro Barjona de Freitas, Wanderlog gives Av. 5 de Outubro 5), both in Penacova."
+ },
+ {
+  "id": "tasca-do-acougue-montalegre",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 20,
+  "typicalHigh": 30,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Tasca-do-Acougue-Montalegre",
+    "year": 2026,
+    "says": "Restaurant Guru page opened (updated Nov 6, 2026; Terreiro do Açougue 7, Montalegre): price range per person €20–35. Google reviewers shown: lunch '€25–30', dinner '€20–25' (both 'a month ago', so 2026)."
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g226944-d4734670-Reviews-Tasca_do_Acougue-Montalegre_Vila_Real_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor (search-result text; page returns 403): price $$–$$$, 4.3 from 459 reviews; one review paid 34 € for four people for petiscos (alheira, moelas, picadinho) and found it fair; another says the price is very high for the small portions and cash only; both undated."
+   },
+   {
+    "url": "https://wanderlog.com/place/details/3044380",
+    "year": null,
+    "says": "A Wanderlog review quoted in search text: '61 euro' for 4 people with 3 courses each and wine (about 15 € each), undated and probably old. The page I opened lists only praise for presunto, alheira and posta barrosã."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Recent (2026) Google bands are 25–30 € at lunch and 20–25 € at dinner, against older reports of about 8–15 € each; petiscos alone are cheaper than a barrosã steak meal. Prices appear to have risen, so this is borderline now, not band 2."
+ },
+ {
+  "id": "adega-regional-7-condes-mondim-de-basto",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 23,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Adega-Regional-7-Condes-Mondim-de-Basto",
+    "year": null,
+    "says": "Restaurant Guru, Rua Velha - Travessa do Escourido 13, Mondim de Basto (search-result summary; page later blocked): reviewers call prices fair; typical spend about €19–23 per person; rating 4.6 from about 3,100 reviews."
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/mondim-de-basto/adega-regional-7-condes",
+    "year": 2026,
+    "says": "Reviews dated Sep–Oct 2026 on the page: house wine good and 'o preço foi baixo'; 'boa relação qualidade preço no conjunto geral'; no euro figure (cardapio dates may be import dates)."
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/adega-regional-sete-condes/355584",
+    "year": null,
+    "says": "Directory: average price 13, undated."
+   },
+   {
+    "url": "https://wanderlog.com/place/details/2564576",
+    "year": null,
+    "says": "Wanderlog (Google 4.6 from 1,892 reviews): prices fair and accessible; maronesa steak sold by the kilo; a mixed maronesa grill serves two."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "The only euro figures are undated (13 € and 19–23 €); the figures plus 'fair price' reviews put a normal meal at 15–23 €. A maronesa steak with wine can push it toward the top of band 2."
+ },
+ {
+  "id": "adega-regional-escondidinho-mondim-de-basto",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 25,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Adega-Escondidinho-Mondim-de-Basto",
+    "year": null,
+    "says": "Restaurant Guru 'Adega Regional Escondidinho', R. Velha, Mondim de Basto, phone +351 917 489 754, rating 4.9 from about 2,781 reviews (search-result summary; page later blocked): price range €15–25 per person."
+   },
+   {
+    "url": "https://wanderlog.com/place/details/2822793/adega-regional-escondidinho",
+    "year": 2025,
+    "says": "Wanderlog (R. Velha, 4880-256 Mondim de Basto, Google 4.7 from 2,168 reviews): Jul 5, 2025 review says the starters are 'too expensive for what they are' (alheira, padrón peppers, garlic bread); other 2025–2026 reviews praise naco de vitela and portions; no euro figure."
+   },
+   {
+    "url": "https://wanderlog.com/place/details/11406037/adega-escondidinho",
+    "year": 2026,
+    "says": "NOT this house: 'Adega Escondidinho' at Largo dos Aviadores 210 RCH, 5050-240 Peso da Régua (site adegaescondidinho.com, phone +351 910 450 553), a fine-dining place with wine pairings; Wanderlog files it under Guimarães."
+   }
+  ],
+  "closedSigns": "",
+  "comment": "The 25–32 € review belongs to a different restaurant in Peso da Régua, so it is discarded. For the Mondim house there is one range (15–25 €, undated) and a complaint that starters are dear, so the top of band 2 is likely; watch it if you skip the starters."
+ }
+]

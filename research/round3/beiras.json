@@ -1,0 +1,173 @@
+[
+  {
+    "name": "Truticultura do Aguincho",
+    "city": "Seia (Alvoco da Serra)",
+    "region": "Guarda",
+    "type": "peixe",
+    "price": 2,
+    "priceLow": 15,
+    "priceHigh": 15,
+    "priceEvidence": [
+      { "url": "https://versa.iol.pt/restaurante/serra-da-estrela/nem-so-de-neve-vive-a-serra-da-estrela-neste-restaurante-escondido-come-se-o-peixe-mais-fresco-por-15-euros/20260720/6a5dd5d1d34ef04b4f3f7a83", "year": 2026, "says": "VERSA, 20 jul 2026: menu fixo com enchidos, pão e salada, feijão, duas trutas por pessoa, sobremesa e bebida, 15 € por pessoa" }
+    ],
+    "lat": 40.28410,
+    "lon": -7.72648,
+    "address": "Aguincho, Alvoco da Serra, 6270 Seia",
+    "dishes": ["Truta frita (duas por pessoa)", "feijão da terra", "presunto e queijo de entrada"],
+    "note": "Truticultura à beira da ribeira de Alvoco: menu único, com enchidos, feijão, duas trutas e sobremesa. Descida final estreita e de terra batida; há terreno grande para estacionar.",
+    "special": true,
+    "bookAhead": true,
+    "openEvidence": "https://versa.iol.pt/restaurante/serra-da-estrela/nem-so-de-neve-vive-a-serra-da-estrela-neste-restaurante-escondido-come-se-o-peixe-mais-fresco-por-15-euros/20260720/6a5dd5d1d34ef04b4f3f7a83",
+    "sources": [
+      "https://versa.iol.pt/restaurante/serra-da-estrela/nem-so-de-neve-vive-a-serra-da-estrela-neste-restaurante-escondido-come-se-o-peixe-mais-fresco-por-15-euros/20260720/6a5dd5d1d34ef04b4f3f7a83",
+      "https://www.nit.pt/comida/o-restaurante-portugues-onde-os-clientes-tem-de-pescar-a-truta-que-comem-ao-almoco",
+      "https://gastroranking.pt/r/truticultura-do-aguincho_67138/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Restaurante Os Carvalhos",
+    "city": "Gouveia (Nespereira)",
+    "region": "Guarda",
+    "type": "regional",
+    "price": 1,
+    "priceLow": 8,
+    "priceHigh": 13,
+    "priceEvidence": [
+      { "url": "https://cardapio.menu/restaurants/gouveia-1/os-carvalhos", "year": 2026, "says": "Avaliações Google reproduzidas na página: «Preço por pessoa: €5–10» (17.03.2026) e «€10–15» (27.10.2025); estacionamento gratuito com muitas vagas" }
+    ],
+    "lat": 40.51020,
+    "lon": -7.62726,
+    "approx": true,
+    "address": "EN 232, 6290 Gouveia",
+    "dishes": ["Cozido à portuguesa", "leitão", "menu de almoço"],
+    "note": "Casa familiar na EN 232, perto de Gouveia, com menu de almoço e pratos da serra. Clientes falam de doses fartas e preço certo; muito estacionamento.",
+    "openEvidence": "https://gastroranking.pt/r/restaurante-os-carvalhos_71978/",
+    "sources": [
+      "https://cardapio.menu/restaurants/gouveia-1/os-carvalhos",
+      "https://gastroranking.pt/r/restaurante-os-carvalhos_71978/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Caramelo",
+    "city": "Manteigas",
+    "region": "Guarda",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 10,
+    "priceHigh": 15,
+    "priceEvidence": [
+      { "url": "https://cardapio.menu/restaurants/manteigas/caramelo-7", "year": 2026, "says": "Várias avaliações Google ao almoço: «Preço por pessoa: €10–15» (03.01.2026, 29.11.2025, 25.10.2025); dois pratos do dia, frango assado e grelhado" }
+    ],
+    "lat": 40.39694,
+    "lon": -7.54013,
+    "approx": true,
+    "address": "Rua da Enxertada, Manteigas",
+    "dishes": ["Prato do dia", "frango assado", "costeleta de porco grelhada"],
+    "note": "Snack-bar e restaurante em Manteigas com dois pratos do dia e frango assado. Um cliente de 2026 diz que a diária inclui bebida e café.",
+    "openEvidence": "https://gastroranking.pt/r/caramelo_67763/",
+    "sources": [
+      "https://cardapio.menu/restaurants/manteigas/caramelo-7",
+      "https://gastroranking.pt/r/caramelo_67763/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "A Cave",
+    "city": "Penamacor",
+    "region": "Castelo Branco",
+    "type": "regional",
+    "price": 1,
+    "priceLow": 8,
+    "priceHigh": 11,
+    "priceEvidence": [
+      { "url": "https://cardapio.menu/restaurants/penamacor/a-cave", "year": 2026, "says": "Avaliação de 25.09.2026: menu completo a 8,5 € com couvert, sopa, prato, bebida, sobremesa e café; outra: «Preço por pessoa: €5–10» (16.09.2026)" }
+    ],
+    "lat": 40.16749,
+    "lon": -7.17015,
+    "approx": true,
+    "address": "Largo Dona Bárbara Tavares da Silva 16, 6090 Penamacor",
+    "dishes": ["Bacalhau à Brás", "polvo à lagareiro", "bacalhau frito", "sopa de legumes"],
+    "note": "Restaurante simples em Penamacor com menu fixo ao almoço e doses grandes. Um grupo de 7 comeu lá em out. 2026; segundo esse cliente não aceitam reservas, por isso convém chegar cedo.",
+    "openEvidence": "https://gastroranking.pt/r/restaurante-a-cave_37020/",
+    "sources": [
+      "https://cardapio.menu/restaurants/penamacor/a-cave",
+      "https://gastroranking.pt/r/restaurante-a-cave_37020/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Casa Tomaz",
+    "city": "Santa Comba Dão",
+    "region": "Viseu",
+    "type": "regional",
+    "price": 1,
+    "priceLow": 8,
+    "priceHigh": 14,
+    "priceEvidence": [
+      { "url": "https://cardapio.menu/restaurants/santa-comba-dao/casa-tomaz", "year": 2026, "says": "Avaliações Google: «Preço por pessoa: €5–10» ao jantar (03.10.2026) e «€10–15» ao almoço (24.08.2026), com panado, chanfana e sobremesa" }
+    ],
+    "lat": 40.39048,
+    "lon": -8.14222,
+    "approx": true,
+    "address": "Avenida Vale de Maceira 8, 3440-403 Santa Comba Dão",
+    "dishes": ["Chanfana", "panado com batata frita", "frango de churrasco", "diária"],
+    "note": "Restaurante típico em Santa Comba Dão, com diárias, chanfana sempre disponível e barriga de leitão por encomenda. Enche às sextas e o serviço pode ser lento.",
+    "openEvidence": "https://gastroranking.pt/r/casa-tomaz_40754/",
+    "nearRoad": "N2",
+    "sources": [
+      "https://cardapio.menu/restaurants/santa-comba-dao/casa-tomaz",
+      "https://gastroranking.pt/r/casa-tomaz_40754/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "O Gil",
+    "city": "Castanheira de Pêra",
+    "region": "Leiria",
+    "type": "regional",
+    "price": 1,
+    "priceLow": 8,
+    "priceHigh": 13,
+    "priceEvidence": [
+      { "url": "https://cardapio.menu/restaurants/castanheira-de-pera/o-gil", "year": 2026, "says": "Ementa na página (atualizada 05.05.2026): prato do dia (dose de carne) 7 €, bife à Gil 11 €, água com gás 1 €" }
+    ],
+    "lat": 40.00265,
+    "lon": -8.20930,
+    "address": "Rua João Bebiano 44, 3280-041 Castanheira de Pêra",
+    "dishes": ["Prato do dia", "bife à Gil", "feijoada", "bitoque"],
+    "note": "Cervejaria de ambiente familiar em Castanheira de Pêra, com sala ampla e serviço rápido. Prato do dia a 7 € e bife da casa a 11 € na ementa online.",
+    "openEvidence": "https://gastroranking.pt/r/o-gil_35159/",
+    "sources": [
+      "https://cardapio.menu/restaurants/castanheira-de-pera/o-gil",
+      "https://gastroranking.pt/r/o-gil_35159/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "A Cascata",
+    "city": "Fundão",
+    "region": "Castelo Branco",
+    "type": "tasca",
+    "price": 1,
+    "priceLow": 10,
+    "priceHigh": 14,
+    "priceEvidence": [
+      { "url": "https://gastroranking.pt/r/a-cascata-4_57846/", "year": 2026, "says": "Avaliação Google de 14.05.2026: «Cardápio do dia delicioso. Refeição de 3 pratos por 11€»" }
+    ],
+    "lat": 40.13567,
+    "lon": -7.50214,
+    "approx": true,
+    "address": "Largo do Chafariz das 8 Bicas 28, 6230-327 Fundão",
+    "dishes": ["Prato do dia", "sopa", "bitoque"],
+    "note": "Casa de pasto no centro do Fundão com cardápio do dia e sopa muito elogiada. Refeição de três pratos a cerca de 11 € em 2026; terraço.",
+    "openEvidence": "https://gastroranking.pt/r/a-cascata-4_57846/",
+    "sources": [
+      "https://gastroranking.pt/r/a-cascata-4_57846/",
+      "https://visitfundao.pt/index.php/pt/o-fundao/para-bons-garfos/32-restaurantes/204-cascata",
+      "https://cardapio.menu/restaurants/fundao-1/a-cascata"
+    ],
+    "confidence": "medium"
+  }
+]

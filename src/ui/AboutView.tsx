@@ -48,7 +48,9 @@ export function AboutView() {
       </p>
       <p>
         O preço é indicativo, por pessoa e sem vinho. Em regra: € até uns 12&nbsp;€, €€ até uns
-        25&nbsp;€, €€€ acima disso.
+        25&nbsp;€, €€€ acima disso. Em dezembro de 2026 os preços foram revistos casa a casa, com
+        base em ementas e em contas de clientes recentes, sempre que as encontrámos: as casas que
+        passavam claramente dos 25&nbsp;€ saíram do guia.
       </p>
 
       <h2 class="label">Antes de ir</h2>

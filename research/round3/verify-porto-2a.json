@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Casa Rocha",
+    "city": "Gondomar (Melres)",
+    "verdict": "unsure",
+    "rejectReason": "",
+    "open2026": { "url": "https://gastroranking.pt/r/casa-rocha-melres_64818/", "says": "Google reviews relayed by GastroRanking dated 05/11/2026, 31/10/2026, 05/10/2026, 28/08/2026 (\"Pataniscas e comida maravilhosas\"; \"Prepare-se para esperar, mas compensa. Pataniscas e arroz de tomate com bom preço\"). Mesa page (©2026) lists Ter–Dom 09:00–21:00." },
+    "priceLow": 12, "priceHigh": 20, "band": 2,
+    "priceEvidence": [
+      { "url": "https://mesapp.pt/app/restaurant/osm-n5641154225", "year": 2026, "says": "Mesa (directory, weak): \"cerca de 18 € por pessoa (15 a 20 €)\"" },
+      { "url": "https://www.timeout.pt/porto/pt/restaurantes/casa-rocha-melres", "year": 2020, "says": "Time Out Porto, dated 17 março 2020: pataniscas com arroz de tomate \"(9€/pessoa)\". Six years old; it does NOT say the 10–15 € the proposer attributes to it." },
+      { "url": "https://bussola-pt.com/225491/casa-rocha-melres", "year": 2024, "says": "Undated reviewer: \"Por pessoa fica uma média de 8 euros\"; another: \"dinner for 9 cost €90\" with a couple of jugs of wine" }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Casa Rocha Melres (Tasca da Melindra), 246, Rua de São Bartolomeu, São Tiago, Melres e Medas, Gondomar, Porto, 4515-638, Portugal",
+    "fixes": {
+      "address": "Rua de São Bartolomeu 244/246, 4515-581 Melres, Gondomar",
+      "approx": false
+    },
+    "comment": "The house is real, open (Google reviews to 5 Nov 2026) and the point is the OSM node of the house itself, so it is not approximate. I found no dated 2024–2026 euro figure from a menu or a reviewer: only the Mesa directory range (15–20 €), a 2020 Time Out dish price and undated reviewer estimates (8 to 20 €), none above 25 €. The proposer's quote of Time Out and Restaurant Guru giving 10–15 € is not on the Time Out page. Recent reviews also report long waits (one says two hours for a table) and unpriced ordering, which matters for groups."
+  },
+  {
+    "name": "Tasca da Tita",
+    "city": "Gondomar (Foz do Sousa)",
+    "verdict": "reject",
+    "rejectReason": "not-a-fit",
+    "open2026": { "url": "https://gastroranking.pt/r/tasca-da-tita_33661/", "says": "Google reviews relayed by GastroRanking dated 24/10/2026 (\"Comida 'caseira'! Bom preço e bom serviço\"), 15/08/2026, 01/08/2026. Viva Porto (31 Mar 2025) also covers it." },
+    "priceLow": 12, "priceHigh": 25, "band": 2,
+    "priceEvidence": [
+      { "url": "https://mesapp.pt/app/restaurant/ovt-6da4047c-b577-49a1-aa9a-aafcfbf37b6b", "year": 2026, "says": "Mesa (directory, weak): \"cerca de 18 € por pessoa (10 a 25 €)\"" },
+      { "url": "https://www.allaboutportugal.pt/pt/gondomar/restaurantes/tasca-da-tita", "year": 2026, "says": "All About Portugal (directory, weak): average \"22,50€\", tag \"Dinheiro\". The page has 1 review and no date." }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Tasca da Tita, Rua Central de Gens, Gens, Foz do Sousa e Covelo, Gondomar, Porto, 4515-117, Portugal",
+    "comment": "Real, open and correctly placed (OSM has the house at the proposed point), but it is a tapas-led place, not a traditional tasca: Viva Porto says \"O foco gastronómico da casa são as tapas\" (opened Sept 2019 in a former games hall); a cardapio.menu reviewer of 04/10/2026 calls it \"Uma tasca contemporânea ideal para desfrutar de tapas e partilhar pratos entre amigos\", others mention lasagne, burgers, dourada and sangria. That confirms the earlier researcher's rejection. Price is also unproven: only directory ranges (10–25 €, avg 22,50 €) that sit near the 25 € limit, no menu or dated reviewer euro figure."
+  },
+  {
+    "name": "A Taberna do Chefe",
+    "city": "Gondomar (São Cosme)",
+    "verdict": "reject",
+    "rejectReason": "no-price-evidence",
+    "open2026": { "url": "https://gastroranking.pt/r/taberna-do-chefe_89111/", "says": "Google reviews relayed by GastroRanking dated 12/10/2026, 15/07/2026, 14/06/2026, 08/06/2026 (\"Boa relação qualidade preço, bastante variedade de opções na carta\")." },
+    "priceLow": 10, "priceHigh": 15, "band": 2,
+    "priceEvidence": [
+      { "url": "https://mesapp.pt/app/restaurant/ovt-a560d7aa-c014-486b-87d4-53febc77c5c3", "year": 2026, "says": "Mesa (directory, weak): \"cerca de 13 € por pessoa (10 a 15 €)\". This page gives a different address (see comment)." }
+    ],
+    "coordsOk": false,
+    "reverseGeocode": "Rua Central de Ermentão, Ermentão, Gondomar (São Cosme), Valbom e Jovim, Gondomar, Porto, 4420-161, Portugal",
+    "comment": "The only euro figure is Mesa's directory range. A search extract for Restaurant Guru shows two conflicting figures for it (€20–25 and €5–10 per person), Bellaciao gives no prices, and no menu or dated reviewer figure turned up. Address: GastroRanking, Bellaciao (4420-079) and the Facebook page extract all say Rua Central de Ermentão 694, but Mesa (same phone 912 905 259) says Praça Manuel Guedes 257, 4420-193, about 1.5 km away; I could not settle which is current, and the street is long, so 694 could not be placed. The à la carte (tamboril, marisco, 'carta de vinhos de excelência', 'tasca moderna') also leans away from a tasca."
+  },
+  {
+    "name": "Adega Regional O Mineiro",
+    "city": "Valongo (Campo)",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": { "url": "https://gastroranking.pt/r/adega-regional-o-mineiro_41227/", "says": "Google reviews relayed by GastroRanking dated 16/10/2026 (\"Muito boa feijoada e um preço bastante razoável\"), 12/09/2026, 16/08/2026; cardapio.menu review dated 11.10.2026 (page updated 01.10.2026; dates may be import dates)." },
+    "priceLow": 8, "priceHigh": 15, "band": 1,
+    "priceEvidence": [
+      { "url": "https://gastroranking.pt/r/adega-regional-o-mineiro_41227/", "year": 2026, "says": "Google review 12/09/2026: \"onde os rojões são do melhor e a receita é servida em baldes inox. Amamos. Comemos e bebemos qualidade caseira e pagamos... 12€!??\" (party size not stated)" },
+      { "url": "https://cardapio.menu/restaurants/valongo/adega-regional-o-mineiro", "year": 2026, "says": "Reviews: \"Preço por pessoa: €10–15\" (francesinha at lunch, 11.10.2026) and \"Preço por pessoa: €5–10\"" },
+      { "url": "https://mesapp.pt/app/restaurant/ovt-86864f04-53fd-45b1-a43a-842c2d6d650c", "year": 2026, "says": "Mesa (directory, weak): \"cerca de 13 € por pessoa (10 a 15 €)\"" }
+    ],
+    "coordsOk": false,
+    "reverseGeocode": "Mastik Sealants, 410, Rua das Minas, Campo, Valongo, Porto, 4440-008, Portugal",
+    "fixes": {
+      "lat": 41.16939,
+      "lon": -8.46831,
+      "address": "Rua Central das Vinhas 301, 4440-541 Campo, Valongo",
+      "price": 1,
+      "dishes": ["Rojões", "Feijoada", "Francesinha", "Panado com arroz de feijão"],
+      "note": "Tasco rural junto ao apeadeiro de São Martinho do Campo, com esplanada e rojões servidos em baldes de inox. Doses fartas e conta pequena.",
+      "cashOnly": false
+    },
+    "comment": "Real, open and cheap (reviewer figures 12 € and 10–15 €). Address: the house's own blog and the GastroRanking/igogo/TikTok listings say Rua Central das Vinhas 301, 4440-541; Mesa/Bellaciao say 'rua das minas, perto do apeadeiro', which looks like a stale description. The proposed point is on Rua das Minas, about 700 m from the halt, so I moved it to Rua Central das Vinhas next to the São Martinho do Campo halt (street level, keep approx). 'Só aceita dinheiro' and 'Moelas' were not found on any page I opened, so I removed them; band 1 vs 2 is borderline (evidence centres on 12 €)."
+  },
+  {
+    "name": "Taberna A Clínica",
+    "city": "Santo Tirso (Areias)",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": { "url": "https://gastroranking.pt/r/taberna-a-clinica_81504/", "says": "Google reviews relayed by GastroRanking dated 10/08/2026 (\"comida bem confeccionada e preço acessível\"), 03/08/2026, 01/07/2026; Soko page updated 15 June 2026." },
+    "priceLow": 15, "priceHigh": 22, "band": 2,
+    "priceEvidence": [
+      { "url": "https://sapo.pt/artigo/tasca-ginasio-ou-taberna-a-clinica-em-santo-tirso-a-saude-trata-se-com-naco-febras-e-bacalhau-assado-6938502847359b3ea7ed5ed4", "year": 2025, "says": "Expresso via Sapo, 9 Dez 2025: \"cozinha honesta e aos preços justos\": \"Costeletão na brasa\" (€15), \"Bacalhau assado na brasa\" (€13), \"Febras de porco preto\" (€12,5), \"Pão de ló\" com queijo (€3)" },
+      { "url": "https://www.tripadvisor.pt/Restaurant_Review-g1466996-d10041190-Reviews-or30-A_Clinica-Santo_Tirso_Porto_District_Northern_Portugal.html", "year": 2025, "says": "Tripadvisor review, Jan 2025 (search extract only, page not fetchable): costeletão + sumo + sobremesa 16,40 €" },
+      { "url": "https://mesapp.pt/app/restaurant/ovt-76a507f9-893e-4cba-b62e-6300575c6790", "year": 2026, "says": "Mesa (directory, weak): \"cerca de 18 € por pessoa (15 a 20 €)\"" }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Alexandre Lima Carneiro (Santo Tirso), Rua Doutor Alexandre Lima Carneiro, Vilalva, Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães, Santo Tirso, Porto, 4780-453, Portugal",
+    "fixes": {
+      "dishes": ["Costeletão na brasa", "Febras de porco preto", "Bacalhau assado na brasa", "Cozido à portuguesa (quartas)"],
+      "note": "Taberna de carnes na brasa fundada em 1991, com salas grandes, ramada e jarros de espadal. Costuma estar cheia, convém reservar."
+    },
+    "comment": "Real, open and priced by a dated press article (Expresso, Dec 2025); a normal meal (costeletão 15 € + dessert + drink + coffee) lands at roughly 15–22 €. The point is on the right street but OSM tags that stretch as Vilalva while the address (4780-023) is in Areias, about 200 m from the Areias station, so keep it approximate. Expresso says the house was founded in 1991, not 1993 as the proposer wrote. The Hoje Há Cozido €12.50 and Tascos.pt €10–15 figures are undated; the cozido on Wednesdays is only supported by Hoje Há Cozido. 'Secretos de porco preto' appears on Tascos.pt (Expresso lists 'Febras')."
+  },
+  {
+    "name": "Taberna do António",
+    "city": "Santo Tirso",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": { "url": "https://gastroranking.pt/r/taberna-do-antonio_51576/", "says": "Google reviews relayed by GastroRanking dated 13/10/2026 (\"Comida caseira ... relação qualidade/preço\"), 03/08/2026, 31/07/2026, 27/07/2026, 22/07/2026. So reviews do run to October 2026; the earlier researcher's 'nothing after 2024' is wrong." },
+    "priceLow": 9, "priceHigh": 15, "band": 2,
+    "priceEvidence": [
+      { "url": "https://bellaciao.pt/restaurante/restaurante-taberna-do-antonio-prato-do-dia/", "year": 2026, "says": "Bellaciao (secondary summary, page undated, probably early 2026): \"Com um preço fixo de 9€, ... inclui pão, sopa, um prato principal ... bebida e café\"" },
+      { "url": "https://www.tripadvisor.com/Restaurant_Review-g1466996-d17724345-Reviews-Taberna_do_Antonio-Santo_Tirso_Porto_District_Northern_Portugal.html", "year": 2025, "says": "Tripadvisor reviewer (search extract only, undated): menu of soup, dish, drink and coffee at 15 € per person with white wine" },
+      { "url": "https://mesapp.pt/app/restaurant/ovt-7ee3e833-5ea8-49e2-8d92-bde62d1fb995", "year": 2026, "says": "Mesa (directory, weak): \"cerca de 13 € por pessoa (10 a 15 €)\"" }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Rua de São João de Brito, Vilalva, Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães, Santo Tirso, Porto, 4780-365, Portugal",
+    "fixes": {
+      "address": "Rua de São João de Brito 22, 4780-548 Santo Tirso",
+      "dishes": ["Feijoada", "Bolinho de bacalhau", "Frango no espeto", "Prato do dia ao almoço"],
+      "note": "Tasca de bairro em Santo Tirso com menu de almoço (sopa, prato, bebida e café) e comida caseira em doses grandes. Fecha ao domingo."
+    },
+    "comment": "Real and open. Door number: Bellaciao and Mesa-area listings say 22, Convívio says 23, GastroRanking says 17; I kept 22 (two listings) and the point stays street-level (right street, right town). Euro evidence is thin and undated (9 € lunch menu from a secondary page, 15 € from one Tripadvisor extract) but every figure is well under 25 €. The Convívio 5 € petisco-and-wine is not a meal price and should be dropped from the evidence. The proposer's 'Naco de vitela', 'Bacalhau assado' and 'Arroz de feijão' were not found on pages I opened; a listing extract says there is no multibanco, which I could not confirm."
+  }
+]

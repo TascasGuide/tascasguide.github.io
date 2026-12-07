@@ -1,0 +1,397 @@
+[
+ {
+  "id": "a-gruta-coimbra",
+  "name": "A Gruta",
+  "city": "Coimbra",
+  "region": "Coimbra",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Prato do dia único a 11€ (caldeirada, cozido, rojões)"
+  ]
+ },
+ {
+  "id": "a-gondola-coimbra",
+  "name": "A Gôndola",
+  "city": "Coimbra",
+  "region": "Coimbra",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Sardinhas assadas",
+   "cozido à portuguesa (8,50€)"
+  ]
+ },
+ {
+  "id": "ze-manel-dos-ossos-coimbra",
+  "name": "Zé Manel dos Ossos",
+  "city": "Coimbra",
+  "region": "Coimbra",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Ossos",
+   "feijão",
+   "cabrito"
+  ]
+ },
+ {
+  "id": "cafe-cervejaria-borges-coimbra",
+  "name": "Café Cervejaria Borges",
+  "city": "Coimbra",
+  "region": "Coimbra",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Bifana"
+  ]
+ },
+ {
+  "id": "tasquinha-do-queiros-coimbra",
+  "name": "Tasquinha do Queirós",
+  "city": "Coimbra",
+  "region": "Coimbra",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Sopa 2,50€",
+   "pratos do dia"
+  ]
+ },
+ {
+  "id": "tasquinha-do-clides-penacova",
+  "name": "Tasquinha do Clides",
+  "city": "Penacova",
+  "region": "Coimbra",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Iguarias regionais",
+   "pratos do dia"
+  ]
+ },
+ {
+  "id": "chaxoila-casa-de-pasto-vila-real",
+  "name": "Chaxoila - Casa de Pasto",
+  "city": "Vila Real",
+  "region": "Vila Real",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Tripas aos molhos",
+   "cabidela",
+   "mão de vaca com grão"
+  ]
+ },
+ {
+  "id": "taberna-tipica-benito-chaves",
+  "name": "Taberna Típica Benito",
+  "city": "Chaves",
+  "region": "Vila Real",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Transmontana para 2",
+   "folar de carne",
+   "alheiras"
+  ]
+ },
+ {
+  "id": "aprigio-chaves",
+  "name": "Aprígio",
+  "city": "Chaves",
+  "region": "Vila Real",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Queijo da serra com doce de cabaça",
+   "pratos regionais"
+  ]
+ },
+ {
+  "id": "restaurante-convivio-vila-real",
+  "name": "Restaurante Convívio",
+  "city": "Vila Real",
+  "region": "Vila Real",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Cozinha transmontana",
+   "bacalhau",
+   "carnes"
+  ]
+ },
+ {
+  "id": "adega-faustino-chaves",
+  "name": "Adega Faustino",
+  "city": "Chaves",
+  "region": "Vila Real",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Petiscos",
+   "presunto",
+   "pratos da adega"
+  ]
+ },
+ {
+  "id": "a-tasquinha-da-paulita-coimbra",
+  "name": "A Tasquinha da Paulita",
+  "city": "Coimbra",
+  "region": "Coimbra",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Sopa",
+   "prato do dia",
+   "vinho"
+  ]
+ },
+ {
+  "id": "taberna-casa-costa-coimbra",
+  "name": "Taberna Casa Costa",
+  "city": "Coimbra",
+  "region": "Coimbra",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Chanfana",
+   "pratos tradicionais"
+  ]
+ },
+ {
+  "id": "taberna-do-talasnal-lousa",
+  "name": "Taberna do Talasnal",
+  "city": "Lousã (Talasnal)",
+  "region": "Coimbra",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Chanfana",
+   "bife",
+   "bacalhau"
+  ]
+ },
+ {
+  "id": "tasca-maria-comida-caseira-figueira-da-foz",
+  "name": "Tasca Maria - Comida Caseira",
+  "city": "Figueira da Foz",
+  "region": "Coimbra",
+  "type": "peixe",
+  "price": 1,
+  "dishes": [
+   "Arroz de marisco",
+   "caldeirada",
+   "vinho"
+  ]
+ },
+ {
+  "id": "a-tasquinha-arganil",
+  "name": "A Tasquinha",
+  "city": "Arganil",
+  "region": "Coimbra",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Comida tradicional",
+   "vinho caseiro"
+  ]
+ },
+ {
+  "id": "tasca-da-quinta-peso-da-regua",
+  "name": "Tasca da Quinta",
+  "city": "Peso da Régua",
+  "region": "Vila Real",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Tapas",
+   "costelinhas",
+   "torta de maçã"
+  ]
+ },
+ {
+  "id": "taberna-do-ze-peso-da-regua",
+  "name": "Taberna do Zé",
+  "city": "Peso da Régua",
+  "region": "Vila Real",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Vitela",
+   "arroz de pato",
+   "moscatel"
+  ]
+ },
+ {
+  "id": "oporco-wine-tapas-pinhao",
+  "name": "O’Porco - Wine & Tapas",
+  "city": "Pinhão",
+  "region": "Vila Real",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Bochecha de porco",
+   "bacalhau",
+   "vinho do Porto"
+  ]
+ },
+ {
+  "id": "taberna-a-fonte-alijo",
+  "name": "Taberna A Fonte",
+  "city": "Alijó",
+  "region": "Vila Real",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Vitela",
+   "arroz",
+   "grelos"
+  ]
+ },
+ {
+  "id": "tia-julia-vinhos-petiscos-vila-real",
+  "name": "Tia Júlia Vinhos & Petiscos",
+  "city": "Vila Real (Ponte Mouçós)",
+  "region": "Vila Real",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Alheira",
+   "grelhadas",
+   "lareira"
+  ]
+ },
+ {
+  "id": "biclaque-trajano-chaves",
+  "name": "Biclaque Trajano",
+  "city": "Chaves",
+  "region": "Vila Real",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Polvo",
+   "alheira",
+   "entradas"
+  ]
+ },
+ {
+  "id": "a-tasca-do-tome-pocarica",
+  "name": "A Tasca do Tomé",
+  "city": "Pocariça (Cantanhede)",
+  "region": "Coimbra",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "prato do dia"
+  ]
+ },
+ {
+  "id": "pedra-da-pena-cantanhede",
+  "name": "Pedra da Pena",
+  "city": "Cantanhede",
+  "region": "Coimbra",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "pratos regionais"
+  ]
+ },
+ {
+  "id": "taberna-do-fumo-condeixa-a-nova",
+  "name": "Taberna do Fumo",
+  "city": "Condeixa-a-Nova",
+  "region": "Coimbra",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Croquetes",
+   "pão caseiro",
+   "cozinha de fusão"
+  ]
+ },
+ {
+  "id": "taberna-ti-joao-boticas",
+  "name": "Taberna Ti João",
+  "city": "Boticas",
+  "region": "Vila Real",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Pratos transmontanos",
+   "vinho"
+  ]
+ },
+ {
+  "id": "jo-bifanas-penacova",
+  "name": "Jó Bifanas",
+  "city": "Penacova",
+  "region": "Coimbra",
+  "type": "sandes",
+  "price": 1,
+  "address": "Rua Conselheiro Barjona de Freitas, 3360 Penacova",
+  "dishes": [
+   "Bifana"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/jo-bifanas_34120/"
+  ]
+ },
+ {
+  "id": "tasca-do-acougue-montalegre",
+  "name": "Tasca do Açougue",
+  "city": "Montalegre",
+  "region": "Vila Real",
+  "type": "tasca",
+  "price": 2,
+  "address": "Terreiro do Açougue, 5470-250 Montalegre",
+  "dishes": [
+   "Posta barrosã",
+   "Presunto, salpicão e alheira",
+   "Polvo grelhado"
+  ],
+  "sources": [
+   "https://wanderlog.com/place/details/3044380",
+   "https://www.lonelyplanet.com/portugal/montalegre/restaurants"
+  ]
+ },
+ {
+  "id": "adega-regional-7-condes-mondim-de-basto",
+  "name": "Adega Regional 7 Condes",
+  "city": "Mondim de Basto",
+  "region": "Vila Real",
+  "type": "regional",
+  "price": 2,
+  "address": "Rua Velha - Travessa do Escourido 13, 4880-256 Mondim de Basto",
+  "dishes": [
+   "Posta maronesa",
+   "Vitela assada em forno de lenha",
+   "Bacalhau com batatas a murro",
+   "Mousse de chocolate"
+  ],
+  "sources": [
+   "https://lifecooler.com/artigo/comer/adega-regional-sete-condes/355584",
+   "https://wanderlog.com/place/details/2564576/adega-regional-7-condes"
+  ]
+ },
+ {
+  "id": "adega-regional-escondidinho-mondim-de-basto",
+  "name": "Adega Regional Escondidinho",
+  "city": "Mondim de Basto",
+  "region": "Vila Real",
+  "type": "regional",
+  "price": 2,
+  "address": "Rua Velha, 4880-256 Mondim de Basto",
+  "dishes": [
+   "Alheira",
+   "Naco de vitela",
+   "Bacalhau com batatas a murro"
+  ],
+  "sources": [
+   "https://wanderlog.com/place/details/2822793/adega-regional-escondidinho",
+   "https://wanderlog.com/list/geoCategory/208030"
+  ]
+ }
+]

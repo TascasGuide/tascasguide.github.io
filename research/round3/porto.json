@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Tasquinha Toninho & Mila",
+    "city": "Penafiel",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 1,
+    "priceLow": 8,
+    "priceHigh": 13,
+    "priceEvidence": [
+      { "url": "https://cardapio.menu/restaurants/penafiel-1/tasquinha-toninhomila-1", "year": 2026, "says": "Avaliações de out. e set. 2026 com preço por pessoa: almoço 5–10 € (bacalhau com grão), jantar 10–15 € (bochecha de porco, pão de ló, vinho do Porto)" },
+      { "url": "https://www.allaboutportugal.pt/en/penafiel/restaurants/tasquinha-toninho-mila", "year": 2026, "says": "Ficha da casa indica preço médio 8,00 €, aceita multibanco, estacionamento fácil" }
+    ],
+    "lat": 41.20973,
+    "lon": -8.27796,
+    "approx": true,
+    "address": "Rua Abílio Miranda 353, Penafiel",
+    "dishes": ["Bacalhau com grão", "Bochecha de porco", "Bife com arroz"],
+    "note": "Tasquinha de bairro em Penafiel, aberta de segunda a sábado das 11h às 22h30. Refeição caseira por 8 a 13 €, com prato do dia ao almoço.",
+    "openEvidence": "https://cardapio.menu/restaurants/penafiel-1/tasquinha-toninhomila-1",
+    "sources": [
+      "https://cardapio.menu/restaurants/penafiel-1/tasquinha-toninhomila-1",
+      "https://www.allaboutportugal.pt/en/penafiel/restaurants/tasquinha-toninho-mila"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Adega Regional Cavalinho",
+    "city": "Amarante (Gondar)",
+    "region": "Porto",
+    "type": "carne",
+    "price": 1,
+    "priceLow": 10,
+    "priceHigh": 15,
+    "priceEvidence": [
+      { "url": "https://www.tiktok.com/@o.tasqueiro/video/7473237613453774082", "year": 2025, "says": "Vídeo de fev. 2025 de um crítico de tascas: \"Preço médio p/pessoa: 10 euros\", nota 9/10, bifanas e vitela" },
+      { "url": "https://cardapio.menu/restaurants/amarante-3/adega-regional-cavalinho", "year": 2025, "says": "Página de reviews (atualizada em jan. 2026) com preços por pessoa de 10–15 € ao almoço; a review mais recente (out. 2025) só refere pão seco e demora" }
+    ],
+    "lat": 41.24484,
+    "lon": -8.03633,
+    "approx": true,
+    "address": "Rua do Cavalinho 24, 4600-642 Amarante",
+    "dishes": ["Bifana no pão", "Vitela com batata assada e arroz", "Anho assado no forno a lenha"],
+    "note": "Bifanas e vitela numa adega regional em Gondar, Amarante. Reviews de 2026 falam de estacionamento amplo e lugar para motas.",
+    "openEvidence": "https://gastroranking.pt/r/adega-regional-cavalinho_76557/",
+    "nearRoad": "N15",
+    "sources": [
+      "https://www.tiktok.com/@o.tasqueiro/video/7473237613453774082",
+      "https://gastroranking.pt/r/adega-regional-cavalinho_76557/",
+      "https://estradanacional.pt/restaurantes/norte/amarante/adega-regional-cavalinho/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Tasca do Mosteiro",
+    "city": "Penafiel (Bustelo)",
+    "region": "Porto",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 10,
+    "priceHigh": 16,
+    "priceEvidence": [
+      { "url": "https://cardapio.menu/restaurants/penafiel-1/tasca-do-mosteiro", "year": 2025, "says": "Review de ago. 2025: menus executivos de almoço cerca de 10 €, pratos cerca de 15 €, ovos rotos 6,50 €; outra de jul. 2025 dá 5–10 € ao almoço e outra de jun. 2025 15–20 €" }
+    ],
+    "lat": 41.22783,
+    "lon": -8.26797,
+    "approx": true,
+    "address": "Avenida de São Miguel 2198, 4560-043 Penafiel (Bustelo)",
+    "dishes": ["Ovos rotos", "Bacalhau", "Cabrito assado"],
+    "note": "Em frente ao Mosteiro de Bustelo, com esplanada ampla. Menu executivo ao almoço por volta de 10 €, pratos à carta a 15 €.",
+    "openEvidence": "https://gastroranking.pt/r/tasca-do-mosteiro_81252/",
+    "sources": [
+      "https://cardapio.menu/restaurants/penafiel-1/tasca-do-mosteiro",
+      "https://gastroranking.pt/r/tasca-do-mosteiro_81252/",
+      "https://www.rotadoromanico.com/en/Experiences/where-to-eat/tasca-do-mosteiro/"
+    ],
+    "confidence": "medium"
+  }
+]

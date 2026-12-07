@@ -1,0 +1,293 @@
+[
+ {
+  "id": "o-cortico-viseu",
+  "name": "O Cortiço",
+  "city": "Viseu",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Cozinha da Beira Alta",
+   "chanfana",
+   "cabrito"
+  ]
+ },
+ {
+  "id": "tasquinha-do-brasileiro-viseu",
+  "name": "Tasquinha do Brasileiro",
+  "city": "Viseu",
+  "region": "Viseu",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Moelas",
+   "iscas de fígado",
+   "polvo",
+   "petiscos"
+  ]
+ },
+ {
+  "id": "casa-bastos-lamego",
+  "name": "Casa Bastos",
+  "city": "Lamego",
+  "region": "Viseu",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Chanfana",
+   "anho assado",
+   "churrasco",
+   "cozido"
+  ]
+ },
+ {
+  "id": "taberna-dona-maria-viseu",
+  "name": "Taberna Dona Maria",
+  "city": "Viseu",
+  "region": "Viseu",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bacalhau",
+   "pratos do dia"
+  ]
+ },
+ {
+  "id": "restaurante-os-tres-pipos-tondela",
+  "name": "Restaurante Os Três Pipos",
+  "city": "Tondela",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Cabrito",
+   "polvo",
+   "pudim"
+  ]
+ },
+ {
+  "id": "tasquinha-de-lafoes-vouzela",
+  "name": "Tasquinha de Lafões",
+  "city": "Vouzela",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Vitela de Lafões",
+   "migas",
+   "forno"
+  ]
+ },
+ {
+  "id": "adega-tipica-da-pena-sao-pedro-do-sul",
+  "name": "Adega Típica da Pena",
+  "city": "São Pedro do Sul (Aldeia da Pena)",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Cabrito",
+   "vitela",
+   "grelhados"
+  ]
+ },
+ {
+  "id": "o-cantinho-da-manuela-armamar",
+  "name": "O Cantinho da Manuela",
+  "city": "Armamar",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Cabrito",
+   "vitela",
+   "vinho"
+  ]
+ },
+ {
+  "id": "cantiflas-sao-joao-da-pesqueira",
+  "name": "Cantiflas",
+  "city": "São João da Pesqueira",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Vitela",
+   "pratos regionais",
+   "vinho"
+  ]
+ },
+ {
+  "id": "tasquinha-do-amado-cinfaes",
+  "name": "Tasquinha do Amado",
+  "city": "Cinfães",
+  "region": "Viseu",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Arouquesa",
+   "tomahawk",
+   "t-bone"
+  ]
+ },
+ {
+  "id": "tasca-da-estacao-fundao",
+  "name": "Tasca da Estação",
+  "city": "Fundão",
+  "region": "Castelo Branco",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Bifanas",
+   "sandes",
+   "bacalhau"
+  ]
+ },
+ {
+  "id": "tasca-do-quim-fundao",
+  "name": "Tasca Do Quim",
+  "city": "Fundão",
+  "region": "Castelo Branco",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Pratos do dia",
+   "petiscos"
+  ]
+ },
+ {
+  "id": "taska-chik-castro-daire",
+  "name": "Taska Chik",
+  "city": "Castro Daire",
+  "region": "Viseu",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Risoto",
+   "pratos do chef"
+  ]
+ },
+ {
+  "id": "tasca-dos-nunes-castro-daire",
+  "name": "Tasca Dos Nunes",
+  "city": "Castro Daire",
+  "region": "Viseu",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bacalhau",
+   "arroz",
+   "pratos do dia"
+  ]
+ },
+ {
+  "id": "douro-a-vista-resende",
+  "name": "Douro à Vista",
+  "city": "Resende (Quintela)",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Anho",
+   "vinho",
+   "jardim"
+  ]
+ },
+ {
+  "id": "taverna-a-tarraxa-tabuaco",
+  "name": "Taverna A Tarraxa",
+  "city": "Tabuaço",
+  "region": "Viseu",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "pratos da região"
+  ]
+ },
+ {
+  "id": "taberna-fornos-do-rei-penedono",
+  "name": "Taberna Fornos do Rei",
+  "city": "Penedono",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Pratos medievais",
+   "sobremesas"
+  ]
+ },
+ {
+  "id": "cascata-de-pedra-mangualde",
+  "name": "Cascata de Pedra",
+  "city": "Mangualde",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Vitela",
+   "peixe",
+   "pratos regionais"
+  ]
+ },
+ {
+  "id": "taberna-a-laranjinha-covilha",
+  "name": "Taberna A Laranjinha",
+  "city": "Covilhã",
+  "region": "Castelo Branco",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Javali",
+   "pernil",
+   "pratos da serra"
+  ]
+ },
+ {
+  "id": "quinta-das-vinhas-pombal",
+  "name": "Quinta das Vinhas",
+  "city": "Pombal",
+  "region": "Leiria",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Bacalhau",
+   "picanha",
+   "pratos regionais"
+  ]
+ },
+ {
+  "id": "restaurante-tipico-do-mezio-castro-daire",
+  "name": "Restaurante Típico do Mezio",
+  "city": "Castro Daire (Mezio)",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 2,
+  "address": "EN 2, Mezio, 3600-404 Castro Daire",
+  "dishes": [
+   "Arroz de salpicão em pote de barro",
+   "arroz de enchidos",
+   "arroz de feijão"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/restaurante-tipico-do-mezio-2_81518/"
+  ]
+ },
+ {
+  "id": "margarida-restaurante-vouzela",
+  "name": "Margarida Restaurante",
+  "city": "Vouzela",
+  "region": "Viseu",
+  "type": "regional",
+  "price": 2,
+  "address": "Rua Mouzinho de Albuquerque 33, 3670 Vouzela",
+  "dishes": [
+   "Vitela dourada",
+   "arroz de carne",
+   "pão torrado com queijo da serra e mel"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/margarida-restaurante_55469/"
+  ]
+ }
+]

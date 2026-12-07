@@ -1,0 +1,557 @@
+[
+ {
+  "id": "tasquinha-do-fumo-baiao",
+  "name": "Tasquinha do Fumo",
+  "city": "Baião",
+  "region": "Porto",
+  "address": null,
+  "type": "carne",
+  "dishes": [
+   "Enchidos",
+   "anho no forno"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "above",
+   "typicalLow": 28,
+   "typicalHigh": 38,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.nit.pt/comida/restaurantes/os-clientes-ate-sobem-uma-serra-para-comer-cozido-a-portuguesa-nesta-tasca",
+     "year": 2026,
+     "says": "NiT, 17/08/2026: \"preço médio entre 20€ e 30€\"; anho assado dose 32 € (meia dose possible), posta de vitela 30 €, bacalhau assado 28 €, cozido 27 €; starters 1,50–6 €, bread 3,50 €, desserts 3–3,50 €"
+    },
+    {
+     "url": "https://restaurantguru.com/Tasquinha-do-Fumo-Campelo",
+     "year": 2026,
+     "says": "(Restaurant Guru read through a search extract; direct fetch returned 503 at the time) Tasquinha do Fumo: price range per person 20–40 €, typical 30–35 €"
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/baiao-1/tasquinha-do-fumo",
+     "year": null,
+     "says": "cardapio.menu: budget \"$$ - $$$\"; no figures on the page"
+    }
+   ],
+   "closedSigns": "Restaurant Guru listing (read via search extract) shows \"temporarily closed\" with hours 13–15 and 20–22, which looks like an out-of-hours flag; NiT, 17/08/2026, describes it as open Wed–Sat. Not confirmed closed.",
+   "comment": "The \"anho dose 32 €\" line comes from the NiT article (17/08/2026), not from the Pensão Borges page where it had been attached; that attachment is removed. Mains are 27–32 €, so one main plus bread, dessert and a drink is above 25 €; it is only about 25 € if a dose is shared by two, which no page says."
+  }
+ },
+ {
+  "id": "casa-de-pasto-da-palmeira-porto",
+  "name": "Casa de Pasto da Palmeira",
+  "city": "Porto (Foz)",
+  "region": "Porto",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Tapas",
+   "queijo de cabra",
+   "petiscos"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 30,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://timeout.com/porto/restaurants/casa-de-pasto-da-palmeira",
+     "year": null,
+     "says": "Time Out (undated listing): price \"up to 30 EUR\""
+    },
+    {
+     "url": "https://lifecooler.com/artigo/comer/casa-de-pasto-da-palmeira/433106/",
+     "year": null,
+     "says": "Lifecooler (undated): average price 20,00"
+    },
+    {
+     "url": "https://www.timeout.pt/porto/pt/noticias/ha-novos-pratos-para-provar-na-casa-de-pasto-da-palmeira-063019",
+     "year": 2019,
+     "says": "Time Out news 2019 (old): tapas 3–13 €, secreto 10 €, sobremesas about 5 €"
+    },
+    {
+     "url": "https://www.timeout.pt/porto/pt/noticias/casa-de-pasto-da-palmeira-tem-nova-carta-e-novo-piso-com-vista-para-o-douro-012325",
+     "year": 2025,
+     "says": "Time Out news, 23 Jan 2025 (new menu): starters 4–7 €, mains 8,50–16,50 € (bacalhau 14,50, bitoque de atum 14,50, cevadotto 16,50), desserts 6,50–7,50 €, \"Carne, Carne, Carne\" to share 36 €"
+    },
+    {
+     "url": "https://restaurantguru.com/Casa-de-Pasto-da-Palmeira-Porto",
+     "year": 2026,
+     "says": "Restaurant Guru page opened (updated Dec 2026), R. do Passeio Alegre 450: price range per person 15–35 €"
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/senhora-da-hora/casa-de-pasto-da-palmeira",
+     "year": 2026,
+     "says": "cardapio.menu (Google reviewers): \"Preço por pessoa\" 20–25 € (24.10.2026, lunch), 35–40 € (03.10.2026, dinner), 20–25 € (Sep 2026)"
+    },
+    {
+     "url": "https://www.thefork.com/restaurant/casa-de-pasto-da-palmeira-r834751/menu",
+     "year": 2026,
+     "says": "TheFork 2026 menu, via search extract (page itself needs JavaScript): small plates about 3,50–16,50 €, éclair 8,50 €, cheese board 14 €, average about 20 € per person"
+    },
+    {
+     "url": "https://www.allaboutportugal.pt/pt/porto/restaurantes/casa-de-pasto-da-palmeira",
+     "year": null,
+     "says": "All About Portugal (undated): average price 20,00 €"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Tapas-style sharing plates: a light lunch is 20–25 € per person but a dinner with several plates and wine reaches 35–40 € (Oct 2026 reviewers; Restaurant Guru 15–35 €), while TheFork averages about 20 €. Straddles the 25 € line, so borderline."
+  }
+ },
+ {
+  "id": "tasquinha-porto-de-leixoes-matosinhos",
+  "name": "Tasquinha Porto de Leixões",
+  "city": "Matosinhos",
+  "region": "Porto",
+  "address": null,
+  "type": "peixe",
+  "dishes": [
+   "Amêijoas",
+   "sardinhas",
+   "lulas"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "unknown",
+   "typicalLow": null,
+   "typicalHigh": null,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://bellaciao.pt/restaurante/tasquinha-porto-de-leixoes/",
+     "year": null,
+     "says": "Bellaciao directory page (R. Conde São Salvador 42, 4450-206 Matosinhos): price level \"acessível (nível 1)\", praised value for money; no euro figures"
+    }
+   ],
+   "closedSigns": "Bellaciao page for R. Conde São Salvador 42, Matosinhos, says: \"este estabelecimento se encontra permanentemente encerrado\" and \"O seu encerramento definitivo deixa para trás um legado misto\"; it gives no closing date and cites no press report. One directory page only.",
+   "comment": "No euro prices found; the only directory page found says it is permanently closed, so it is probably not worth pricing."
+  }
+ },
+ {
+  "id": "tasca-dino-baiao",
+  "name": "Tasca Dino",
+  "city": "Baião",
+  "region": "Porto",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Leite creme",
+   "pataniscas",
+   "moelas"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "unknown",
+   "typicalLow": null,
+   "typicalHigh": null,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://cardapio.menu/restaurants/campelo/tasca-do-dino",
+     "year": 2023,
+     "says": "cardapio.menu, Tasca Do Dino, R. Camões, Campelo 4640-147: 4,8/5 (253 reviews), a 2023 reviewer calls price-quality \"excelente\"; no euro figures"
+    },
+    {
+     "url": "https://visitbaiao.pt/en/?p=13489",
+     "year": null,
+     "says": "Visit Baião municipal page: Tasca do Dino, Rua de Camões, Campelo, Baião; \"a classic of the region\"; no prices"
+    },
+    {
+     "url": "https://bellaciao.pt/restaurante/tasca-do-dino/",
+     "year": null,
+     "says": "Bellaciao directory (de, R. Camões, 4640-147 Baião): praises \"preço extremamente justo\"; no euro figures"
+    }
+   ],
+   "closedSigns": "Bellaciao page for Tasca do Dino (R. Camões, 4640-147 Baião) says: \"Apesar de se encontrar permanentemente fechada, a sua reputação…\" and \"A Tasca do Dino em Baião, agora encerrada…\"; no closing date. Single directory source; the cardapio.menu listing (reviews to 2023) shows no closure.",
+   "comment": "No euro prices found on any page. Directory says permanently closed; a Tasca Dino in Marco de Canaveses (Rua de S. Lourenço 195) is a different address and was not used."
+  }
+ },
+ {
+  "id": "adega-da-vila-vila-do-conde",
+  "name": "Adega da Vila",
+  "city": "Vila do Conde",
+  "region": "Porto",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Petiscos",
+   "tapas",
+   "vinho a copo"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 28,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/2719950/restaurante-adega-da-vila",
+     "year": 2026,
+     "says": "Wanderlog (opened today): R. Comendador António Fernandes da Costa 57, 4480-740 Vila do Conde; status OPERATIONAL, permanentlyClosed false, price level 2 ($$), Tue–Sun hours; reviews dated up to 27 Jun 2026 ('prices are very nice')"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2719950",
+     "year": 2025,
+     "says": "Wanderlog review 13 Jul 2025: slow-cooked pork main 'small portion and 10€'; 'my entire meal was less than 30€' (rice, dessert, cappuccino)"
+    },
+    {
+     "url": "https://restaurantguru.com/Adega-da-Vila-Vila-do-Conde",
+     "year": 2023,
+     "says": "Restaurant Guru (search-result summary; listing about 1,244 days old): estimated €20–30 per person, average bill about €20–25, visitor entries €20–25 and €25–30; street address not shown in the summary"
+    },
+    {
+     "url": "https://www.sluurpy.com/pt/vila-do-conde/restaurant/2185152/adega-da-vila",
+     "year": 2025,
+     "says": "Sluurpy: same address, 4.1/5, updated 05/06/2025, popular dishes sardinha petinga, rojões, bochecha; no prices"
+    }
+   ],
+   "closedSigns": "Checked today: Wanderlog lists the house as OPERATIONAL (permanentlyClosed: false) with opening hours and reviews up to 27 Jun 2026. The 'Temporarily Closed' label seen in the first pass was not reproduced on any of the three Wanderlog hostnames; Sluurpy (updated Jun 2025) and a search for closure news show nothing. The Facebook page (AlvaroSaAdegadaVila) and Tripadvisor could not be opened.",
+   "comment": "Clearly not band 1: a main alone is about 10 € and a full meal with starter, sides, dessert and coffee was 'under 30 €' in 2025; the Restaurant Guru bracket (2023) is 20–30 €. Sits around the 25 € line, so borderline."
+  }
+ },
+ {
+  "id": "salta-o-muro-matosinhos",
+  "name": "Salta o Muro",
+  "city": "Matosinhos",
+  "region": "Porto",
+  "address": "Rua Heróis de França 386, 4450-155 Matosinhos",
+  "type": "peixe",
+  "dishes": [
+   "Peixe grelhado do dia",
+   "Marisco"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 28,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://cardapio.menu/restaurants/senhora-da-hora/restaurante-salta-o-muro",
+     "year": 2026,
+     "says": "cardapio.menu (Rua Heróis de França 386), review 03.10.2026: 'potatoes, salad and seafood rice (€47)', whole meal very tasty; other 2026 reviews praise grilled sea bass; 4.5 from 7,747"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g652092-d1105493-Reviews-Restaurante_Salta_o_Muro-Matosinhos_Porto_District_Northern_Portugal.html",
+     "year": 2026,
+     "says": "Tripadvisor (search-result summary only; page blocks bots): 4.5 from ~469 reviews, 'prices moderate, roughly €15–30 per person'"
+    },
+    {
+     "url": "https://restaurantsforkings.com/cuisine/seafood/porto/",
+     "year": 2026,
+     "says": "Restaurants for Kings (Jun 2026): 'prices are by weight and modest by any standard'; whole charcoal-grilled sea bass, potatoes, carafe of vinho verde"
+    },
+    {
+     "url": "https://mapstr.com/place/EI8Jo2pZkDg",
+     "year": null,
+     "says": "Mapstr users: '€€', 'prix très correct'; handwritten menu"
+    },
+    {
+     "url": "https://lifecooler.com/artigo/comer/restaurante-salta-o-muro/387446",
+     "year": 2007,
+     "says": "Lifecooler: average price 20.00 (review dated 2007, too old)"
+    },
+    {
+     "url": "https://mesprestiges.com/en/porto/places/salta-o-muro",
+     "year": null,
+     "says": "Mes Prestiges: $$$ 'upscale' tier (weak)"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Fish is sold by weight, so the bill depends on the order. A shared seafood rice with potatoes and salad cost 47 € (Oct 2026), about 23–24 € each before drinks and coffee, and Tripadvisor's bracket (15–30 €) crosses the 25 € line. Treat as the top edge of band 2; a current menu or a Google 'price per person' bracket would settle it."
+  }
+ },
+ {
+  "id": "taberna-sao-pedro-vila-nova-de-gaia",
+  "name": "Taberna São Pedro",
+  "city": "Vila Nova de Gaia (Afurada)",
+  "region": "Porto",
+  "address": "Rua de Costa Goodolfim 42, 4400-607 Vila Nova de Gaia",
+  "type": "peixe",
+  "dishes": [
+   "Peixe grelhado",
+   "Marisco",
+   "Creme brulée"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 28,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://restaurantguru.com/Taberna-do-sao-Pedro-Porto",
+     "year": null,
+     "says": "Restaurant Guru (search-result summary): R. Costa Goodolfim 42, price range €15–30 per person; visitors €20–25 and €25–30; a duplicate listing (Rua Costa Goodolfim 84) shows €11–20"
+    },
+    {
+     "url": "https://mapstr.com/place/Uxj0MYMi1Wg",
+     "year": null,
+     "says": "Mapstr user: 'grilled fish, vinho verde, starters, all for 20€/pp'; others 'pas si cher', bread and salad charged without asking"
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/vila-nova-de-gaia/taberna-de-sao-pedro",
+     "year": 2026,
+     "says": "cardapio.menu (tagged 'mid-range prices'): reviews 15–24 Oct 2026 split between 'preços elevados', 'tourist trap' and 'vale a pena o preço'; no figures"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2112729",
+     "year": 2026,
+     "says": "Wanderlog reviews Aug 2026: 'very reasonable prices'; an older review: grilled fish at half the Matosinhos price"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Sources disagree across the 25 € line (20 € per head from a Mapstr user; 25–30 € from Restaurant Guru visitors). Charcoal-grilled fish with starters, wine and dessert probably ends near 22–27 €. Needs a current menu or a Google bracket to settle."
+  }
+ },
+ {
+  "id": "a-margarida-matosinhos",
+  "name": "A Margarida",
+  "city": "Matosinhos (Leça da Palmeira)",
+  "region": "Porto",
+  "address": "Rua do Castelo 59, 4450-632 Leça da Palmeira",
+  "type": "regional",
+  "dishes": [
+   "Açorda de camarão",
+   "Arroz de marisco",
+   "Cabidela",
+   "Filetes de pescada"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 15,
+   "typicalHigh": 28,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://restaurantguru.com/A-Margarida-Porto",
+     "year": null,
+     "says": "Restaurant Guru (search-result summary): R. Castelo 59, Leça da Palmeira, range €20–30 per person; one visitor €45–50 (dinner), a lunch review €15–20"
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/senhora-da-hora/restaurante-a-margarida",
+     "year": 2026,
+     "says": "cardapio.menu, review 22.10.2026 (lunch): shrimp/seafood açorda 'paguei 10€ por esta refeição (doces e vinho adicionais 5€)'; another 2026 review 'preços muito justos'; summary also mentions 'preço alto' complaints"
+    },
+    {
+     "url": "https://www.timeout.pt/porto/pt/restaurantes/a-margarida",
+     "year": 2022,
+     "says": "Time Out PT (page dated 2022): signature açorda de camarão; no price"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2599467",
+     "year": 2026,
+     "says": "Wanderlog: charcoal-grilled fish and turbot, 4.6 from 586; no prices"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Lunch can be about 15 € (açorda 10 € plus dessert and wine 5 €), but Restaurant Guru's bracket is 20–30 € and a dinner with fish or seafood can reach 45–50 € per person. Sources cross the 25 € line, so borderline."
+  }
+ },
+ {
+  "id": "restaurante-jordao-miranda-do-douro",
+  "name": "Restaurante Jordão",
+  "city": "Miranda do Douro",
+  "region": "Bragança",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Pratos do dia",
+   "cozinha de casa"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 25,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://os-melhores-restaurantes.pt/jordao-9687.html",
+     "year": 2026,
+     "says": "Reviewer, Aug 2026: two people, four drinks, one main, dessert, decaf coffee = €50 (about €25 each); another, Mar 2026: 'menu fixo de €25', rice with seafood and bacalhau"
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/miranda-do-douro/jordao-3",
+     "year": 2024,
+     "says": "Google reviewer, Jul 2024 (also on OMR as Mar 2024): 'preço por pessoa 25€!'"
+    },
+    {
+     "url": "https://os-melhores-restaurantes.pt/jordao-9687.html",
+     "year": 2023,
+     "says": "Reviewers, Oct 2023: weekend/Sunday special menu €18,50 (3 starters, 3 mains)"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Identity: both pages carry phone 273 095 618 (os-melhores-restaurantes 'Jordão', cardapio 'Cafe Jordão'), and Restaurant Guru's search snippet describes a traditional Rua Abade Baçal restaurant; the input has no address so I could not check street. Normal meal is a fixed menu around 18,50–25 € in 2023–2026, now at about 25 € per person with drinks, so on the 25 € line."
+  }
+ },
+ {
+  "id": "mercearia-tome-miranda-do-douro",
+  "name": "Mercearia Tomé",
+  "city": "Miranda do Douro",
+  "region": "Bragança",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Petiscos",
+   "bacalhau",
+   "vinho a copo"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 15,
+   "typicalHigh": 30,
+   "confidence": "low",
+   "evidence": [
+    {
+     "url": "https://cardapio.menu/restaurants/miranda-do-douro-municipality/mercearia-tome",
+     "year": 2025,
+     "says": "Google reviewers Mar–Apr 2025: preço por pessoa €15–20 (lunch, twice); €10–15 (dinner)"
+    },
+    {
+     "url": "https://restaurantguru.com/Restaurante-Ze-Carlos-Miranda-do-Douro-Municipality",
+     "year": null,
+     "says": "Restaurant Guru (search snippet): €30–35 per person for dinner; Tripadvisor tier $$–$$$, one review 93 € for three people with a 20 € wine"
+    },
+    {
+     "url": "https://os-melhores-restaurantes.pt/mercearia-tome-21796.html",
+     "year": 2018,
+     "says": "Reviewers 2016–2018: menu do dia 14 € (old, weak); phone 273 431 061 matches Wanderlog"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Sources disagree across the 25 € line: cardapio.menu 10–20 € in 2025 versus Restaurant Guru 30–35 € for dinner. It now seems to be a modern petiscos/contemporary place, so the old 14 € menu is not representative."
+  }
+ },
+ {
+  "id": "o-montanhes-macedo-de-cavaleiros",
+  "name": "O Montanhês",
+  "city": "Macedo de Cavaleiros",
+  "region": "Bragança",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Vitela mirandesa",
+   "grelhados"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 30,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://cardapio.menu/restaurants/macedo-de-cavaleiros/montanhes",
+     "year": 2024,
+     "says": "Google reviewer Oct 2024, lunch: preço por pessoa €25–30"
+    },
+    {
+     "url": "https://restaurantguru.com/O-Montanhes-Macedo-de-Cavaleiros",
+     "year": null,
+     "says": "Restaurant Guru (search snippet): €15–30 per person; user-added menu (about four years old) shows meat mains about 22–28 €, octopus about 39 €"
+    },
+    {
+     "url": "https://os-melhores-restaurantes.pt/o-montanhes-2383.html",
+     "year": 2022,
+     "says": "Reviewer Apr 2022: a veal chop 19 €, 'outros restaurantes ... muito mais económicos'; Apr 2023: fish for two plus wine 19 €"
+    },
+    {
+     "url": "https://www.visitportugal.com/es/node/187337",
+     "year": null,
+     "says": "Visit Portugal indicative tier '$ (0–10 €)' — looks stale, not used"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Recent bracket (2024) is 25–30 € and the menu mains alone run 22–28 €, so a normal meal is around 20–30 €; Visit Portugal's '$' tier does not fit."
+  }
+ },
+ {
+  "id": "domingos-ambrosio-sabugal",
+  "name": "Domingos Ambrósio",
+  "city": "Sabugal",
+  "region": "Guarda",
+  "address": "Rua Doutor João Lopes 26, Sabugal",
+  "type": "carne",
+  "dishes": [
+   "Vitela grelhada",
+   "cabrito",
+   "sobremesas caseiras"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 27,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://os-melhores-restaurantes.pt/restaurante-domingos-ambrosio-2407.html",
+     "year": 2026,
+     "says": "Reviewer Jul 2026 (address Rua Dr. João Lopes 26 matches input): about 45 € for two with soup, main, drinks and dessert (about 22 € each)"
+    },
+    {
+     "url": "https://os-melhores-restaurantes.pt/restaurante-domingos-ambrosio-2407.html",
+     "year": 2022,
+     "says": "Reviewers 2021–2022: full menu with starter, main and dessert for 10 € / 10,50 € (weekday menu, older)"
+    },
+    {
+     "url": "https://cardapio.menu/restaurants/sabugal/domingos-ambrosio",
+     "year": 2023,
+     "says": "Google reviewers Sep 2023, lunch: €15–20 and €25–30 per person (starters and roast kid); page address is Cerdeira do Côa, so identity is less certain"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "A weekday menu was about 10 € in 2021–22, but a normal à la carte meal now costs about 22 € per person (2026) and specialties such as roast kid push it to 25–30 €. Sits on the upper edge of band 2."
+  }
+ },
+ {
+  "id": "o-borges-seia",
+  "name": "O Borges",
+  "city": "Seia",
+  "region": "Guarda",
+  "address": "Travessa do Funchal, 6270-496 Seia",
+  "type": "regional",
+  "dishes": [
+   "Bife Borges",
+   "vitela com presunto e queijo",
+   "feijão",
+   "cabrito"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 26,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://lifecooler.com/artigo/comer/restaurante-o-borges/336192",
+     "year": null,
+     "says": "Lifecooler: Preço Médio 16.00 (currency and year not stated)"
+    },
+    {
+     "url": "https://os-melhores-restaurantes.pt/borges-2858.html",
+     "year": 2024,
+     "says": "Reviewer Feb 2024: '+/-25 € pessoa'"
+    },
+    {
+     "url": "https://os-melhores-restaurantes.pt/borges-2858.html",
+     "year": 2022,
+     "says": "Reviewer Apr 2022: individual doses 'cabrito para 1 pessoa 20 €; naco 19 €'; 2021: a main 18 € (cheapest 11 €); 2020: 35 € for two with two starters, wine, mains, dessert"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Identity: Travessa do Funchal 7 1º, postcode 6270-517 (Lifecooler) matches the os-melhores-restaurantes listing 'Borges' (first-floor, historic centre); input postcode differs slightly. Recent figure is about 25 € per person, so on the 25 € line."
+  }
+ }
+]

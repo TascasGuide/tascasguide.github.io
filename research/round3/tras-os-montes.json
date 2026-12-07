@@ -1,0 +1,323 @@
+[
+  {
+    "name": "Curva 24",
+    "city": "Vila Real",
+    "region": "Vila Real",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 12,
+    "priceHigh": 18,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-entre-petiscos-e-especialidades-ha-um-percurso-perfeito-a-fazer-no-curva-24-em-vila-real/18094050",
+        "year": 2026,
+        "says": "Preço médio: 13 euros"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Curva-24-Vila-Real",
+        "year": 2026,
+        "says": "Extrato de pesquisa (Restaurant Guru): refeição completa por pessoa entre 15€ e 25€."
+      }
+    ],
+    "lat": 41.29828,
+    "lon": -7.732,
+    "address": "Edifício Tulipa II, Lote 31, 5000-557 Vila Real",
+    "dishes": [
+      "Bifinhos de presunto com arroz de feijão",
+      "Bacalhau à Curva",
+      "Omelete de salpicão",
+      "Moura"
+    ],
+    "note": "Casa de petiscos e pratos do dia inspirada no circuito automóvel de Vila Real. Moura, pica-pau, pataniscas e bifinhos com arroz de feijão.",
+    "rating": 4.5,
+    "reviews": 414,
+    "ratingSource": "https://wanderlog.com/place/details/2994249/curva-24",
+    "openEvidence": "https://www.jn.pt/evasoes/artigo/prato-do-dia-entre-petiscos-e-especialidades-ha-um-percurso-perfeito-a-fazer-no-curva-24-em-vila-real/18094050",
+    "nearRoad": "N2",
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-entre-petiscos-e-especialidades-ha-um-percurso-perfeito-a-fazer-no-curva-24-em-vila-real/18094050",
+      "https://wanderlog.com/place/details/2994249/curva-24",
+      "https://pt.restaurantguru.com/Curva-24-Vila-Real"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Adega Regional Passos Perdidos",
+    "city": "Vila Real (Vilarinho de Samardã)",
+    "region": "Vila Real",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 16,
+    "priceHigh": 22,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-um-passo-de-vila-real-sabores-autenticos-e-receitas-fundadoras-sao-revelados-nos-passos-perdidos/18064244",
+        "year": 2026,
+        "says": "Preço médio: 18 euros"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Adega-Regional-Passos-Perdidos-Vila-Real-2",
+        "year": 2026,
+        "says": "Extrato de pesquisa (Restaurant Guru): preço médio por pessoa entre 20 € e 25 €."
+      }
+    ],
+    "lat": 41.37882,
+    "lon": -7.70668,
+    "address": "Rua da Coutada, 5000-781 Vilarinho de Samardã, Vila Real",
+    "dishes": [
+      "Presunto com broa frita",
+      "Charrisco de vitela com arroz de castanhas",
+      "Rojões à transmontana",
+      "Pataniscas de bacalhau com arroz de feijão"
+    ],
+    "note": "Adega rústica em Vilarinho de Samardã, perto da N2. Cozinha transmontana de enchidos na brasa, rojões e vitela com arroz de castanhas.",
+    "rating": 4.6,
+    "reviews": 521,
+    "ratingSource": "https://wanderlog.com/place/details/2729218/adega-regional-passos-perdidos",
+    "openEvidence": "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-um-passo-de-vila-real-sabores-autenticos-e-receitas-fundadoras-sao-revelados-nos-passos-perdidos/18064244",
+    "nearRoad": "N2",
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-um-passo-de-vila-real-sabores-autenticos-e-receitas-fundadoras-sao-revelados-nos-passos-perdidos/18064244",
+      "https://wanderlog.com/place/details/2729218/adega-regional-passos-perdidos",
+      "https://pt.restaurantguru.com/Adega-Regional-Passos-Perdidos-Vila-Real-2"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "O Refúgio da Campeã",
+    "city": "Vila Real (Campeã)",
+    "region": "Vila Real",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 10,
+    "priceHigh": 18,
+    "priceEvidence": [
+      {
+        "url": "https://pt.restaurantguru.com/O-Refugio-da-Campea-Portugal",
+        "year": 2026,
+        "says": "Extrato de pesquisa (Restaurant Guru): preço médio por pessoa entre 10 € e 20 € (também referido como €10–€15)."
+      }
+    ],
+    "lat": 41.28383,
+    "lon": -7.85764,
+    "address": "Rua da Estrada Nacional (Trás do Vale) 6, Campeã, 5000-071 Vila Real",
+    "dishes": [
+      "Sopas caseiras",
+      "Bife",
+      "Sandes de carne",
+      "Pratos de tacho"
+    ],
+    "note": "Café-restaurante de beira de estrada na N304, na Campeã. Comida caseira farta, frequentado por quem atravessa o Alvão de mota.",
+    "openEvidence": "https://www.appoki.net/en/artista/concertinas-capitaes-do-marao/",
+    "nearRoad": "N304",
+    "sources": [
+      "https://dourovinhateiro.com/local/o-refugio-da-campea",
+      "https://www.appoki.net/en/artista/concertinas-capitaes-do-marao/",
+      "https://pt.restaurantguru.com/O-Refugio-da-Campea-Portugal"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Restaurante Gato Preto",
+    "city": "Peso da Régua",
+    "region": "Vila Real",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 12,
+    "priceHigh": 18,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-carne-e-pura-e-garantida-seducao-no-gato-preto-em-peso-da-regua/18109037",
+        "year": 2026,
+        "says": "Preço médio: 17€"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Gato-Preto-Peso-da-Regua",
+        "year": 2026,
+        "says": "Extrato de pesquisa (Restaurant Guru): refeição por pessoa entre 10€ e 15€."
+      }
+    ],
+    "lat": 41.16136,
+    "lon": -7.7907,
+    "address": "Avenida João Franco, 5050-226 Peso da Régua",
+    "dishes": [
+      "Pernil de porco assado",
+      "Alheira frita com batata frita e ovo",
+      "Bacalhau à Narcisa",
+      "Misto de porco"
+    ],
+    "note": "Casa clássica da Régua com mais de 30 anos junto ao cais. Cozinha duriense sem estatuto: pernil assado, alheira e bacalhau à Narcisa.",
+    "rating": 4.2,
+    "reviews": 882,
+    "ratingSource": "https://wanderlog.com/place/details/2727874/restaurante-gato-preto",
+    "openEvidence": "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-carne-e-pura-e-garantida-seducao-no-gato-preto-em-peso-da-regua/18109037",
+    "nearRoad": "N222",
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-carne-e-pura-e-garantida-seducao-no-gato-preto-em-peso-da-regua/18109037",
+      "https://wanderlog.com/place/details/2727874/restaurante-gato-preto",
+      "https://pt.restaurantguru.com/Gato-Preto-Peso-da-Regua"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Tio Manel",
+    "city": "Peso da Régua",
+    "region": "Vila Real",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 12,
+    "priceHigh": 20,
+    "priceEvidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Churrasqueira-Tio-Manel-Peso-da-Regua",
+        "year": 2026,
+        "says": "Extrato de pesquisa (Restaurant Guru): preço estimado entre €10 e €25 por pessoa."
+      }
+    ],
+    "lat": 41.16246,
+    "lon": -7.79091,
+    "address": "Rua da Ferreirinha 32, 5050-223 Peso da Régua",
+    "dishes": [
+      "Posta de vitela na grelha",
+      "Bacalhau na grelha com batata a murro",
+      "Alheira com ovo estrelado",
+      "Bolo de laranja húmido"
+    ],
+    "note": "Casa familiar e despretensiosa perto do Museu do Douro, com fila à porta e sem reservas. Doses fartas de posta na grelha e bacalhau.",
+    "rating": 4.6,
+    "reviews": 1399,
+    "ratingSource": "https://wanderlog.com/place/details/2038612/tio-manel",
+    "openEvidence": "https://wanderlog.com/place/details/2038612/tio-manel",
+    "nearRoad": "N222",
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/restaurante-tio-manel",
+      "https://wanderlog.com/place/details/2038612/tio-manel",
+      "https://pt.restaurantguru.com/Churrasqueira-Tio-Manel-Peso-da-Regua"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Restaurante O Lavrador",
+    "city": "Chaves",
+    "region": "Vila Real",
+    "type": "carne",
+    "price": 2,
+    "priceLow": 15,
+    "priceHigh": 24,
+    "priceEvidence": [
+      {
+        "url": "https://www.pai.pt/paginas/46566-restaurante-regional-o-lavrador",
+        "year": 2026,
+        "says": "Preços das Refeições: 10€ a 25€"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/O-Lavrador-Chaves",
+        "year": 2026,
+        "says": "Extrato de pesquisa (Restaurant Guru): preço médio por pessoa entre 20 € e 25 €."
+      }
+    ],
+    "lat": 41.73363,
+    "lon": -7.46704,
+    "address": "Rua Dom Afonso III, Caneiro, 5400-027 Chaves",
+    "dishes": [
+      "Posta de vitela na brasa à Lavrador",
+      "Lombelos de porco em vinha d'alhos",
+      "Pernil de porco",
+      "Bacalhau assado com batata a murro"
+    ],
+    "note": "Casa familiar de Chaves desde 1997, com sala ampla (86 lugares) e parque privativo — cómoda para grupos de motas.",
+    "rating": 4.4,
+    "reviews": 1440,
+    "ratingSource": "https://wanderlog.com/place/details/1099975/o-lavrador",
+    "openEvidence": "https://wanderlog.com/place/details/1099975/o-lavrador",
+    "nearRoad": "N2",
+    "sources": [
+      "https://www.restauranteolavrador.pt/",
+      "https://www.pai.pt/paginas/46566-restaurante-regional-o-lavrador",
+      "https://wanderlog.com/place/details/1099975/o-lavrador",
+      "https://pt.restaurantguru.com/O-Lavrador-Chaves"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Restaurante Típico D. Roberto",
+    "city": "Bragança (Gimonde)",
+    "region": "Bragança",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 18,
+    "priceHigh": 24,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-ha-fumeiro-verdadeiro-no-d-roberto-em-braganca/18134796",
+        "year": 2026,
+        "says": "Preço médio: 22€"
+      },
+      {
+        "url": "https://amontesinho.pt/restaurante-tipico-dom-roberto/ementa-restaurante-d-roberto/",
+        "year": 2026,
+        "says": "Ementa: Sopa 3€/UN, Alheira de Porco Bísaro assada 5€, Javali assado na brasa 16€, Cordeiro Bragançano DOP assado 17,50€, Posta à D. Roberto 18€"
+      }
+    ],
+    "lat": 41.80223,
+    "lon": -6.69675,
+    "address": "Rua Coronel Álvaro Cepeda 1, 5300-553 Gimonde, Bragança",
+    "dishes": [
+      "Posta à D. Roberto",
+      "Alheira de porco bísaro assada",
+      "Javali estufado no pote",
+      "Cordeiro bragançano assado"
+    ],
+    "note": "Fundado em 1935 em Gimonde, com taberna e loja de fumeiro próprio de porco bísaro. Posta, javali e cordeiro bragançano.",
+    "rating": 4.0,
+    "reviews": 844,
+    "ratingSource": "https://wanderlog.com/place/details/2564715/restaurante-típico-d-roberto",
+    "openEvidence": "https://www.jn.pt/evasoes/artigo/prato-do-dia-ha-fumeiro-verdadeiro-no-d-roberto-em-braganca/18134796",
+    "nearRoad": "N103",
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-ha-fumeiro-verdadeiro-no-d-roberto-em-braganca/18134796",
+      "https://amontesinho.pt/restaurante-tipico-dom-roberto/ementa-restaurante-d-roberto/",
+      "https://wanderlog.com/place/details/2564715/restaurante-típico-d-roberto"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Tasquinha do Matias",
+    "city": "Tarouca (Gouviães)",
+    "region": "Viseu",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 15,
+    "priceHigh": 22,
+    "priceEvidence": [
+      {
+        "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-comida-de-forno-e-pote-na-tasquinha-do-matias-em-tarouca/18106084",
+        "year": 2026,
+        "says": "Preço médio: 17€"
+      },
+      {
+        "url": "https://restaurantguru.com/Tasquinha-Do-Matias-Tarouca",
+        "year": 2026,
+        "says": "Extrato de pesquisa (Restaurant Guru): preço médio por pessoa entre 17€ e 25€."
+      }
+    ],
+    "lat": 41.0485,
+    "lon": -7.7478,
+    "address": "Rua da Ponte, Gouviães, 3610-033 Tarouca",
+    "dishes": [
+      "Milhos no pote",
+      "Marrã assada no forno",
+      "Cozido à portuguesa",
+      "Iscas fritas com cebolada"
+    ],
+    "note": "Tasquinha junto à ponte fortificada da Ucanha, famosa pelos milhos servidos em pote de ferro de três pés. Convém telefonar antes.",
+    "bookAhead": true,
+    "openEvidence": "https://www.jn.pt/evasoes/artigo/prato-do-dia-comida-de-forno-e-pote-na-tasquinha-do-matias-em-tarouca/18106084",
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-comida-de-forno-e-pote-na-tasquinha-do-matias-em-tarouca/18106084",
+      "https://casadosino.pt/guia/onde-comer",
+      "https://restaurantguru.com/Tasquinha-Do-Matias-Tarouca"
+    ],
+    "confidence": "high"
+  }
+]

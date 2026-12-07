@@ -1,0 +1,304 @@
+[
+ {
+  "id": "a-bateira-aveiro",
+  "name": "A Bateira",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Peixe do dia",
+   "pratos de tasca"
+  ]
+ },
+ {
+  "id": "o-telheiro-aveiro",
+  "name": "O Telheiro",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "type": "peixe",
+  "price": 2,
+  "dishes": [
+   "Bacalhau na côdea",
+   "caldeirada de enguias",
+   "filetes de polvo"
+  ]
+ },
+ {
+  "id": "rossio-o-augusto-aveiro",
+  "name": "Rossio - O Augusto",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Pregos no pão ou no prato"
+  ]
+ },
+ {
+  "id": "tasca-do-amarelinho-aveiro",
+  "name": "Tasca do Amarelinho",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "type": "sandes",
+  "price": 1,
+  "dishes": [
+   "Sandes de porco no espeto",
+   "bifana à moda do Porto"
+  ]
+ },
+ {
+  "id": "restaurante-marinhas-aveiro",
+  "name": "Restaurante Marinhas",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "type": "peixe",
+  "price": 2,
+  "dishes": [
+   "Arroz de polvo com gambas",
+   "caldeirada de enguias"
+  ]
+ },
+ {
+  "id": "taberna-cacola-aveiro",
+  "name": "Taberna Caçola",
+  "city": "Aveiro (Vilar)",
+  "region": "Aveiro",
+  "type": "carne",
+  "price": 2,
+  "dishes": [
+   "Grelhado misto",
+   "vitela",
+   "chanfana"
+  ]
+ },
+ {
+  "id": "tasquinha-da-ria-aveiro",
+  "name": "Tasquinha da Ria",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "type": "peixe",
+  "price": 2,
+  "dishes": [
+   "Arroz de marisco",
+   "arroz com frutos do mar",
+   "polvo"
+  ]
+ },
+ {
+  "id": "cervejaria-costa-nova-aveiro",
+  "name": "Cervejaria Costa Nova",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bife",
+   "bacalhau",
+   "sobremesas"
+  ]
+ },
+ {
+  "id": "o-navegante-ilhavo",
+  "name": "O Navegante",
+  "city": "Ílhavo (Gafanha da Nazaré)",
+  "region": "Aveiro",
+  "type": "peixe",
+  "price": 2,
+  "dishes": [
+   "Buffet de peixe",
+   "marisco",
+   "espumante"
+  ]
+ },
+ {
+  "id": "taberna-do-joaquim-ovar",
+  "name": "Taberna do Joaquim",
+  "city": "Ovar",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Bacalhau",
+   "comida caseira"
+  ]
+ },
+ {
+  "id": "adega-do-manel-agueda",
+  "name": "Adega do Manel",
+  "city": "Águeda",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "pratos regionais"
+  ]
+ },
+ {
+  "id": "taberna-belo-mealhada",
+  "name": "Taberna Belo",
+  "city": "Mealhada",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Leitão",
+   "vinho da Bairrada"
+  ]
+ },
+ {
+  "id": "botequim-amigos-dalex-mealhada",
+  "name": "Botequim Amigos d’Alex",
+  "city": "Mealhada",
+  "region": "Aveiro",
+  "type": "cachorro",
+  "price": 1,
+  "dishes": [
+   "Francesinha",
+   "petiscos",
+   "moelas"
+  ]
+ },
+ {
+  "id": "restaurante-dona-mena-ilhavo",
+  "name": "Restaurante Dona Mena",
+  "city": "Ílhavo",
+  "region": "Aveiro",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Cozido à portuguesa",
+   "forno"
+  ]
+ },
+ {
+  "id": "baliza-espinho",
+  "name": "Baliza",
+  "city": "Espinho",
+  "region": "Aveiro",
+  "type": "carne",
+  "price": 1,
+  "dishes": [
+   "Churrasco",
+   "francesinha"
+  ]
+ },
+ {
+  "id": "taberna-da-soninha-espinho",
+  "name": "Taberna Da Soninha",
+  "city": "Espinho",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Sopa de peixe",
+   "tapas"
+  ]
+ },
+ {
+  "id": "restaurante-o-boinas-sao-joao-da-madeira",
+  "name": "Restaurante O Boinas",
+  "city": "São João da Madeira",
+  "region": "Aveiro",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Bacalhau",
+   "bochechas"
+  ]
+ },
+ {
+  "id": "taberna-a-missa-oliveira-de-azemeis",
+  "name": "Taberna a Missa",
+  "city": "Oliveira de Azeméis",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "pratos do dia"
+  ]
+ },
+ {
+  "id": "tasca-da-ti-alice-pardilho",
+  "name": "Tasca da Ti Alice",
+  "city": "Pardilhó (Estarreja)",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Rojões",
+   "petiscos"
+  ]
+ },
+ {
+  "id": "taberna-escondidinho-murtosa",
+  "name": "Taberna Escondidinho",
+  "city": "Murtosa",
+  "region": "Aveiro",
+  "type": "peixe",
+  "price": 2,
+  "address": "Viela Fontes 5, 3870-190 Murtosa",
+  "dishes": [
+   "Enguias fritas",
+   "caldeirada",
+   "peixe grelhado"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/taberna-escondidinho_51646/"
+  ]
+ },
+ {
+  "id": "a-tasquinha-de-sao-lourenco-murtosa",
+  "name": "A Tasquinha de São Lourenço",
+  "city": "Murtosa",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 1,
+  "address": "Rua Carlos Sousa Ferreira 5C, 3870-209 Murtosa",
+  "dishes": [
+   "Frango de churrasco",
+   "prato do dia"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/a-tasquinha-de-sao-lourenco_57546/"
+  ]
+ },
+ {
+  "id": "engraca-tasca-portuguesa-estarreja",
+  "name": "Engraça \"Tasca Portuguesa\"",
+  "city": "Estarreja (Fermelã)",
+  "region": "Aveiro",
+  "type": "tasca",
+  "price": 1,
+  "address": "EN 109 n.º 59, Fermelã, Estarreja",
+  "dishes": [
+   "Arroz de vinha-d'alhos",
+   "arroz de febras",
+   "naco de vitela na brasa (por encomenda)",
+   "tábua de presunto e queijo"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/engraca-tasca-portuguesa_75237/"
+  ]
+ },
+ {
+  "id": "restaurante-do-pedrogao-arouca",
+  "name": "Restaurante do Pedrogão",
+  "city": "Arouca (Pedrogão)",
+  "region": "Aveiro",
+  "type": "regional",
+  "price": 2,
+  "address": "Pedrogão, Moldes, Arouca",
+  "dishes": [
+   "Cabrito",
+   "vitela assada",
+   "sopa",
+   "doces caseiros"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/restaurante-do-pedrogao_36264/"
+  ]
+ }
+]

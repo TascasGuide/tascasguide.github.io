@@ -1,0 +1,395 @@
+[
+ {
+  "id": "o-copinhos-braganca",
+  "name": "O Copinhos",
+  "city": "Bragança",
+  "region": "Bragança",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Petiscos transmontanos",
+   "enchidos"
+  ]
+ },
+ {
+  "id": "restaurante-esplanada-braganca",
+  "name": "Restaurante Esplanada",
+  "city": "Bragança",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Pratos do dia",
+   "posta à transmontana"
+  ]
+ },
+ {
+  "id": "tasca-noz-braganca",
+  "name": "Tasca Noz",
+  "city": "Bragança",
+  "region": "Bragança",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "pratos do dia"
+  ]
+ },
+ {
+  "id": "tasca-da-zabel-mirandela",
+  "name": "Tasca da Zabel",
+  "city": "Mirandela",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Arroz de cabidela (terças)",
+   "pratos transmontanos"
+  ]
+ },
+ {
+  "id": "restaurante-jordao-miranda-do-douro",
+  "name": "Restaurante Jordão",
+  "city": "Miranda do Douro",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Pratos do dia",
+   "cozinha de casa"
+  ]
+ },
+ {
+  "id": "o-lameirinho-torre-de-moncorvo",
+  "name": "O Lameirinho",
+  "city": "Torre de Moncorvo",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Migas de peixe",
+   "peixe do rio"
+  ]
+ },
+ {
+  "id": "tasca-do-castelo-trancoso",
+  "name": "Tasca do Castelo",
+  "city": "Trancoso",
+  "region": "Guarda",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Moelas",
+   "escabeche",
+   "tapas"
+  ]
+ },
+ {
+  "id": "adega-o-caneco-torre-de-moncorvo",
+  "name": "Adega o Caneco",
+  "city": "Torre de Moncorvo",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Ensopado",
+   "grelhados",
+   "doses"
+  ]
+ },
+ {
+  "id": "tasquinha-mogadouro",
+  "name": "Tasquinha",
+  "city": "Mogadouro",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Vitela",
+   "bacalhau",
+   "pratos do dia"
+  ]
+ },
+ {
+  "id": "mercearia-tome-miranda-do-douro",
+  "name": "Mercearia Tomé",
+  "city": "Miranda do Douro",
+  "region": "Bragança",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "bacalhau",
+   "vinho a copo"
+  ]
+ },
+ {
+  "id": "o-montanhes-macedo-de-cavaleiros",
+  "name": "O Montanhês",
+  "city": "Macedo de Cavaleiros",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 2,
+  "dishes": [
+   "Vitela mirandesa",
+   "grelhados"
+  ]
+ },
+ {
+  "id": "sol-da-noite-vila-flor",
+  "name": "Sol da Noite",
+  "city": "Vila Flor",
+  "region": "Bragança",
+  "type": "cachorro",
+  "price": 1,
+  "dishes": [
+   "Francesinha",
+   "bacalhau",
+   "batata frita"
+  ]
+ },
+ {
+  "id": "taska-vila-velha-mirandela",
+  "name": "Taska Vila Velha",
+  "city": "Mirandela",
+  "region": "Bragança",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "prato do dia"
+  ]
+ },
+ {
+  "id": "two-gastro-bar-gouveia",
+  "name": "Two Gastro bar",
+  "city": "Gouveia",
+  "region": "Guarda",
+  "type": "tasca",
+  "price": 2,
+  "dishes": [
+   "Petiscos",
+   "pratos do chef"
+  ]
+ },
+ {
+  "id": "lambisco-alfandega-da-fe",
+  "name": "Lambisco",
+  "city": "Alfândega da Fé",
+  "region": "Bragança",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Alheira",
+   "petiscos",
+   "baguete"
+  ]
+ },
+ {
+  "id": "cinta-douro-freixo-de-espada-a-cinta",
+  "name": "Cinta D’Ouro",
+  "city": "Freixo de Espada à Cinta",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 1,
+  "dishes": [
+   "Pratos transmontanos",
+   "menu do dia"
+  ]
+ },
+ {
+  "id": "taberna-toto-vinhais",
+  "name": "Taberna Totó",
+  "city": "Vinhais",
+  "region": "Bragança",
+  "type": "tasca",
+  "price": 1,
+  "dishes": [
+   "Petiscos",
+   "vinho da casa"
+  ]
+ },
+ {
+  "id": "taberna-das-caldas-manteigas",
+  "name": "Taberna das Caldas",
+  "city": "Manteigas (Caldas de Manteigas)",
+  "region": "Guarda",
+  "type": "regional",
+  "price": 1,
+  "address": "Caldas de Manteigas, Manteigas",
+  "dishes": [
+   "Truta",
+   "feijoca",
+   "carne em vinha-d'alhos",
+   "queijo e presunto"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/taberna-das-caldas_35407/"
+  ]
+ },
+ {
+  "id": "restaurante-ze-nabeiro-sabugal",
+  "name": "Restaurante Zé Nabeiro",
+  "city": "Sabugal (Soito)",
+  "region": "Guarda",
+  "type": "carne",
+  "price": 2,
+  "address": "Rua das Hortas 9, 6320-654 Soito, Sabugal",
+  "dishes": [
+   "Grelhada mista",
+   "sopa de cornos (quartas e sábados)",
+   "queijo"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/restaurante-ze-nabeiro_58370/",
+   "https://gastroranking.pt/restaurantes/guarda/sabugal/"
+  ]
+ },
+ {
+  "id": "cafe-2000-sabugal",
+  "name": "Café 2000",
+  "city": "Sabugal",
+  "region": "Guarda",
+  "type": "sandes",
+  "price": 1,
+  "address": "Rua do Emigrante 28, 6320-352 Sabugal",
+  "dishes": [
+   "Bifana com cebola caramelizada",
+   "prato do dia"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/cafe-2000_64330/"
+  ]
+ },
+ {
+  "id": "domingos-ambrosio-sabugal",
+  "name": "Domingos Ambrósio",
+  "city": "Sabugal",
+  "region": "Guarda",
+  "type": "carne",
+  "price": 2,
+  "address": "Rua Doutor João Lopes 26, Sabugal",
+  "dishes": [
+   "Vitela grelhada",
+   "cabrito",
+   "sobremesas caseiras"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/domingos-ambrosio_79515/"
+  ]
+ },
+ {
+  "id": "grelhados-da-serra-seia",
+  "name": "Grelhados da Serra",
+  "city": "Seia (Sabugueiro)",
+  "region": "Guarda",
+  "type": "regional",
+  "price": 1,
+  "address": "Sabugueiro, 6270-151 Seia",
+  "dishes": [
+   "Chanfana",
+   "feijoca",
+   "cabrito grelhado",
+   "bacalhau grelhado"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/grelhados-da-serra_38684/",
+   "https://wanderlog.com/place/details/3224011/grelhados-da-serra"
+  ]
+ },
+ {
+  "id": "o-borges-seia",
+  "name": "O Borges",
+  "city": "Seia",
+  "region": "Guarda",
+  "type": "regional",
+  "price": 2,
+  "address": "Travessa do Funchal, 6270-496 Seia",
+  "dishes": [
+   "Bife Borges",
+   "vitela com presunto e queijo",
+   "feijão",
+   "cabrito"
+  ],
+  "sources": [
+   "https://gastroranking.pt/r/o-borges-2_38745/"
+  ]
+ },
+ {
+  "id": "a-adega-mirandela",
+  "name": "A Adega",
+  "city": "Mirandela",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 2,
+  "address": "Avenida 25 de Abril 866, 5370-202 Mirandela",
+  "dishes": [
+   "Presunto, queijo e alheira",
+   "Butelo com casulas",
+   "Posta à mirandesa",
+   "Cabrito assado"
+  ],
+  "sources": [
+   "https://www.allaboutportugal.pt/pt/mirandela/restaurantes/a-adega",
+   "https://wanderlog.com/place/details/1094980/a-adega",
+   "https://cardapio.menu/restaurants/mirandela/a-adega-3"
+  ]
+ },
+ {
+  "id": "o-abel-braganca",
+  "name": "O Abel",
+  "city": "Bragança (Gimonde)",
+  "region": "Bragança",
+  "type": "carne",
+  "price": 2,
+  "address": "Gimonde, 5300 Bragança",
+  "dishes": [
+   "Posta à Abel",
+   "Alheira",
+   "Cordeiro",
+   "Costela de vitela"
+  ],
+  "sources": [
+   "https://www.e-konomista.pt/braganca-comer-posta-abel/",
+   "https://wanderlog.com/place/details/1094970/o-abel"
+  ]
+ },
+ {
+  "id": "vasco-da-gama-vinhais",
+  "name": "Vasco da Gama",
+  "city": "Vinhais",
+  "region": "Bragança",
+  "type": "regional",
+  "price": 1,
+  "address": "Rua da Calçada 24, 5320-322 Vinhais",
+  "dishes": [
+   "Alheira",
+   "Vitela",
+   "Borrego",
+   "Gelado caseiro"
+  ],
+  "sources": [
+   "https://wanderlog.com/place/details/2822360/vasco-da-gama",
+   "https://cardapio.menu/restaurants/vinhais/vasco-da-gama-7"
+  ]
+ },
+ {
+  "id": "restaurante-lombada-braganca",
+  "name": "Restaurante Lombada",
+  "city": "Bragança (Babe)",
+  "region": "Bragança",
+  "type": "carne",
+  "price": 2,
+  "address": "Lugar de Babe, 5300-421 Bragança",
+  "dishes": [
+   "Posta à Lombada",
+   "Costeleta de vitela",
+   "Rodeão",
+   "Alheira"
+  ],
+  "sources": [
+   "https://lifecooler.com/artigo/comer/restaurante-lombada/451325",
+   "https://wanderlog.com/place/details/2723455/restaurante-lombada"
+  ]
+ }
+]

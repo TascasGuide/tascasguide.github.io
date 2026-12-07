@@ -1,0 +1,310 @@
+[
+  {
+    "name": "Tasquinha Toninho & Mila",
+    "city": "Penafiel",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://cardapio.menu/restaurants/penafiel-1/tasquinha-toninhomila-1",
+      "says": "Última atualização: 11.11.2026; avaliações datadas de 20.10.2026 (Almoço, Bacalhau com Grão), 16.10.2026 e 21.09.2026 (Jantar, Equipe MT amigável. Comida caseira)."
+    },
+    "priceLow": 8,
+    "priceHigh": 13,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/penafiel-1/tasquinha-toninhomila-1",
+        "year": 2026,
+        "says": "20.10.2026: «Tipo de refeição: Almoço Preço por pessoa: €5–10» (Bacalhau com Grão); 21.09.2026: «Tipo de refeição: Jantar Preço por pessoa: €10–15» (nota: datas no cardapio.menu podem ser de importação)."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt/en/penafiel/restaurants/tasquinha-toninho-mila",
+        "year": 2026,
+        "says": "Características da página indicam «8.00€» e «economic meals during the week, at lunch»."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Rua Abílio Miranda, Milhundos, Penafiel, Porto, 4560-511, Portugal",
+    "fixes": {
+      "lat": 41.21248,
+      "lon": -8.27666
+    },
+    "comment": "Proposed coordinates sit at the Rua Abílio Miranda midpoint 310 m south of the actual site opposite Estádio Municipal 25 de Abril, which both All About Portugal (41.21248, -8.27666) and cardapio.menu (41.21232, -8.27680) place at the northern end; street number appears as 353 on All About Portugal and 366 on Mesapp/Restaurant Guru/Iberinform. Restaurant Guru's search summary reports a 4.4 Google rating ('cerca de 830 a 840 avaliações'), without an exact integer count on an opened page."
+  },
+  {
+    "name": "Adega Regional Cavalinho",
+    "city": "Amarante (Gondar)",
+    "verdict": "accept",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/adega-regional-cavalinho_76557/",
+      "says": "Avaliações Google de 17 Outubro 2026 («Tudo bem e bifanas boas»), 20 Setembro 2026 («Amplo estacionamento, vaga para motos»), 10 Setembro 2026 (vitela) e 15 Agosto 2026 (anho em forno de lenha)."
+    },
+    "priceLow": 10,
+    "priceHigh": 15,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://www.tiktok.com/@o.tasqueiro/video/7473237613453774082",
+        "year": 2025,
+        "says": "Vídeo publicado em 19.02.2025: «Hoje viemos à \"Adega Regional Cavalinho\" que fica na Rua do Cavalinho 24 em Amarante... Preço médio p/pessoa: 10 euros»."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "year": 2026,
+        "says": "Extrato de pesquisa no Restaurant Guru indica €5–€10 por pessoa para sanduíches/bifanas e €15–€20 para refeições completas de carne/vitela."
+      },
+      {
+        "url": "https://gastroranking.pt/r/adega-regional-cavalinho_76557/",
+        "year": 2026,
+        "says": "Avaliação Google de 15 Agosto 2026 refere anho em forno de lenha «diáriamente a preço moderado» (sem valor em euros)."
+      },
+      {
+        "url": "https://cardapio.menu/restaurants/amarante-3/adega-regional-cavalinho",
+        "year": 2025,
+        "says": "Avaliações Google reproduzidas: 06.10.2025 «€1–5» (Outro) e 01.09.2022 «€10–15» (Almoço, Bifana No Pão)."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "EN 101, Gondar, Amarante, Porto, 4600-642, Portugal",
+    "comment": "The 10 € TikTok figure (19 Feb 2025) is corroborated by Restaurant Guru's €5–10 sandwich and €15–20 full-meal brackets plus 2026 Google reviews citing moderate prices, keeping a normal meal within 10–15 € (band 1, though full roast/veal plates can reach 15–20 €). Rua do Cavalinho is unmapped by name in OSM, so the EN 101 point in Gondar (4600-642) is accurate at approx level; GastroRanking shows 1162 Google reviews (8.6/10) and Restaurant Guru's search summary gives 4.3 on Google ('mais de 1.160')."
+  },
+  {
+    "name": "Tasca do Mosteiro",
+    "city": "Penafiel (Bustelo)",
+    "verdict": "accept",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/tasca-do-mosteiro_81252/",
+      "says": "Avaliações Google de 23 Agosto 2026 («Comemos pá num dia e no dia seguinte cabrito»), 14 Agosto 2026, 09 Agosto 2026, 05 Abril 2026 e 25 Março 2026."
+    },
+    "priceLow": 10,
+    "priceHigh": 20,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/penafiel-1/tasca-do-mosteiro",
+        "year": 2025,
+        "says": "04.08.2025: «O almoço inclui menus executivos (cerca de 10 euros) e todos os pratos são servidos em porções generosas (cerca de 15 euros)... ovos rotos! Custam 6,5 euros»; 13.07.2025 Almoço «€5–10»; 21.06.2025 «€15–20»; 03.03.2025 Jantar com entradas, prato, sangria de maracujá e sobremesas «€25–30»."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "year": 2026,
+        "says": "Extrato de pesquisa do Restaurant Guru aponta preço médio de €10–€25 (€10–15 ligeiras, €20–25 pratos tradicionais completos) e «preços democráticos»."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "EM 320, Cabanelas de Baixo, Bustelo, Penafiel, Porto, 4560-042, Portugal",
+    "comment": "A normal meal stays within 25 € (10–20 €: ~10 € executive lunch, ~15 € mains, with only the single dinner review adding starters, passionfruit sangria, and desserts hitting 25–30 €). Despite its name, it operates as a rustic regional sit-down restaurant rather than a counter tasca—fitting the guide's 'regional' type—and GastroRanking lists 388 Google reviews (9.4/10) while Restaurant Guru's search summary gives 4.7 on Google ('nearly 390 reviews')."
+  },
+  {
+    "name": "Truticultura do Aguincho",
+    "city": "Seia (Alvoco da Serra)",
+    "verdict": "accept",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://versa.iol.pt/restaurante/serra-da-estrela/nem-so-de-neve-vive-a-serra-da-estrela-neste-restaurante-escondido-come-se-o-peixe-mais-fresco-por-15-euros/20260720/6a5dd5d1d34ef04b4f3f7a83",
+      "says": "Artigo da VERSA publicado em 20.07.2026 descreve a truticultura e o restaurante em funcionamento junto ao rio, com menu fixo a €15."
+    },
+    "priceLow": 15,
+    "priceHigh": 15,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://versa.iol.pt/restaurante/serra-da-estrela/nem-so-de-neve-vive-a-serra-da-estrela-neste-restaurante-escondido-come-se-o-peixe-mais-fresco-por-15-euros/20260720/6a5dd5d1d34ef04b4f3f7a83",
+        "year": 2026,
+        "says": "20.07.2026: «A refeição funciona em regime de menu fixo e inclui entradas de enchidos, pão e salada, feijão, duas trutas por pessoa, sobremesa e uma bebida. Tudo por apenas €15 por pessoa»."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Retiro do Aguincho, EM 519, Alvoco da Serra, Seia, Guarda, Portugal",
+    "comment": "Confirmed in Alvoco da Serra parish (jf-alvocodaserra.pt, visitseia.pt, OSM), reached via EM 519 (96 m away in OSM) and a narrow dirt track down to the valley with large parking space (NiT summary); the point matches the exact OSM aquaculture feature 'Truticultura do Aguincho'. Versa notes grilled trout while 2025 Google reviews on GastroRanking confirm fried trout, presunto, cheese, and beans; GastroRanking lists 456 Google reviews (9.2/10) and Restaurant Guru gives 4.6 on Google."
+  },
+  {
+    "name": "Restaurante Os Carvalhos",
+    "city": "Gouveia (Nespereira)",
+    "verdict": "accept",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/restaurante-os-carvalhos_71978/",
+      "says": "Avaliações Google de 14 Julho 2026, 09 Junho 2026, 18 Maio 2026 («Um sítio com menu de almoço e excelentes pratos. O cozido e o leitão são espetaculares») e 15 Março 2026."
+    },
+    "priceLow": 8,
+    "priceHigh": 13,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/gouveia-1/os-carvalhos",
+        "year": 2026,
+        "says": "17.03.2026: «Preço por pessoa: €5–10» (Estacionamento: Muitas vagas); 27.10.2025: «Jantar Preço por pessoa: €10–15»."
+      },
+      {
+        "url": "https://gastroranking.pt/r/restaurante-os-carvalhos_71978/",
+        "year": 2026,
+        "says": "18 Maio 2026 refere «qualidade/quantidade/preço» do menu de almoço; 15 Março 2026 refere «preço razoável»."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Fundação Laura dos Santos, EN 232, Nespereira, Gouveia, Guarda, Portugal",
+    "comment": "Independent family-run roadside restaurant on EN 232 next to the Fundação Laura dos Santos fuel station in Nespereira, serving traditional cozido, leitão, and lunch menus to a busy local crowd with ample parking—fits the guide well. GastroRanking lists 184 Google reviews (8.8/10) and Restaurant Guru's search summary gives 4.4 ('cerca de 185 opiniões')."
+  },
+  {
+    "name": "Caramelo",
+    "city": "Manteigas",
+    "verdict": "accept",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/caramelo_67763/",
+      "says": "Avaliações Google de 25 Setembro 2026, 28 Agosto 2026 («bife de porco... lugar simples, acolhedor»), 21 Agosto 2026 («Diária inclui bebida e café») e 17 Agosto 2026."
+    },
+    "priceLow": 10,
+    "priceHigh": 15,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/manteigas/caramelo-7",
+        "year": 2025,
+        "says": "29.11.2025 Almoço «€10–15» (Frango Assado e Frango Grelhado); 12.07.2025 Almoço «€10–15»; 03.01.2026 confirma dois pratos do dia (frango grelhado ou costeleta de porco grelhada)."
+      },
+      {
+        "url": "https://gastroranking.pt/r/caramelo_67763/",
+        "year": 2026,
+        "says": "21 Agosto 2026: «Relação preço/qualidade aceitável. Diária inclui bebida e café»; 17 Agosto 2026: «ótimo preço»."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Rua Padre António Tarrinha, Manteigas (São Pedro), Manteigas, Guarda, 6260-028, Portugal",
+    "comment": "Although Nominatim labels the point Rua Padre António Tarrinha (6260-028), it sits directly on an unnamed OSM restaurant icon only 66 m from the 6260-035 Enxertada postal-code GPS (40.39748, -7.54047) because Rua da Enxertada is unmapped by name in OSM. GastroRanking lists 308 Google reviews (8.4/10)."
+  },
+  {
+    "name": "A Cave",
+    "city": "Penamacor",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/restaurante-a-cave_37020/",
+      "says": "Cinco avaliações Google após o registo de 11 Setembro 2026: 03 Novembro 2026 («polvo 'al lagareiro'... bacalhau frito»), 31 Outubro 2026, 27 Outubro 2026 («Almoço de grupo de 7 pessoas, em 10Out2026»), 10 Outubro 2026 e 03 Outubro 2026."
+    },
+    "priceLow": 8,
+    "priceHigh": 11,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/penamacor/a-cave",
+        "year": 2026,
+        "says": "25.09.2026: «Restaurante econômico, com um menu completo a 8,5 euros, incluindo couvert, sopa, prato principal, bebida, sobremesa e café»; 16.09.2026: «Preço por pessoa: €5–10»."
+      },
+      {
+        "url": "https://gastroranking.pt/r/restaurante-a-cave_37020/",
+        "year": 2026,
+        "says": "03 Novembro 2026 («O preço era razoável»), 27 Outubro 2026 («Boa qualidade/preço») e 10 Outubro 2026 («Preço muito acessível»)."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Restaurante Cave, Rua 25 de Abril, Penamacor, Castelo Branco, 6090-523, Portugal",
+    "fixes": {
+      "lat": 40.16750,
+      "lon": -7.17007
+    },
+    "comment": "Confirmed open: the closed report was on 11 Sep 2026, followed by five October–November 2026 Google reviews including a 7-person lunch on 10 Oct 2026. The point sits 6 m from the exact OSM node 'Restaurante Cave' (40.16750, -7.17007), which OSM attaches to Rua 25 de Abril because Largo Dona Bárbara Tavares da Silva (6090-509, official municipal address; some directories also cite Rua/Largo 25 de Abril 15/16) is unmapped in OSM; GastroRanking shows 770 Google reviews (8.6/10) and Restaurant Guru gives 4.3 on Google."
+  },
+  {
+    "name": "Casa Tomaz",
+    "city": "Santa Comba Dão",
+    "verdict": "accept",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/casa-tomaz_40754/",
+      "says": "Avaliações Google de 24 Outubro 2026 («Simplicidade e simpatia»), 29 Agosto 2026, 26 Agosto 2026 («Serve diárias... frango de churrasco e chanfana sempre disponível»), 13 Agosto 2026 e 25 Julho 2026."
+    },
+    "priceLow": 8,
+    "priceHigh": 14,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/santa-comba-dao/casa-tomaz",
+        "year": 2026,
+        "says": "03.10.2026 Jantar «Preço por pessoa: €5–10»; 24.08.2026 Almoço «Preço por pessoa: €10–15» (panado, chanfana); 04.09.2026 «Preço super barato»."
+      },
+      {
+        "url": "https://gastroranking.pt/r/casa-tomaz_40754/",
+        "year": 2026,
+        "says": "21 Maio 2026: «Excelente relação custo-benefício»."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "EN 234, Coval, Fontainhas, Santa Comba Dão e Couto de Mosteiro, Santa Comba Dão, Viseu, Portugal",
+    "comment": "Although OSM lacks Avenida Vale de Maceira by name and reverse-geocodes the point to EN 234 in Coval/Fontainhas, All About Portugal independently places Casa Tomaz 23 m away (40.39044, -8.14195) right beside Rua de São Domingos (3440-401, the postal code given by the municipality). GastroRanking shows 406 Google reviews (8.6/10) and Restaurant Guru's search summary gives 4.3–4.4 on Google."
+  },
+  {
+    "name": "O Gil",
+    "city": "Castanheira de Pêra",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/o-gil_35159/",
+      "says": "Avaliações Google de 23 Novembro 2026 («Comida caseira saborosa e atendimento excelente»), 08 Novembro 2026 («Chanfana era ótima»), 13 Outubro 2026, 26 Setembro 2026 e 09 Setembro 2026 («barato e muito bom»)."
+    },
+    "priceLow": 8,
+    "priceHigh": 13,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/castanheira-de-pera/o-gil",
+        "year": 2026,
+        "says": "Ementa na página (última atualização 05.05.2026): «Prato Do Dia (Dose De Carne) 7 €», «Bife À Gil 11 €», «Água Com Gás Sabores 1 €», «Refresco Enlatado 1 €», «Cesto De Pão 1 €», «Café 1 €»."
+      },
+      {
+        "url": "https://gastroranking.pt/r/o-gil_35159/",
+        "year": 2026,
+        "says": "09 Setembro 2026 («Todos os pratos com muito bom aspeto, barato e muito bom!»); 26 Setembro 2026 («PREÇO E QUALIDADE»)."
+      }
+    ],
+    "coordsOk": false,
+    "reverseGeocode": "Alves Bandeira, Rua João Bebiano, Além da Ribeira, Castanheira de Pera e Coentral, Castanheira de Pera, Leiria, 3280-022, Portugal",
+    "fixes": {
+      "lat": 40.00279,
+      "lon": -8.20928,
+      "address": "Rua João Bebiano 44A, 3280-041 Castanheira de Pêra"
+    },
+    "comment": "Proposed coordinates land on the adjacent Alves Bandeira fuel station instead of the exact OSM node 'O Gil' 15 m north (40.00279, -8.20928), and the restaurant's own website lists door number 44A (46-50 on GastroRanking). GastroRanking shows 1355 Google reviews (8.4/10) and Pinhais do Zêzere's search summary gives 4.2 ('cerca de 1.350+')."
+  },
+  {
+    "name": "A Cascata",
+    "city": "Fundão",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/a-cascata-4_57846/",
+      "says": "Avaliações Google de 26 Agosto 2026 («Comida verdadeiramente deliciosa, da sopa à sobremesa... O terraço é um verdadeiro bônus»), 22 Agosto 2026 («A sopa é excelente»), 05 Agosto 2026 e 14 Maio 2026."
+    },
+    "priceLow": 10,
+    "priceHigh": 14,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/a-cascata-4_57846/",
+        "year": 2026,
+        "says": "14 Maio 2026: «Cardápio do dia delicioso. Refeição de 3 pratos por 11€»; 05 Agosto 2026: «O preço do menu inclui sopa, sobremesa e café»."
+      },
+      {
+        "url": "https://cardapio.menu/restaurants/fundao-1/a-cascata",
+        "year": 2026,
+        "says": "24.05.2026: «preço muito acessível com o menu a 10 euros»."
+      },
+      {
+        "url": "https://visitfundao.pt/index.php/pt/o-fundao/para-bons-garfos/32-restaurantes/204-cascata",
+        "year": 2026,
+        "says": "Ficha turística municipal indica «Preço Médio: 10€ a 15€»."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "12,14, Largo do Chafariz das 8 Bicas, União do Grande Fundão, Fundão, Castelo Branco, 6230-327, Portugal",
+    "fixes": {
+      "lat": 40.13571,
+      "lon": -7.50242,
+      "dishes": ["Prato do dia", "sopa", "mousse de chocolate"]
+    },
+    "comment": "Proposed coordinates sit at street level on Largo do Chafariz das 8 Bicas 24 m from the exact OSM node 'A Cascata' (40.13571, -7.50242), and 'bitoque' in dishes has no backing in the reviewed sources (replaced with 'mousse de chocolate', praised in 28.08.2026 cardapio.menu and Restaurant Guru). GastroRanking shows 254 Google reviews (8.8/10) and Restaurant Guru's search summary gives 4.4–4.7 on Google."
+  }
+]

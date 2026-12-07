@@ -1,0 +1,560 @@
+[
+  {
+    "id": "adega-dos-caquinhos-guimaraes",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 20,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Adega-dos-Caquinhos-Guimaraes",
+        "year": 2026,
+        "says": "Restaurant Guru: average price per person 15–20 €"
+      },
+      {
+        "url": "https://us.trip.com/restaurant/portugal/guimaraes/detail/adega-dos-caquinhos-43458752/",
+        "year": 2026,
+        "says": "Trip.com: full meals including wine average around 20 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Traditional menu-free tasca in central Guimarães; recent listings place a full meal at 15–20 € per person (older guides estimated 12–15 €)."
+  },
+  {
+    "id": "tasquinha-do-tio-julio-guimaraes",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 9,
+    "typicalHigh": 12,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.ubereats.com/pt/store/cantinho-tio-julio/mXIDnPcqUuKZrmLjJYiJtw",
+        "year": 2026,
+        "says": "UberEats menu (Cantinho / Tasquinha do Tio Júlio): cachorro simples 6,00 €, prego à Júlio 9,05–9,75 €, prego à Cantinho 12,00 €; francesinha especial 16,00 €, plates 17,35–23,35 €"
+      },
+      {
+        "url": "https://lifecooler.com/artigo/comer/tasquinha-do-tio-julio/461355/",
+        "year": 2024,
+        "says": "Lifecooler: average price around 12 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "For a prego/cachorro counter, a sandwich and drink runs about 9–12 €; sit-down francesinhas and meat plates cost 16–23 €."
+  },
+  {
+    "id": "florencio-guimaraes",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 20,
+    "typicalHigh": 35,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Florencio-Guimaraes",
+        "year": 2026,
+        "says": "Restaurant Guru: average price per person 20–35 €"
+      },
+      {
+        "url": "https://lifecooler.com/artigo/comer/restaurante-florencio/332086/",
+        "year": 2024,
+        "says": "Lifecooler: historical average price around 15 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Sources disagree across the 25 € limit: Restaurant Guru reports 20–35 € per person for wood-oven roasts, while older Lifecooler guide estimates ~15 €."
+  },
+  {
+    "id": "tasca-do-carregal-braga",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://tascos.pt/tasco/tasca-do-carregal",
+        "year": 2026,
+        "says": "Tascos.pt: average price range 17,00–25,00 € per person"
+      },
+      {
+        "url": "https://lifecooler.com/artigo/atividades/tasca-do-carregal/454061",
+        "year": 2024,
+        "says": "Lifecooler: average price 12–25 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Traditional Minho cellar tasca in Morreira; full petiscos or main meals land squarely in band 2."
+  },
+  {
+    "id": "tasquinha-do-fujacal-braga",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 15,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://es.restaurantguru.com/Tasquinhadofujacal-Braga",
+        "year": 2026,
+        "says": "Restaurant Guru: daily menu ~9 € (5–10 € up to 10–15 € with extras); overall meal cost 10–20 €"
+      },
+      {
+        "url": "https://webportugal.wixsite.com/tasquinhadofujacal",
+        "year": 2025,
+        "says": "Full daily set menu (soup, main dish, bread, wine, dessert, coffee) ranges from about 8 € to 20 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Basic weekday prato do dia is around 9–12 €, while a full meal with regional specialties and dessert/wine lands around 12–15 €."
+  },
+  {
+    "id": "tasca-do-brito-braga",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 12,
+    "typicalHigh": 20,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.thefork.com/restaurant/tasca-do-brito-r857954/menu",
+        "year": 2026,
+        "says": "TheFork menu: average price ~18 €; Menu Executivo ~12 €; soup 2,50 €, starters 6–10 €, mains 14,50–16,00 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Single comprehensive source (TheFork current menu) shows a 12 € executive lunch and ~18 € average à la carte."
+  },
+  {
+    "id": "dona-petisca-braga",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 15,
+    "typicalHigh": 30,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://newinbraga.nit.pt/comida/dona-petisca-agora-tem-francesinha-genuina-e-o-melhor-pao-de-lo-para-comer-a-colher",
+        "year": 2025,
+        "says": "NiT: average spend 15–30 € per person"
+      },
+      {
+        "url": "https://www.ubereats.com/pt/store/dona-petisca/indOZRf-SH-cZeqSkrt6Sg",
+        "year": 2026,
+        "says": "UberEats menu: bifanas 6,75–10,75 €, sandes 9,50–11,75 €, francesinha 19,00 €, pão-de-ló slice 7,50 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "A quick bifana or sandes stays cheap, but a sit-down meal with sharing boards, francesinha, or dessert reaches 25–30 €."
+  },
+  {
+    "id": "taberna-do-lebre-braga",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 20,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://tascosembraga.com/tascas/taberna-do-lebre/",
+        "year": 2025,
+        "says": "Tascos em Braga: average price 15–20 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Single independent indication (Tascos em Braga) puts a dinner of petiscos and mains in Celeirós at 15–20 € per person."
+  },
+  {
+    "id": "tasca-do-coelho-braga",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 16,
+    "typicalHigh": 24,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.ubereats.com/pt-en/store/tasca-do-coelho-braga/eBNBwpanVrKe3t2a3iR34Q",
+        "year": 2026,
+        "says": "UberEats menu: moelas 12,50 €, frango frito 13,00 €, cheeseburger 13,50 €, arroz de pato 18–21 €, bacalhau com natas 24,00 €"
+      },
+      {
+        "url": "https://glovoapp.com/pt/pt/braga/stores/tasca-do-coelho-brg",
+        "year": 2026,
+        "says": "Glovo menu: pudim 6,00 €, soft drinks 2,80 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Even allowing for slight delivery markups, mains (13–24 €) plus a drink clearly exceed band 1 and belong in band 2."
+  },
+  {
+    "id": "taberna-da-fonte-braga",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 18,
+    "typicalHigh": 27,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://app.joinbitte.com/menu/taberna-da-fonte",
+        "year": 2026,
+        "says": "Digital menu (JoinBitte): tapas 6,00–12,00 € (gambas 15,00 €), naco do lombo 21,50–23,00 €, entrecôte (600g to share) 37,00 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Single source (own digital menu): sharing tapas stays around 18–24 €, while ordering a meat main (naco at 21,50–23 €) with drink/coffee pushes past 25 €."
+  },
+  {
+    "id": "casa-de-pasto-das-carvalheiras-braga",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 12,
+    "typicalHigh": 22,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://bragacool.com/en/eat/casa-pasto-carvalheiras",
+        "year": 2025,
+        "says": "Braga Cool: weekday lunch menus 9,00 € (2 dishes or 1 dish + dessert) and 12,00 € (2 dishes + dessert) incl. drink and coffee"
+      },
+      {
+        "url": "https://tastebraga.com/en/restaurantes/casa-pasto-das-carvalheiras/",
+        "year": 2025,
+        "says": "Taste Braga: Wednesday 'Pasto Livre' all-you-can-eat 20,00 € per person; à la carte mains 12–19,20 € on Glovo"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Weekday lunch menus are 9–12 €, while evening sharing plates and Pasto Livre run 16–22 € per person."
+  },
+  {
+    "id": "tasquinha-das-canecas-guimaraes",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 18,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.donde-onde-where.com/pt/guimaraes/guimaraes-centro/tasquinha-das-canecas",
+        "year": 2025,
+        "says": "Donde-Onde-Where: rotating petiscos tasting format estimated around 10–15 € or 10–20 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Single euro-range indication; continuous rotating petiscos format typically lands around 10–18 € per person, straddling the top of band 1 into band 2."
+  },
+  {
+    "id": "tasca-tia-tina-barcelos",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 7,
+    "typicalHigh": 12,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Tasca-da-Tia-Tina-Portugal",
+        "year": 2026,
+        "says": "Restaurant Guru: average spend 5–10 € per person (up to 10–20 € for a larger multi-petisco meal)"
+      },
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-451c1333-a0bb-4da9-b8b1-5db772b38a05",
+        "year": 2026,
+        "says": "Mesapp: price level €, budget-friendly (5–10 €)"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Traditional neighborhood tasca in Barcelos known for bifanas and petiscos well within band 1."
+  },
+  {
+    "id": "taberna-do-armindo-barcelos",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 13,
+    "typicalHigh": 20,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Taberna-do-Armindo-Remelhe",
+        "year": 2026,
+        "says": "Restaurant Guru: typical spend 10–20 € per person (15–35 € if ordering large sharing dishes and wine)"
+      },
+      {
+        "url": "https://gastroranking.pt/r/taberna-do-armindo_38742/",
+        "year": 2025,
+        "says": "Gastroranking: moelas 3–4 €, large sharing platters for 2–3 people around 30–40 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Petiscos are cheap, but a full meal with cabidela/bacalhau platters and drinks typically lands around 13–20 € per person."
+  },
+  {
+    "id": "tasquinha-do-mar-esposende",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 10,
+    "typicalHigh": 18,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-6119d026-c551-422b-b72b-1325152e9406",
+        "year": 2026,
+        "says": "Mesapp (Belinho, Esposende): average price 15–20 € per person"
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30009996/tasquinha-do-mar-esposende",
+        "year": 2026,
+        "says": "Dig-In (Belinho, Esposende): average price ~20 € for two people (~10 € per person)"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Sources in Belinho (Esposende) range from ~10 € (Dig-In) to 15–20 € per person (Mesapp), placing a normal meal in band 2."
+  },
+  {
+    "id": "tasca-do-gaspar-fafe",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 13,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30004143/tasca-do-gaspar-fafe",
+        "year": 2026,
+        "says": "Dig-In: average price ~25 € for two people (~12,50 € per person)"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Tasca-do-Gaspar-Aroes-Santa-Cristina",
+        "year": 2026,
+        "says": "Restaurant Guru: described by reviewers as having fair, affordable prices"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "One euro-figure source (Dig-In at ~12,50 € per person) puts it right on the band 1/2 boundary."
+  },
+  {
+    "id": "tasquinha-do-ze-vila-nova-de-famalicao",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 14,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-727598e9-53fd-41c6-91ed-c9ebf419327d",
+        "year": 2026,
+        "says": "Mesapp: average price 10–15 € per person"
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30005255/tasquinha-do-ze-vila-nova-de-famalicao",
+        "year": 2026,
+        "says": "Dig-In: average price ~20 € for two people (~10 € per person)"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Budget-friendly tasquinha in Famalicão; normal meal averages 10–14 € per person."
+  },
+  {
+    "id": "confeitaria-bom-gosto-vila-nova-de-famalicao",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 7,
+    "typicalHigh": 12,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Confeitaria-Bom-Gosto-Vila-Nova-de-Famalicao",
+        "year": 2026,
+        "says": "Restaurant Guru: signature croissant com panado ~5 € per unit"
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30010528/confeitaria-bom-gosto-prato-do-dia-vila-nova-de-famalicao",
+        "year": 2026,
+        "says": "Dig-In: average price ~25 € for two people (~12,50 € per person)"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "For a sandwich/pastry counter, a croissant com panado (~5 €) and a drink fits comfortably in band 1."
+  },
+  {
+    "id": "recanto-da-minhota-amares",
+    "currentBand": 1,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 18,
+    "typicalHigh": 25,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30009894/recanto-da-minhota-amares",
+        "year": 2026,
+        "says": "Dig-In: average cost ~45 € for two people (~22,50 € per person)"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Single euro-figure source (Dig-In at ~22,50 € per person) indicates band 2 rather than band 1."
+  },
+  {
+    "id": "tasca-picao-cabeceiras-de-basto",
+    "currentBand": 1,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 18,
+    "typicalHigh": 27,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Restaurante-Tasca-Picao-Portugal",
+        "year": 2026,
+        "says": "Restaurant Guru: typical spend 15–20 € to 20–30 €; reviewer notes cozido à portuguesa at ~27 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Single euro-figure source (Restaurant Guru) shows 15–30 € and ~27 € for cozido, clearly above band 1 and straddling 25 €."
+  },
+  {
+    "id": "bons-costumes-celorico-de-basto",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 10,
+    "typicalHigh": 15,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30011079/bons-costumes-celorico-de-basto",
+        "year": 2026,
+        "says": "Dig-In: average cost 20–30 € for two people (~10–15 € per person)"
+      },
+      {
+        "url": "https://gastroranking.pt/r/cafe-bons-costumes_57110/",
+        "year": 2025,
+        "says": "Gastroranking: 20–30 € for two; family meal (2 adults + 2 children) ~32 €"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Generous traditional portions in Carvalho at 10–15 € per person; some reviewers note printed menus are not always updated."
+  },
+  {
+    "id": "o-encontro-terras-de-bouro",
+    "currentBand": 2,
+    "verdict": "unknown",
+    "suggestedBand": null,
+    "typicalLow": null,
+    "typicalHigh": null,
+    "confidence": "low",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cafe-Restaurante-O-Encontro-Terras-de-Bouro",
+        "year": 2026,
+        "says": "Restaurant Guru: qualitative praise for fair, inviting prices ('preços justos e convidativos'), no euro figure listed"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "No reliable euro figure found across Restaurant Guru, Sluurpy, or Gastroranking; only qualitative remarks that prices are fair."
+  },
+  {
+    "id": "cantinho-dos-sabores-guimaraes",
+    "currentBand": 1,
+    "verdict": "ok-1",
+    "suggestedBand": 1,
+    "typicalLow": 8,
+    "typicalHigh": 15,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.trip.com/restaurant/portugal/guimaraes/detail/cantinho-dos-sabores-46283409/",
+        "year": 2026,
+        "says": "Trip.com: economical daily specials (pratos do dia) around 5–10 €"
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Cantinho-dos-sabores-Guimaraes-2",
+        "year": 2026,
+        "says": "Restaurant Guru: overall spend around 15–20 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Daily lunch plates are 5–10 € (fitting band 1), while fuller à la carte meals with extras reach 15–20 €."
+  },
+  {
+    "id": "taberna-trovador-guimaraes",
+    "currentBand": 2,
+    "verdict": "ok-2",
+    "suggestedBand": 2,
+    "typicalLow": 15,
+    "typicalHigh": 19,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://www.fpguimaraes.pt/a-rondar-os-15e-10-restaurantes-para-comer-bem-em-guimaraes/",
+        "year": 2024,
+        "says": "FP Guimarães: average price per person 15–19 €"
+      },
+      {
+        "url": "https://lifecooler.com/artigo/comer/taberna-trovador/457174",
+        "year": 2024,
+        "says": "Lifecooler: average price ~12–15 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Historic center petiscos tavern in Guimarães; typical meal lands at 15–19 € per person."
+  },
+  {
+    "id": "cruz-sobral-braga",
+    "currentBand": 2,
+    "verdict": "borderline",
+    "suggestedBand": null,
+    "typicalLow": 20,
+    "typicalHigh": 30,
+    "confidence": "high",
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cruz-Sobral-Braga",
+        "year": 2026,
+        "says": "Restaurant Guru: average price 20–40 € per person (typical average 22–25 €)"
+      },
+      {
+        "url": "https://lifecooler.com/artigo/comer/restaurante-cruz-sobral/330674/",
+        "year": 2024,
+        "says": "Lifecooler: average price around 22 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Wood-oven Minho dishes average 22–25 € on guides, but Restaurant Guru's 20–40 € bracket straddles the 25 € limit."
+  },
+  {
+    "id": "bem-me-quer-braga",
+    "currentBand": 2,
+    "verdict": "above",
+    "suggestedBand": null,
+    "typicalLow": 35,
+    "typicalHigh": 60,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "url": "https://www.guiarepsol.com/pt/fichas/restaurante/bem-me-quer-pt405383/",
+        "year": 2026,
+        "says": "Guia Repsol: average price 35–60 € per person"
+      }
+    ],
+    "closedSigns": "",
+    "comment": "Clearly above the guide's 25 € ceiling; Guia Repsol lists 35–60 € per person for traditional Minho dining."
+  }
+]

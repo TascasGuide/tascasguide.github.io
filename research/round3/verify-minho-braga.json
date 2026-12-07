@@ -1,0 +1,310 @@
+[
+  {
+    "name": "Churrasqueira Parque",
+    "city": "Gerês (Vilar da Veiga)",
+    "verdict": "unsure",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/churrasqueira-parque_63811/",
+      "says": "Google review (shown on GastroRanking) dated 03 Setembro 2026: \"Comida maravilhosa ... grelhado misto\"; further Google reviews dated 29 Agosto, 23 Agosto, 15 Agosto and 30 Julho 2026."
+    },
+    "priceLow": 10,
+    "priceHigh": 16,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/churrasqueira-parque_63811/",
+        "year": 2026,
+        "says": "Marisa (30 Julho 2026): \"um prato misto de grelhados por €20 para duas pessoas, servido com arroz, batatas fritas e uma pequena salada ... Um prato generoso e barato.\" Платон Иванов (29 Agosto 2026): \"a comida era barata e a porção era grande\"."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/2764209",
+        "year": 2026,
+        "says": "Wanderlog 'Know before you go': \"Be cautious about the advertised menu prices as they might not reflect the final bill accurately\"; reviews summary: \"others warn about misleading pricing and poor quality meat\"."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Rua Engenheiro José Lagrifa Mendes, Pedrogo, Vilar da Veiga, Terras de Bouro, Braga (highway=secondary). Right village and right street (Wanderlog and GastroRanking give R. Eng. José Lagrifa Mendes 12); OSM/Nominatim has no entry for the house or the number, so keep approx: true.",
+    "rating": 4.0,
+    "reviews": 490,
+    "ratingSource": "https://wanderlog.com/place/details/2764209",
+    "comment": "Exists and is open (Google reviews through Sept 2026), grill house on the road in Vilar da Veiga, not in Vila do Gerês itself, but the price evidence is one reviewer (20 € mixed grill for two) and Wanderlog explicitly warns about advertised prices not matching the bill and shows Tripadvisor at 3.2 (37 reviews); many reviewers are tourists. I could not find a second euro figure (no cardapio.menu or Restaurant Guru page reachable; a search extract mentioned an '8.5 € advertised vs 16 € charged' complaint but I could not see it on the page), so unsure; a local-grill fit is plausible, a tourist-trap risk is not excluded."
+  },
+  {
+    "name": "Café Bosk",
+    "city": "Terras de Bouro (Covide)",
+    "verdict": "accept",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/cafe-bosk_69293/",
+      "says": "Google reviews shown on GastroRanking dated 05 Outubro 2026 (\"Ótima comida e atendimento!\") and 03 Outubro 2026."
+    },
+    "priceLow": 9,
+    "priceHigh": 12,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/cafe-bosk_69293/",
+        "year": 2026,
+        "says": "stones (03 Outubro 2026): \"Restaurante agradável e simples. Como deve ser. Irei voltar. 12 € com 2 finos e sobremesa\""
+      },
+      {
+        "url": "https://gastroranking.pt/r/cafe-bosk_69293/",
+        "year": 2026,
+        "says": "Jose Aparicio (25 Setembro 2026, not 03 Outubro): \"comi um belo cozido á portuguesa ... e paguei 22€ por duas pessoas\". Paulo Campos (02 Agosto 2026): \"Prato do dia bem servidos com explanada\"."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Café Bosk, Rua do Calvário, Calvário, Covide, Terras de Bouro, Braga (amenity=restaurant): the house itself in OSM.",
+    "rating": 4.4,
+    "reviews": 434,
+    "ratingSource": "https://gastroranking.pt/r/cafe-bosk_69293/",
+    "comment": "Passes. Both euro figures are real but the proposer swapped the dates (12 € is 03 Oct, 22 € for two is 25 Sep 2026). The rating is GastroRanking's 'Google' row, 434 reviews, shown as 8.8/10 (= 4.4/5). 'Popular entre os moradores' is supported by a Google review (\"É um lugar popular entre os moradores locais\", 23 Agosto 2026). 'Esplanada' is supported (Paulo Campos). nearRoad N308-1 not checked."
+  },
+  {
+    "name": "Cantinho do Antigamente",
+    "city": "Terras de Bouro (Covide)",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/cantinho-do-antigamente_48936/",
+      "says": "Google reviews dated 29 Outubro 2026 and 27 Outubro 2026 (\"Gostámos muito de tudo\"); Wanderlog hours: lunch only, Sunday–Monday 12–3PM."
+    },
+    "priceLow": 15,
+    "priceHigh": 20,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/cantinho-do-antigamente_48936/",
+        "year": 2026,
+        "says": "Sabrina Schramm (08 Setembro 2026): \"As crianças dividiram o bife com fritas, a porção de 20€ foi perfeita e mais do que suficiente para elas.\""
+      },
+      {
+        "url": "https://gastroranking.pt/r/cantinho-do-antigamente_48936/",
+        "year": 2026,
+        "says": "Vitor Santos (11 Setembro 2026): \"pataniscas de bacalhau com arroz de feijão muito boas, uma posta que dá facilmente para 2 pessoas ... uma tarte de maçã caseira ... uma conta muito justa\" (no total given)."
+      },
+      {
+        "url": "https://lifecooler.com/artigo/atividades/restaurante-cantinho-do-antigamente/399269",
+        "year": 2026,
+        "says": "Lifecooler listing (undated): \"Preço Médio: 16.00\"; \"Recomendado para grupos: Sim\"; \"Estacionamento: Sim\"; \"Aberto apenas para almoços\"."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Restaurante Cantinho do Antigamente, Rua de Sá, Sá, Covide, Terras de Bouro, Braga, 4840-080 (amenity=restaurant): the house itself in OSM.",
+    "fixes": {
+      "address": "Lugar de Sá, 4840-080 Covide",
+      "note": "Casa pequena em Covide, só almoços, com doses fartas (a posta de vitela chega para dois) e estacionamento. Convém reservar; os pratos sob encomenda pedem dois dias de antecedência."
+    },
+    "rating": 4.5,
+    "reviews": 833,
+    "ratingSource": "https://wanderlog.com/place/details/2564103",
+    "comment": "The 20 € portion is shared: reviewers say the posta feeds two and the kids split the steak, so a normal meal is about 10 € for the main plus starter/dessert/drink, roughly 15–20 € per person; there is no total bill in euros for one person, only the undated Lifecooler average of 16 €, so confidence is medium. 'Lugar de Sá 145' (house number) is in no source I opened, drop it. Wanderlog's own place page labels 4.5 (833 reviews) 'From Google', the list page the proposer cited shows the same figures. GastroRanking's '20-30 €' bracket is not evidence and was ignored."
+  },
+  {
+    "name": "Adega Regional \"A Tasquinha\"",
+    "city": "Vieira do Minho",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/a-tasquinha-4_39394/",
+      "says": "Google reviews dated 08 Outubro 2026 (two) and 26 Setembro 2026; municipal listing: \"Funciona das 06H às 00H\", closed Sunday."
+    },
+    "priceLow": 14,
+    "priceHigh": 20,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/a-tasquinha-4_39394/",
+        "year": 2026,
+        "says": "Teresa Ramos Calderón (24 Agosto 2026, not Joaquim Marques 02 Setembro): \"Somente dinheiro! ... 2 cervejas pequenas, 1 garrafa grande de água, entradas e pão, feijoada (do menu fixo)... porção suficiente para nós dois, 1 prato de ensopado de carne ... Total: €38\" (two people, so about 19 € each with drinks, no coffee/dessert)."
+      },
+      {
+        "url": "https://cm-vminho.pt/pt/locais/a-tasquinha/",
+        "year": 2026,
+        "says": "Municipal page (undated): \"Preço indicativo – 10€\"; \"Formas de Pagamento: Cheque, Dinheiro\"; \"Dia de descanso: Domingo\"; \"Capacidade – 50 pessoas\"."
+      },
+      {
+        "url": "https://gastroranking.pt/r/a-tasquinha-4_39394/",
+        "year": 2026,
+        "says": "Ceu Pinto (19 Agosto 2026): \"Preço exagerado para o serviço prestado. A vitela é de boa qualidade mas o preço é exagerado.\" (a price complaint, no figures)"
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Proposed point: Rua Padre Casimiro José Vieira, Vila Seca, Vieira do Minho, 4850-535 (highway=residential), about 60 m from the house. OSM has the house as 'Tasquinha', restaurant, at 41.63584,-8.14161 on the same street.",
+    "fixes": {
+      "lat": 41.63584,
+      "lon": -8.14161,
+      "approx": false,
+      "address": "Rua Padre Casimiro José Vieira, 4850 Vieira do Minho",
+      "note": "Adega tradicional no centro de Vieira do Minho, com pratos do dia caseiros e feijoada no menu fixo. Só aceita dinheiro; encerra ao domingo."
+    },
+    "rating": 4.0,
+    "reviews": 746,
+    "ratingSource": "https://gastroranking.pt/r/a-tasquinha-4_39394/",
+    "comment": "Same phone number (917 170 488) on GastroRanking and the municipal page, so same house. Address: the municipal page says Rua Padre Casimiro José Vieira (no number), GastroRanking says R. Nossa Sra. das Dores 93A; 'Rua Padre Casimiro José Vieira 186' is in neither, so drop the number. The proposer attributed the 38 € review to the wrong reviewer/date and the low end of 12 € is not supported: 38 € for two with drinks is about 19 € each. 'Cash only' is supported by that review; the municipal page also lists cheque. Rating is GastroRanking's 'Google' row (746 reviews, 8.0/10 = 4.0). 'A poucos quilómetros da N103' not checked, the town centre is on the N103."
+  },
+  {
+    "name": "Casa Pancada",
+    "city": "Vieira do Minho (Mosteiro)",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/casa-pancada_48692/",
+      "says": "Google reviews shown on GastroRanking dated 19 Outubro 2026, 17 Outubro 2026 and 07 Outubro 2026."
+    },
+    "priceLow": 15,
+    "priceHigh": 20,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/casa-pancada_48692/",
+        "year": 2026,
+        "says": "Luisa Coelho (17 Outubro 2026): \"não ter lista para nada, e como tal não se saber se se paga 20 euros sempre, comendo ou não sopa, comendo ou não entradas e comendo ou não sobremesa!\" (implies a flat charge of about 20 € per person; she did not find out for certain)"
+      },
+      {
+        "url": "https://gastroranking.pt/r/casa-pancada_48692/",
+        "year": 2026,
+        "says": "Lídia Pereira (02 Setembro 2026): \"Dose de comida, 1 garrafa de vinho, entradas, sobremesa e café: 45€\" (number of diners not stated; Duarte Ribeiro 26 Agosto 2026: \"Preço em conta\")."
+      },
+      {
+        "url": "https://vieiraminhoturismo.com/locais/casa-pancada/",
+        "year": 2026,
+        "says": "Municipal tourism page (undated): \"diferencia-se dos demais pelo facto de não ter uma lista definida, isto é, é servido aos clientes o prato que foi definido para esse dia\"; \"O preço médio por pessoa ronda os 12.50€\"; \"Cabrito Assado no forno a lenha, Vitela Assada no Forno a lenha, Papas de Sarrabulho\"."
+      }
+    ],
+    "coordsOk": false,
+    "reverseGeocode": "Proposed point: unnamed road in Salgueiro, Mosteiro, Vieira do Minho (right village, but about 150 m from the house). OSM has 'Pancada', amenity=restaurant, on EN 304, Alto da Quinta, Mosteiro, Vieira do Minho at 41.61829,-8.13374.",
+    "fixes": {
+      "lat": 41.61829,
+      "lon": -8.13374,
+      "approx": false,
+      "dishes": [
+        "Vitela assada no forno a lenha",
+        "rojões",
+        "cabrito assado",
+        "papas de sarrabulho"
+      ],
+      "note": "Sem ementa: serve o prato do dia, vitela e rojões todos os dias, feitos no forno a lenha pela mesma cozinheira há décadas. Estacionamento amplo; só dinheiro."
+    },
+    "rating": 4.4,
+    "reviews": 849,
+    "ratingSource": "https://gastroranking.pt/r/casa-pancada_48692/",
+    "comment": "Confirmed: no menu list (municipal page and reviewers), cash only (nancy de peuter, 02 Setembro 2026: \"Somente dinheiro\"), ample parking (same review), wood-fired oven (municipal page), cook working 65 years (Lídia Pereira). Not confirmed: the '20 euros sempre' is only a reviewer's guess; municipal page says average 12.50 € (undated) while 2026 reviews point to about 20 € including starters and dessert, so a normal meal is within 25 €. Not exactly 'one daily dish': PortugalThings (09 Setembro 2026) says vitela and rojões are served daily, bacalhau on request. Sluurpy does label 4.4 as Google's, with 613 reviews, but that page was last updated 05/06/2025; GastroRanking's Google row today shows 849 reviews, 8.8/10 (= 4.4/5), so I give the newer count."
+  },
+  {
+    "name": "Café Restaurante Bom Caminho",
+    "city": "Cabeceiras de Basto",
+    "verdict": "unsure",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/cafe-restaurante-bom-caminho_56835/",
+      "says": "Google reviews shown on GastroRanking dated 23 Outubro 2026 (\"Bem português, onde te sentas e parece que já estás em casa\"), 09 Outubro 2026 and 06 Setembro 2026."
+    },
+    "priceLow": 8.5,
+    "priceHigh": 12,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/cafe-restaurante-bom-caminho_56835/",
+        "year": 2026,
+        "says": "Nuno Cristóvão (26 Agosto 2026): \"diária ao almoço, sopa, prato de carne ou peixe, bebida e café por 8,5€.\""
+      },
+      {
+        "url": "https://gastroranking.pt/r/cafe-restaurante-bom-caminho_56835/",
+        "year": 2026,
+        "says": "Jaron Schot (07 Agosto 2026): \"por 10 euros por pessoa, você tem um bom prato principal com uma sobremesa deliciosa\"; Paula Andrade (28 Agosto 2026): \"Uma Vitela Assada e um Bacalhau à Brás deliciosos. Um local simples, frequentado pela população local.\""
+      }
+    ],
+    "coordsOk": null,
+    "reverseGeocode": "Proposed point: Calçada do Carvalhal, Serra, Arco de Baúlhe e Vila Nune, Cabeceiras de Basto, 4860-083 (highway=residential). Nothing I opened places the café on that street.",
+    "fixes": {
+      "city": "Cabeceiras de Basto",
+      "address": "Lugar do Carvalhal, Cabeceiras de Basto",
+      "note": "Café-restaurante simples, frequentado pela população local, com diária ao almoço (sopa, prato, bebida e café) a 8,5 € e doces caseiros."
+    },
+    "rating": 4.6,
+    "reviews": 137,
+    "ratingSource": "https://gastroranking.pt/r/cafe-restaurante-bom-caminho_56835/",
+    "comment": "Price and opening are fine, but the location is unresolved. Sluurpy and GastroRanking say 'Lugar do Carvalhal' (Sluurpy: 4860-335), while the municipality's own page (visitcabeceiras.pt, same phone 926951679) says 'Lugar do Pacô, 4860-355 Basto Sta. Senhorinha'. Nominatim puts 4860-355 in Refojos de Basto and finds no 4860-335; I found no OSM entry for the café. 'Arco de Baúlhe' and postcode '4860-064' are in none of the cited pages, and the point on Calçada do Carvalhal is a guess from the street name. Need Google Maps or the café's Facebook to place it. Rating: Sluurpy's 4.5 (60 Google reviews) is a 05/06/2025 snapshot; GastroRanking's Google row today shows 137 reviews, 9.2/10 (= 4.6/5). 'De estrada, frequentado por trabalhadores' is not supported; 'Em viagem' (Nuno Cristóvão) is the closest."
+  },
+  {
+    "name": "Restaurante Da Alzira",
+    "city": "Celorico de Basto",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/restaurante-a-alzira_42152/",
+      "says": "Google reviews shown on GastroRanking dated 29 Novembro 2026 (\"Uma dose deu para os dois e ainda trouxe\"), 10 Outubro 2026 and 07 Outubro 2026; cardapio.menu page 'Última atualização: 05.12.2026'."
+    },
+    "priceLow": 8,
+    "priceHigh": 12,
+    "band": 1,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/restaurante-a-alzira_42152/",
+        "year": 2026,
+        "says": "Nossa Casa (11 Agosto 2026): \"4 pessoas. 1 dose de febras e 1 dose de feijoada. Ainda sobrou comida ... Pagamos 36€ com caneca de cerveja, um sumo lata e 1 água 1.5l\" (about 9 € each for two shared doses plus drinks, no coffee)."
+      },
+      {
+        "url": "https://gastroranking.pt/r/restaurante-a-alzira_42152/",
+        "year": 2026,
+        "says": "Jorge Silva (29 Novembro 2026): \"Qualidade preço de recomendar\"; Maxime Ferrante (02 Setembro 2026): \"Cozinha tradicional barata e muito boa\"; Fernando Gonçalves (13 Agosto 2026): \"Éramos 13 pessoas e fomos atendidos super rápido\"; Maria Rebelo (13 Junho 2026): \"Éramos 28 pessoas\"."
+      },
+      {
+        "url": "https://cardapio.menu/restaurants/celorico-de-basto/a-alzira",
+        "year": 2022,
+        "says": "cardapio.menu review (undated, probably imported): \"Menu do dia: feijoada acompanhada de arroz, ou peixe vermelho com batatas ... 5€?\" Supporting only."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Proposed point: Avenida João Pinto Ribeiro, Celorico de Basto, 4890-221 (highway=secondary): right avenue and town, but about 310 m north of the house. OSM has 'Restaurante Alzira', amenity=restaurant, at 41.38307,-8.00104, matching the Rota do Românico coordinates (41.382892, -8.001255).",
+    "fixes": {
+      "lat": 41.38307,
+      "lon": -8.00104,
+      "approx": false,
+      "address": "Avenida João Pinto Ribeiro 134, 4890-221 Celorico de Basto"
+    },
+    "rating": 4.2,
+    "reviews": 362,
+    "ratingSource": "https://gastroranking.pt/r/restaurante-a-alzira_42152/",
+    "comment": "Address 'Av. João Pinto Ribeiro, 134' confirmed by Rota do Românico (same phone 255 323 659 as Sluurpy); the OSM point puts it right. Price evidence is thin (one dated bill, 36 € for four, plus the undated 5 € menu); GastroRanking's '<20€' tag was ignored. Group claim is supported by 13- and 28-person Google reviews of 2026. Sluurpy's 4.2 Google (270 reviews) is a 05/06/2025 snapshot; GastroRanking's Google row today shows 362 reviews, 8.4/10 (= 4.2/5). Sluurpy shows the old address 'Lugar da Ribeira'."
+  },
+  {
+    "name": "Restaurante Doce Abrigo",
+    "city": "Fafe",
+    "verdict": "accept-with-fixes",
+    "rejectReason": "",
+    "open2026": {
+      "url": "https://gastroranking.pt/r/restaurante-doce-abrigo_33883/",
+      "says": "Google reviews shown on GastroRanking dated 25 Outubro 2026 (\"preços muito acessíveis\"), 07 Outubro 2026 and 21 Agosto 2026."
+    },
+    "priceLow": 14,
+    "priceHigh": 20,
+    "band": 2,
+    "priceEvidence": [
+      {
+        "url": "https://glovoapp.com/pt/pt/fafe/stores/restaurante-doce-abrigo-faf",
+        "year": 2026,
+        "says": "Glovo menu (undated page, delivery prices may be higher than in the restaurant): Arroz de Pato no Forno 13,00 €, Prego no Prato 13,50 €, Escalopes de Vitela 15,00 €, Alheira de Mirandela com Ovo 12,00 €, Posta de Vitela Grelhada 20,00 €, Alheira com Grelos (entrada) 6,50 €, Batata frita 2,50 €."
+      },
+      {
+        "url": "https://gastroranking.pt/r/restaurante-doce-abrigo_33883/",
+        "year": 2026,
+        "says": "Renata Magrassi (15 Julho 2026): \"comida boa, bem servida e preço acessível. Tem bastante variedade nas diárias\"; Eneko Dendaletche (21 Agosto 2026): \"Excelente relação custo-benefício\"."
+      }
+    ],
+    "coordsOk": true,
+    "reverseGeocode": "Rua Major Miguel Ferreira, Bairro da Cumieira, Fafe, 4820-285 (highway=tertiary). Right street and town; Nominatim has no entry for the house or number 50, so keep approx: true.",
+    "fixes": {
+      "priceLow": 14,
+      "priceHigh": 20,
+      "price": 2,
+      "note": "Casa no centro de Fafe com várias diárias ao almoço e pratos fartos de cozinha portuguesa (arroz de pato, prego, alheira). Pratos principais a 12–15 € na carta."
+    },
+    "rating": 4.3,
+    "reviews": 402,
+    "ratingSource": "https://gastroranking.pt/r/restaurante-doce-abrigo_33883/",
+    "comment": "Every Glovo price the proposer quotes is on the page, but the page is undated, and a main of 12–15 € plus drink and coffee gives about 16–20 € per person, not 12–18 €, so band 2 with 14–20 and one price source plus review wording only. Not a classic tasca (francesinhas, medalhões com brie), but a local town-centre restaurant, not chef-led or a chain. Sluurpy's 4.3 Google (278) is a 05/06/2025 snapshot; GastroRanking's Google row today shows 402 reviews, 8.6/10 (= 4.3/5)."
+  }
+]

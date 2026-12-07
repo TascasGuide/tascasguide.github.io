@@ -1,0 +1,455 @@
+[
+  {
+    "name": "Casa Rocha",
+    "city": "Gondomar (Melres)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 12,
+    "priceHigh": 20,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/osm-n5641154225",
+        "year": 2026,
+        "says": "Página da casa no Mesa (©2026): \"cerca de 18 € por pessoa (15 a 20 €)\""
+      },
+      {
+        "url": "https://www.timeout.pt/porto/pt/restaurantes/casa-rocha-melres",
+        "year": 2026,
+        "says": "Resumo da Time Out Porto e pesquisa no Restaurant Guru apontam pataniscas com arroz de tomate por cerca de 9 € e refeição habitual entre 10 e 15 €"
+      }
+    ],
+    "lat": 41.07297,
+    "lon": -8.41497,
+    "address": "Rua de São Bartolomeu 244, 4515-581 Melres, Gondomar",
+    "dishes": [
+      "Pataniscas de bacalhau com arroz de tomate",
+      "Rojões",
+      "Arroz de cabidela",
+      "Pica-pau"
+    ],
+    "note": "Antiga mercearia convertida em tasca junto à praia fluvial da Lomba e à N108. Famosa pelas pataniscas com arroz de tomate em doses generosas.",
+    "openEvidence": "https://gastroranking.pt/r/casa-rocha-melres_64818/",
+    "nearRoad": "N108",
+    "sources": [
+      "https://gastroranking.pt/r/casa-rocha-melres_64818/",
+      "https://mesapp.pt/app/restaurant/osm-n5641154225",
+      "https://www.timeout.pt/porto/pt/restaurantes/casa-rocha-melres"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Tasca da Tita",
+    "city": "Gondomar (Foz do Sousa)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 12,
+    "priceHigh": 23,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-6da4047c-b577-49a1-aa9a-aafcfbf37b6b",
+        "year": 2026,
+        "says": "Ficha no Mesa (©2026): \"cerca de 18 € por pessoa (10 a 25 €)\""
+      },
+      {
+        "url": "https://www.allaboutportugal.pt/pt/gondomar/restaurantes/tasca-da-tita",
+        "year": 2026,
+        "says": "All About Portugal (©2026) indica preço médio de \"22,50€\", pagamento em \"Dinheiro\""
+      }
+    ],
+    "lat": 41.11380,
+    "lon": -8.48488,
+    "address": "Rua Central de Gens 389, 4515-117 Foz do Sousa, Gondomar",
+    "dishes": [
+      "Pica-pau à tasca na sêmea",
+      "Ovos rotos",
+      "Cogumelos recheados com alheira"
+    ],
+    "note": "Tasca familiar em Gens, a cerca de 2 km da N108, com petiscos feitos na hora e menu diário ao almoço. Aceita apenas numerário.",
+    "cashOnly": true,
+    "openEvidence": "https://gastroranking.pt/r/tasca-da-tita_33661/",
+    "nearRoad": "N108",
+    "sources": [
+      "https://gastroranking.pt/r/tasca-da-tita_33661/",
+      "https://mesapp.pt/app/restaurant/ovt-6da4047c-b577-49a1-aa9a-aafcfbf37b6b",
+      "https://www.allaboutportugal.pt/pt/gondomar/restaurantes/tasca-da-tita",
+      "https://viva-porto.pt/tasca-da-tita/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "A Taberna do Chefe",
+    "city": "Gondomar (São Cosme)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 10,
+    "priceHigh": 16,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-a560d7aa-c014-486b-87d4-53febc77c5c3",
+        "year": 2026,
+        "says": "Ficha no Mesa (©2026): \"cerca de 13 € por pessoa (10 a 15 €)\""
+      }
+    ],
+    "lat": 41.12908,
+    "lon": -8.55233,
+    "approx": true,
+    "address": "Rua Central de Ermentão 694, 4420-405 São Cosme, Gondomar",
+    "dishes": [
+      "Cabidela",
+      "Peixe e carne na brasa",
+      "Pratos do dia caseiros"
+    ],
+    "note": "Taberna de bairro em São Cosme, muito procurada pelas doses fartas de comida caseira e pratos do dia por 10 a 15 €.",
+    "openEvidence": "https://gastroranking.pt/r/taberna-do-chefe_89111/",
+    "sources": [
+      "https://gastroranking.pt/r/taberna-do-chefe_89111/",
+      "https://mesapp.pt/app/restaurant/ovt-a560d7aa-c014-486b-87d4-53febc77c5c3"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Adega Regional O Mineiro",
+    "city": "Valongo (Campo)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 10,
+    "priceHigh": 15,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-86864f04-53fd-45b1-a43a-842c2d6d650c",
+        "year": 2026,
+        "says": "Ficha no Mesa (©2026): \"cerca de 13 € por pessoa (10 a 15 €)\""
+      }
+    ],
+    "lat": 41.16423,
+    "lon": -8.46266,
+    "approx": true,
+    "address": "Rua das Minas, Campo, 4440 Valongo",
+    "dishes": [
+      "Rojões em balde inox",
+      "Feijoada",
+      "Francesinha",
+      "Moelas"
+    ],
+    "note": "Típico tasco rural perto do apeadeiro de São Martinho do Campo, com esplanada rústica e rojões servidos em doses generosas. Só aceita dinheiro.",
+    "cashOnly": true,
+    "openEvidence": "https://gastroranking.pt/r/adega-regional-o-mineiro_41227/",
+    "sources": [
+      "https://gastroranking.pt/r/adega-regional-o-mineiro_41227/",
+      "https://mesapp.pt/app/restaurant/ovt-86864f04-53fd-45b1-a43a-842c2d6d650c"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Taberna A Clínica",
+    "city": "Santo Tirso (Areias)",
+    "region": "Porto",
+    "type": "carne",
+    "price": 2,
+    "priceLow": 12,
+    "priceHigh": 18,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-76a507f9-893e-4cba-b62e-6300575c6790",
+        "year": 2026,
+        "says": "Ficha no Mesa (©2026): \"cerca de 18 € por pessoa (15 a 20 €)\""
+      },
+      {
+        "url": "https://tascos.pt/tasco/taberna-clinica",
+        "year": 2026,
+        "says": "Ficha no Tascos.pt (©2026): \"Preço €10,0 - 15,0\""
+      },
+      {
+        "url": "https://hojehacozido.com/en/restaurants/taberna-a-clinica/",
+        "year": 2025,
+        "says": "Hoje Há Cozido (©2025): cozido à quarta-feira, \"PricesServing:€12.50\""
+      }
+    ],
+    "lat": 41.35009,
+    "lon": -8.47184,
+    "approx": true,
+    "address": "Rua Alexandre Lima Carneiro 1265, 4780-023 Areias, Santo Tirso",
+    "dishes": [
+      "Costeletão de vitela",
+      "Secretos de porco preto",
+      "Cozido à portuguesa (às quartas)",
+      "Pão de ló com marmelada"
+    ],
+    "note": "Taberna clássica aberta desde 1993, com 80 lugares e esplanada, conhecida pelas carnes na brasa e jarros de espadal. Costuma encher; convém reservar.",
+    "bookAhead": true,
+    "openEvidence": "https://gastroranking.pt/r/taberna-a-clinica_81504/",
+    "sources": [
+      "https://gastroranking.pt/r/taberna-a-clinica_81504/",
+      "https://mesapp.pt/app/restaurant/ovt-76a507f9-893e-4cba-b62e-6300575c6790",
+      "https://tascos.pt/tasco/taberna-clinica",
+      "https://hojehacozido.com/en/restaurants/taberna-a-clinica/",
+      "https://soko.fyi/venues/taberna-a-clinica-hnk55q",
+      "https://estradanacional.pt/restaurantes/norte/santo-tirso/taberna-a-clinica/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Taberna do António",
+    "city": "Santo Tirso",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 10,
+    "priceHigh": 15,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-7ee3e833-5ea8-49e2-8d92-bde62d1fb995",
+        "year": 2026,
+        "says": "Ficha no Mesa (©2026): \"cerca de 13 € por pessoa (10 a 15 €)\""
+      },
+      {
+        "url": "https://www.convivio-sts.com/pt/venues",
+        "year": 2026,
+        "says": "Roteiro Santo Tirso em Convívio lista petisco e copo de vinho por 5€"
+      }
+    ],
+    "lat": 41.34356,
+    "lon": -8.47726,
+    "approx": true,
+    "address": "Rua de São João de Brito 22, 4780-548 Santo Tirso",
+    "dishes": [
+      "Frango assado",
+      "Naco de vitela",
+      "Bacalhau assado",
+      "Arroz de feijão"
+    ],
+    "note": "Taberna discreta no centro de Santo Tirso, virada para comida caseira sem artifícios e petiscos tradicionais a preços moderados.",
+    "openEvidence": "https://gastroranking.pt/r/taberna-do-antonio_51576/",
+    "sources": [
+      "https://gastroranking.pt/r/taberna-do-antonio_51576/",
+      "https://mesapp.pt/app/restaurant/ovt-7ee3e833-5ea8-49e2-8d92-bde62d1fb995",
+      "https://www.convivio-sts.com/pt/venues"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Adega Regional Tatana",
+    "city": "Paços de Ferreira (Carvalhosa)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 15,
+    "priceHigh": 23,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-0a59d038-f300-4d12-95c1-70d9ea54f919",
+        "year": 2026,
+        "says": "Ficha no Mesa (©2026): \"cerca de 23 € por pessoa (20 a 25 €)\""
+      },
+      {
+        "url": "https://tascos.pt/tasco/adega-regional-tatana",
+        "year": 2026,
+        "says": "Ficha no Tascos.pt (©2026): \"Preço €10,0 - 20,0\""
+      }
+    ],
+    "lat": 41.29658,
+    "lon": -8.36618,
+    "approx": true,
+    "address": "Rampa da Escola 56, 4590-065 Carvalhosa, Paços de Ferreira",
+    "dishes": [
+      "Bixaninha",
+      "Naco de carne com batata frita",
+      "Entradas regionais"
+    ],
+    "note": "Adega regional acolhedora em Carvalhosa, famosa pelas entradas fartas e carnes bem servidas com vinho verde espadal. Convém reservar mesa.",
+    "bookAhead": true,
+    "openEvidence": "https://gastroranking.pt/r/adega-regional-tatana_41221/",
+    "sources": [
+      "https://gastroranking.pt/r/adega-regional-tatana_41221/",
+      "https://mesapp.pt/app/restaurant/ovt-0a59d038-f300-4d12-95c1-70d9ea54f919",
+      "https://tascos.pt/tasco/adega-regional-tatana"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Micas Casa Campos",
+    "city": "Trofa (Covelas)",
+    "region": "Porto",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 15,
+    "priceHigh": 20,
+    "priceEvidence": [
+      {
+        "url": "http://www.portoenorte.pt/pt/onde-comer/micas-casa-campos/",
+        "year": 2026,
+        "says": "Turismo do Porto e Norte (©2026): \"Preço médio por pessoa: 15 Euros\""
+      },
+      {
+        "url": "https://tascos.pt/tasco/casa-campos-micas",
+        "year": 2026,
+        "says": "Ficha no Tascos.pt (©2026): \"Preço €15,0 - 20,0\""
+      }
+    ],
+    "lat": 41.29772,
+    "lon": -8.53624,
+    "address": "Largo Nossa Senhora dos Caminhos 47, 4785-063 Covelas, Trofa",
+    "dishes": [
+      "Arroz de cabidela",
+      "Polvo à lagareiro",
+      "Bacalhau assado na brasa"
+    ],
+    "note": "Casa de cozinha caseira no rés do chão de uma moradia em Covelas, junto à capela de São Gonçalo. Pratos feitos na hora por cerca de 15 a 20 €.",
+    "openEvidence": "https://gastroranking.pt/r/micas-casa-campos_41403/",
+    "sources": [
+      "https://gastroranking.pt/r/micas-casa-campos_41403/",
+      "http://www.portoenorte.pt/pt/onde-comer/micas-casa-campos/",
+      "https://tascos.pt/tasco/casa-campos-micas"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Restaurante Tradição Antiga",
+    "city": "Maia (Vermoim)",
+    "region": "Porto",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 10,
+    "priceHigh": 15,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-4e1f28c3-edfc-457e-9175-ff1868cfcd61",
+        "year": 2026,
+        "says": "Ficha no Mesa (©2026): \"cerca de 13 € por pessoa (10 a 15 €)\""
+      },
+      {
+        "url": "https://os-melhores-restaurantes.pt/maia/restaurantes/9322-tradicao-antiga.html",
+        "year": 2024,
+        "says": "Avaliação de 07/04/2024: \"Bom atendimento e comida boa ao Sábado valor pago foi 10€ aproximadamente por pessoa\""
+      }
+    ],
+    "lat": 41.23094,
+    "lon": -8.61346,
+    "approx": true,
+    "address": "Rua Altino Coelho 570, 4470-180 Vermoim, Maia",
+    "dishes": [
+      "Bife folhado",
+      "Posta à Tradição",
+      "Francesinha",
+      "Bacalhau"
+    ],
+    "note": "Casa familiar em Vermoim, conhecida pelas doses fartas de comida tradicional, posta e francesinhas, com refeição habitual entre 10 e 15 €.",
+    "openEvidence": "https://os-melhores-restaurantes.pt/maia/restaurantes/9322-tradicao-antiga.html",
+    "sources": [
+      "https://os-melhores-restaurantes.pt/maia/restaurantes/9322-tradicao-antiga.html",
+      "https://mesapp.pt/app/restaurant/ovt-4e1f28c3-edfc-457e-9175-ff1868cfcd61",
+      "https://restaurantetradicaoantiga.eatbu.com/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Tasca 31",
+    "city": "Amarante",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 10,
+    "priceHigh": 15,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-0e839194-772d-4333-965a-1eef60361996",
+        "year": 2026,
+        "says": "Ficha no Mesa (©2026): \"cerca de 13 € por pessoa (10 a 15 €)\""
+      }
+    ],
+    "lat": 41.26865,
+    "lon": -8.07642,
+    "approx": true,
+    "address": "Rua 31 de Janeiro 7, 4600-043 Amarante",
+    "dishes": [
+      "Prego com queijo da Serra",
+      "Tábuas de queijos e enchidos",
+      "Ovos rotos"
+    ],
+    "note": "Pequena tasca de petiscos e pregos na Rua 31 de Janeiro, junto à N15 no centro de Amarante. Encerra à quarta-feira.",
+    "openEvidence": "https://soko.fyi/pt/venues/tasca-31-67uhyd",
+    "nearRoad": "N15",
+    "sources": [
+      "https://soko.fyi/pt/venues/tasca-31-67uhyd",
+      "https://mesapp.pt/app/restaurant/ovt-0e839194-772d-4333-965a-1eef60361996"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Restaurante Ramirinho 2",
+    "city": "Penafiel (Marecos)",
+    "region": "Porto",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 13,
+    "priceHigh": 20,
+    "priceEvidence": [
+      {
+        "url": "https://www.allaboutportugal.pt/pt/penafiel/restaurantes/ramirinho",
+        "year": 2026,
+        "says": "Ficha da casa-mãe do mesmo grupo familiar no All About Portugal (©2026) indica preço médio de \"12,50€\", estacionamento exterior fácil; resumo do Restaurant Guru dá 15 a 20 € para o Ramirinho 2"
+      }
+    ],
+    "lat": 41.18340,
+    "lon": -8.30058,
+    "address": "Rua de Vila Verde 226, 4560-221 Marecos, Penafiel",
+    "dishes": [
+      "Presunto",
+      "Pataniscas de bacalhau",
+      "Cozido à portuguesa",
+      "Vitela assada"
+    ],
+    "note": "Casa ampla e concorrida em Marecos, extensão da clássica Casa Ramirinho. Boa paragem para grupos em passeio, com estacionamento fácil.",
+    "openEvidence": "https://gastroranking.pt/r/restaurante-ramirinho-2_81784/",
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-ramirinho-2_81784/",
+      "https://www.allaboutportugal.pt/pt/penafiel/restaurantes/ramirinho",
+      "https://www.rotadoromanico.com/pt/experiencias/onde-comer/ramirinho/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Adega O Pinto",
+    "city": "Baião (Campelo)",
+    "region": "Porto",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 10,
+    "priceHigh": 15,
+    "priceEvidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-37f30875-6c30-4c17-99b8-7a837d3ce0d4",
+        "year": 2026,
+        "says": "Ficha no Mesa (©2026): \"cerca de 13 € por pessoa (10 a 15 €)\""
+      },
+      {
+        "url": "https://www.allaboutportugal.pt/pt/baiao/restaurantes/o-pinto-3",
+        "year": 2026,
+        "says": "All About Portugal (©2026) indica preço médio de \"12,50€\", pagamento em \"Dinheiro\""
+      }
+    ],
+    "lat": 41.16520,
+    "lon": -8.03376,
+    "approx": true,
+    "address": "Rua de Camões 264, 4640-147 Campelo, Baião",
+    "dishes": [
+      "Feijoada",
+      "Grelhados regionais",
+      "Prato do dia"
+    ],
+    "note": "Adega tradicional no centro de Campelo com pratos do dia económicos e vinho verde da região. Pagamento em dinheiro e estacionamento difícil à porta.",
+    "cashOnly": true,
+    "openEvidence": "https://gastroranking.pt/r/restaurante-adega-o-pinto_64230/",
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-adega-o-pinto_64230/",
+      "https://mesapp.pt/app/restaurant/ovt-37f30875-6c30-4c17-99b8-7a837d3ce0d4",
+      "https://www.allaboutportugal.pt/pt/baiao/restaurantes/o-pinto-3",
+      "https://www.rotadoromanico.com/pt/experiencias/onde-comer/o-pinto/"
+    ],
+    "confidence": "high"
+  }
+]

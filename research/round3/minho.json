@@ -1,0 +1,536 @@
+[
+  {
+    "name": "Churrasqueira Parque",
+    "city": "Gerês (Vilar da Veiga)",
+    "region": "Braga",
+    "type": "carne",
+    "price": 1,
+    "priceLow": 10,
+    "priceHigh": 14,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/churrasqueira-parque_63811/",
+        "year": 2026,
+        "says": "Marisa (30 Julho 2026): \"um prato misto de grelhados por €20 para duas pessoas, servido com arroz, batatas fritas e uma pequena salada ... Um prato generoso e barato.\""
+      }
+    ],
+    "lat": 41.73679,
+    "lon": -8.15811,
+    "approx": true,
+    "address": "R. Eng. José Lagrifa Mendes 12, 4845-067 Vilar da Veiga",
+    "dishes": [
+      "Grelhado misto",
+      "frango no churrasco",
+      "arroz e feijão"
+    ],
+    "note": "Churrasqueira simples junto à estrada em Vilar da Veiga, com doses fartas na brasa a preços muito baixos para o Gerês.",
+    "openEvidence": "https://gastroranking.pt/r/churrasqueira-parque_63811/",
+    "nearRoad": "N308-1",
+    "sources": [
+      "https://gastroranking.pt/r/churrasqueira-parque_63811/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Café Bosk",
+    "city": "Terras de Bouro (Covide)",
+    "region": "Braga",
+    "type": "tasca",
+    "price": 1,
+    "priceLow": 9,
+    "priceHigh": 12,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/cafe-bosk_69293/",
+        "year": 2026,
+        "says": "Avaliações de Outubro 2026: \"12 € com 2 finos e sobremesa\" (05 Outubro 2026) e \"comi um belo cozido á portuguesa ... e paguei 22€ por duas pessoas\" (03 Outubro 2026)."
+      }
+    ],
+    "lat": 41.73615,
+    "lon": -8.20916,
+    "address": "Lugar do Calvário, Covide, Terras de Bouro",
+    "dishes": [
+      "Prato do dia",
+      "cozido à portuguesa"
+    ],
+    "note": "Café-tasca popular entre os moradores em Covide, com esplanada e cozinha caseira económica nos arredores da N308-1.",
+    "openEvidence": "https://gastroranking.pt/r/cafe-bosk_69293/",
+    "nearRoad": "N308-1",
+    "sources": [
+      "https://gastroranking.pt/r/cafe-bosk_69293/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Cantinho do Antigamente",
+    "city": "Terras de Bouro (Covide)",
+    "region": "Braga",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 15,
+    "priceHigh": 22,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/cantinho-do-antigamente_48936/",
+        "year": 2026,
+        "says": "Sabrina Schramm (08 Setembro 2026): \"As crianças dividiram o bife com fritas, a porção de 20€ foi perfeita e mais do que suficiente para elas.\" Vitor Santos (11 Setembro 2026): \"uma posta que dá facilmente para 2 pessoas ... e no final uma conta muito justa\"."
+      }
+    ],
+    "lat": 41.73948,
+    "lon": -8.22242,
+    "address": "Lugar de Sá 145, 4840-080 Covide",
+    "dishes": [
+      "Pataniscas de bacalhau com arroz de feijão",
+      "posta de vitela",
+      "cabrito assado",
+      "tarte de maçã caseira"
+    ],
+    "note": "Casa pequena e acolhedora em Covide, com estacionamento fácil e pratos regionais fartos; convém reservar, sobretudo pratos sob encomenda.",
+    "rating": 4.5,
+    "reviews": 833,
+    "ratingSource": "https://wanderlog.com/pt/list/geoCategory/201982/onde-comer-os-melhores-restaurantes-em-ger%C3%AAs",
+    "bookAhead": true,
+    "openEvidence": "https://gastroranking.pt/r/cantinho-do-antigamente_48936/",
+    "nearRoad": "N308-1",
+    "sources": [
+      "https://gastroranking.pt/r/cantinho-do-antigamente_48936/",
+      "https://www.topgeres.pt/restaurante-cantinho-do-antigamente/",
+      "https://wanderlog.com/pt/list/geoCategory/201982/onde-comer-os-melhores-restaurantes-em-ger%C3%AAs"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Adega Regional \"A Tasquinha\"",
+    "city": "Vieira do Minho",
+    "region": "Braga",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 12,
+    "priceHigh": 20,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/a-tasquinha-4_39394/",
+        "year": 2026,
+        "says": "Joaquim Marques (02 Setembro 2026): \"Importante: Somente dinheiro! Ótimo custo-benefício. Pedimos: - 2 cervejas pequenas - 1 garrafa grande de água - Entradas e pão - Feijoada (do menu fixo)... - 1 prato de ensopado de carne com batatas cozidas... Total: €38\""
+      }
+    ],
+    "lat": 41.63596,
+    "lon": -8.14092,
+    "approx": true,
+    "address": "Rua Padre Casimiro José Vieira 186, Vieira do Minho",
+    "dishes": [
+      "Feijoada",
+      "costeleta de vitela",
+      "couves com feijão",
+      "ensopado de carne"
+    ],
+    "note": "Adega tradicional bem no centro de Vieira do Minho, a poucos quilómetros da N103. Pratos do dia rústicos; apenas aceita dinheiro.",
+    "cashOnly": true,
+    "openEvidence": "https://gastroranking.pt/r/a-tasquinha-4_39394/",
+    "nearRoad": "N103",
+    "sources": [
+      "https://gastroranking.pt/r/a-tasquinha-4_39394/",
+      "https://cm-vminho.pt/pt/locais/a-tasquinha/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Casa Pancada",
+    "city": "Vieira do Minho (Mosteiro)",
+    "region": "Braga",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 15,
+    "priceHigh": 20,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/casa-pancada_48692/",
+        "year": 2026,
+        "says": "Luisa Coelho (17 Outubro 2026): \"não ter lista para nada, e como tal não se saber se se paga 20 euros sempre, comendo ou não sopa, comendo ou não entradas e comendo ou não sobremesa\". Lídia Pereira (02 Setembro 2026): \"Dose de comida, 1 garrafa de vinho, entradas, sobremesa e café: 45€\"."
+      }
+    ],
+    "lat": 41.61915,
+    "lon": -8.13233,
+    "approx": true,
+    "address": "Salgueiros, Mosteiro, 4850-245 Vieira do Minho",
+    "dishes": [
+      "Vitela assada no forno a lenha",
+      "rojões",
+      "cabrito assado",
+      "papas de sarrabulho"
+    ],
+    "note": "Sem ementa: serve o prato do dia feito em forno a lenha pela mesma cozinheira há décadas. Estacionamento amplo e pagamento só em dinheiro.",
+    "rating": 4.4,
+    "reviews": 613,
+    "ratingSource": "https://www.sluurpy.com/fr/vieira-do-minho/restaurant/2211069/casa-pancada",
+    "special": true,
+    "cashOnly": true,
+    "openEvidence": "https://gastroranking.pt/r/casa-pancada_48692/",
+    "nearRoad": "N103",
+    "sources": [
+      "https://gastroranking.pt/r/casa-pancada_48692/",
+      "https://vieiraminhoturismo.com/locais/casa-pancada/",
+      "https://www.sluurpy.com/fr/vieira-do-minho/restaurant/2211069/casa-pancada"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Café Restaurante Bom Caminho",
+    "city": "Cabeceiras de Basto (Arco de Baúlhe)",
+    "region": "Braga",
+    "type": "tasca",
+    "price": 1,
+    "priceLow": 8.5,
+    "priceHigh": 11,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/cafe-restaurante-bom-caminho_56835/",
+        "year": 2026,
+        "says": "Nuno Cristóvão (26 Agosto 2026): \"diária ao almoço, sopa, prato de carne ou peixe, bebida e café por 8,5€.\" Jaron Schot (07 Agosto 2026): \"por 10 euros por pessoa, você tem um bom prato principal com uma sobremesa deliciosa.\""
+      }
+    ],
+    "lat": 41.4864,
+    "lon": -7.96577,
+    "approx": true,
+    "address": "Lugar do Carvalhal, Arco de Baúlhe, 4860-064 Cabeceiras de Basto",
+    "dishes": [
+      "Diária ao almoço",
+      "vitela assada",
+      "bacalhau à Brás",
+      "bolo de bolacha"
+    ],
+    "note": "Café-restaurante de estrada em Arco de Baúlhe frequentado por trabalhadores e locais, com diária completa de almoço a 8,5 €.",
+    "rating": 4.5,
+    "reviews": 60,
+    "ratingSource": "https://www.sluurpy.com/pt/cabeceiras-de-basto/restaurant/2213465/caf%C3%A9-restaurante-bom-caminho",
+    "openEvidence": "https://gastroranking.pt/r/cafe-restaurante-bom-caminho_56835/",
+    "sources": [
+      "https://gastroranking.pt/r/cafe-restaurante-bom-caminho_56835/",
+      "https://www.sluurpy.com/pt/cabeceiras-de-basto/restaurant/2213465/caf%C3%A9-restaurante-bom-caminho",
+      "https://www.visitcabeceiras.pt/saiba/onde-comer/cafe-restaurante-bom-caminho"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Restaurante Da Alzira",
+    "city": "Celorico de Basto",
+    "region": "Braga",
+    "type": "tasca",
+    "price": 1,
+    "priceLow": 9,
+    "priceHigh": 12,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.pt/r/restaurante-a-alzira_42152/",
+        "year": 2026,
+        "says": "Nossa Casa (11 Agosto 2026): \"4 pessoas. 1 dose de febras e 1dose de feijoada. Ainda sobrou comida. ... Pagamos 36€ com caneca de cerveja, um sumo lata e 1 água 1.5l\""
+      }
+    ],
+    "lat": 41.38586,
+    "lon": -8.0005,
+    "approx": true,
+    "address": "Avenida João Pinto Ribeiro 134, 4890-221 Celorico de Basto",
+    "dishes": [
+      "Feijoada",
+      "febras",
+      "bitoque",
+      "bacalhau"
+    ],
+    "note": "Tasca simples e rápida em Celorico de Basto, habituada a despachar bem grupos grandes com doses fartas de cozinha caseira barata.",
+    "rating": 4.2,
+    "reviews": 270,
+    "ratingSource": "https://www.sluurpy.com/fr/celorico-de-basto/restaurant/2212301/restaurante-da-alzira",
+    "openEvidence": "https://gastroranking.pt/r/restaurante-a-alzira_42152/",
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-a-alzira_42152/",
+      "https://www.sluurpy.com/fr/celorico-de-basto/restaurant/2212301/restaurante-da-alzira",
+      "https://www.rotadoromanico.com/pt/experiencias/onde-comer/da-alzira/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Restaurante Doce Abrigo",
+    "city": "Fafe",
+    "region": "Braga",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 12,
+    "priceHigh": 18,
+    "priceEvidence": [
+      {
+        "url": "https://glovoapp.com/pt/pt/fafe/stores/restaurante-doce-abrigo-faf",
+        "year": 2026,
+        "says": "\"Alheira de Mirandela com Ovo 12,00 € ... Arroz de Pato no Forno 13,00 € ... Prego no Prato 13,50 € ... Escalopes de Vitela 15,00 € ... Posta de Vitela Grelhada 20,00 €\""
+      }
+    ],
+    "lat": 41.45111,
+    "lon": -8.17266,
+    "approx": true,
+    "address": "Rua Major Miguel Ferreira 50 R/C, 4820-276 Fafe",
+    "dishes": [
+      "Alheira com grelos",
+      "prego no prato",
+      "arroz de pato no forno",
+      "posta de vitela grelhada"
+    ],
+    "note": "Casa tradicional no centro de Fafe com boa variedade de diárias ao almoço, cozinha portuguesa bem servida e preços acessíveis.",
+    "rating": 4.3,
+    "reviews": 278,
+    "ratingSource": "https://www.sluurpy.com/pt/fafe/restaurant/2208007/restaurante-doce-abrigo",
+    "openEvidence": "https://gastroranking.pt/r/restaurante-doce-abrigo_33883/",
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-doce-abrigo_33883/",
+      "https://glovoapp.com/pt/pt/fafe/stores/restaurante-doce-abrigo-faf",
+      "https://www.sluurpy.com/pt/fafe/restaurant/2208007/restaurante-doce-abrigo"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "O Tasco",
+    "city": "Ponte da Barca",
+    "region": "Viana do Castelo",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 15,
+    "priceHigh": 22,
+    "priceEvidence": [
+      {
+        "url": "https://restaurantguru.com/O-Tasco-Portugal",
+        "year": 2026,
+        "says": "Restaurant Guru recusou acesso automático (HTTP 405); extrato de pesquisa Google indica faixa típica de \"€15–20\" e \"€10–25\" por refeição (e \"€5–€10\" em petiscos/ligeiras)."
+      }
+    ],
+    "lat": 41.77949,
+    "lon": -8.4192,
+    "address": "Estrada Nacional 10 (São Pedro), 4980-356 Ponte da Barca",
+    "dishes": [
+      "Bacalhau à tasco",
+      "bife à tasco",
+      "pataniscas com arroz de feijão",
+      "cabidela"
+    ],
+    "note": "Tasca minhota fora do centro em São Pedro, procurada pelos pratos caseiros da casa e ambiente de estrada sem rodeios.",
+    "openEvidence": "https://gastroranking.pt/r/o-tasco-7_81640/",
+    "sources": [
+      "https://gastroranking.pt/r/o-tasco-7_81640/",
+      "https://portoenorte.pt/pt/onde-comer/o-tasco/",
+      "https://restaurantguru.com/O-Tasco-Portugal"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Adega do Lagar",
+    "city": "Vila Nova de Cerveira (Covas)",
+    "region": "Viana do Castelo",
+    "type": "carne",
+    "price": 1,
+    "priceLow": 10,
+    "priceHigh": 15,
+    "priceEvidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cafe-Restaurante-Adega-do-Lagar-Portugal",
+        "year": 2026,
+        "says": "Restaurant Guru recusou acesso automático (HTTP 403); extrato de pesquisa Google indica \"€10–15\" e \"€10–€20\" por pessoa."
+      }
+    ],
+    "lat": 41.87764,
+    "lon": -8.68974,
+    "address": "EN 301, Ponte, Covas, 4920-041 Vila Nova de Cerveira",
+    "dishes": [
+      "Carnes grelhadas na brasa",
+      "picanha",
+      "cozido à portuguesa"
+    ],
+    "note": "Adega de aldeia em Covas à beira da EN 301, com brasa farta e parque próprio indicado para carros e motas.",
+    "rating": 4.5,
+    "reviews": 275,
+    "ratingSource": "https://www.sluurpy.com/pt/vila-nova-de-cerveira/restaurant/2208767/ad%C3%A9ga-do-lagar",
+    "openEvidence": "https://gastroranking.pt/r/cafe-restaurante-adega-do-lagar_68830/",
+    "sources": [
+      "https://gastroranking.pt/r/cafe-restaurante-adega-do-lagar_68830/",
+      "https://www.sluurpy.com/pt/vila-nova-de-cerveira/restaurant/2208767/ad%C3%A9ga-do-lagar",
+      "https://pt.restaurantguru.com/Cafe-Restaurante-Adega-do-Lagar-Portugal"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Churrasqueira Do Mercado",
+    "city": "Caminha (Vila Praia de Âncora)",
+    "region": "Viana do Castelo",
+    "type": "carne",
+    "price": 1,
+    "priceLow": 10,
+    "priceHigh": 15,
+    "priceEvidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Churrascaria-Do-Mercado-Vila-Praia-de-Ancora",
+        "year": 2026,
+        "says": "Restaurant Guru recusou acesso automático (HTTP 403); extrato de pesquisa Google indica \"€10 – €15\" por pessoa."
+      }
+    ],
+    "lat": 41.81966,
+    "lon": -8.86881,
+    "address": "Rua 5 de Outubro 306, 4910-386 Vila Praia de Âncora",
+    "dishes": [
+      "Frango no churrasco",
+      "grelhado misto",
+      "picanha",
+      "bife de novilho"
+    ],
+    "note": "Churrasqueira de bairro junto ao mercado em Vila Praia de Âncora, muito concorrida por locais para frango e grelhados na brasa económicos.",
+    "rating": 4.3,
+    "reviews": 602,
+    "ratingSource": "https://www.sluurpy.com/pt/vila-praia-de-ancora/restaurant/2208501/churrasqueira-do-mercado",
+    "openEvidence": "https://gastroranking.pt/r/churrasqueira-do-mercado_34926/",
+    "sources": [
+      "https://gastroranking.pt/r/churrasqueira-do-mercado_34926/",
+      "https://www.sluurpy.com/pt/vila-praia-de-ancora/restaurant/2208501/churrasqueira-do-mercado",
+      "https://pt.restaurantguru.com/Churrascaria-Do-Mercado-Vila-Praia-de-Ancora"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "O Vidoeiro",
+    "city": "Melgaço (Lamas de Mouro)",
+    "region": "Viana do Castelo",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 13,
+    "priceHigh": 24,
+    "priceEvidence": [
+      {
+        "url": "https://qrvidoeiro.pt/pt.html",
+        "year": 2026,
+        "says": "\"Sopa do Dia 2,50€ ... Alheira 10,50€ ... Bitoque 10,50€ ... Fêveras de Porco 10,50€ ... Filetes de Pescada 15,00€ ... Bife Misto 15,50€ ... Naco de Vitela 22,00€ ... Bacalhau à Vidoeiro (1 pessoa) 22,00€\""
+      }
+    ],
+    "lat": 42.04235,
+    "lon": -8.19904,
+    "approx": true,
+    "address": "Lugar de Porto Ribeiro, Lamas de Mouro, 4960-170 Melgaço",
+    "dishes": [
+      "Bacalhau à Vidoeiro",
+      "naco de vitela",
+      "alheira",
+      "bitoque"
+    ],
+    "note": "Casa serrana em Lamas de Mouro (Parque Nacional) com ementa digital transparente e serviço rápido de pratos tradicionais minhotos.",
+    "openEvidence": "https://gastroranking.pt/r/o-vidoeiro_38743/",
+    "sources": [
+      "https://gastroranking.pt/r/o-vidoeiro_38743/",
+      "https://qrvidoeiro.pt/pt.html"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Café Bar Cubano",
+    "city": "Lobios",
+    "region": "Galiza",
+    "country": "Espanha",
+    "type": "tasca",
+    "price": 2,
+    "priceLow": 14,
+    "priceHigh": 16,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.es/r/cafe-bar-cubano_190129/",
+        "year": 2026,
+        "says": "Filipe Fernandes (08 Octubre 2026): \"14 € por un menú completo que incluye entrante, plato principal, bebida, postre y café.\""
+      }
+    ],
+    "lat": 41.89979,
+    "lon": -8.08347,
+    "address": "Estrada de Portugal 2, 32870 Lobios, Ourense",
+    "dishes": [
+      "Menú del día",
+      "croquetas",
+      "carne al caldeiro",
+      "mejillones"
+    ],
+    "note": "Bar-tasca clássico na estrada que liga ao Gerês/Portela do Homem, com menú del día completo por 14 € muito frequentado de ambos os lados da fronteira.",
+    "rating": 4.2,
+    "reviews": 634,
+    "ratingSource": "https://www.sluurpy.es/lobios/restaurant/1942797/caf%C3%A9-bar-cubano",
+    "openEvidence": "https://gastroranking.es/r/cafe-bar-cubano_190129/",
+    "sources": [
+      "https://gastroranking.es/r/cafe-bar-cubano_190129/",
+      "https://www.sluurpy.es/lobios/restaurant/1942797/caf%C3%A9-bar-cubano"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Os Foxos",
+    "city": "Salvaterra de Miño",
+    "region": "Galiza",
+    "country": "Espanha",
+    "type": "carne",
+    "price": 2,
+    "priceLow": 14,
+    "priceHigh": 19,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.es/r/os-foxos-2_192993/",
+        "year": 2026,
+        "says": "Amanda Nobre (06 Noviembre 2026): \"Pedimos una tabla de quesos y jamón, plato del día, postre y café para 3 personas. Media botella de vino y refrescos por 42 €.\""
+      },
+      {
+        "url": "https://www.osfoxos.es/nuestra-carta.html",
+        "year": 2026,
+        "says": "\"Empanada casera 4,50€ ... Oreja 'á feira' 5,50€ Tapa 7,50€ Ración ... Churrasco de cerdo 13,90€ ... Churrasco mixto 15,00€ ... Pescada del pincho 14,90€\""
+      }
+    ],
+    "lat": 42.12148,
+    "lon": -8.49451,
+    "address": "Lugar Cantalarana s/n, Fornelos, 36450 Salvaterra de Miño, Pontevedra",
+    "dishes": [
+      "Churrasco mixto",
+      "empanada casera",
+      "oreja á feira",
+      "pescada del pincho"
+    ],
+    "note": "Asador galego de aldeia em Fornelos, mesmo junto à fronteira de Monção, especializado em churrasco na brasa e cozinha caseira económica.",
+    "rating": 4.3,
+    "reviews": 417,
+    "ratingSource": "https://www.sluurpy.es/salvaterra-de-mi%C3%B1o/restaurant/1938527/os-foxos",
+    "openEvidence": "https://gastroranking.es/r/os-foxos-2_192993/",
+    "sources": [
+      "https://gastroranking.es/r/os-foxos-2_192993/",
+      "https://www.osfoxos.es/nuestra-carta.html",
+      "https://www.sluurpy.es/salvaterra-de-mi%C3%B1o/restaurant/1938527/os-foxos"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Casa Zapatillas",
+    "city": "Verín",
+    "region": "Galiza",
+    "country": "Espanha",
+    "type": "regional",
+    "price": 2,
+    "priceLow": 14,
+    "priceHigh": 18,
+    "priceEvidence": [
+      {
+        "url": "https://gastroranking.es/r/restaurante-casa-zapatillas_24354/",
+        "year": 2026,
+        "says": "Santi (22 Mayo 2026): \"tienen menú del día a 14 euros con bebida dos platos y postre (caseros) o café\""
+      }
+    ],
+    "lat": 41.93982,
+    "lon": -7.43883,
+    "address": "Avenida Luis Espada 34, 32600 Verín, Ourense",
+    "dishes": [
+      "Menú del día",
+      "croquetas",
+      "jarrete asado",
+      "flan de queso Zapatillas"
+    ],
+    "note": "Casa histórica em Verín fundada em 1967, com estacionamento gratuito em frente e menú del día caseiro a 14 €.",
+    "openEvidence": "https://gastroranking.es/r/restaurante-casa-zapatillas_24354/",
+    "sources": [
+      "https://gastroranking.es/r/restaurante-casa-zapatillas_24354/",
+      "https://www.restaurantecasazapatillas.com/"
+    ],
+    "confidence": "high"
+  }
+]

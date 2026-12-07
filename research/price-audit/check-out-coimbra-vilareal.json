@@ -1,0 +1,246 @@
+[
+  {
+    "id": "ze-manel-dos-ossos-coimbra",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 15,
+    "typicalHigh": 22,
+    "confidence": "high",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://www.nit.pt/comida/restaurantes/famosa-tasca-ze-manel-dos-ossos-muda-de-maos-mas-vai-ficar-tudo-na-mesma",
+        "year": 2025,
+        "says": "NiT article (11/06/2025) on management handover to chef Ricardo Benedito: 'PREÇO MÉDIO: Entre 10€ e 20€'; menu classics and recipes kept unchanged."
+      },
+      {
+        "url": "https://cardapio.menu/restaurants/coimbra-1/ze-manel-dos-ossos",
+        "year": 2026,
+        "says": "Review dated 29.07.2026 (page updated 17.01.2026): 'Comemos bem e em abundância para duas pessoas por menos de 30 €. Uma sopa deliciosa, um bife grelhado, batatas, legumes, arroz com feijão, uma sobremesa típica com amêndoas e 1 litro de vinho.'"
+      },
+      {
+        "url": "https://wanderlog.com/place/details/515137",
+        "year": 2026,
+        "says": "Google review (Jul 9, 2026): 4 diners at lunch (couvert, negritos, feijoada de javali, mountain of ossos with chips, chocolate mousse, queijadas, 2 bottles of Dão DOC 2022 + waters) paid '€35/pax'. Review (Aug 25, 2026): feijoada, ribs and house wine 'very reasonable'; 'portions are massive'. Wanderlog tip: 'Consider ordering half portions... as the servings are generous'."
+      },
+      {
+        "url": "https://coimbraunlocked.com/restaurant/ze-manel-dos-ossos/",
+        "year": 2026,
+        "says": "Coimbra Unlocked (15 September 2026): bands it '€/€€' ('at the cheap end of sit-down eating in Coimbra'), notes cash should be carried."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Full doses are massive and shared (or ordered as meia dose, which serves one generously); the 35 €/pax review included two bottles of Dão DOC wine plus multiple courses. With house wine, soup or dessert, and shared/half portions, a normal meal is about 15–22 € per person, fitting band 2. Open and active in 2026 (a former team opened neighbouring Rui Manuel dos Ossos in late 2025)."
+  },
+  {
+    "id": "tasquinha-do-queiros-coimbra",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 15,
+    "typicalHigh": 20,
+    "confidence": "medium",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/shorts/XYuGOY1UR4M",
+        "year": 2026,
+        "says": "Tasqueirices YouTube Short (published 2026-04-20, tagged Coimbra): 'Tasquinha do Queirós... Queremos destacar a Feijoada de Chocos e o Bacalhau à Brás... os Rojões do Queirós... Preço por pessoa: +\\- 20€ por pessoa (dependendo do prato escolhido)'."
+      },
+      {
+        "url": "https://www.restaurantguru.com/",
+        "year": null,
+        "says": "Search extract for 'A Tasquinha do Queirós' (Rua Daniel Rodrigues 98, Coimbra): rating 4.8, 'Intervalo estimado por pessoa: 15€ – 20€' (first pass checked an older duplicate listing 'Keresumpedaço - Tasquinha do Queiróz')."
+      },
+      {
+        "url": "https://lifecooler.com/artigo/atividades/tasquinha-do-queiroz/356345",
+        "year": null,
+        "says": "Directory (Rua Daniel Rodrigues 98, Coimbra): 'Preço Médio: 13.00' (undated)."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Not closed: an April 2026 Coimbra tasca video confirms Tasquinha do Queirós is open and serving its traditional dishes (rojões, feijoada de chocos, bacalhau à brás) at about 20 € per person. Mygon lists an old closed entry (from when the Rua Daniel Rodrigues 98 space briefly appeared as A Nova Tasquinha), while active 2026 listings put a normal meal around 15–20 € (band 2)."
+  },
+  {
+    "id": "tasca-maria-comida-caseira-figueira-da-foz",
+    "guideBand": 1,
+    "verdict": "unsure",
+    "typicalLow": 22,
+    "typicalHigh": 31,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://pt.tastyrank.com/restaurantes/coimbra/figueira-da-foz/tasca-maria",
+        "year": 2022,
+        "says": "TastyRank lists 'Preços: 20-30€'; 2022 reviews: 'sempre a volta de 20euros por pessoa ( vários pratos só fazem para dois )' (14-07-2022), 'pote à marinheiro... o preço de 41€' (~20,50 €/pax shared by two, 11-10-2022), '4 pessoas a comer sem olhar aos preços, a conta chegou aos 120 €' (30 €/pax, 14-07-2022)."
+      },
+      {
+        "url": "https://mapstr.com/place/GuAKJNfgemg/tasca-maria-comida-caseira-figueira-da-foz-restaurant-portugal-restaurante-poisson_fruits_de_mer-figueira_da_foz",
+        "year": 2024,
+        "says": "Mapstr (2024): tagged '#40€-50€' (unclear whether per person or for two)."
+      },
+      {
+        "url": "https://cardapio.menu/restaurants/figueira-da-foz/tasca-maria",
+        "year": 2024,
+        "says": "Review dated 25.02.2024 (page updated 25.11.2026): 'há uma cobrança extra por compartilhar uma porção... As porções são grandes o suficiente para duas pessoas'; no euro prices shown."
+      },
+      {
+        "url": "https://marleneonthemove.com/restaurantes-na-figueira-da-foz/",
+        "year": 2025,
+        "says": "Travel blog (31/01/2025): author returned to Figueira da Foz in 2025 and ate arroz de polvo at Tasca Maria (Chef Mónica Gomes), confirming it is open (no euro figures)."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "Confirmed open (2025 visit report, 2025/2026 updates on Sluurpy/Cardapio/Wanderlog) and clearly not band 1. Many rice and seafood pots are made for two (and reviews note an extra sharing charge), which in 2022 worked out to ~20–30 €/pax, while Mapstr (2024) shows 40–50 € and the first pass saw an undated Tripadvisor extract of 62 € for seafood rice for two (31 €/pax); a current 2025–2026 menu or opened Google price-per-person brackets would settle keep-2 vs drop-price."
+  },
+  {
+    "id": "tasca-da-quinta-peso-da-regua",
+    "guideBand": 2,
+    "verdict": "keep-2",
+    "typicalLow": 20,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/peso-da-regua/tasca-da-quinta-1/reviews",
+        "year": 2026,
+        "says": "Google/Cardapio dinner reviews (page updated 09.10.2026): '25.09.2026 ... Jantar Preço por pessoa: €20–25' (Hank); '21.09.2026 ... Jantar Preço por pessoa: €25–30' (Diana)."
+      },
+      {
+        "url": "https://www.petitfute.com/v45465-peso-da-regua/c1165-restaurants/c1031-cuisines-du-monde/1562863-tasca-da-quinta.html",
+        "year": 2026,
+        "says": "Petit Futé (2026): 'Comptez 25 € par personne.'"
+      },
+      {
+        "url": "https://wanderlog.com/pt/list/geoCategory/200330/onde-comer-os-melhores-restaurantes-em-peso-da-r%C3%A9gua",
+        "year": 2026,
+        "says": "Wanderlog (updated 3 de nov de 2026, $$): Google review cites 'bacalhau à bras (15,50e) e costelinha em vinhas d'água com arroz de grelos (17,50e)', plus bottle of wine 'Temilobos 2018 (26e)'."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Main dishes sit at 15,50–17,50 €, so a normal meal with a drink by the glass, dessert or starter, and coffee lands at 20–25 €, matching Petit Futé 2026 ('25 € par personne') and September 2026 Google/Cardapio brackets (€20–25, rising to €25–30 with wine or extra courses). Fits band 2."
+  },
+  {
+    "id": "tia-julia-vinhos-petiscos-vila-real",
+    "guideBand": 2,
+    "verdict": "unsure",
+    "typicalLow": 10,
+    "typicalHigh": 25,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://restaurantes-tia-julia-vinhos-petiscos.placejoys.com/",
+        "year": 2026,
+        "says": "Placejoys (© 2026), review by Michele Pierron: 'It’s not temporarily closed. Had delightful meal & beer today. The owner (Carlos) had closed early but saw us outside & opened. Tia Julia also came to welcome us.'"
+      },
+      {
+        "url": "https://www.youtube.com/shorts/7dW51ctHw-o",
+        "year": 2025,
+        "says": "O Tascólogo YouTube Short (published 2025-11-27): 'Tasca em Vila Real 📍Tia Júlia'; search summary referencing this video mentions bills around 9 € per meal."
+      },
+      {
+        "url": "https://dourovinhateiro.com/index.php/en/local/tia-julia-vinhos-petiscos",
+        "year": 2026,
+        "says": "Douro Vinhateiro (© 2026): Rua Principal de Ponte 379, 5000-355 Vila Real, listed open daily 09:00–20:00."
+      },
+      {
+        "url": "https://www.restaurantguru.com/",
+        "year": null,
+        "says": "Search extract for Tia Júlia Vinhos & Petiscos (page returned 403): cites typical price-per-person brackets '20–25 €' and '25–30 €' (and '15 € e os 25 €')."
+      },
+      {
+        "url": "https://lifecooler.com/artigo/comer/restaurante-tia-jlia-vinhos-petiscos/382839",
+        "year": null,
+        "says": "Directory (5000-355 Mouçós): 'Preço Médio: 10.00' (undated)."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Open (refuted directly on Placejoys, featured in a Nov 2025 tasca video, and listed open daily on Douro Vinhateiro 2026; Wanderlog's 'Temporarily Closed' flag is stale). Price evidence conflicts and could not be settled directly: undated Lifecooler (10 €) and a video summary (9 €) suggest band 1, while Restaurant Guru search extracts cite 15–25 € and 20–30 €. A current menu or opened 2025–2026 Google price brackets would settle band 1 vs band 2."
+  },
+  {
+    "id": "biclaque-trajano-chaves",
+    "guideBand": 1,
+    "verdict": "drop-price",
+    "typicalLow": 33,
+    "typicalHigh": 45,
+    "confidence": "high",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://biclaque-trajano.pt/wp-content/uploads/2026/07/PT.-carta-trajano-inverno-26-DIGITAL.pdf",
+        "year": 2026,
+        "says": "Own winter 2026 PDF menu (uploaded Jul 2026): couvert 5 €; starters 8–18 € (cogumelos/croquetes 8 €, bacalhau 16 €, tábua/saladinha polvo 18 €); mains pernil de porco 22 €, bochecha de porco 23 €, magret de pato 25 €, osso buco 26 €, risotto lagostim/camarão 26 €, costela maronesa 27 €, polvo e arroz no forno 28 €, costeleta de novilho 52 €; desserts 7–10 €; soft drinks 2,20 €, beer 2,30–3,30 €, coffee 1,50 €."
+      },
+      {
+        "url": "https://biclaque.pt/",
+        "year": 2026,
+        "says": "Group website: 'Restaurantes Biclaque — RIBEIRA DE PENA | CHAVES | LISBOA' (part of 3-restaurant group with Biclaque Origens and Biclaque X; PDF also promotes Pena Farm, own Grande Reserva wine, and 2026 documentary)."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/3147275",
+        "year": 2026,
+        "says": "Wanderlog (4.7 from 573 Google reviews, open Wed–Mon): 'some find the prices slightly high' and sells regional products on-site."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "Confirmed directly from its winter 2026 menu: individual mains are 22–28 € (52 € for costeleta), so even a modest main with dessert, beer or soft drink, and coffee costs ~33–41 €, rising to ~45+ € with couvert or starter. Confirmed part of the 3-venue Restaurantes Biclaque group, not a cheap tasca; does not belong in the guide."
+  },
+  {
+    "id": "taberna-ti-joao-boticas",
+    "guideBand": 1,
+    "verdict": "keep-2",
+    "typicalLow": 20,
+    "typicalHigh": 25,
+    "confidence": "high",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://tabernatijoao.pt/ementa.php",
+        "year": 2025,
+        "says": "Own menu images (Last-Modified Sep 2025): sopa 2,50 €; entradas 4,20–16,50 €; 2-person shared mains ('2 pessoas'): arroz de costelinhas 30 € (15 €/pax), pernil assado 35 € (17,50 €/pax), grelhada mista 35 € (17,50 €/pax), naco de vitela 42 € (21 €/pax), cozido à barrosã 45 € (22,50 €/pax); 1-person mains: truta 15 €, grelhada/arroz costelinhas 20 €, costeleta 21 €, naco 22 €, cozido/bacalhau 25 €; sobremesas 3,00–3,90 €; cerveja/refrigerante 2,50 €, vinho da casa 0,5L 4,20 €, café 1,50 €."
+      },
+      {
+        "url": "https://cardapio.menu/restaurants/boticas/taberna-ti-joao/reviews",
+        "year": 2025,
+        "says": "Google/Cardapio lunch review (18.01.2025, page updated 26.09.2026): 'Tipo de refeição: Almoço Preço por pessoa: €25–30 ... Pratos recomendados: Rabanadas com Mel de Urze, Entrada, Bacalhau Lascado'."
+      }
+    ],
+    "agreesWithFirstPass": false,
+    "comment": "Five of the six meat mains have 2-person shared prices (15–22,50 €/pax); sharing arroz de costelinhas, pernil, or grelhada mista with house wine/beer, dessert, and coffee lands around 22–25 € per person (matching the first pass's 2026 Restaurant Guru overall and lunch range of 20–25 €). Ordering individual 1-person steak/cod mains plus starter and dessert reaches 26–31 €, and the house is clearly band 2 rather than its current guideBand 1."
+  },
+  {
+    "id": "tasca-do-acougue-montalegre",
+    "guideBand": 2,
+    "verdict": "unsure",
+    "typicalLow": 18,
+    "typicalHigh": 28,
+    "confidence": "low",
+    "open": "open",
+    "evidence": [
+      {
+        "url": "https://viveportugalweb.com/que-ver-y-hacer-en-montalegre-guia-viaje/",
+        "year": 2023,
+        "says": "Travel guide (Jun 2023): 'A pesar de su ubicación, sus precios son bastante ajustados... Precio medio por persona: 18 euros.'"
+      },
+      {
+        "url": "https://cardapio.menu/restaurants/montalegre/tasca-do-acougue-2/reviews",
+        "year": 2026,
+        "says": "Cardapio summary (updated 26.11.2026, 4.1/5 from 5,245 reviews): 'alguns acham a quantidade curta para o preço, outros consideram os preços razoáveis'; no euro figures."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt/pt/montalegre/restaurantes/tasca-do-acougue",
+        "year": null,
+        "says": "Directory (Largo do Açougue 7, Montalegre): lists '10,00€' (undated), notes petiscos and posta/costela barrosã."
+      },
+      {
+        "url": "https://www.restaurantguru.com/",
+        "year": null,
+        "says": "Search extract for Tasca do Açougue Montalegre (page returned 503): shows '€20–35' and '€20–25' per person (first pass also saw 2026 Google brackets of €25–30 at lunch and €20–25 at dinner on this page)."
+      }
+    ],
+    "agreesWithFirstPass": true,
+    "comment": "Evidence straddles the 25 € line and could not be settled directly: no menu with prices was found, Restaurant Guru returned 503 to direct fetch, and opened pages only gave an older 18 € guide figure (2023) and undated 10 € directory entry against 2026 search-extract/first-pass brackets of 20–25 € (dinner) and 25–30 € (lunch) plus complaints of small portions for the price. A current menu with posta and petisco prices or directly opened Google Maps brackets would settle keep-2 vs drop-price."
+  }
+]

@@ -1,0 +1,350 @@
+[
+ {
+  "id": "restaurante-marinhas-aveiro",
+  "name": "Restaurante Marinhas",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "address": null,
+  "type": "peixe",
+  "dishes": [
+   "Arroz de polvo com gambas",
+   "caldeirada de enguias"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 16,
+   "typicalHigh": 32,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://pt.restaurantguru.com/Aveiro/picks/aveiro-seafood-restaurant-cheap-good",
+     "year": 2026,
+     "says": "Restaurant Guru: price range 16–32 € per person depending on seafood or mains ordered."
+    },
+    {
+     "url": "https://glovoapp.com/pt/pt/aveiro/stores/restaurante-marinhas-avr",
+     "year": 2026,
+     "says": "Glovo menu: signature Arroz de Polvo com Gambas listed at 48,50 € (shared portion for two)."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Signature shared octopus-and-prawn rice is 48,50 € (~24 € per person before drinks or starters), putting a full meal on the 25–32 € borderline."
+  }
+ },
+ {
+  "id": "tasquinha-da-ria-aveiro",
+  "name": "Tasquinha da Ria",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "address": null,
+  "type": "peixe",
+  "dishes": [
+   "Arroz de marisco",
+   "arroz com frutos do mar",
+   "polvo"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 30,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://pt.restaurantguru.com/Tasquinha-da-Ria-Aveiro/menu",
+     "year": 2026,
+     "says": "Restaurant Guru menu: grilled squid 15,50 €, fish of the day 16,00 €, polvo à lagareiro 20,50 €, arroz de polvo 25,00 €; 2-person seafood rice/caldeirada 42,50–45,00 €; desserts 5,00–5,50 €."
+    },
+    {
+     "url": "https://www.ubereats.com/pt/store/tasquinha-da-ria/YQAdGRJ4SWGFZGeDtKfRGQ",
+     "year": 2026,
+     "says": "Uber Eats menu: francesinha 13,10 €, starters 3,50–12,00 € (choco frito 7,80 €, enguias fritas 12,00 €)."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "With seafood mains at 16–25 € (or 21–23 € per person for shared rice) plus drinks and starters, a normal meal often lands around 22–30 €."
+  }
+ },
+ {
+  "id": "cervejaria-costa-nova-aveiro",
+  "name": "Cervejaria Costa Nova",
+  "city": "Aveiro",
+  "region": "Aveiro",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Bife",
+   "bacalhau",
+   "sobremesas"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "above",
+   "typicalLow": 25,
+   "typicalHigh": 45,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://pt.restaurantguru.com/Cervejaria-Costa-Nova-Aveiro",
+     "year": 2026,
+     "says": "Restaurant Guru: estimated average price 25–30 € per person (up to 25–45 € with mains and wine); moderate €€ tier."
+    },
+    {
+     "url": "https://www.wanderlog.com/place/details/4437412/cervejaria-costa-nova",
+     "year": 2025,
+     "says": "Wanderlog: chef-curated menu (Chef João Pedro Carneiro) with steaks, seafood curry, and lobster salad."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Currently marked band 1, but this is a chef-run restaurant where a normal meal costs 25–45 € per person, above the guide's 25 € ceiling."
+  }
+ },
+ {
+  "id": "o-navegante-ilhavo",
+  "name": "O Navegante",
+  "city": "Ílhavo (Gafanha da Nazaré)",
+  "region": "Aveiro",
+  "address": null,
+  "type": "peixe",
+  "dishes": [
+   "Buffet de peixe",
+   "marisco",
+   "espumante"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "above",
+   "typicalLow": 25,
+   "typicalHigh": 45,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://pt.restaurantguru.com/O-Navegante-Ilhavo",
+     "year": 2026,
+     "says": "Restaurant Guru: €€€–€€€€ tier, typical price 25–45 € per person; free-flow starter buffet with sparkling wine."
+    },
+    {
+     "url": "https://gastroranking.pt/restaurantes/aveiro/ilhavo/",
+     "year": 2025,
+     "says": "GastroRanking: average price around 30–45 € per person."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Known for its starter buffet and bacalhau/fish mains, with typical bills of 25–45 € per person—clearly above the 25 € limit."
+  }
+ },
+ {
+  "id": "restaurante-dona-mena-ilhavo",
+  "name": "Restaurante Dona Mena",
+  "city": "Ílhavo",
+  "region": "Aveiro",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Cozido à portuguesa",
+   "forno"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 15,
+   "typicalHigh": 30,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://pt.restaurantguru.com/Dona-Mena-Vale-de-Ilhavo",
+     "year": 2026,
+     "says": "Restaurant Guru: average price per person ranges 15–20 € to 25–30 € depending on starters, cozido à portuguesa, and drinks."
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Single-source evidence spans 15–30 € per person, straddling the 25 € limit."
+  }
+ },
+ {
+  "id": "florencio-guimaraes",
+  "name": "Florêncio",
+  "city": "Guimarães (Azurém)",
+  "region": "Braga",
+  "address": null,
+  "type": "regional",
+  "dishes": [
+   "Assados no forno a lenha"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 35,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://pt.restaurantguru.com/Florencio-Guimaraes",
+     "year": 2026,
+     "says": "Restaurant Guru: average price per person 20–35 €"
+    },
+    {
+     "url": "https://lifecooler.com/artigo/comer/restaurante-florencio/332086/",
+     "year": 2024,
+     "says": "Lifecooler: historical average price around 15 € per person"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Sources disagree across the 25 € limit: Restaurant Guru reports 20–35 € per person for wood-oven roasts, while older Lifecooler guide estimates ~15 €."
+  }
+ },
+ {
+  "id": "dona-petisca-braga",
+  "name": "Dona Petisca",
+  "city": "Braga",
+  "region": "Braga",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Petiscos minhotos"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 15,
+   "typicalHigh": 30,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://newinbraga.nit.pt/comida/dona-petisca-agora-tem-francesinha-genuina-e-o-melhor-pao-de-lo-para-comer-a-colher",
+     "year": 2025,
+     "says": "NiT: average spend 15–30 € per person"
+    },
+    {
+     "url": "https://www.ubereats.com/pt/store/dona-petisca/indOZRf-SH-cZeqSkrt6Sg",
+     "year": 2026,
+     "says": "UberEats menu: bifanas 6,75–10,75 €, sandes 9,50–11,75 €, francesinha 19,00 €, pão-de-ló slice 7,50 €"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "A quick bifana or sandes stays cheap, but a sit-down meal with sharing boards, francesinha, or dessert reaches 25–30 €."
+  }
+ },
+ {
+  "id": "taberna-da-fonte-braga",
+  "name": "Taberna da Fonte",
+  "city": "Braga",
+  "region": "Braga",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Entrecôte",
+   "tapas",
+   "sangria"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 27,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://app.joinbitte.com/menu/taberna-da-fonte",
+     "year": 2026,
+     "says": "Digital menu (JoinBitte): tapas 6,00–12,00 € (gambas 15,00 €), naco do lombo 21,50–23,00 €, entrecôte (600g to share) 37,00 €"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Single source (own digital menu): sharing tapas stays around 18–24 €, while ordering a meat main (naco at 21,50–23 €) with drink/coffee pushes past 25 €."
+  }
+ },
+ {
+  "id": "tasca-picao-cabeceiras-de-basto",
+  "name": "Tasca Picão",
+  "city": "Cabeceiras de Basto",
+  "region": "Braga",
+  "address": null,
+  "type": "tasca",
+  "dishes": [
+   "Vitela",
+   "vinho da casa"
+  ],
+  "guideBand": 1,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 18,
+   "typicalHigh": 27,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://pt.restaurantguru.com/Restaurante-Tasca-Picao-Portugal",
+     "year": 2026,
+     "says": "Restaurant Guru: typical spend 15–20 € to 20–30 €; reviewer notes cozido à portuguesa at ~27 € per person"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Single euro-figure source (Restaurant Guru) shows 15–30 € and ~27 € for cozido, clearly above band 1 and straddling 25 €."
+  }
+ },
+ {
+  "id": "cruz-sobral-braga",
+  "name": "Cruz Sobral",
+  "city": "Braga",
+  "region": "Braga",
+  "address": "Campo das Hortas 7, 4700-210 Braga",
+  "type": "regional",
+  "dishes": [
+   "Assados no forno a lenha",
+   "Bacalhau à Braga",
+   "Arroz de pato",
+   "Papas de sarrabulho"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "borderline",
+   "typicalLow": 20,
+   "typicalHigh": 30,
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://pt.restaurantguru.com/Cruz-Sobral-Braga",
+     "year": 2026,
+     "says": "Restaurant Guru: average price 20–40 € per person (typical average 22–25 €)"
+    },
+    {
+     "url": "https://lifecooler.com/artigo/comer/restaurante-cruz-sobral/330674/",
+     "year": 2024,
+     "says": "Lifecooler: average price around 22 € per person"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Wood-oven Minho dishes average 22–25 € on guides, but Restaurant Guru's 20–40 € bracket straddles the 25 € limit."
+  }
+ },
+ {
+  "id": "bem-me-quer-braga",
+  "name": "Bem-me-quer",
+  "city": "Braga",
+  "region": "Braga",
+  "address": "Campo das Hortas 6, 4700-210 Braga",
+  "type": "regional",
+  "dishes": [
+   "Papas de sarrabulho",
+   "Rojões",
+   "Bacalhau"
+  ],
+  "guideBand": 2,
+  "firstPass": {
+   "verdict": "above",
+   "typicalLow": 35,
+   "typicalHigh": 60,
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.guiarepsol.com/pt/fichas/restaurante/bem-me-quer-pt405383/",
+     "year": 2026,
+     "says": "Guia Repsol: average price 35–60 € per person"
+    }
+   ],
+   "closedSigns": "",
+   "comment": "Clearly above the guide's 25 € ceiling; Guia Repsol lists 35–60 € per person for traditional Minho dining."
+  }
+ }
+]

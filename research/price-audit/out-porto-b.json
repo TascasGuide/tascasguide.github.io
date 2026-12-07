@@ -1,0 +1,754 @@
+[
+ {
+  "id": "taberna-da-maninha-valongo",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 11,
+  "typicalHigh": 17,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://pt.restaurantguru.com/Taberna-da-Maninha-Valongo",
+    "year": null,
+    "says": "Restaurant Guru (read as a search-result summary; page itself blocks bots): Valongo, Rua Doutor Nunes da Ponte 10; Google reviewers' bracket 'Price per person €10–15' and the page's own range €15–20 per person; known for francesinha"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g2188317-d27805447-Reviews-Taberna_Da_Maninha-Valongo_Porto_District_Northern_Portugal.html",
+    "year": 2026,
+    "says": "Tripadvisor (search-result summary only; page blocks bots): 4.7 from 3 reviews; reviewers call prices 'assertive'/'very reasonably priced', no euro figure"
+   },
+   {
+    "url": "https://flordesalrestaurante.com/post/lista-18-restaurantes-de-petiscos-no-valongo-distrito-do-porto.p184",
+    "year": null,
+    "says": "Local list of petiscos places in Valongo includes Taberna da Maninha (identity only, no prices)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "The house exists (the first pass wrongly said 'not found'). Only Restaurant Guru brackets (10–15 and 15–20 €) were found, read via search summary; a francesinha meal with a drink likely lands just above 12 €, so band 2 is the safer reading. Low confidence."
+ },
+ {
+  "id": "casa-das-bifanas-valongo",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 5,
+  "typicalHigh": 10,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Casa-Das-Bifanas-Valongo",
+    "year": 2026,
+    "says": "Restaurant Guru (search-result summary; page blocks bots): Casa das Bifanas Valongo 'price range per person €5–10', 4.8 from ~3,600 votes; 2026 'dinner in Valongo' list repeats €5–10"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/valongo/casa-das-bifanas-14",
+    "year": 2024,
+    "says": "cardapio.menu: Av. Primeiro de Maio 115, 4440-501 Valongo (address matches the guide's house); reviews 2024, no prices shown"
+   },
+   {
+    "url": "https://www.guiarepsol.com/es/fichas/solete/casa-das-bifanas-pt405333/",
+    "year": 2025,
+    "says": "Repsol Soletes 2025: same address, no prices"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Address checked. Only one price source (Restaurant Guru €5–10), consistent with a bifana-and-drink counter. Not the same business as Conga/Casa das Bifanas in Porto."
+ },
+ {
+  "id": "a-tasquinha-do-silva-povoa-de-varzim",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 20,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Pastelaria-Padaria-A-Tasquinha-do-Silva-Povoa-de-Varzim",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary): 'Tasquinha Silva', Avenida Santo André 482, price range €9–21 per person, rated #19 of 77 seafood places in Póvoa"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/povoa-de-varzim/restaurantes/7406-a-tasquinha-do-silva.html",
+    "year": 2022,
+    "says": "Directory with Google reviews, Aguçadoura, phone 910787753: octopus dish 18 € (review ~Sep 2022), dinner for 2 about 39 € (~2022), prato diário 7,50 € (~2022); also a 2023 review: group of 13 paid 32 € with house wine (not per person)"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/povoa-de-varzim/tasquinha-silva",
+    "year": 2026,
+    "says": "cardapio.menu: Av. Santo André 482, same phone 910787753 (same house); 4.7 from 711 reviews, latest 27.08.2026 'excelente relação qualidade-preço'; no prices"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "The first pass's Wanderlog page (id 2727932) is a house in Peso da Régua, not this one; that evidence is dropped. Identity confirmed by phone and street (now also called Tasca da Carolina). Dinner for two at about 39 € in 2022 plus the €9–21 bracket point to roughly 12–20 € today; menu prices are not published."
+ },
+ {
+  "id": "adega-da-vila-vila-do-conde",
+  "currentBand": 1,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 18,
+  "typicalHigh": 28,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/2719950/restaurante-adega-da-vila",
+    "year": 2026,
+    "says": "Wanderlog (opened today): R. Comendador António Fernandes da Costa 57, 4480-740 Vila do Conde; status OPERATIONAL, permanentlyClosed false, price level 2 ($$), Tue–Sun hours; reviews dated up to 27 Jun 2026 ('prices are very nice')"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/2719950",
+    "year": 2025,
+    "says": "Wanderlog review 13 Jul 2025: slow-cooked pork main 'small portion and 10€'; 'my entire meal was less than 30€' (rice, dessert, cappuccino)"
+   },
+   {
+    "url": "https://restaurantguru.com/Adega-da-Vila-Vila-do-Conde",
+    "year": 2023,
+    "says": "Restaurant Guru (search-result summary; listing about 1,244 days old): estimated €20–30 per person, average bill about €20–25, visitor entries €20–25 and €25–30; street address not shown in the summary"
+   },
+   {
+    "url": "https://www.sluurpy.com/pt/vila-do-conde/restaurant/2185152/adega-da-vila",
+    "year": 2025,
+    "says": "Sluurpy: same address, 4.1/5, updated 05/06/2025, popular dishes sardinha petinga, rojões, bochecha; no prices"
+   }
+  ],
+  "closedSigns": "Checked today: Wanderlog lists the house as OPERATIONAL (permanentlyClosed: false) with opening hours and reviews up to 27 Jun 2026. The 'Temporarily Closed' label seen in the first pass was not reproduced on any of the three Wanderlog hostnames; Sluurpy (updated Jun 2025) and a search for closure news show nothing. The Facebook page (AlvaroSaAdegadaVila) and Tripadvisor could not be opened.",
+  "comment": "Clearly not band 1: a main alone is about 10 € and a full meal with starter, sides, dessert and coffee was 'under 30 €' in 2025; the Restaurant Guru bracket (2023) is 20–30 €. Sits around the 25 € line, so borderline."
+ },
+ {
+  "id": "reliquia-vila-do-conde",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 20,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/vila-do-conde/reliquia",
+    "year": 2026,
+    "says": "cardapio.menu (Rua de São Bento 83/87): review 16.07.2026 'about €11 to €12 per person incl. a variety of tapas and drinks, no dessert'; another review: bill 'below 28 euros' for two with wine; 'cheap' per a 07.08.2026 review; rated 4.4 from 3,287"
+   },
+   {
+    "url": "https://restaurantguru.com/Reliquia-Vila-do-Conde",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary): R. de São Bento 87, €€, average bill about €15–20 per person; visitor entries €15–20 and one outlier €35–40"
+   },
+   {
+    "url": "https://www.cm-viladoconde.pt/cmviladoconde/uploads/writer_file/document/5783/restaurantes_aderentes.pdf",
+    "year": null,
+    "says": "Municipal list confirms O Relíquia, Rua de São Bento 87 (identity only)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Tapas place where two to three small dishes per person plus drinks come to about 11–15 €; with dessert and coffee 15–20 €. Band 2 holds."
+ },
+ {
+  "id": "tasca-ginasio-santo-tirso",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 13,
+  "typicalHigh": 18,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://sapo.pt/artigo/tasca-ginasio-ou-taberna-a-clinica-em-santo-tirso-a-saude-trata-se-com-naco-febras-e-bacalhau-assado-6938502847359b3ea7ed5ed4",
+    "year": 2025,
+    "says": "Expresso via SAPO, 9 Dec 2025: Tasca Ginásio, Rua 5 de Outubro 105, Reguenga: 'Naco com queijo e ovo' €9,75, 'Secretos de porco' €6,75, 'Alheira de caça' €5,5"
+   },
+   {
+    "url": "https://pt.tastyrank.com/restaurantes/porto/santo-tirso/tasca-ginasio",
+    "year": 2026,
+    "says": "TastyRank: price '<20€', 4.5 from 696 customers"
+   },
+   {
+    "url": "https://bellaciao.pt/restaurante/tasca-ginasio/",
+    "year": 2026,
+    "says": "Bellaciao: starter board (tábua) is put on the table and charged unless refused; costeletão described as not worth its price"
+   },
+   {
+    "url": "https://www.sluurpy.com/en/santo-tirso/restaurant/2187486/tasca-gin%C3%A1sio",
+    "year": 2025,
+    "says": "Sluurpy: 4.1 from 1,701 reviews, updated 5 Jun 2025; no prices"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "The house exists (first pass said not found). A naco at 9,75 € plus charged starters, drink and coffee comes to about 13–18 €, so band 2 rather than 1."
+ },
+ {
+  "id": "bodeguita-do-bom-retiro-marco-de-canaveses",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 10,
+  "typicalHigh": 16,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://pt.restaurantguru.com/Bodeguita-do-Bom-Retiro-Marco-de-Canaveses",
+    "year": 2025,
+    "says": "Restaurant Guru (search-result summary; page ~642 days old): price range €10–25 per person, visitor reviews typically €10–15; €€ tier"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/marco-de-canaveses/bodeguita-do-bom-retiro",
+    "year": 2026,
+    "says": "cardapio.menu review 18.09.2026 (lunch): 'Preço por pessoa €5–10'; same address Alameda Dr. Miranda da Rocha 259; 4.6 from 5,467 reviews"
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/bodeguita-do-bom-retiro/451443",
+    "year": null,
+    "says": "Lifecooler: Preço Médio 15.00 (undated)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Three sources: 5–10 € at lunch, 10–15 € typical, 15 € average. Straddles the 12 € line; band 2 is the safer reading, but band 1 for a lunch is defensible."
+ },
+ {
+  "id": "murca-no-porto-porto",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 7,
+  "typicalHigh": 12,
+  "confidence": "high",
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/3638120/murça-no-porto",
+    "year": 2025,
+    "says": "Wanderlog reviews: 24 Mar 2025 '7.5 euro starter, bread, soup, main, dessert'; 3 Jul 2025 '8 euros: fish or meat, half litre wine, soup, coffee'; 20 Jun 2025 '€13 whole menu incl. dessert and drink'; 3 Jun 2026 '€10 per person'"
+   },
+   {
+    "url": "https://restaurantguru.com/Murca-No-Porto-Porto",
+    "year": 2025,
+    "says": "Restaurant Guru (search-result summary; listing ~700 days old): €5–10 per person; one dinner review €10–15; reviewers cite €8 and €13 full menus"
+   },
+   {
+    "url": "https://intravel.net/porto/restaurants-cafes/murca-no-porto",
+    "year": null,
+    "says": "Intravel: average meal 5–10 EUR; Rua da Alegria 44, Porto"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Address Rua da Alegria 44 confirmed. Several dated 2025–26 reviews give 7.5–13 € for a full menu."
+ },
+ {
+  "id": "casa-expresso-porto",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 6,
+  "typicalHigh": 11,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Casa-Expresso-Porto",
+    "year": 2026,
+    "says": "Restaurant Guru (search-result summary; listing ~255 days old): Praça de Carlos Alberto 73, price per person €5–10, with €5–10 at lunch and €10–15 in one review"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/1177484",
+    "year": 2026,
+    "says": "Wanderlog reviews 2026 (Mar, May, Jul): 'prices that almost make you double-check the bill'; beers advertised at €1.50; chicken gizzards, rice extra 2 €"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/casa-expresso",
+    "year": 2017,
+    "says": "Time Out Porto (page dated 2017): price up to 10 €"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Sandwich/rojões counter, no menu with prices found, but three sources agree on up to about 10 €."
+ },
+ {
+  "id": "o-golfinho-porto",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 9,
+  "typicalHigh": 13,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/1378456",
+    "year": 2025,
+    "says": "Wanderlog review 21 Apr 2025: basic francesinha without egg or fries €9.40; 2026 reviews: 'not too expensive'"
+   },
+   {
+    "url": "https://restaurantguru.com/O-Golfinho-Porto",
+    "year": 2026,
+    "says": "Restaurant Guru (search-result summary): Rua de Sá de Noronha 137, price per person €10–15 (English page); Portuguese page range €3–€13; cash only"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/o-golfinho",
+    "year": 2018,
+    "says": "Time Out Porto (page dated 2018): price up to 10 €; desserts 2 €"
+   },
+   {
+    "url": "https://www.guiarepsol.com/pt/fichas/solete/casa-pasto-o-golfinho-pt405225/",
+    "year": null,
+    "says": "Repsol: francesinha 9,40 € as read in the snippet"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "A francesinha meal (9,40 € + drink + coffee) is about 12–13 €, right at the band 1 ceiling; most other dishes are cheaper. Keep band 1 but it is the top of it."
+ },
+ {
+  "id": "adega-a-viela-porto",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 7,
+  "typicalHigh": 11,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/4551590",
+    "year": 2026,
+    "says": "Wanderlog reviews 2025–26: 'cheap', 'fair price', 'very small price' (no figures); 3 Aug 2022: '12 euro including wine and drinks'"
+   },
+   {
+    "url": "https://restaurantguru.com/A-Viela-Porto",
+    "year": 2026,
+    "says": "Restaurant Guru (search-result summary; ~319 days old): price range €5–10; one review lists €35–40, which looks like a group bill"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/a-viela",
+    "year": 2018,
+    "says": "Time Out Porto (page dated 2018): price up to 10 €"
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-a-viela/460571",
+    "year": null,
+    "says": "Lifecooler: average price 10.00 (undated)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Address Tv. de Miraflor 15 confirmed. 'More canteen than tasca'; sources agree on about 10 € or less."
+ },
+ {
+  "id": "adega-alfredo-portista-porto",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 5,
+  "typicalHigh": 10,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/4551612",
+    "year": 2025,
+    "says": "Wanderlog review 2 Nov 2025: two coffees, a litre of house vinho verde and snacks incl. bifana 'a little over €10' (for two)"
+   },
+   {
+    "url": "https://restaurantguru.com/Alfredo-Portista-Porto",
+    "year": 2022,
+    "says": "Restaurant Guru (search-result summary; listing ~4.5 years old): price per person €5–10 (page also shows €1–5)"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/alfredo-portista",
+    "year": 2017,
+    "says": "Time Out Porto (page dated 2017): price up to 10 €"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Bifana-and-drink bar, cash only; address Rua do Cativo 14 confirmed."
+ },
+ {
+  "id": "taberna-santo-antonio-porto",
+  "currentBand": 1,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 11,
+  "typicalHigh": 18,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://versa.iol.pt/tasca-da-badalhoca/restaurante/nao-percas-a-esperanca-ainda-podes-comer-por-menos-de-10-euros-nestas-5-tascas-emblematicas-do-porto/20260501/69f32fc5d34edcee7c63a168",
+    "year": 2026,
+    "says": "Versa (1 May 2026): Taberna Santo António, zona das Virtudes: 'Os preços rondam os €10'"
+   },
+   {
+    "url": "https://restaurantguru.com/Taberna-Santo-Antonio-Porto",
+    "year": 2026,
+    "says": "Restaurant Guru (search-result summary; ~249 days old): R. das Virtudes 32, price range €10–15; visitors report €15–20 (lunch), €15–20 and €20–25 (dinner)"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/taberna-santo-antonio",
+    "year": 2016,
+    "says": "Time Out Porto (page dated 2016): price up to 20 €; reviewer paid 9 € a head"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/400335",
+    "year": 2026,
+    "says": "Wanderlog 2026 reviews: generous lunch menu that changes, chocolate mousse; no figures"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Settled as band 2. Versa's 'about 10 €' refers to the main dish; a full meal with rissóis, main, mousse, drink and coffee comes to 12–18 €, and Restaurant Guru visitors report 15–25 € at dinner."
+ },
+ {
+  "id": "o-buraco-porto",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 20,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/O-Buraco-Porto",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary): R. do Bolhão 95, price range €10–15; a Portuguese 'grilled sardines' list shows €10–16; one visitor entry €30–35 (likely a big order)"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/487044",
+    "year": 2026,
+    "says": "Wanderlog review 11 Mar 2026: starters, fish cakes, rissol, daily special, carafe of house wine and desserts 'for under 40€' (for two); summary: 'meals as low as €20 including wine'; 31 May 2026 'fair prices'"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/o-buraco",
+    "year": 2014,
+    "says": "Time Out Porto (page dated 2014): price up to 20 €; final bill said to be 8–12 €"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Settled as band 2: a normal meal with starter, daily special, wine and dessert is about 15–20 €; only the Time Out 8–12 € figure (2014) supports band 1."
+ },
+ {
+  "id": "republica-dos-cachorros-porto",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 10,
+  "typicalHigh": 14,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Republica-dos-Cachorros-Porto",
+    "year": 2025,
+    "says": "Restaurant Guru (search-result summary; ~519 days old): República dos Cachorros 2, Rua de Santo André 28: €10–15 per person, visitor entries €15–20; €€"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/1287805",
+    "year": 2024,
+    "says": "Wanderlog (R. de Santo André 28, same branch): review 24 Dec 2024 'prices are reasonable, portions generous'; no figures"
+   },
+   {
+    "url": "https://intravel.net/porto/restaurants-cafes/republica-dos-cachorros-2",
+    "year": null,
+    "says": "Intravel (branch '2'): meal 10–15 EUR (undated)"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/republica-dos-cachorros",
+    "year": 2015,
+    "says": "Time Out (page dated 2015) is about the Praça dos Poveiros 30 branch: 7/8 € a head with a few beers; old and another branch"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Branch check: the guide's address (Rua de Santo André 28) is the second branch. The first pass's '25 € for two' review belongs to a different business (The Dog, R. 5 de Outubro 213) and is dropped. Two cachorrinhos, fries and a beer land around 12–14 €, at the top of band 1; no 2024–26 euro figure for this branch was found."
+ },
+ {
+  "id": "buraquinho-do-freixo-porto",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 6,
+  "typicalHigh": 10,
+  "confidence": "high",
+  "evidence": [
+   {
+    "url": "https://versa.iol.pt/tasca-da-badalhoca/restaurante/nao-percas-a-esperanca-ainda-podes-comer-por-menos-de-10-euros-nestas-5-tascas-emblematicas-do-porto/20260501/69f32fc5d34edcee7c63a168",
+    "year": 2026,
+    "says": "Versa (1 May 2026): Buraquinho do Freixo, near Campanhã: complete menu (soup, main, bread, drink, dessert, coffee) 'por cerca de €9.50'"
+   },
+   {
+    "url": "https://restaurantguru.com/Buraquinho-do-Freixo-Porto",
+    "year": 2024,
+    "says": "Restaurant Guru (search-result summary; ~738 days old): R. do Freixo 1495, price per person €5–10, reviews the same"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/buraquinho-do-freixo",
+    "year": 2024,
+    "says": "Time Out Porto page confirms address Rua do Freixo 1495 (page dated Jan 2024): bacalhau à Margarida on Fridays"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Right house confirmed by the Rua do Freixo 1495 address (not O Buraquinho at Praça dos Poveiros)."
+ },
+ {
+  "id": "salta-o-muro-matosinhos",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 20,
+  "typicalHigh": 28,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/senhora-da-hora/restaurante-salta-o-muro",
+    "year": 2026,
+    "says": "cardapio.menu (Rua Heróis de França 386), review 03.10.2026: 'potatoes, salad and seafood rice (€47)', whole meal very tasty; other 2026 reviews praise grilled sea bass; 4.5 from 7,747"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g652092-d1105493-Reviews-Restaurante_Salta_o_Muro-Matosinhos_Porto_District_Northern_Portugal.html",
+    "year": 2026,
+    "says": "Tripadvisor (search-result summary only; page blocks bots): 4.5 from ~469 reviews, 'prices moderate, roughly €15–30 per person'"
+   },
+   {
+    "url": "https://restaurantsforkings.com/cuisine/seafood/porto/",
+    "year": 2026,
+    "says": "Restaurants for Kings (Jun 2026): 'prices are by weight and modest by any standard'; whole charcoal-grilled sea bass, potatoes, carafe of vinho verde"
+   },
+   {
+    "url": "https://mapstr.com/place/EI8Jo2pZkDg",
+    "year": null,
+    "says": "Mapstr users: '€€', 'prix très correct'; handwritten menu"
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-salta-o-muro/387446",
+    "year": 2007,
+    "says": "Lifecooler: average price 20.00 (review dated 2007, too old)"
+   },
+   {
+    "url": "https://mesprestiges.com/en/porto/places/salta-o-muro",
+    "year": null,
+    "says": "Mes Prestiges: $$$ 'upscale' tier (weak)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Fish is sold by weight, so the bill depends on the order. A shared seafood rice with potatoes and salad cost 47 € (Oct 2026), about 23–24 € each before drinks and coffee, and Tripadvisor's bracket (15–30 €) crosses the 25 € line. Treat as the top edge of band 2; a current menu or a Google 'price per person' bracket would settle it."
+ },
+ {
+  "id": "lage-senhor-do-padrao-matosinhos",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 22,
+  "confidence": "high",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/senhora-da-hora/restaurante-lage-do-senhor-do-padrao",
+    "year": 2026,
+    "says": "cardapio.menu (Rua Heróis de França 516), review 06.10.2026: two people, seafood rice + cuttlefish + house wine + 2 coffees '<35€'; salad + grilled cod + wine, dessert, coffee '<40€'; octopus, spider crab, dessert, 75 cl wine, port, coffee '<45€'; i.e. about 17–22 € each"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/210328",
+    "year": 2026,
+    "says": "Wanderlog reviews 2026: 'phenomenal food at very reasonable prices' (13 Jun), 'excellent value only €11 per dish' (2 Jun, cuttlefish and sea bass), 'good prices' on wine (1 Sep)"
+   },
+   {
+    "url": "https://restaurantguru.com/Restaurante-Lage-do-Senhor-do-Padrao-Porto",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary): average about €15–20 per person, dishes from about €3 to €30"
+   },
+   {
+    "url": "https://www.tripadvisor.pt/ShowUserReviews-g652092-d2480978-r911049382-Restaurante_Lage_do_Senhor_do_Padrao-Matosinhos_Porto_District_Northern_Portugal.html",
+    "year": null,
+    "says": "Tripadvisor (search-result summary): €10–25 range"
+   },
+   {
+    "url": "https://mapstr.com/place/MHG1dYUWbtg",
+    "year": null,
+    "says": "Mapstr: '€€', one user 'precio caro para ser Oporto', another 'económico'"
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/restaurante-lage-do-senhor-padro/389549/",
+    "year": null,
+    "says": "Lifecooler: average price 12.50 (undated, old)"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Settled as band 2, comfortably under 25 €: dated 2026 receipts give about 17–22 € per person with wine, dessert and coffee. Shellfish platters or turbot at the kilo price would push a meal higher."
+ },
+ {
+  "id": "a-badalhoca-do-fredo-matosinhos",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 5,
+  "typicalHigh": 10,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/3109007",
+    "year": 2026,
+    "says": "Wanderlog review 4 Jun 2026 (R. São Pedro 81, Matosinhos): 'two different sandwiches with drinks, total around €15'"
+   },
+   {
+    "url": "https://restaurantguru.com/A-Badalhoca-Do-Fredo-Porto",
+    "year": 2026,
+    "says": "Restaurant Guru (search-result summary): R. São Pedro 81, price per person €5–10; visitor entries €10–15"
+   },
+   {
+    "url": "https://bellaciao.pt/restaurante/a-badalhoca-do-fredo-2/",
+    "year": 2026,
+    "says": "Bellaciao: sandwich and petiscos counter at Rua São Pedro 81, Matosinhos, open Mon–Sat 9–20; no prices"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Right branch (R. São Pedro 81, Matosinhos) confirmed; the Time Out price tier the first pass saw belongs to other branches. About 15 € for two people eating two sandwiches and drinks each is unclear; per person most likely 7–10 €."
+ },
+ {
+  "id": "a-badalhoca-do-fredo-vila-do-conde",
+  "currentBand": 1,
+  "verdict": "ok-1",
+  "suggestedBand": 1,
+  "typicalLow": 5,
+  "typicalHigh": 10,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/A-Badalhoca-Vila-do-Conde",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary): Badalhoca do Fredo, Vila do Conde, per-person price up to €9; page lists Rua de S. Bento 11, 4480-781"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/a-badalhoca-do-fredo",
+    "year": 2026,
+    "says": "Time Out (page dated 8 Jul 2026): this branch is at Rua de São Bento 29, 4480-759 Vila do Conde, Mon–Sat; ham sandwich, espadal; no prices"
+   },
+   {
+    "url": "https://os-melhores-restaurantes.pt/vila-do-conde/restaurantes/24524-a-badalhoca-do-fredo.html",
+    "year": null,
+    "says": "Directory reviews (undated): 'bom e em conta'; a beer costs 1,5 €; a Tripadvisor reviewer said the bill was under 9 €"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/3133486/a-badalhoca-do-fredo",
+    "year": null,
+    "says": "Wanderlog: R. de São Bento 29, 4480-759 Vila do Conde; 'very well priced for portion sizes'"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Address Rua de São Bento 29 confirmed by Time Out and Wanderlog (Restaurant Guru shows number 11, possibly an older entry). Sandwich-and-drink counter at about 5–10 €; only an up-to-9 € bracket and undated remarks, hence low confidence."
+ },
+ {
+  "id": "taberna-sao-pedro-vila-nova-de-gaia",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 18,
+  "typicalHigh": 28,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/Taberna-do-sao-Pedro-Porto",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary): R. Costa Goodolfim 42, price range €15–30 per person; visitors €20–25 and €25–30; a duplicate listing (Rua Costa Goodolfim 84) shows €11–20"
+   },
+   {
+    "url": "https://mapstr.com/place/Uxj0MYMi1Wg",
+    "year": null,
+    "says": "Mapstr user: 'grilled fish, vinho verde, starters, all for 20€/pp'; others 'pas si cher', bread and salad charged without asking"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/vila-nova-de-gaia/taberna-de-sao-pedro",
+    "year": 2026,
+    "says": "cardapio.menu (tagged 'mid-range prices'): reviews 15–24 Oct 2026 split between 'preços elevados', 'tourist trap' and 'vale a pena o preço'; no figures"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/2112729",
+    "year": 2026,
+    "says": "Wanderlog reviews Aug 2026: 'very reasonable prices'; an older review: grilled fish at half the Matosinhos price"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Sources disagree across the 25 € line (20 € per head from a Mapstr user; 25–30 € from Restaurant Guru visitors). Charcoal-grilled fish with starters, wine and dessert probably ends near 22–27 €. Needs a current menu or a Google bracket to settle."
+ },
+ {
+  "id": "ze-das-letras-povoa-de-varzim",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 15,
+  "typicalHigh": 22,
+  "confidence": "high",
+  "evidence": [
+   {
+    "url": "https://www.jn.pt/evasoes/artigo/prato-do-dia-o-ze-das-letras-na-povoa-de-varzim-e-uma-escola-de-bem-comer/18132455",
+    "year": 2026,
+    "says": "JN Evasões, 1 Oct 2026: Zé das Letras, Rua Gomes de Amorim 126, 'Preço médio: 20€'"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/povoa-de-varzim/restaurante-ze-das-letras",
+    "year": 2026,
+    "says": "cardapio.menu review 17.08.2026: half-portion of boiled hake, half-portion of roast lamb, chocolate mousse and two coffees 'pagámos 36 euros' (two people, about 18 € each)"
+   },
+   {
+    "url": "https://restaurantguru.com/Ze-das-Letras-Povoa-de-Varzim",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary): 'Casa Zé das Letras', R. Gomes de Amorim 126: price per person €10–15"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Address confirmed. Three sources between 10 and 22 €; a full meal with wine and dessert is nearer 20 €."
+ },
+ {
+  "id": "a-margarida-matosinhos",
+  "currentBand": 2,
+  "verdict": "borderline",
+  "suggestedBand": null,
+  "typicalLow": 15,
+  "typicalHigh": 28,
+  "confidence": "low",
+  "evidence": [
+   {
+    "url": "https://restaurantguru.com/A-Margarida-Porto",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary): R. Castelo 59, Leça da Palmeira, range €20–30 per person; one visitor €45–50 (dinner), a lunch review €15–20"
+   },
+   {
+    "url": "https://cardapio.menu/restaurants/senhora-da-hora/restaurante-a-margarida",
+    "year": 2026,
+    "says": "cardapio.menu, review 22.10.2026 (lunch): shrimp/seafood açorda 'paguei 10€ por esta refeição (doces e vinho adicionais 5€)'; another 2026 review 'preços muito justos'; summary also mentions 'preço alto' complaints"
+   },
+   {
+    "url": "https://www.timeout.pt/porto/pt/restaurantes/a-margarida",
+    "year": 2022,
+    "says": "Time Out PT (page dated 2022): signature açorda de camarão; no price"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/2599467",
+    "year": 2026,
+    "says": "Wanderlog: charcoal-grilled fish and turbot, 4.6 from 586; no prices"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Lunch can be about 15 € (açorda 10 € plus dessert and wine 5 €), but Restaurant Guru's bracket is 20–30 € and a dinner with fish or seafood can reach 45–50 € per person. Sources cross the 25 € line, so borderline."
+ },
+ {
+  "id": "tasca-do-joao-amarante",
+  "currentBand": 2,
+  "verdict": "ok-2",
+  "suggestedBand": 2,
+  "typicalLow": 12,
+  "typicalHigh": 20,
+  "confidence": "medium",
+  "evidence": [
+   {
+    "url": "https://cardapio.menu/restaurants/amarante-3/tasca-do-joao-3",
+    "year": 2025,
+    "says": "cardapio.menu (Padronelo, 4600-704): reviews 2025: dinner 'Preço por pessoa 20€–25€'; 'garrafa de vinho verde €23 para 2 pessoas' (two soups, cod omelette, chips; 'Preço €20–25'); a lunch review '€10–15'"
+   },
+   {
+    "url": "https://restaurantguru.com/Tasca-Do-Joao-Padronelo-Amarante-Padronelo",
+    "year": null,
+    "says": "Restaurant Guru (search-result summary): price range €10–15 per person, recent reviewers €15–20; a daily menu at €10 all inclusive was mentioned (undated)"
+   },
+   {
+    "url": "https://lifecooler.com/artigo/comer/tasca-do-joo/454059",
+    "year": null,
+    "says": "Lifecooler: Preço Médio 12.00 (undated)"
+   },
+   {
+    "url": "https://www.rotadoromanico.com/en/Experiences/where-to-eat/tasca-do-joao/",
+    "year": null,
+    "says": "Rota do Românico: tasca since 1976; no prices"
+   }
+  ],
+  "closedSigns": "",
+  "comment": "Settled as band 2: 10–15 € at lunch, 15–25 € for dinner, with the cabrito and cozido specialities (not priced anywhere) costing more. The house's own site returned no menu."
+ }
+]
