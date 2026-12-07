@@ -33,7 +33,7 @@ describe("parseStored", () => {
     });
   });
 
-  it("falls back to the automatic theme without discarding valid ids", () => {
+  it("falls back to the light theme without discarding valid ids", () => {
     const raw = JSON.stringify({
       saved: ["casa-a"],
       visited: [],
@@ -45,7 +45,18 @@ describe("parseStored", () => {
       saved: ["casa-a"],
       visited: [],
       route: ["casa-b"],
-      theme: "auto",
+      theme: "light",
+    });
+  });
+
+  it("reads the old automatic theme as light", () => {
+    const raw = JSON.stringify({ saved: ["casa-a"], visited: [], route: [], theme: "auto" });
+
+    expect(parseStored(raw, knownIds)).toEqual({
+      saved: ["casa-a"],
+      visited: [],
+      route: [],
+      theme: "light",
     });
   });
 

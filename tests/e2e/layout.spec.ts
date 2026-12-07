@@ -323,8 +323,14 @@ test("the map and its controls fit the window @layout", async ({ page }, testInf
 });
 
 test("dark theme keeps text readable @layout", async ({ page }, testInfo) => {
-  await page.emulateMedia({ colorScheme: "dark" });
+  await page.addInitScript(() => {
+    window.localStorage.setItem(
+      "tascas-do-norte:v1",
+      JSON.stringify({ route: [], saved: [], visited: [], theme: "dark" }),
+    );
+  });
   await openApp(page, `#/casa/${HOUSE}`);
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
   await snapshot(page, testInfo, "house-dark");
   const ratio = await page.evaluate(() => {
     const parse = (value: string): number[] =>

@@ -196,18 +196,14 @@ effect(() => {
   }
 });
 
-const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
-const systemDark = signal(darkQuery.matches);
-darkQuery.addEventListener("change", (event) => {
-  systemDark.value = event.matches;
-});
-
-export const isDark = computed(() =>
-  theme.value === "auto" ? systemDark.value : theme.value === "dark",
-);
+export const isDark = computed(() => theme.value === "dark");
 
 effect(() => {
   document.documentElement.dataset.theme = isDark.value ? "dark" : "light";
+  // The browser's own bars take the page colour, not the device's setting.
+  document
+    .querySelector('meta[name="theme-color"]')
+    ?.setAttribute("content", isDark.value ? "#101214" : "#ffffff");
 });
 
 export function toggleTheme(): void {

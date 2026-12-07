@@ -1,6 +1,8 @@
 import { z } from "zod";
 
-export const THEMES = ["auto", "light", "dark"] as const;
+// Light unless the visitor asks for dark. There used to be an "auto" value that followed the
+// device; whatever was stored under it now reads as light.
+export const THEMES = ["light", "dark"] as const;
 export type Theme = (typeof THEMES)[number];
 
 /** What the guide remembers on this device. */
@@ -14,7 +16,7 @@ export interface Stored {
   theme: Theme;
 }
 
-export const EMPTY_STORED: Stored = { saved: [], visited: [], route: [], theme: "auto" };
+export const EMPTY_STORED: Stored = { saved: [], visited: [], route: [], theme: "light" };
 
 export const STORAGE_KEY = "tascas-do-norte:v1";
 
@@ -24,7 +26,7 @@ const storedSchema = z.object({
   saved: idList,
   visited: idList,
   route: idList,
-  theme: z.enum(THEMES).catch("auto"),
+  theme: z.enum(THEMES).catch("light"),
 });
 
 /**

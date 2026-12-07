@@ -43,7 +43,6 @@ test("the brand link returns to the guide start", async ({ page }) => {
 test("theme toggle switches dark and light and persists the explicit choice after reload", async ({
   page,
 }) => {
-  await page.emulateMedia({ colorScheme: "light" });
   await openApp(page);
   const root = page.locator("html");
   await expect(root).toHaveAttribute("data-theme", "light");
@@ -61,16 +60,29 @@ test("theme toggle switches dark and light and persists the explicit choice afte
   await expect(root).toHaveAttribute("data-theme", "light");
 });
 
-test("the first visit follows the system color scheme and reacts to system changes", async ({
-  page,
-}) => {
+test("the guide opens in the light theme even on a device set to dark", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await openApp(page);
-  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
-  await page.emulateMedia({ colorScheme: "light" });
-  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
-  await page.reload();
-  await expect(page.locator(".app .panel__scroll")).toBeVisible();
+  const root = page.locator("html");
+  const barColour = page.locator('meta[name="theme-color"]');
+  await expect(root).toHaveAttribute("data-theme", "light");
+  await expect(barColour).toHaveAttribute("content", "#ffffff");
+
+  // Dark is still one tap away, and the browser's bars follow the page.
+  await page.getByRole("button", { name: "Mudar para tema escuro" }).click();
+  await expect(root).toHaveAttribute("data-theme", "dark");
+  await expect(barColour).toHaveAttribute("content", "#101214");
+});
+
+test("a visitor who had the old automatic theme gets the light one", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.addInitScript(() => {
+    window.localStorage.setItem(
+      "tascas-do-norte:v1",
+      JSON.stringify({ route: [], saved: [], visited: [], theme: "auto" }),
+    );
+  });
+  await openApp(page);
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
 });
 
