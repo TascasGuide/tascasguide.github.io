@@ -1,0 +1,594 @@
+[
+  {
+    "id": "a-bateira-aveiro",
+    "address": "Travessa de São Roque 19, 3800-285 Aveiro",
+    "phone": "+351 913 441 313",
+    "lunchOnly": true,
+    "closedDays": "Terça",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog and GastroRanking note it does not accept traditional Multibanco/bank cards (cash-only, with occasional MB Way reports); Restaurant Guru/soko.fyi list credit cards, so carrying cash is advised.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.trip.com/restaurant/portugal/aveiro/detail/a-bateira-34893146/",
+        "source": "trip.com",
+        "says": "Address Travessa de São Roque, 19, 3800-285 Aveiro, phone +351 913 441 313, Wed-Mon 11:00-15:30, closed Tue."
+      },
+      {
+        "url": "https://wanderlog.com",
+        "source": "wanderlog",
+        "says": "Does not accept traditional Multibanco bank cards; cash (and occasional MB Way) used."
+      },
+      {
+        "url": "https://gastroranking.pt",
+        "source": "gastroranking",
+        "says": "Cash-oriented payment policy; carry cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-telheiro-aveiro",
+    "address": "Largo da Praça do Peixe 20-21, 3800-243 Aveiro",
+    "phone": "+351 234 429 473",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "VisitPortugal and Google-sourced listings confirm credit and debit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.visitportugal.com",
+        "source": "visitportugal",
+        "says": "Address Largo da Praça do Peixe 20-21, 3800-243 Aveiro, phone +351 234 429 473, closed Monday, accepts credit/debit cards."
+      },
+      {
+        "url": "https://www.mygon.com",
+        "source": "mygon",
+        "says": "Tue-Sun 12:00-15:30 and 19:00-23:00; closed Monday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "rossio-o-augusto-aveiro",
+    "address": "Largo do Rossio 8, 3800-246 Aveiro",
+    "phone": "+351 234 424 576",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Google/res-discover listing states it accepts credit cards alongside standard payment options.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://soko.fyi/pt/venues/cervejaria-restaurante-rossio-o-augusto-edb8as",
+        "source": "soko.fyi",
+        "says": "Address Largo do Rossio 8 (8B), 3800-246 Aveiro, phone +351 234 424 576."
+      },
+      {
+        "url": "https://estradanacional.pt",
+        "source": "estradanacional",
+        "says": "Tue-Sat 12:00-24:00, Sun 12:00-15:00, closed Monday."
+      },
+      {
+        "url": "https://res-discover.com",
+        "source": "res-discover",
+        "says": "Accepts credit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-amarelinho-aveiro",
+    "address": "Avenida Dr. Lourenço Peixinho 104, 3800-223 Aveiro",
+    "phone": "+351 969 164 339",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Accepts bank cards/Multibanco and operates on Uber Eats digital payments.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://tascadoamarelinho.com/menu/",
+        "source": "official",
+        "says": "Address Av. Dr. Lourenço Peixinho 104, 3800-223 Aveiro, phone +351 969 164 339."
+      },
+      {
+        "url": "https://www.ubereats.com/pt/store/tasca-do-amarelinho/nlAdIxbjQJqJQNCcn8HBKg",
+        "source": "ubereats",
+        "says": "Open daily 11:30-22:45; accepts bank cards/Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-marinhas-aveiro",
+    "address": "Rua da Cavalaria 5, nº 4, 3800-351 Aveiro",
+    "phone": "+351 234 197 679",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Google-sourced business listing (res-discover) reports credit cards, debit cards, and NFC mobile payments; Wanderlog notes an older warning to check/carry cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://atra.pt",
+        "source": "atra.pt",
+        "says": "Address Rua da Cavalaria 5, nº 4 (Barrocas), 3800-351 Aveiro."
+      },
+      {
+        "url": "https://rotadopeixe.com",
+        "source": "rotadopeixe",
+        "says": "Phone +351 234 197 679."
+      },
+      {
+        "url": "https://iol.pt",
+        "source": "iol.pt",
+        "says": "Tue-Sat 12:00-15:00 & 19:00-22:30, Sun 12:00-15:00, closed Monday."
+      },
+      {
+        "url": "https://res-discover.com",
+        "source": "res-discover",
+        "says": "Accepts credit cards, debit cards, and NFC mobile payments."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-cacola-aveiro",
+    "address": "Rua Direita 9-10, 3810-164 Aveiro",
+    "phone": "+351 234 341 610",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru and All About Portugal explicitly list Taberna Caçola as cash-only (Apenas a dinheiro).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com/Taberna-Cacola-Aveiro",
+        "source": "restaurantguru",
+        "says": "Address Rua Direita 9/10, 3810-164 Aveiro, phone +351 234 341 610, Mon-Sat 12:00-23:00, closed Sun, cash only."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Listed as cash only (Apenas a dinheiro)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-da-ria-aveiro",
+    "address": "Travessa do Lavadouro 10, 3800-243 Aveiro",
+    "phone": "+351 234 369 525",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog and customer reviews confirm Multibanco/card payments are accepted (plus Uber Eats/Glovo), though some travellers note occasional terminal issues.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://soko.fyi",
+        "source": "soko.fyi",
+        "says": "Address Travessa do Lavadouro 10, 3800-243 Aveiro, phone +351 234 369 525."
+      },
+      {
+        "url": "https://www.ubereats.com",
+        "source": "ubereats",
+        "says": "Daily 12:00-15:00 and 19:00-22:30."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/3096066/tasquinha-da-ria",
+        "source": "wanderlog",
+        "says": "Accepts Multibanco/card payments."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cervejaria-costa-nova-aveiro",
+    "address": "Rua dos Combatentes da Grande Guerra 121, 3810-087 Aveiro",
+    "phone": "+351 234 424 737",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Official listing and directory pages confirm standard card payments accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://costanova.com",
+        "source": "official",
+        "says": "Address Rua dos Combatentes da Grande Guerra 121, 3810-087 Aveiro, phone +351 234 424 737, Mon-Sat 12:30-15:00 & 19:30-22:00, closed Sun, cards accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-navegante-ilhavo",
+    "address": "Rua das Cancelas 44, 3830-225 Ílhavo",
+    "phone": "+351 234 324 620",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru and Wanderlog confirm major cards and cash are accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://turismodocentro.pt",
+        "source": "turismodocentro",
+        "says": "Address Rua das Cancelas 44, 3830-225 Ílhavo, phone +351 234 324 620, Tue-Sat 12:00-14:30 & 19:30-22:00, closed Sun & Mon."
+      },
+      {
+        "url": "https://restaurantguru.com/O-Navegante-Ilhavo",
+        "source": "restaurantguru",
+        "says": "Major cards and cash accepted."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/2747772/restaurante-o-navegante",
+        "source": "wanderlog",
+        "says": "Cards and cash accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-do-joaquim-ovar",
+    "address": "Largo Serpa Pinto 1, 3880-137 Ovar",
+    "phone": "+351 927 554 461",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "EatBu and Dig-In confirm debit/credit cards and cash are accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/osm-n7033970203",
+        "source": "mesapp",
+        "says": "Address Largo Serpa Pinto 1/5, 3880-137 Ovar, phone +351 927 554 461."
+      },
+      {
+        "url": "https://ondasdaserra.pt",
+        "source": "ondasdaserra",
+        "says": "Mon-Sat open for lunch, Fri-Sat also open for dinner, closed Sunday."
+      },
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Accepts cash and debit/credit cards; closed Sunday."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts cash and cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-do-manel-agueda",
+    "address": "Rua Cabedo e Lencastre 96, Recardães, 3750 Águeda",
+    "phone": "+351 234 035 050",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists cash and cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30008550/adega-do-manel-agueda",
+        "source": "dig-in",
+        "says": "Address Rua Cabedo e Lencastre 96, 3750 Águeda (Recardães), Mon-Wed 09:30-15:00, Thu-Sat 09:30-22:30, closed Sun, accepts cash and cards."
+      },
+      {
+        "url": "https://www.google.com",
+        "source": "google",
+        "says": "Phone +351 234 035 050."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-belo-mealhada",
+    "address": "Rua Principal 25, Vacariça, 3050 Mealhada",
+    "phone": "+351 960 012 703",
+    "lunchOnly": false,
+    "closedDays": "Quarta",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Active on EatBu and Restaurant Guru; EatBu lists Multibanco, Mastercard, VISA, Maestro, contactless, MB Way, and cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Open (not closed): Rua Principal 25, Vacariça, 3050 Mealhada, phone +351 960 012 703, Mon-Tue & Thu-Sun 12:00-14:30 & 19:30-22:30, closed Wed; accepts Multibanco/VISA/Mastercard/contactless/MB Way/cash."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/cafe-belo-Portugal",
+        "source": "restaurantguru",
+        "says": "Active listing with 4.7-4.8/5 rating."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "botequim-amigos-dalex-mealhada",
+    "address": "Rua Padre Dr. António Antunes Breda 47, 3050-327 Mealhada",
+    "phone": "+351 231 400 146",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In records indicate cash-focused payment; confirm by phone before visiting.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Address Rua Padre Dr. António Antunes Breda 47, 3050-327 Mealhada; cash-focused payment."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Amigos-Dalex-Mealhada",
+        "source": "restaurantguru",
+        "says": "Mon-Fri 12:00-00:00, Sat 18:00-00:00, closed Sunday."
+      },
+      {
+        "url": "https://bionogueira.es",
+        "source": "bionogueira",
+        "says": "Phone +351 231 400 146 (alt +351 917 298 764)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-dona-mena-ilhavo",
+    "address": "Rua Nossa Senhora do Alívio 36-40, 3830-765 Vale de Ílhavo",
+    "phone": "+351 234 325 972",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only payment attribute found on Restaurant Guru, TripAdvisor, or Google snippets.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://waze.com",
+        "source": "waze",
+        "says": "Address Rua Nossa Senhora do Alívio 36-40, 3830-765 Vale de Ílhavo, phone +351 234 325 972, Tue-Thu 09:00-21:00, Fri-Sat 09:00-22:00, closed Sun & Mon."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Dona-Mena-Vale-de-Ilhavo",
+        "source": "restaurantguru",
+        "says": "Phone +351 234 325 972; no explicit payment details in snippet."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "baliza-espinho",
+    "address": "Rua 8 471, 4500-217 Espinho",
+    "phone": "+351 227 340 220",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "EatBu and Dig-In explicitly list cash, debit cards, and VISA.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.trip.com",
+        "source": "trip.com",
+        "says": "Address Rua 8 471, 4500-217 Espinho, phone +351 227 340 220, Mon & Wed-Sun 11:30-15:00 & 18:30-22:00, closed Tue."
+      },
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Accepts cash, debit cards, and VISA."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts cards and cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-da-soninha-espinho",
+    "address": "Rua 23 861, 4500-277 Espinho",
+    "phone": "+351 914 389 217",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In confirms cash and bank cards/Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://lifecooler.com",
+        "source": "lifecooler",
+        "says": "Address Rua 23 861, 4500-277 Espinho, phone +351 914 389 217, Mon-Thu & Sun 10:00-22:00, Fri-Sat 10:00-00:00 (some sources note Sunday closed)."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts cash and bank cards/Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-o-boinas-sao-joao-da-madeira",
+    "address": "Rua António José de Oliveira Júnior 501, 3700-204 São João da Madeira",
+    "phone": "+351 910 984 540",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "TheFork confirms electronic payment methods (Multibanco/debit/credit cards, Mastercard/TheFork PAY).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://turismoindustrialsjm.pt",
+        "source": "turismoindustrialsjm",
+        "says": "Address Rua António José de Oliveira Júnior 501, 3700-204 São João da Madeira, Tue-Sat 10:00-14:30 & 19:00-22:30, Sun 12:00-14:30."
+      },
+      {
+        "url": "https://localo.site",
+        "source": "localo",
+        "says": "Phone +351 910 984 540, closed Monday."
+      },
+      {
+        "url": "https://www.thefork.com/restaurant/restaurante-o-boinas-r732232/menu",
+        "source": "thefork",
+        "says": "Accepts standard card payments and TheFork PAY/Mastercard."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-a-missa-oliveira-de-azemeis",
+    "address": "Rua dos Bombeiros Voluntários 434, 3720-216 Oliveira de Azeméis",
+    "phone": "+351 961 858 209",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Online delivery via Uber Eats uses digital payment, but no explicit in-person card or cash-only payment attribute was found for the tavern.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://mesapp.pt",
+        "source": "mesapp",
+        "says": "Address Rua dos Bombeiros Voluntários 434, 3720-216 Oliveira de Azeméis."
+      },
+      {
+        "url": "https://www.ubereats.com/pt-en/store/taberna-a-missa/KlaAKt1-QJ682umnQz6l9w",
+        "source": "ubereats",
+        "says": "Phone 961 858 209, Mon-Thu 12:00-15:00 & 18:00-22:00, Fri 12:00-15:00 & 18:00-23:00, Sat 12:00-23:00, closed Sunday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-da-ti-alice-pardilho",
+    "address": "Rua Maurício de Almeida 13, 3860-505 Pardilhó",
+    "phone": "+351 917 486 042",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists cash and payment cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30009192/tasca-da-ti-alice-murtosa",
+        "source": "dig-in",
+        "says": "Address Rua Maurício de Almeida 13, 3860-505 Pardilhó, Estarreja; phone +351 917 486 042; Tue-Sat 12:00-20:00, closed Sun & Mon; accepts cash and cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-escondidinho-murtosa",
+    "address": "Viela do Fontes 6, 3870-190 Murtosa",
+    "phone": "+351 234 867 713",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "All About Portugal lists cash (dinheiro) as payment method, but no recent 2023-2026 review or Google/TheFork/TripAdvisor attribute confirms whether cards are accepted or refused.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://ahresp.com",
+        "source": "ahresp",
+        "says": "Address Viela do Fontes 6, 3870-190 Murtosa, phone +351 234 867 713, Mon & Wed-Sun 12:00-21:00, closed Tuesday."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Lists cash (dinheiro) as payment method."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-tasquinha-de-sao-lourenco-murtosa",
+    "address": "Rua Carlos Sousa Ferreira 5C, Monte, 3870-209 Murtosa",
+    "phone": "+351 234 866 697",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In confirms both cash and cards/Multibanco are accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-murtosa.pt",
+        "source": "cm-murtosa",
+        "says": "Address Rua Carlos Sousa Ferreira 5C, Monte, 3870 Murtosa, phone 234 866 697, Mon-Sat 09:00-20:00, closed Sunday."
+      },
+      {
+        "url": "https://www.dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts cash and Multibanco/cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "engraca-tasca-portuguesa-estarreja",
+    "address": "Estrada Nacional 109 59, 3865-132 Fermelã",
+    "phone": "+351 962 423 009",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only payment confirmation found on Google, GastroRanking, TripAdvisor, or TheFork.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-estarreja.pt",
+        "source": "cm-estarreja",
+        "says": "Address EN 109 nº 59, 3865-132 Fermelã, Estarreja; phone +351 962 423 009; Mon-Tue 10:30-22:00, Wed-Fri 10:30-23:00, Sat 11:00-18:00, closed Sunday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-do-pedrogao-arouca",
+    "address": "Lugar do Pedrógão, Moldes, 4540-445 Arouca",
+    "phone": "+351 256 941 733",
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Operates strictly by prior reservation; no explicit card or cash-only payment attribute found in web sources.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://jfreguesia.com",
+        "source": "jfreguesia",
+        "says": "Address Lugar do Pedrógão, Moldes, 4540-445 Arouca, phone +351 256 941 733; operates strictly by prior reservation without fixed walk-in hours."
+      },
+      {
+        "url": "https://visitportugal.com",
+        "source": "visitportugal",
+        "says": "Confirms phone +351 256 941 733 and prior reservation requirement."
+      }
+    ],
+    "closedSigns": ""
+  }
+]

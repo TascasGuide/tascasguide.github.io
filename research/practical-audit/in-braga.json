@@ -1,0 +1,621 @@
+[
+  {
+    "id": "adega-dos-caquinhos-guimaraes",
+    "name": "Adega dos Caquinhos",
+    "city": "Guimarães",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.44231,
+    "lon": -8.29509,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Adega-dos-Caquinhos-Guimaraes",
+      "https://us.trip.com/restaurant/portugal/guimaraes/detail/adega-dos-caquinhos-43458752/"
+    ]
+  },
+  {
+    "id": "tasquinha-do-tio-julio-guimaraes",
+    "name": "Tasquinha do Tio Júlio",
+    "city": "Guimarães",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.44034,
+    "lon": -8.29354,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      9,
+      12
+    ],
+    "sources": [
+      "https://www.ubereats.com/pt/store/cantinho-tio-julio/mXIDnPcqUuKZrmLjJYiJtw",
+      "https://lifecooler.com/artigo/comer/tasquinha-do-tio-julio/461355/"
+    ]
+  },
+  {
+    "id": "florencio-guimaraes",
+    "name": "Florêncio",
+    "city": "Guimarães (Azurém)",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.46009,
+    "lon": -8.28554,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      18,
+      28
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/guimaraes/florencio",
+      "https://restaurantguru.com/Florencio-Guimaraes",
+      "https://lifecooler.com/artigo/comer/restaurante-florncio/332086"
+    ]
+  },
+  {
+    "id": "tasca-do-carregal-braga",
+    "name": "Tasca do Carregal",
+    "city": "Braga (Morreira)",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.49423,
+    "lon": -8.40823,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      25
+    ],
+    "sources": [
+      "https://tascos.pt/tasco/tasca-do-carregal",
+      "https://lifecooler.com/artigo/atividades/tasca-do-carregal/454061"
+    ]
+  },
+  {
+    "id": "tasquinha-do-fujacal-braga",
+    "name": "Tasquinha do Fujacal",
+    "city": "Braga",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.54337,
+    "lon": -8.42252,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://es.restaurantguru.com/Tasquinhadofujacal-Braga",
+      "https://webportugal.wixsite.com/tasquinhadofujacal"
+    ]
+  },
+  {
+    "id": "tasca-do-brito-braga",
+    "name": "Tasca do Brito",
+    "city": "Braga",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.5509,
+    "lon": -8.4256,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://www.thefork.com/restaurant/tasca-do-brito-r857954/menu"
+    ]
+  },
+  {
+    "id": "dona-petisca-braga",
+    "name": "Dona Petisca",
+    "city": "Braga",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.54977,
+    "lon": -8.42797,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      26
+    ],
+    "sources": [
+      "https://newinbraga.nit.pt/comida/dona-petisca-agora-tem-francesinha-genuina-e-o-melhor-pao-de-lo-para-comer-a-colher",
+      "https://os-melhores-restaurantes.pt/braga/restaurantes/16727-dona-petisca.html",
+      "https://www.ubereats.com/pt/store/dona-petisca/indOZRf-SH-cZeqSkrt6Sg"
+    ]
+  },
+  {
+    "id": "taberna-do-lebre-braga",
+    "name": "Taberna do Lebre",
+    "city": "Braga (Celeirós)",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.51569,
+    "lon": -8.45476,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://tascosembraga.com/tascas/taberna-do-lebre/"
+    ]
+  },
+  {
+    "id": "tasca-do-coelho-braga",
+    "name": "Tasca do Coelho",
+    "city": "Braga",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.54957,
+    "lon": -8.42906,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      16,
+      24
+    ],
+    "sources": [
+      "https://www.ubereats.com/pt-en/store/tasca-do-coelho-braga/eBNBwpanVrKe3t2a3iR34Q",
+      "https://glovoapp.com/pt/pt/braga/stores/tasca-do-coelho-brg"
+    ]
+  },
+  {
+    "id": "taberna-da-fonte-braga",
+    "name": "Taberna da Fonte",
+    "city": "Braga",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.55075,
+    "lon": -8.42801,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      30
+    ],
+    "sources": [
+      "https://app.joinbitte.com/menu/taberna-da-fonte",
+      "https://wanderlog.com/place/details/889213"
+    ]
+  },
+  {
+    "id": "casa-de-pasto-das-carvalheiras-braga",
+    "name": "Casa de Pasto das Carvalheiras",
+    "city": "Braga",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.54851,
+    "lon": -8.42868,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      22
+    ],
+    "sources": [
+      "https://bragacool.com/en/eat/casa-pasto-carvalheiras",
+      "https://tastebraga.com/en/restaurantes/casa-pasto-das-carvalheiras/"
+    ]
+  },
+  {
+    "id": "tasquinha-das-canecas-guimaraes",
+    "name": "Tasquinha das Canecas",
+    "city": "Guimarães",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.44195,
+    "lon": -8.29314,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      18
+    ],
+    "sources": [
+      "https://www.donde-onde-where.com/pt/guimaraes/guimaraes-centro/tasquinha-das-canecas"
+    ]
+  },
+  {
+    "id": "tasca-tia-tina-barcelos",
+    "name": "Tasca Tia Tina",
+    "city": "Barcelos",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.57244,
+    "lon": -8.69184,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      7,
+      12
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Tasca-da-Tia-Tina-Portugal",
+      "https://mesapp.pt/app/restaurant/ovt-451c1333-a0bb-4da9-b8b1-5db772b38a05"
+    ]
+  },
+  {
+    "id": "taberna-do-armindo-barcelos",
+    "name": "Taberna do Armindo",
+    "city": "Barcelos",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.49446,
+    "lon": -8.60484,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      13,
+      20
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Taberna-do-Armindo-Remelhe",
+      "https://gastroranking.pt/r/taberna-do-armindo_38742/"
+    ]
+  },
+  {
+    "id": "tasquinha-do-mar-esposende",
+    "name": "Tasquinha do Mar",
+    "city": "Esposende",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.58005,
+    "lon": -8.78822,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      18
+    ],
+    "sources": [
+      "https://mesapp.pt/app/restaurant/ovt-6119d026-c551-422b-b72b-1325152e9406",
+      "https://www.dig-in.pt/r/30009996/tasquinha-do-mar-esposende"
+    ]
+  },
+  {
+    "id": "tasca-do-gaspar-fafe",
+    "name": "Tasca do Gaspar",
+    "city": "Fafe",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.4426,
+    "lon": -8.21584,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      13
+    ],
+    "sources": [
+      "https://www.dig-in.pt/r/30004143/tasca-do-gaspar-fafe",
+      "https://pt.restaurantguru.com/Tasca-do-Gaspar-Aroes-Santa-Cristina"
+    ]
+  },
+  {
+    "id": "tasquinha-do-ze-vila-nova-de-famalicao",
+    "name": "Tasquinha do Zé",
+    "city": "Vila Nova de Famalicão",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.42268,
+    "lon": -8.52292,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      14
+    ],
+    "sources": [
+      "https://mesapp.pt/app/restaurant/ovt-727598e9-53fd-41c6-91ed-c9ebf419327d",
+      "https://www.dig-in.pt/r/30005255/tasquinha-do-ze-vila-nova-de-famalicao"
+    ]
+  },
+  {
+    "id": "confeitaria-bom-gosto-vila-nova-de-famalicao",
+    "name": "Confeitaria Bom Gosto",
+    "city": "Vila Nova de Famalicão",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.40662,
+    "lon": -8.51785,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      7,
+      12
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Confeitaria-Bom-Gosto-Vila-Nova-de-Famalicao",
+      "https://www.dig-in.pt/r/30010528/confeitaria-bom-gosto-prato-do-dia-vila-nova-de-famalicao"
+    ]
+  },
+  {
+    "id": "recanto-da-minhota-amares",
+    "name": "Recanto da Minhota",
+    "city": "Amares",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.62722,
+    "lon": -8.34528,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      18,
+      25
+    ],
+    "sources": [
+      "https://www.dig-in.pt/r/30009894/recanto-da-minhota-amares"
+    ]
+  },
+  {
+    "id": "tasca-picao-cabeceiras-de-basto",
+    "name": "Tasca Picão",
+    "city": "Cabeceiras de Basto",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.59937,
+    "lon": -7.96299,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      22
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/cachada/tasca-do-picao",
+      "https://restaurantguru.com/Restaurante-Tasca-Picao-Portugal",
+      "https://pt.restaurantguru.com/Restaurante-Tasca-Picao-Portugal"
+    ]
+  },
+  {
+    "id": "bons-costumes-celorico-de-basto",
+    "name": "Bons Costumes",
+    "city": "Celorico de Basto (Carvalho)",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.38144,
+    "lon": -8.07141,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://www.dig-in.pt/r/30011079/bons-costumes-celorico-de-basto",
+      "https://gastroranking.pt/r/cafe-bons-costumes_57110/"
+    ]
+  },
+  {
+    "id": "o-encontro-terras-de-bouro",
+    "name": "O Encontro",
+    "city": "Terras de Bouro",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.69869,
+    "lon": -8.25027,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": null,
+    "sources": [
+      "https://pt.restaurantguru.com/Cafe-Restaurante-O-Encontro-Terras-de-Bouro"
+    ]
+  },
+  {
+    "id": "cantinho-dos-sabores-guimaraes",
+    "name": "Cantinho dos Sabores",
+    "city": "Guimarães",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.44468,
+    "lon": -8.29495,
+    "currentAddress": "Rua Francisco Agra 33, 4800-157 Guimarães",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      15
+    ],
+    "sources": [
+      "https://bellaciao.pt/restaurante/cantinho-dos-sabores/",
+      "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district"
+    ]
+  },
+  {
+    "id": "taberna-trovador-guimaraes",
+    "name": "Taberna Trovador",
+    "city": "Guimarães",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.44064,
+    "lon": -8.29357,
+    "currentAddress": "Largo do Trovador 10, 4810-451 Guimarães",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      15,
+      19
+    ],
+    "sources": [
+      "https://wanderlog.com/list/geoCategory/21130/best-cheap-eats-in-guimaraes",
+      "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district",
+      "https://dicadeportugal.com/?p=353"
+    ]
+  },
+  {
+    "id": "cruz-sobral-braga",
+    "name": "Cruz Sobral",
+    "city": "Braga",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.54975,
+    "lon": -8.42993,
+    "currentAddress": "Campo das Hortas 7, 4700-210 Braga",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      18,
+      28
+    ],
+    "sources": [
+      "https://tablejourney.com/portugal/braga/restaurants/cruz-sobral/",
+      "https://wanderlog.com/list/geoCategory/320189/best-spots-for-lunch-in-braga-district"
+    ]
+  },
+  {
+    "id": "cafe-bosk-terras-de-bouro",
+    "name": "Café Bosk",
+    "city": "Terras de Bouro (Covide)",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.73615,
+    "lon": -8.20916,
+    "currentAddress": "Lugar do Calvário, Covide, Terras de Bouro",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      9,
+      12
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/cafe-bosk_69293/"
+    ]
+  },
+  {
+    "id": "cantinho-do-antigamente-terras-de-bouro",
+    "name": "Cantinho do Antigamente",
+    "city": "Terras de Bouro (Covide)",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.73948,
+    "lon": -8.22242,
+    "currentAddress": "Lugar de Sá, 4840-080 Covide",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/cantinho-do-antigamente_48936/",
+      "https://www.topgeres.pt/restaurante-cantinho-do-antigamente/",
+      "https://wanderlog.com/pt/list/geoCategory/201982/onde-comer-os-melhores-restaurantes-em-ger%C3%AAs"
+    ]
+  },
+  {
+    "id": "adega-regional-a-tasquinha-vieira-do-minho",
+    "name": "Adega Regional A Tasquinha",
+    "city": "Vieira do Minho",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.63584,
+    "lon": -8.14161,
+    "currentAddress": "Rua Padre Casimiro José Vieira, 4850 Vieira do Minho",
+    "currentCashOnly": true,
+    "currentBookAhead": false,
+    "priceRange": [
+      14,
+      20
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/a-tasquinha-4_39394/",
+      "https://cm-vminho.pt/pt/locais/a-tasquinha/"
+    ]
+  },
+  {
+    "id": "casa-pancada-vieira-do-minho",
+    "name": "Casa Pancada",
+    "city": "Vieira do Minho (Mosteiro)",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.61829,
+    "lon": -8.13374,
+    "currentAddress": "Salgueiros, Mosteiro, 4850-245 Vieira do Minho",
+    "currentCashOnly": true,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/casa-pancada_48692/",
+      "https://vieiraminhoturismo.com/locais/casa-pancada/",
+      "https://www.sluurpy.com/fr/vieira-do-minho/restaurant/2211069/casa-pancada"
+    ]
+  },
+  {
+    "id": "restaurante-da-alzira-celorico-de-basto",
+    "name": "Restaurante Da Alzira",
+    "city": "Celorico de Basto",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.38307,
+    "lon": -8.00104,
+    "currentAddress": "Avenida João Pinto Ribeiro 134, 4890-221 Celorico de Basto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      12
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-a-alzira_42152/",
+      "https://www.sluurpy.com/fr/celorico-de-basto/restaurant/2212301/restaurante-da-alzira",
+      "https://www.rotadoromanico.com/pt/experiencias/onde-comer/da-alzira/"
+    ]
+  },
+  {
+    "id": "restaurante-doce-abrigo-fafe",
+    "name": "Restaurante Doce Abrigo",
+    "city": "Fafe",
+    "region": "Braga",
+    "country": "Portugal",
+    "lat": 41.45111,
+    "lon": -8.17266,
+    "currentAddress": "Rua Major Miguel Ferreira 50 R/C, 4820-276 Fafe",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      14,
+      20
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-doce-abrigo_33883/",
+      "https://glovoapp.com/pt/pt/fafe/stores/restaurante-doce-abrigo-faf",
+      "https://www.sluurpy.com/pt/fafe/restaurant/2208007/restaurante-doce-abrigo"
+    ]
+  }
+]

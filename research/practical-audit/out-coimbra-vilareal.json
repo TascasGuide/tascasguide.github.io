@@ -1,0 +1,857 @@
+[
+  {
+    "id": "a-gruta-coimbra",
+    "address": "Rua Capitão Luís Gonzaga 42, Cave, 3000-095 Coimbra",
+    "phone": "+351 239 405 700",
+    "lunchOnly": true,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "NiT and Dig-In indicate cash-only operation with Multibanco/credit cards unavailable.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.nit.pt/comida/restaurantes",
+        "source": "nit",
+        "says": "Traditional basement tasca in Olivais (Rua Capitão Luís Gonzaga 42) operating predominantly/traditionally in cash."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Lists Rua Capitão Luís Gonzaga 42, 3000-095 Coimbra; Multibanco/credit cards not accepted."
+      },
+      {
+        "url": "https://restaurantguru.com/Restaurante-A-Gruta-Coimbra-2",
+        "source": "restaurantguru",
+        "says": "Open Mon-Sat ~09:00-16:00, closed Sunday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-gondola-coimbra",
+    "address": "Rua Infante Dom Henrique 418, R/C, 3045-081 Coimbra",
+    "phone": "+351 239 040 415",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only attribute verified in search results.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://rotanacional.pt",
+        "source": "rotanacional",
+        "says": "Address Rua Infante Dom Henrique 418, R/C, Cimo de Fala, 3045-081 Coimbra; phone +351 239 040 415 / +351 239 814 971."
+      },
+      {
+        "url": "https://restaurantguru.com/Restaurante-Gondola-Coimbra",
+        "source": "restaurantguru",
+        "says": "Open Mon-Sat 07:00/09:00-23:00; closed Sundays."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "ze-manel-dos-ossos-coimbra",
+    "address": "Beco do Forno 10-12, 3000-192 Coimbra",
+    "phone": "+351 239 823 790",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Trip.com explicitly states strictly cash only (Credit cards / Debit cards / Multibanco: Not accepted).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://lifecooler.com",
+        "source": "lifecooler",
+        "says": "Address Beco do Forno 10-12, 3000-192 Coimbra; phone +351 239 823 790."
+      },
+      {
+        "url": "https://www.nit.pt",
+        "source": "nit",
+        "says": "Lunch 12:30-15:00, dinner 19:30-22:00, closed Sunday."
+      },
+      {
+        "url": "https://www.trip.com",
+        "source": "trip.com",
+        "says": "Strictly cash only; credit cards, debit cards, and Multibanco not accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cafe-cervejaria-borges-coimbra",
+    "address": "Avenida Marnoco e Sousa 5, 3000-457 Coimbra",
+    "phone": "+351 239 716 297",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Soko.fyi, Trip.com, and AllAboutPortugal explicitly state cash only ('Atenção que não tem multibanco').",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://soko.fyi",
+        "source": "soko",
+        "says": "Av. Marnoco e Sousa 5, 3000-457 Coimbra; +351 239 716 297; closed Sunday; cash only."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Notes 'Atenção que não tem multibanco' (cash only)."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Borges-Coimbra-2",
+        "source": "restaurantguru",
+        "says": "Mon 08:00-21:00, Tue-Sat 09:00-21:00, closed Sunday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-do-queiros-coimbra",
+    "address": "Rua Daniel Rodrigues 98, 3030-462 Coimbra",
+    "phone": null,
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Permanently closed; no active payment info.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.mygon.com",
+        "source": "mygon",
+        "says": "Listed as permanently closed (permanentemente encerrado)."
+      },
+      {
+        "url": "https://www.restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Listed as permanently closed at Rua Daniel Rodrigues 98, 3030-462 Coimbra."
+      }
+    ],
+    "closedSigns": "Permanentemente encerrado segundo Mygon e Restaurant Guru."
+  },
+  {
+    "id": "tasquinha-do-clides-penacova",
+    "address": "Rua da Palmeira 13, 3360-336 Penacova",
+    "phone": "+351 939 433 825",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit Multibanco/card or cash-only confirmation found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://penacovabyheart.com",
+        "source": "penacovabyheart",
+        "says": "Rua da Palmeira 13/15, 3360-336 Penacova; +351 939 433 825; Mon-Sat 08:00-19:00/22:00, closed Sunday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "chaxoila-casa-de-pasto-vila-real",
+    "address": "Estrada Nacional 2, Borralha, 5000-062 Vila Real",
+    "phone": "+351 259 322 654",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "VisitPortugal lists credit cards / Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.guiarepsol.com",
+        "source": "guiarepsol",
+        "says": "Address Estrada Nacional 2, Borralha, 5000-062 Vila Real."
+      },
+      {
+        "url": "https://www.visitportugal.com/pt-pt/content/casa-de-pasto-chaxoila",
+        "source": "visitportugal",
+        "says": "Phone +351 259 322 654 / +351 937 346 825; accepts credit cards / Multibanco."
+      },
+      {
+        "url": "https://utad.pt",
+        "source": "utad",
+        "says": "Open Monday to Sunday 12:00-22:00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-tipica-benito-chaves",
+    "address": "Rua da Ponte 34, 5400-455 Chaves",
+    "phone": "+351 276 907 018",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Eatbu lists Cash, Visa, Mastercard, Maestro, debit cards, and contactless.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://tabernabenito.pt",
+        "source": "official",
+        "says": "Rua da Ponte 34, 5400-455 Chaves; phone +351 276 907 018 / +351 964 339 360."
+      },
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Accepts cash, contactless, Mastercard, Visa, Maestro, debit/credit cards; closed Monday."
+      },
+      {
+        "url": "https://restaurantguru.com/Taberna-Benito-Chaves",
+        "source": "restaurantguru",
+        "says": "Tue-Sun 12:00-15:00 & 19:00-22:00, closed Monday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "aprigio-chaves",
+    "address": "Largo Trás do Calvário 5, 5400-547 Chaves",
+    "phone": "+351 276 321 053",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "AllAboutPortugal lists Multibanco, Visa, and Mastercard accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://visitchavesverin.com",
+        "source": "visitchavesverin",
+        "says": "Largo Trás do Calvário 5, 5400-547 Chaves; phone +351 276 321 053."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Mon & Sun 12:00-15:00, Tue-Sat 12:00-15:00 & 19:30-22:30; accepts Multibanco, Visa, Mastercard."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-convivio-vila-real",
+    "address": "Rua Vasco Sameiro, Travessa António Silva 8, 5000-281 Vila Real",
+    "phone": "+351 259 323 807",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Mygon lists Credit Cards and Debit Card (Multibanco) accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://conviviorestaurante.pt",
+        "source": "official",
+        "says": "Rua Vasco Sameiro, Travessa António Silva 8, 5000-281 Vila Real; phone +351 259 323 807 / +351 914 899 512."
+      },
+      {
+        "url": "https://www.mygon.com",
+        "source": "mygon",
+        "says": "Tue-Sun lunch & dinner, closed Monday; accepts Credit Cards and Debit Card (Multibanco)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-faustino-chaves",
+    "address": "Travessa Cândido Reis, 5400-164 Chaves",
+    "phone": "+351 276 322 142",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Mygon and Dig-In list Multibanco, Visa, and MasterCard accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://adegafaustino.pt",
+        "source": "official",
+        "says": "Travessa Cândido Reis, 5400-164 Chaves; +351 276 322 142; Mon-Sat 12:00-15:00 & 19:00-22:30, closed Sunday."
+      },
+      {
+        "url": "https://www.mygon.com",
+        "source": "mygon",
+        "says": "Accepts Multibanco, Visa, MasterCard."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts credit/debit cards and Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-tasquinha-da-paulita-coimbra",
+    "address": "Rua da Moeda 35, 3000-283 Coimbra",
+    "phone": "+351 916 833 703",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only verification found across aggregators.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://mesapp.pt",
+        "source": "mesapp",
+        "says": "Rua da Moeda 35, 3000-283 Coimbra; closed Sunday."
+      },
+      {
+        "url": "https://baixacoimbra.pt",
+        "source": "baixacoimbra",
+        "says": "Phone +351 916 833 703."
+      },
+      {
+        "url": "https://openalfa.pt",
+        "source": "openalfa",
+        "says": "Open Tue-Sat 08:00-23:00 (closed Sunday and Monday)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-casa-costa-coimbra",
+    "address": "Rua Dr. Filipe Simões 3, 3000-186 Coimbra",
+    "phone": "+351 239 717 739",
+    "lunchOnly": false,
+    "closedDays": "Sábado",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog explicitly reports they do not accept cards / cash only.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantetabernacasacosta.pt",
+        "source": "official",
+        "says": "Rua Dr. Filipe Simões 3, 3000-186 Coimbra; Mon-Fri & Sun 08:00/09:00-00:00, closed Saturday."
+      },
+      {
+        "url": "https://www.guiarepsol.com/es/fichas/solete/taberna-casa-costa-pt405342/",
+        "source": "guiarepsol",
+        "says": "Phone +351 239 717 739."
+      },
+      {
+        "url": "https://wanderlog.com",
+        "source": "wanderlog",
+        "says": "Notes they do not accept cards and cash is required."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-do-talasnal-lousa",
+    "address": "Talasnal, 3200-120 Lousã",
+    "phone": "+351 918 212 523",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Eatbu explicitly lists Cash, Visa, Mastercard, Maestro, and contactless accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Talasnal, 3200-120 Lousã; +351 918 212 523; accepts Visa, Mastercard, Maestro, contactless; closed Tuesday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-maria-comida-caseira-figueira-da-foz",
+    "address": "Rua Doutor Francisco António Diniz 38, 3080-157 Figueira da Foz",
+    "phone": "+351 960 210 392",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists Multibanco and credit/debit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://marleneonthemove.com",
+        "source": "marleneonthemove",
+        "says": "Rua Doutor Francisco António Diniz 38, 3080-157 Figueira da Foz; Tue-Thu dinner, Fri-Sat lunch & dinner, Sun lunch, Mon closed."
+      },
+      {
+        "url": "https://pai.pt",
+        "source": "pai",
+        "says": "Phone +351 960 210 392."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts cash, Multibanco, and credit/debit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-tasquinha-arganil",
+    "address": "Rua Jornal de Arganil, 3300-053 Arganil",
+    "phone": "+351 235 204 036",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only verification found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://visitarganil.pt",
+        "source": "visitarganil",
+        "says": "Rua Jornal de Arganil, 3300-053 Arganil; phone +351 235 204 036."
+      },
+      {
+        "url": "https://cislo.info",
+        "source": "cislo",
+        "says": "Open Monday to Saturday 08:30-22:00/23:00 (closed Sunday)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-da-quinta-peso-da-regua",
+    "address": "Rua do Marquês de Pombal 42 R/C, 5050-282 Peso da Régua",
+    "phone": "+351 918 754 102",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Wanderlog, Trip.com, and HappyCow all report cash only (no credit or debit cards).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://exploredourovalley.com",
+        "source": "exploredourovalley",
+        "says": "Rua do Marquês de Pombal 42 R/C, 5050-282 Peso da Régua; +351 918 754 102; Tue-Fri dinner, Sat lunch & dinner, Sun lunch, Mon closed."
+      },
+      {
+        "url": "https://wanderlog.com/pt/list/geoCategory/200330/onde-comer-os-melhores-restaurantes-em-peso-da-r%C3%A9gua",
+        "source": "wanderlog",
+        "says": "Reported as cash only; does not accept credit or debit cards."
+      },
+      {
+        "url": "https://www.trip.com",
+        "source": "trip.com",
+        "says": "Cash only."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-do-ze-peso-da-regua",
+    "address": "Rua Branca Martinho, 5050-253 Peso da Régua",
+    "phone": "+351 937 630 017",
+    "lunchOnly": false,
+    "closedDays": "Quinta",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Wanderlog reports conflicting/unreliable card terminal availability (sometimes unavailable or restricted).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-pesoregua.pt",
+        "source": "cm-pesoregua",
+        "says": "Rua Branca Martinho, 5050-253 Peso da Régua."
+      },
+      {
+        "url": "https://restaurantguru.com/Taberna-do-Ze-Peso-da-Regua",
+        "source": "restaurantguru",
+        "says": "Open Mon-Wed & Fri-Sun 11:00-19:00, closed Thursday."
+      },
+      {
+        "url": "https://wanderlog.com",
+        "source": "wanderlog",
+        "says": "Diners report card/Multibanco availability is inconsistent or unavailable."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "oporco-wine-tapas-pinhao",
+    "address": "Rua António Manuel Saraiva 65A, 5085-037 Pinhão",
+    "phone": "+351 254 096 760",
+    "lunchOnly": false,
+    "closedDays": "Sábado e domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Trip.com lists Visa, Mastercard, and Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.trip.com",
+        "source": "trip.com",
+        "says": "Rua António Manuel Saraiva 65A, 5085-037 Pinhão; +351 254 096 760; accepts Visa, Mastercard, Multibanco."
+      },
+      {
+        "url": "https://jorgebarefoot.com",
+        "source": "jorgebarefoot",
+        "says": "Open Mon-Fri evenings (17:00-22:00), closed Saturday and Sunday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-a-fonte-alijo",
+    "address": "Rua Central 27, 5070-411 Santa Eugénia, Alijó",
+    "phone": "+351 259 648 113",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists credit cards / Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Rua Central 27, 5070-411 Santa Eugénia, Alijó; +351 259 648 113; Mon-Sat lunch & dinner, Sun 08:00-14:30; accepts cash and credit cards/Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tia-julia-vinhos-petiscos-vila-real",
+    "address": "Rua Principal de Ponte 379, Ponte Mouçós, 5000-355 Vila Real",
+    "phone": "+351 927 914 059",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Placejoys lists credit cards / Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://dourovinhateiro.com/index.php/en/local/tia-julia-vinhos-petiscos",
+        "source": "dourovinhateiro",
+        "says": "Rua Principal de Ponte 379, Ponte Mouçós, 5000-355 Vila Real; +351 927 914 059; open daily 09:00-20:00."
+      },
+      {
+        "url": "https://restaurantes-tia-julia-vinhos-petiscos.placejoys.com/",
+        "source": "placejoys",
+        "says": "Accepts credit cards / Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-tasca-do-tome-pocarica",
+    "address": "Rua Conselheiro Ferreira Freire 52, 3060-501 Pocariça, Cantanhede",
+    "phone": "+351 915 897 444",
+    "lunchOnly": null,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only verification found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.cm-cantanhede.pt",
+        "source": "cm-cantanhede",
+        "says": "Rua Conselheiro Ferreira Freire 52, 3060-501 Pocariça, Cantanhede; +351 915 897 444; closed Monday."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/A-TASCA-do-TOME-Cantanhede",
+        "source": "restaurantguru",
+        "says": "Meals often by prior order/reservation."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "pedra-da-pena-cantanhede",
+    "address": "Estrada Nacional 234 60 R/C, Pena, 3060-521 Cantanhede",
+    "phone": "+351 969 457 517",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "low",
+    "paymentNotes": "Search results for Restaurant Guru / Maptons indicate Credit Cards / Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com/Pedra-da-Pena-Portugal",
+        "source": "restaurantguru",
+        "says": "Estrada Nacional 234 60 R/C, 3060-521 Cantanhede; Tue-Sun 09:00-20:00, closed Monday."
+      },
+      {
+        "url": "https://cybo.com",
+        "source": "cybo",
+        "says": "Phone +351 969 457 517."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-do-fumo-condeixa-a-nova",
+    "address": "Avenida Visconde de Alverca 71A, 3150-138 Condeixa-a-Nova",
+    "phone": "+351 936 921 996",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists cash and credit/debit cards via Multibanco.",
+    "priceRange": [
+      15,
+      20
+    ],
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Taberna-do-Fumo-Condeixa-a-Nova/menu",
+        "source": "restaurantguru",
+        "says": "Av. Visconde de Alverca 71A, 3150-138 Condeixa-a-Nova; Tue-Fri 12:30-23:00/23:30, Sat 18:30-23:30, closed Sun-Mon; €15-€20 per person; accepts cards/Multibanco."
+      },
+      {
+        "url": "https://restaurante-taberna-do-fumo.pt",
+        "source": "official",
+        "says": "Phone +351 936 921 996."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-ti-joao-boticas",
+    "address": "Rua do Lameirão 1, Carvalhelhos, 5460-130 Boticas",
+    "phone": "+351 938 272 698",
+    "lunchOnly": false,
+    "closedDays": "Segunda a quinta",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Eatbu and Restaurant Guru list Debit/Multibanco, Visa, and Mastercard accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://tabernatijoao.pt",
+        "source": "official",
+        "says": "Rua do Lameirão 1, 5460-130 Carvalhelhos, Boticas; +351 938 272 698; Fri 19:00-23:00, Sat 12:00-15:00 & 19:00-23:00, Sun 12:00-16:00, Mon-Thu closed."
+      },
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Accepts cash, debit cards/Multibanco, Visa, Mastercard."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "jo-bifanas-penacova",
+    "address": "Avenida 5 de Outubro 5, 3360-323 Penacova",
+    "phone": "+351 920 469 491",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru and PenacovaByHeart indicate Credit cards, Debit cards, Multibanco, and MB Way accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://penacovabyheart.com",
+        "source": "penacovabyheart",
+        "says": "Av. 5 de Outubro 5 (near Rua Conselheiro Barjona de Freitas), 3360-323 Penacova; +351 920 469 491; Mon 09:00-16:00, Tue-Sat until 21:00/22:00, closed Sunday."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Accepts credit cards, debit cards, Multibanco, MB Way."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-acougue-montalegre",
+    "address": "Terreiro do Açougue 7, 5470-250 Montalegre",
+    "phone": "+351 276 511 164",
+    "lunchOnly": false,
+    "closedDays": "Segunda e terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "AllAboutPortugal lists Mastercard and Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://portoenorte.pt",
+        "source": "portoenorte",
+        "says": "Terreiro do Açougue 7, 5470-250 Montalegre; +351 276 511 164."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Accepts Mastercard and Multibanco."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Wed-Sun 12:00-22:00, closed Monday and Tuesday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-regional-7-condes-mondim-de-basto",
+    "address": "Rua Velha - Travessa do Escourido 13, 4880-256 Mondim de Basto",
+    "phone": "+351 255 382 342",
+    "lunchOnly": false,
+    "closedDays": "Segunda (jantar)",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only attribute verified in search results.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://portoenorte.pt",
+        "source": "portoenorte",
+        "says": "Travessa do Escourido 5/13, 4880-256 Mondim de Basto; +351 255 382 342; closes Monday evenings."
+      },
+      {
+        "url": "https://www.jn.pt",
+        "source": "jn",
+        "says": "12:00-15:00 and 19:00-22:00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-regional-escondidinho-mondim-de-basto",
+    "address": "Rua Velha 134, 4880-256 Mondim de Basto",
+    "phone": "+351 917 489 754",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists cards and Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://mondimcomercio.pt",
+        "source": "mondimcomercio",
+        "says": "Rua Velha 134, 4880-256 Mondim de Basto; +351 917 489 754 / +351 255 072 643; 11:45-16:00 & 19:00-23:30, closed Tuesday."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts cash and cards/Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "curva-24-vila-real",
+    "address": "Avenida da Europa, Edifício Tulipa II, Lote 31, Loja 1, 5000-557 Vila Real",
+    "phone": "+351 912 805 896",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Trip.com lists Visa and Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://portoenorte.pt",
+        "source": "portoenorte",
+        "says": "Av. da Europa, Edifício Tulipa II, Lote 31, Loja 1, 5000-557 Vila Real; +351 912 805 896; closed Monday."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Curva-24-Vila-Real",
+        "source": "restaurantguru",
+        "says": "Tue-Sat 12:00-14:30 & 19:00-23:00, Sun 12:00-14:30."
+      },
+      {
+        "url": "https://www.trip.com",
+        "source": "trip.com",
+        "says": "Accepts Visa and Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-regional-passos-perdidos-vila-real",
+    "address": "Rua da Coutada, 5000-781 Vilarinho de Samardã, Vila Real",
+    "phone": "+351 259 347 322",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru and AllAboutPortugal list Visa, Mastercard, and Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Adega-Regional-Passos-Perdidos-Vila-Real-2",
+        "source": "restaurantguru",
+        "says": "Rua da Coutada, 5000-781 Vilarinho de Samardã, Vila Real; accepts credit cards and Multibanco."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Phone +351 966 496 011; Tue-Sat 12:00-14:30 & 19:00-22:30; accepts Visa, Mastercard, Multibanco."
+      },
+      {
+        "url": "https://guiadacidade.pt",
+        "source": "guiadacidade",
+        "says": "Phone +351 259 347 322; closed Monday and Sunday dinner."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-gato-preto-peso-da-regua",
+    "address": "Avenida João Franco, 5050-226 Peso da Régua",
+    "phone": "+351 254 313 367",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only confirmation found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cincocantos.com",
+        "source": "cincocantos",
+        "says": "Avenida João Franco, 5050-226 Peso da Régua; +351 254 313 367; lunch 12:00-15:00, dinner 19:00-22:30."
+      },
+      {
+        "url": "https://tastyrank.com",
+        "source": "tastyrank",
+        "says": "Closed Tuesday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tio-manel-peso-da-regua",
+    "address": "Rua da Ferreirinha 32, 5050-261 Peso da Régua",
+    "phone": "+351 254 314 594",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only confirmation found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.timeout.pt/porto/pt/restaurantes/restaurante-tio-manel",
+        "source": "timeout",
+        "says": "Rua da Ferreirinha 32, Peso da Régua; Tue-Fri 12:00-15:00 & 19:00-22:00, Sat 12:00-22:00, Sun 12:00-15:00."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/2038612/tio-manel",
+        "source": "wanderlog",
+        "says": "Phone +351 254 314 594."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Churrasqueira-Tio-Manel-Peso-da-Regua",
+        "source": "restaurantguru",
+        "says": "Closed Monday."
+      }
+    ],
+    "closedSigns": ""
+  }
+]

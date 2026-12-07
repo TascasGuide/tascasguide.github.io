@@ -1,0 +1,605 @@
+[
+  {
+    "id": "reliquia-vila-do-conde",
+    "address": null,
+    "phone": "+351 915 420 984",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Cardapio lists dinner service Tue-Sun 19:00-00:00 (Monday absent). Two different street numbers (83 and 87, Rua de São Bento) appear on the same page, so the address is left null. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/vila-do-conde/reliquia",
+        "source": "cardapio",
+        "says": "Morada Rua De São Bento 83, 4480-781 Vila do Conde; phone +351 915 420 984; hours Tue-Sun 19:00-00:00; a second 'Morada' block says Rua De Sao Bento 87."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-ginasio-santo-tirso",
+    "address": "Rua 5 de Outubro 105, 4825-364 Santo Tirso",
+    "phone": "+351 961 065 389",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Only old reviews found: TastyRank reviews dated 2021 and 2022 say 'Não tem multibanco'. That is older than the 2023-2026 window, so payment stays unknown. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.tastyrank.com/restaurantes/porto/santo-tirso/tasca-ginasio",
+        "source": "tastyrank",
+        "says": "Address R. 5 de Outubro 105, 4825-364; phone +351961065389; open 6 days 16:00-22:00 (Mon-Sat); reviews 2021-2022 'Não tem multibanco'."
+      },
+      {
+        "url": "https://bellaciao.pt/restaurante/tasca-ginasio/",
+        "source": "bellaciao",
+        "says": "Endereço R. 5 de Outubro 105, 4825-364, Santo Tirso; Horário Mon-Thu 16:00-22:00, Fri 16:00-22:30, Sat 16:00-22:00 (partly truncated); no Sunday line."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "bodeguita-do-bom-retiro-marco-de-canaveses",
+    "address": "Alameda Dr. Miranda da Rocha 259, 4630-203 Marco de Canaveses",
+    "phone": "+351 912 237 079",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Hours came from a third-party guide in search results (lunch 12:00-15:00, dinner 19:00-23:00, Tuesday closed); the full page could not be fetched, so treat hours as medium confidence. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/marco-de-canaveses/bodeguita-do-bom-retiro",
+        "source": "cardapio",
+        "says": "Morada Alameda Dr. Miranda Da Rocha, 259, 4630-203, Marco De Canaveses; phone +351912237079."
+      },
+      {
+        "url": "https://www.rotadoromanico.com/en/Experiences/where-to-eat/bodeguita-do-bom-retiro",
+        "source": "rotadoromanico",
+        "says": "Alameda Dr. Miranda da Rocha, 259, Marco de Canaveses; +351 912 237 079."
+      },
+      {
+        "url": "https://lifecooler.com/artigo/comer/bodeguita-do-bom-retiro/451443",
+        "source": "lifecooler (search summary)",
+        "says": "Search summary: serves lunch 12:00-15:00 and dinner 19:00-23:00; Tuesday listed as closing day on a guide page."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "murca-no-porto-porto",
+    "address": "Rua da Alegria 44, 4000-041 Porto",
+    "phone": "+351 22 200 8795",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Google-sourced Wanderlog page lists hours and reviews to 2025 with no payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/3638120",
+        "source": "wanderlog (Google data)",
+        "says": "Address Rua da Alegria 44, 4000-041 Porto; phone +351 22 200 8795; Sunday closed, Mon-Sat 9AM-10PM; reviews Nov 2025 - no payment mention."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-expresso-porto",
+    "address": "Praça de Carlos Alberto 73, 4050-158 Porto",
+    "phone": "+351 966 057 185",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Google-sourced Wanderlog page lists 2026 reviews with no payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/1177484",
+        "source": "wanderlog (Google data)",
+        "says": "Address Praça de Carlos Alberto 73, 4050-158 Porto; phone +351 966 057 185; Sun and Mon closed; Tue-Sat 8:30AM-10:30PM."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-golfinho-porto",
+    "address": "Rua de Sá de Noronha 137, 4050-526 Porto",
+    "phone": "+351 22 208 1636",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Google review by Elda L (Jul 25, 2026, 1/5) says 'They only accept cash!'. A TripAdvisor search result describes the listing as marked 'Cash Only' and reviewers saying cards are not accepted (TripAdvisor itself returned 403). No card evidence found. Input currentCashOnly=false is consistent with this.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/1378456",
+        "source": "wanderlog (Google reviews)",
+        "says": "Address R. de Sá de Noronha 137, 4050-526 Porto; phone +351 22 208 1636; Sun closed, Mon 12-3PM and 7:30-10:30PM, Wed-Fri lunch and dinner; Google review Elda L Jul 25, 2026: 'They only accept cash!'"
+      },
+      {
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g189180-d5958933-Reviews-Restaurante_O_Golfinho_Porto-Porto_Porto_District_Northern_Portugal.html",
+        "source": "tripadvisor (search summary)",
+        "says": "Search summary: listing marked 'Cash Only'; several reviewers say cards are not accepted. Page itself blocked (403)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-a-viela-porto",
+    "address": "Travessa de Miraflor 15, 4300-430 Porto",
+    "phone": "+351 933 928 181",
+    "lunchOnly": true,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Hours are lunch only (Mon-Sat 12-3PM). Reviews from 2025-2026 found no payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/4551590",
+        "source": "wanderlog (Google data)",
+        "says": "Address Tv. de Miraflor 15, 4300-430 Porto; phone +351 933 928 181; Sun closed, Mon-Sat 12-3PM."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-alfredo-portista-porto",
+    "address": "Rua do Cativo 14, 4000-098 Porto",
+    "phone": "+351 22 205 5816",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Google review by Mari J (Oct 4, 2025): 'Cash only but the experience is great.' Single reviewer mention; input currentCashOnly=false should be reviewed. Search results for 'Adega Alfredo Portista' only returned a different venue (O Portista, Rua Sá da Bandeira 732), which was NOT used. No card evidence found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/4551612",
+        "source": "wanderlog (Google reviews)",
+        "says": "Address R. do Cativo 14, 4000-098 Porto; phone +351 22 205 5816; Mon-Sat 9AM-9PM/8PM, Sun closed; Google review Mari J Oct 4, 2025: 'Cash only'."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-santo-antonio-porto",
+    "address": "Rua das Virtudes 32, 4050-630 Porto",
+    "phone": "+351 22 205 5306",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Dinner Tue-Sat 7-10PM plus lunch; reviews from 2026 found no payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/400335",
+        "source": "wanderlog (Google data)",
+        "says": "Address R. das Virtudes 32, 4050-630 Porto; phone +351 22 205 5306; Mon closed, Tue-Sat 12-3PM and 7-10PM, Sun 12-3PM."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-buraco-porto",
+    "address": "Rua do Bolhão 95, 4000-112 Porto",
+    "phone": "+351 22 200 6717",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Dinner service Mon-Fri 7-9:30PM, so not lunch only. Saturday lunch only. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/487044",
+        "source": "wanderlog (Google data)",
+        "says": "Address R. do Bolhão 95, 4000-112 Porto; phone +351 22 200 6717; Sun closed; Mon-Fri 12-2:30PM and 7-9:30PM; Sat 12-2:30PM."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "republica-dos-cachorros-porto",
+    "address": "Rua de Santo André 28, 4000-033 Porto",
+    "phone": "+351 22 200 7639",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Open 7 days, 11AM-11PM. Reviews from 2026 found no payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/1287805",
+        "source": "wanderlog (Google data)",
+        "says": "Address R. de Santo André 28, 4000-033 Porto; phone +351 22 200 7639; 11AM-11PM every day."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "buraquinho-do-freixo-porto",
+    "address": "Rua do Freixo 1495, 4300-220 Porto",
+    "phone": null,
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Timeout gives address and hours Mon-Sat 07:00-21:00. No phone number was found in any source. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.timeout.pt/porto/pt/restaurantes/buraquinho-do-freixo",
+        "source": "timeout",
+        "says": "Endereço Rua do Freixo, 1495 Porto 4300-220; Horário Seg-Sáb 07.00-21.00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "salta-o-muro-matosinhos",
+    "address": "Rua Heróis de França 386, 4450-155 Matosinhos",
+    "phone": "+351 22 938 0870",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Tue-Sat 12-3PM and 7-10:45PM. Reviews from 2025-2026 found no payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/1465566",
+        "source": "wanderlog (Google data)",
+        "says": "Address R. Heróis de França 386, 4450-155 Matosinhos; phone +351 22 938 0870; Sun and Mon closed; Tue-Sat 12-3PM, 7-10:45PM."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "lage-senhor-do-padrao-matosinhos",
+    "address": "Rua Heróis de França 516, 4450-159 Matosinhos",
+    "phone": "+351 22 938 4807",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Tue-Fri 12-3PM and 7-10:30PM, Sat 12-10:30PM. Reviews from 2026 found no payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/210328",
+        "source": "wanderlog (Google data)",
+        "says": "Address R. Heróis de França 516, 4450-159 Matosinhos; phone +351 22 938 4807; Sun and Mon closed; Tue-Fri 12-3PM and 7-10:30PM; Sat 12-10:30PM."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-badalhoca-do-fredo-matosinhos",
+    "address": "Rua de São Pedro 81, 4450-262 Matosinhos",
+    "phone": "+351 22 321 8654",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "cash-only",
+    "paymentConfidence": "low",
+    "paymentNotes": "Wanderlog (Google-sourced) listing says 'Bring cash as this establishment does not accept cards' and a Google review by Stanislava K (Apr 5, 2023) says 'Cash only'. That is the only explicit evidence and it is from 2023. The 2026 reviews on the page do not mention payment and no card evidence was found on TripAdvisor (search snippets only) or TheFork. Keep the current flag, but confirm by phone before publishing.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/3109007",
+        "source": "wanderlog (Google reviews)",
+        "says": "Address R. São Pedro 81, 4450-262 Matosinhos; phone +351 22 321 8654; open every day 9AM-8PM; 'Bring cash as this establishment does not accept cards'; Google review Stanislava K Apr 5, 2023: 'Cash only'."
+      },
+      {
+        "url": "https://www.tripadvisor.com/ShowUserReviews-g652092-d7595683-r413899913-A_Badalhoca_Do_Fredo-Matosinhos_Porto_District_Northern_Portugal.html",
+        "source": "tripadvisor (search snippet)",
+        "says": "Matosinhos TripAdvisor listing; a search summary gives phone +351 22 321 8654 and rating 4.2 from about 50 reviews; no payment info seen."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-badalhoca-do-fredo-vila-do-conde",
+    "address": "Rua de São Bento 29, 4480-759 Vila do Conde",
+    "phone": "+351 252 064 937",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Hours Tue-Fri 11AM-8PM and Sat 10AM-8PM. No payment mention on the page. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/3133486",
+        "source": "wanderlog (Google data)",
+        "says": "Address R. de São Bento 29, 4480-759 Vila do Conde; phone +351 252 064 937; Sun and Mon closed; Tue-Fri 11AM-8PM, Sat 10AM-8PM."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-sao-pedro-vila-nova-de-gaia",
+    "address": "Rua Costa Goodolfim 42, 4400-607 Vila Nova de Gaia",
+    "phone": "+351 915 465 918",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Open 7 days: Sun 12-3PM, Mon-Sat 12-3PM and 7-10PM. No payment mention found. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/2112729",
+        "source": "wanderlog (Google data)",
+        "says": "Address R. Costa Goodolfim 42, 4400-607 Vila Nova de Gaia; phone +351 915 465 918; hours every day with dinner Mon-Sat."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "ze-das-letras-povoa-de-varzim",
+    "address": "Rua Gomes de Amorim 126, 4490-641 Póvoa de Varzim",
+    "phone": "+351 252 683 937",
+    "lunchOnly": false,
+    "closedDays": "Quinta",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Closed Thursdays; lunch and dinner otherwise. No payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/2738826",
+        "source": "wanderlog (Google data)",
+        "says": "Address R. Gomes de Amorim 126, 4490-641 Póvoa de Varzim; phone +351 252 683 937; Thu closed."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-margarida-matosinhos",
+    "address": "Rua do Castelo 59, 4450-632 Leça da Palmeira",
+    "phone": "+351 22 996 1402",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Dinner Tue-Sat. No payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/2599467",
+        "source": "wanderlog (Google data)",
+        "says": "Address R. Castelo 59, 4450-632 Leça da Palmeira; phone +351 22 996 1402; Sun closed; Mon 12:30-3PM; Tue-Sat with dinner."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-joao-amarante",
+    "address": "Rua Santo André 1185, 4600-704 Padronelo, Amarante",
+    "phone": "+351 255 424 703",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Open Mon-Sat, dinner until 9PM on several days. No payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wanderlog.com/place/details/2719726",
+        "source": "wanderlog (Google data)",
+        "says": "Address Rua santo André 1185 r/c, 4600-704 Padronelo, Amarante; phone +351 255 424 703; Sun closed; Wed-Sat 9AM-9PM."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-toninho-mila-penafiel",
+    "address": "Rua Abílio Miranda 353, 4560-043 Penafiel",
+    "phone": "+351 255 096 932",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Mon-Sat 11:00-22:30 (Sunday absent). No payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/penafiel-1/tasquinha-toninhomila-1",
+        "source": "cardapio",
+        "says": "Morada Rua Abilio Miranda, Penafiel; phone +351255096932; hours Mon-Sat 11:00-22:30."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt/en/penafiel/restaurants/tasquinha-toninho-mila",
+        "source": "allaboutportugal",
+        "says": "Rua Abílio Miranda, 353 4560-043, Penafiel; tel 255096932."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-regional-cavalinho-amarante",
+    "address": "Rua do Cavalinho 24, 4600-642 Amarante",
+    "phone": "+351 255 441 670",
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Opening hours could not be confirmed in any source, so lunchOnly and closedDays are null. Secondary phone +351 914 928 305 (Rota do Românico). No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://estradanacional.pt/restaurantes/norte/amarante/adega-regional-cavalinho/",
+        "source": "estradanacional",
+        "says": "Adega Regional Cavalinho, Rua do Cavalinho 24, 4600-642 Amarante; no hours."
+      },
+      {
+        "url": "https://www.rotadoromanico.com/en/Experiences/where-to-eat/cavalinho",
+        "source": "rotadoromanico",
+        "says": "Rua do Cavalinho, Gondar, Amarante; +351 255 441 670 and +351 914 928 305; no hours."
+      },
+      {
+        "url": "https://gastroranking.pt/r/adega-regional-cavalinho_76557/",
+        "source": "gastroranking",
+        "says": "Rua do Cavalinho 24, Amarante; +351 255 441 670; no hours."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-mosteiro-penafiel",
+    "address": "Avenida de São Miguel 2198, 4560-043 Penafiel",
+    "phone": "+351 255 078 013",
+    "lunchOnly": true,
+    "closedDays": "Terça",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Lunch only: 12:00-15:00 Mon and Wed-Sun, Tuesday absent. No payment mention. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cardapio.menu/restaurants/penafiel-1/tasca-do-mosteiro",
+        "source": "cardapio",
+        "says": "Av. De São Miguel 2198, Penafiel, 4560-043; phone +351255078013; hours 12:00-15:00 Mon, Wed-Sun."
+      },
+      {
+        "url": "https://www.rotadoromanico.com/en/Experiences/where-to-eat/tasca-do-mosteiro/",
+        "source": "rotadoromanico",
+        "says": "Avenida de São Miguel, 2198, Bustelo, Penafiel; +351 255 078 013."
+      },
+      {
+        "url": "https://gastroranking.pt/r/tasca-do-mosteiro_81252/",
+        "source": "gastroranking",
+        "says": "Av. de São Miguel 2198, Penafiel; +351 255 078 013."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-regional-o-mineiro-valongo",
+    "address": null,
+    "phone": "+351 220 139 895",
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Address conflicts: GastroRanking says Rua Central 301, Valongo; MesApp says Rua das Minas, perto do apeadeiro, S. Martinho do..., 4440 Valongo; input says Rua Central das Vinhas 301, Campo. Left null. Phone matches on two sources. Hours not found. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://gastroranking.pt/r/adega-regional-o-mineiro_41227/",
+        "source": "gastroranking",
+        "says": "Adega Regional O Mineiro, Rua Central 301, Valongo; +351 22 013 9895 (= 220 139 895)."
+      },
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-86864f04-53fd-45b1-a43a-842c2d6d650c",
+        "source": "mesapp",
+        "says": "Localização rua das minas, perto do apeadeiro, s.Martinho do, 4440, Valongo; Contactos +351 220 139 895."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-a-clinica-santo-tirso",
+    "address": "Rua Alexandre Lima Carneiro 1265, 4780-023 Areias, Santo Tirso",
+    "phone": "+351 252 866 449",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Hours Mon-Sat 12:00-15:00 and 18:00-22:00, Sunday closed. Reviews mention long waits, no payment info found. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://bellaciao.pt/restaurante/taberna-a-clinica/",
+        "source": "bellaciao",
+        "says": "Endereço R. Alexandre Lima Carneiro 1265, 4780-023 Areias; Mon-Sat 12:00-15:00, 18:00-22:00; Domingo Fechado."
+      },
+      {
+        "url": "https://tascos.pt/tasco/taberna-clinica",
+        "source": "tascos.pt",
+        "says": "Morada Rua Alexandre Lima Carneiro N 1265, Sto Tirso; Contactos 252866449."
+      },
+      {
+        "url": "https://gastroranking.pt/r/taberna-a-clinica_81504/",
+        "source": "gastroranking",
+        "says": "R. Alexandre Lima Carneiro 1265, Santo Tirso; +351 252 866 449."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-do-antonio-santo-tirso",
+    "address": "Rua de São João de Brito 22, 4780-548 Santo Tirso",
+    "phone": "+351 919 082 041",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Mon 8:00-20:00, Tue-Fri 10:00-20:00, Sat 11:00-15:00, Sunday closed. GastroRanking gives 'R. São João de Brito 17' while Bellaciao and the input give 22; 22 was used. No payment info found. No card or cash-only statement found on Google-sourced pages, TheFork or TripAdvisor (TripAdvisor not fetchable; search snippets only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://bellaciao.pt/restaurante/restaurante-taberna-do-antonio-prato-do-dia/",
+        "source": "bellaciao",
+        "says": "Endereço R. São João de Brito 22, 4780-548 Santo Tirso; Mon 08:00-20:00, Tue-Fri 10:00-20:00, Sat 11:00-15:00, Domingo Fechado."
+      },
+      {
+        "url": "https://gastroranking.pt/r/taberna-do-antonio_51576/",
+        "source": "gastroranking",
+        "says": "Taberna do António, R. São João de Brito 17, Santo Tirso; +351 919 082 041 (address conflicts)."
+      },
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-7ee3e833-5ea8-49e2-8d92-bde62d1fb995",
+        "source": "mesapp",
+        "says": "Contactos +351 919 082 041."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-o-pinto-baiao",
+    "address": "Rua de Camões 264, 4640-147 Campelo, Baião",
+    "phone": "+351 255 542 609",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "currentCashOnly=true is NOT confirmed: the only payment item is an AllAboutPortugal feature tag 'Dinheiro' (cash) on the listing, which is not a 'cash only' statement; no card or Multibanco evidence either way; TripAdvisor had no listing; the 'Adega Pinto' in Covelas found in search is a different place and was not used. Recommend a phone call to +351 255 542 609 before flipping the flag. Hours Mon-Sat 08:00-23:00 (Sunday absent in listing, so closedDays Domingo is inferred).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://gastroranking.pt/r/restaurante-adega-o-pinto_64230/",
+        "source": "gastroranking",
+        "says": "Restaurante Adega 'O Pinto', R. Camões, Baião; +351 255 542 609."
+      },
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-37f30875-6c30-4c17-99b8-7a837d3ce0d4",
+        "source": "mesapp",
+        "says": "Localização Rua de Camões 264, 4640-147, Baião; Contactos +351 255 542 609."
+      },
+      {
+        "url": "https://www.allaboutportugal.pt/pt/baiao/restaurantes/o-pinto-3",
+        "source": "allaboutportugal",
+        "says": "Rua de Camões 4640-147, Baião; tel 255542609; features 'Dinheiro' (cash); hours Mon-Sat 08:00-23:00."
+      },
+      {
+        "url": "https://rotadoromanico.com/en/Experiences/where-to-eat/o-pinto",
+        "source": "rotadoromanico",
+        "says": "O Pinto, Rua Camões, Baião; +351 255 542 609 and +351 918 987 894; no payment info."
+      }
+    ],
+    "closedSigns": ""
+  }
+]

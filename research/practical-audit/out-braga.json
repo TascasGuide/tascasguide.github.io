@@ -1,0 +1,771 @@
+[
+  {
+    "id": "adega-dos-caquinhos-guimaraes",
+    "address": "Viela da Arrochela, 4800-154 Guimarães",
+    "phone": "+351 253 516 917",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog and customer guides note Adega dos Caquinhos is cash-only and does not accept cards/Multibanco.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://lifecooler.com",
+        "source": "lifecooler",
+        "says": "Address Viela da Arrochela, 4800-154 Guimarães; open lunch 12:00-15:00 and dinner 19:00-23:00/00:00, closed Sunday."
+      },
+      {
+        "url": "https://wanderlog.com",
+        "source": "wanderlog",
+        "says": "Noted as cash-only; card payments or Multibanco not accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-do-tio-julio-guimaraes",
+    "address": "Rua de Couros 20, 4810-437 Guimarães",
+    "phone": "+351 253 417 761",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog visitor reviews note that they accept cash or Multibanco (card payment).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://lifecooler.com/artigo/comer/tasquinha-do-tio-julio/461355/",
+        "source": "lifecooler",
+        "says": "Address Rua de Couros 20, 4810-437 Guimarães."
+      },
+      {
+        "url": "https://estradanacional.pt",
+        "source": "estradanacional",
+        "says": "Phone +351 253 417 761; Mon-Sat 12:00-02:00, closed Sunday."
+      },
+      {
+        "url": "https://wanderlog.com",
+        "source": "wanderlog",
+        "says": "Customer reviews state they accept cash or Multibanco (card payment)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "florencio-guimaraes",
+    "address": "Rua Nossa Senhora Madre de Deus, Azurém, 4800-026 Guimarães",
+    "phone": "+351 253 415 820",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards accepted at Restaurante Florêncio.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restauranteflorencio.pt",
+        "source": "official",
+        "says": "Rua Nossa Senhora Madre de Deus, Azurém, 4800-026 Guimarães; phone +351 253 415 820 / +351 917 103 736; open daily (Mon, Wed-Sat lunch & dinner 19:00-22:00; Tue & Sun lunch 12:00-15:00)."
+      },
+      {
+        "url": "https://restaurantguru.com/Florencio-Guimaraes",
+        "source": "restaurantguru",
+        "says": "Accepts credit cards as a payment method."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-carregal-braga",
+    "address": "Avenida do Carregal 162, 4705-513 Morreira, Braga",
+    "phone": "+351 933 519 915",
+    "lunchOnly": false,
+    "closedDays": "Segunda e terça",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru explicitly lists payment policy as 'Apenas a dinheiro' (Cash only), corroborated by GastroRanking.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://lifecooler.com/artigo/atividades/tasca-do-carregal/454061",
+        "source": "lifecooler",
+        "says": "Avenida do Carregal 162, 4705-513 Morreira, Braga; closed Monday and Tuesday."
+      },
+      {
+        "url": "https://tascos.pt/tasco/tasca-do-carregal",
+        "source": "tascos.pt",
+        "says": "Phone +351 933 519 915."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Payment policy listed as 'Apenas a dinheiro' (Cash only)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-do-fujacal-braga",
+    "address": "Alameda do Fujacal 99, 4705-096 Braga",
+    "phone": "+351 253 260 020",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Wanderlog and Earth Trekkers both report Tasquinha do Fujacal operates on a cash-only basis.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://webportugal.wixsite.com/tasquinhadofujacal",
+        "source": "official",
+        "says": "Alameda do Fujacal 99, 4705-096 Braga; phone +351 253 260 020."
+      },
+      {
+        "url": "https://anneskitchen.lu",
+        "source": "anneskitchen",
+        "says": "Open Mon, Wed-Sat lunch & dinner (19:00-21:30), Tue lunch only, closed Sunday."
+      },
+      {
+        "url": "https://wanderlog.com",
+        "source": "wanderlog",
+        "says": "Operates on a cash-only basis."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-brito-braga",
+    "address": "Rua das Oliveiras 4, 4700-073 Braga",
+    "phone": "+351 253 693 670",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Eatbu listing states acceptance of cash and cards (Multibanco/debit, Visa, Mastercard, Maestro, contactless).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Rua das Oliveiras 4 (Dume), 4700-073 Braga; Mon-Sat 12:00-15:00 & 19:00-23:00, closed Sunday; accepts Multibanco, Visa, Mastercard, Maestro, contactless."
+      },
+      {
+        "url": "https://cm-braga.pt",
+        "source": "cm-braga",
+        "says": "Phone +351 253 693 670; Rua das Oliveiras 4, 4700-073 Braga."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "dona-petisca-braga",
+    "address": "Rua Dom Paio Mendes 32, 4700-424 Braga",
+    "phone": "+351 253 052 480",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Mygon/local listings confirm credit/debit cards accepted via Multibanco.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://lifecooler.com",
+        "source": "lifecooler",
+        "says": "Rua Dom Paio Mendes 32/59, 4700-424 Braga; closed Monday; open Tue-Sun lunch & dinner."
+      },
+      {
+        "url": "https://mygon.com",
+        "source": "mygon",
+        "says": "Credit and debit cards accepted via Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-do-lebre-braga",
+    "address": "Rua de Covas 61, 4705-397 Celeirós, Braga",
+    "phone": "+351 253 188 927",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit/debit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://guiarepsol.com",
+        "source": "guiarepsol",
+        "says": "Rua de Covas 61, 4705-397 Celeirós, Braga; phone +351 253 188 927; Tue-Sat 18:00-23:00, closed Sunday and Monday."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Accepts credit/debit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-coelho-braga",
+    "address": "Rua Dom Paio Mendes 3-5, 4700-424 Braga",
+    "phone": "+351 253 033 917",
+    "lunchOnly": true,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Online delivery (Uber Eats/Glovo) supports digital payment, but no verified in-person card or cash-only evidence found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://tascadocoelho.com",
+        "source": "official",
+        "says": "Rua Dom Paio Mendes 3 a 5, Sé, 4700-424 Braga; phone +351 253 033 917; Mon closed, Tue & Sun 12:00-16:00, Wed-Sat 12:00-19:00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-da-fonte-braga",
+    "address": "Praça do Município 34, 4700-435 Braga",
+    "phone": "+351 929 434 407",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Trip.com listing confirms acceptance of card (Multibanco) payments.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://app.joinbitte.com/menu/taberna-da-fonte",
+        "source": "joinbitte",
+        "says": "Praça do Município 34, 4700-435 Braga; phone +351 929 434 407 / +351 253 261 862."
+      },
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Tue-Sat lunch & dinner (19:30-23:00), closed Sunday and Monday."
+      },
+      {
+        "url": "https://trip.com",
+        "source": "trip.com",
+        "says": "Accepts card (Multibanco) payments."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-de-pasto-das-carvalheiras-braga",
+    "address": "Rua D. Afonso Henriques 8, 4700-030 Braga",
+    "phone": "+351 253 046 244",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Braga Cool explicitly states: 'You can't make a reservation or pay with card', indicating cash-only.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://bragacool.com/en/eat/casa-pasto-carvalheiras",
+        "source": "bragacool",
+        "says": "Phone +351 253 046 244; no reservations and cannot pay with card."
+      },
+      {
+        "url": "https://lifecooler.com",
+        "source": "lifecooler",
+        "says": "Rua D. Afonso Henriques 8, 4700-030 Braga; Tue-Sun 12:00-24:00, closed Monday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-das-canecas-guimaraes",
+    "address": "Rua do Retiro 42, 4810-431 Guimarães",
+    "phone": "+351 910 531 910",
+    "lunchOnly": false,
+    "closedDays": "Segunda e terça",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only confirmation found on Google/TripAdvisor/Restaurant Guru.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.donde-onde-where.com/pt/guimaraes/guimaraes-centro/tasquinha-das-canecas",
+        "source": "donde-onde-where",
+        "says": "Address Rua do Retiro 42, 4810-431 Guimarães."
+      },
+      {
+        "url": "https://soko.fyi",
+        "source": "soko",
+        "says": "Phone +351 910 531 910; Wed-Sun 10:00-16:00 & 18:00-22:00, closed Monday and Tuesday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-tia-tina-barcelos",
+    "address": "Rua do Casal 15, 4750-442 Barcelos",
+    "phone": "+351 253 861 145",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit/debit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-451c1333-a0bb-4da9-b8b1-5db772b38a05",
+        "source": "mesapp",
+        "says": "Rua do Casal 15, 4750-442 Barcelos."
+      },
+      {
+        "url": "https://jn.pt",
+        "source": "jn",
+        "says": "Phone +351 253 861 145; open Mon-Fri 07:00-20:00, Sat 09:00-20:00, Sun 07:00-13:00."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Tasca-da-Tia-Tina-Portugal",
+        "source": "restaurantguru",
+        "says": "Accepts credit/debit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-do-armindo-barcelos",
+    "address": "Rua de Santa Marinha 2180, 4755-444 Remelhe, Barcelos",
+    "phone": "+351 252 028 085",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only tag confirmed in Restaurant Guru, GastroRanking, or TripAdvisor.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://portugalplease.com",
+        "source": "portugalplease",
+        "says": "Rua de Santa Marinha 2180, 4755-444 Remelhe, Barcelos; phone +351 252 028 085 / +351 914 842 280; Mon 08:30-14:30, Tue 08:30-20:00, Wed-Sat until 01:00, closed Sunday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-do-mar-esposende",
+    "address": "Rua da Urbanização 208, 4740-511 Belinho, Esposende",
+    "phone": "+351 912 783 330",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists cards and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://soko.fyi",
+        "source": "soko",
+        "says": "Rua da Urbanização 208, 4740-511 Belinho, Esposende; phone +351 912 783 330."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Open Mon, Wed-Sun lunch & dinner (19:00-22:30/23:00), closed Tuesday."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30009996/tasquinha-do-mar-esposende",
+        "source": "dig-in",
+        "says": "Accepts cards and cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-gaspar-fafe",
+    "address": "Avenida Fonte da Cruz, 4820-640 Arões (Santa Cristina), Fafe",
+    "phone": "+351 914 249 279",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists cash and payment cards (including Multibanco) accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/30004143/tasca-do-gaspar-fafe",
+        "source": "dig-in",
+        "says": "Avenida Fonte da Cruz, 4820-640 Arões (Santa Cristina), Fafe; accepts cash and Multibanco/cards."
+      },
+      {
+        "url": "https://mesapp.pt",
+        "source": "mesapp",
+        "says": "Phone +351 914 249 279."
+      },
+      {
+        "url": "https://freguesiaaroessantacristina.pt",
+        "source": "official",
+        "says": "Open daily: Mon 14:00-00:00, Tue-Sat 12:00-00:00, Sun 11:30-15:30."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-do-ze-vila-nova-de-famalicao",
+    "address": "Rua da Paz 43, 4760-090 Vila Nova de Famalicão",
+    "phone": "+351 252 322 322",
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists Multibanco/debit/credit cards and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://mesapp.pt/app/restaurant/ovt-727598e9-53fd-41c6-91ed-c9ebf419327d",
+        "source": "mesapp",
+        "says": "Rua da Paz 43, 4760-090 Vila Nova de Famalicão; phone +351 252 322 322."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30005255/tasquinha-do-ze-vila-nova-de-famalicao",
+        "source": "dig-in",
+        "says": "Accepts Multibanco/debit/credit cards and cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "confeitaria-bom-gosto-vila-nova-de-famalicao",
+    "address": "Rua Vasconcelos e Castro 32/36, 4760-169 Vila Nova de Famalicão",
+    "phone": "+351 252 322 499",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt confirms card and Multibanco payments accepted alongside cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://comerciocomhistoria.gov.pt",
+        "source": "comerciocomhistoria",
+        "says": "Rua Vasconcelos e Castro 32/36, 4760-169 Vila Nova de Famalicão; closed Tuesday."
+      },
+      {
+        "url": "https://confeitariabomgosto.pt",
+        "source": "official",
+        "says": "Phone +351 252 322 499; open 08:00-20:00."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30010528/confeitaria-bom-gosto-prato-do-dia-vila-nova-de-famalicao",
+        "source": "dig-in",
+        "says": "Accepts cards and Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "recanto-da-minhota-amares",
+    "address": "Rua de Cavaleiros 9, 4720-116 Amares",
+    "phone": "+351 253 992 578",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt confirms cash and bank cards (Multibanco) accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://turismogastronomico.pt",
+        "source": "turismogastronomico",
+        "says": "Rua de Cavaleiros 9, 4720-116 Amares; Wed-Sun 12:00-14:00 & 19:00-22:00, Mon lunch, closed Tuesday."
+      },
+      {
+        "url": "https://amaresfigueiredo.pt",
+        "source": "local",
+        "says": "Phone +351 253 992 578."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30009894/recanto-da-minhota-amares",
+        "source": "dig-in",
+        "says": "Accepts cash and Multibanco/cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-picao-cabeceiras-de-basto",
+    "address": "Rua das Torrinheiras, Abadim, 4860-015 Cabeceiras de Basto",
+    "phone": "+351 253 662 834",
+    "lunchOnly": false,
+    "closedDays": "Segunda a quinta",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Local directories mention cash is standard, but no explicit cash-only or card confirmation found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://soko.fyi",
+        "source": "soko",
+        "says": "Phone +351 253 662 834; Fri-Sat 10:00-23:30, Sun 10:00-17:00, closed Monday to Thursday."
+      },
+      {
+        "url": "https://visitcabeceiras.pt",
+        "source": "visitcabeceiras",
+        "says": "Rua das Torrinheiras, Abadim, 4860-015 Cabeceiras de Basto."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "bons-costumes-celorico-de-basto",
+    "address": "Largo da Feira, Carvalho, 4890-153 Celorico de Basto",
+    "phone": "+351 255 496 012",
+    "lunchOnly": false,
+    "closedDays": "Quarta",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists cash and bank cards/Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://rotadoromanico.com",
+        "source": "rotadoromanico",
+        "says": "Largo da Feira, Carvalho, 4890-153 Celorico de Basto; phone +351 255 496 012; closed Wednesday, open until 00:00-02:00 other days (Sun until 17:00)."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30011079/bons-costumes-celorico-de-basto",
+        "source": "dig-in",
+        "says": "Accepts cash and Multibanco/cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-encontro-terras-de-bouro",
+    "address": "Monte, Campos Abades 32, 4840-110 Terras de Bouro",
+    "phone": "+351 253 378 124",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No verified card or cash-only attribute found in Restaurant Guru or Google/TripAdvisor.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cafe-Restaurante-O-Encontro-Terras-de-Bouro",
+        "source": "restaurantguru",
+        "says": "Phone +351 253 378 124; open daily 12:00-22:30 (from 10:00 Sat-Sun)."
+      },
+      {
+        "url": "https://mesapp.pt",
+        "source": "mesapp",
+        "says": "Address Monte, Campos Abades 32, 4840-110 Terras de Bouro."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cantinho-dos-sabores-guimaraes",
+    "address": "Rua Francisco Agra 33, 4800-157 Guimarães",
+    "phone": "+351 253 410 100",
+    "lunchOnly": true,
+    "closedDays": "Sábado",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Dig-in.pt mentions payment restrictions/variations in some periods, but not explicitly confirmed cash-only or card.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://portugalplease.com",
+        "source": "portugalplease",
+        "says": "Rua Francisco Agra 33, 4800-157 Guimarães; phone +351 253 410 100; open 10:00-15:00, closed Saturday in some listings."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-trovador-guimaraes",
+    "address": "Largo do Trovador 10, 4810-451 Guimarães",
+    "phone": "+351 913 205 263",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Dig-in.pt and Sociedad Iberista both confirm Taberna Trovador does not accept cards/Multibanco (cash preferred).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://ahresp.com",
+        "source": "ahresp",
+        "says": "Largo do Trovador 10, 4810-451 Guimarães; phone +351 913 205 263."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Does not accept cards (Multibanco/credit)."
+      },
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Open lunch 12:00-15:00 and dinner 18:00/19:00-22:00/23:00; closed Tuesday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cruz-sobral-braga",
+    "address": "Campo das Hortas 7, 4700-210 Braga",
+    "phone": "+351 253 616 648",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Guiadacidade.pt explicitly lists Multibanco, Visa, and MasterCard accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://guiadacidade.pt",
+        "source": "guiadacidade",
+        "says": "Phone +351 253 616 648; accepts Multibanco, Visa, and MasterCard."
+      },
+      {
+        "url": "https://cm-braga.pt",
+        "source": "cm-braga",
+        "says": "Campo das Hortas 7/8, 4700-210 Braga; Tue-Sun 12:00-15:00 & 19:00-22:00, closed Monday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cafe-bosk-terras-de-bouro",
+    "address": "Lugar do Calvário, Covide, 4840 Terras de Bouro",
+    "phone": "+351 253 357 111",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only attribute confirmed in Restaurant Guru or GastroRanking.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://gastroranking.pt/r/cafe-bosk_69293/",
+        "source": "gastroranking",
+        "says": "Lugar do Calvário, Covide, 4840 Terras de Bouro; phone +351 253 357 111."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Open daily 07:15-23:00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cantinho-do-antigamente-terras-de-bouro",
+    "address": "Lugar de Sá 145, 4840-080 Covide, Terras de Bouro",
+    "phone": "+351 253 353 195",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "All About Portugal lists Multibanco and Visa accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-terrasdebouro.pt",
+        "source": "cm-terrasdebouro",
+        "says": "Rua/Lugar de Sá 145, 4840-080 Covide, Terras de Bouro; phone +351 253 353 195; lunch daily 12:00-15:00, dinner Fri-Sat 19:00-22:00 (by reservation other days)."
+      },
+      {
+        "url": "https://allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Accepts Multibanco and Visa."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-regional-a-tasquinha-vieira-do-minho",
+    "address": "Rua Padre Casimiro José Vieira 186, 4850-527 Vieira do Minho",
+    "phone": "+351 253 649 270",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Official Vieira do Minho municipality directory (cm-vminho.pt) lists accepted payment methods as Dinheiro and Cheque only (no Multibanco/card).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-vminho.pt/pt/locais/a-tasquinha/",
+        "source": "cm-vminho",
+        "says": "Rua Padre Casimiro José Vieira 186, 4850-527 Vieira do Minho; phone +351 253 649 270 / +351 917 170 488; closed Sunday; payment methods listed as Dinheiro, Cheque."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-pancada-vieira-do-minho",
+    "address": "Lugar de Salgueiros, Mosteiro, 4850-245 Vieira do Minho",
+    "phone": "+351 253 647 252",
+    "lunchOnly": false,
+    "closedDays": null,
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Official Vieira do Minho municipality directory (cm-vminho.pt) lists accepted payment methods as Dinheiro and Cheque only (no Multibanco/card).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-vminho.pt",
+        "source": "cm-vminho",
+        "says": "Lugar de Salgueiros, Mosteiro, 4850-245 Vieira do Minho; phone +351 253 647 252; hours 12:30-22:00; payment methods listed as Dinheiro, Cheque."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-da-alzira-celorico-de-basto",
+    "address": "Avenida João Pinto Ribeiro 134, 4890-221 Celorico de Basto",
+    "phone": "+351 255 323 659",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists credit/debit cards and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.rotadoromanico.com/pt/experiencias/onde-comer/da-alzira/",
+        "source": "rotadoromanico",
+        "says": "Avenida João Pinto Ribeiro 134, 4890-221 Celorico de Basto; phone +351 255 323 659 / +351 968 290 237; Mon-Sat 09:00-23:00, Sun 09:00-19:00."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts credit/debit cards and cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-doce-abrigo-fafe",
+    "address": "Rua Major Miguel Ferreira 50 R/C, 4820-276 Fafe",
+    "phone": "+351 253 492 653",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "All About Portugal lists Multibanco and Visa accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://portoenorte.pt",
+        "source": "portoenorte",
+        "says": "Rua Major Miguel Ferreira 50 R/C, 4820-276 Fafe; phone +351 253 492 653."
+      },
+      {
+        "url": "https://allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Open lunch & dinner, closed Monday; accepts Multibanco and Visa."
+      }
+    ],
+    "closedSigns": ""
+  }
+]

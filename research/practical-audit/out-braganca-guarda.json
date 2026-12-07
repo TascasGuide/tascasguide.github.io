@@ -1,0 +1,745 @@
+[
+  {
+    "id": "o-copinhos-braganca",
+    "address": "Rua Conde de Ariães 9, 5300-114 Bragança",
+    "phone": "+351 934 206 251",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists cards and cash accepted; Wanderlog notes card payments may have a minimum spend (e.g. €10) or cash preference.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://mesapp.pt",
+        "source": "mesapp",
+        "says": "Address Rua Conde de Ariães 9, 5300-114 Bragança, phone +351 934 206 251."
+      },
+      {
+        "url": "https://cm-braganca.pt",
+        "source": "cm-braganca",
+        "says": "Hours Mon-Sat 10:00-00:00."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Lists card payments and cash accepted; Wanderlog notes minimum spend restrictions."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-esplanada-braganca",
+    "address": "Avenida das Cantarias 80/82, 5300-107 Bragança",
+    "phone": "+351 966 005 221",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists Credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://tastyrank.com",
+        "source": "tastyrank",
+        "says": "Address Av. das Cantarias 80/82, 5300-107 Bragança, phone 966 005 221."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Hours Mon-Sat 12:00-14:30 and 19:00-22:00, closed Sunday; Credit cards accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-noz-braganca",
+    "address": "Rua D. Sancho I, Bloco 2, R/C, 5300-125 Bragança",
+    "phone": "+351 273 094 254",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Google-sourced directory (restaurants-us.com) lists credit cards, debit cards, and NFC mobile payments; gastro.pt also lists cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-braganca.pt",
+        "source": "cm-braganca",
+        "says": "Address Rua D. Sancho I, Bloco 2, R/C, 5300-125 Bragança, phone 273 094 254, hours 09:00-00:30, closed Sunday."
+      },
+      {
+        "url": "https://restaurants-us.com",
+        "source": "restaurants-us",
+        "says": "Lists Credit cards, Debit cards, and NFC mobile payments."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-da-zabel-mirandela",
+    "address": "Praça do Mercado, Loja 33, R/C, 5370-287 Mirandela",
+    "phone": "+351 278 248 127",
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No payment method details published online (jf-mirandela.pt recommends calling to confirm).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://jf-mirandela.pt",
+        "source": "jf-mirandela",
+        "says": "Address Praça do Mercado, Loja 33, R/C, 5370-287 Mirandela, phone 278 248 127; serves Arroz de Cabidela on Tuesdays; hours and payment not listed."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-jordao-miranda-do-douro",
+    "address": "Rua 25 de Abril 18, 5210-178 Miranda do Douro",
+    "phone": "+351 273 431 359",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only payment attribute found in Google, Restaurant Guru, or TripAdvisor results.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-mdouro.pt",
+        "source": "cm-mdouro",
+        "says": "Address Rua 25 de Abril 18, 5210-178 Miranda do Douro, phone +351 273 431 359."
+      },
+      {
+        "url": "https://lanubre.com",
+        "source": "lanubre",
+        "says": "Hours Tue-Sun 10:00-15:00 and 19:00-21:30 (22:00 weekends), closed Monday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-lameirinho-torre-de-moncorvo",
+    "address": "Rua do Lameirão, Cabanas de Baixo, Cabeça Boa, 5160 Torre de Moncorvo",
+    "phone": "+351 279 979 411",
+    "lunchOnly": false,
+    "closedDays": null,
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "All About Portugal states it operates on a cash-only basis (dinheiro) and typically does not accept credit/debit cards (Multibanco); no newer card acceptance evidence found on Wanderlog or Restaurant Guru.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://moncorvovilamedieval.com",
+        "source": "moncorvovilamedieval",
+        "says": "Address Rua do Lameirão, Cabanas de Baixo, Cabeça Boa, 5160 Torre de Moncorvo, phone +351 279 979 411, hours 08:00-23:00 (winter dinners by reservation)."
+      },
+      {
+        "url": "https://allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Notes it operates on a cash-only (dinheiro) basis and typically does not accept credit or debit cards (Multibanco)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-castelo-trancoso",
+    "address": "Rua do Castelo, 6420-040 Trancoso",
+    "phone": null,
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists cash and cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Address Rua do Castelo, 6420-040 Trancoso; lists cash and cards accepted."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Active operational listing, though reviews note irregular/seasonal hours."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-o-caneco-torre-de-moncorvo",
+    "address": "Rua Constantino Rei dos Floristas 15, 5160-261 Torre de Moncorvo",
+    "phone": "+351 910 026 909",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Moncorvosoto.pt lists Visa, Mastercard, and Multibanco.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://adegaocaneco.pt",
+        "source": "adegaocaneco",
+        "says": "Address Rua Constantino Rei dos Floristas 15, 5160-261 Torre de Moncorvo, phone +351 910 026 909, hours Mon & Wed-Sun 10:00-22:00, closed Tuesday."
+      },
+      {
+        "url": "https://moncorvosoto.pt",
+        "source": "moncorvosoto",
+        "says": "Lists Visa, Mastercard, and Multibanco payment options."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-mogadouro",
+    "address": "Avenida do Sabor 71, 5200-222 Mogadouro",
+    "phone": "+351 966 832 974",
+    "lunchOnly": false,
+    "closedDays": "Quarta",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Google review surfaced on Wanderlog explicitly reports 'Não têm multibanco!!', contradicting an older mogadouro.pt directory entry.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://menudelrei.pt",
+        "source": "menudelrei",
+        "says": "Address Avenida do Sabor 71, 5200-222 Mogadouro; dourovinhateiro.com lists +351 966 832 974."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Hours Mon-Tue, Thu-Sat 12:00-14:30 & 19:30-21:30, Sun 12:00-14:30, closed Wednesday."
+      },
+      {
+        "url": "https://wanderlog.com",
+        "source": "wanderlog",
+        "says": "Google reviewer explicitly notes 'Não têm multibanco!!'."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "mercearia-tome-miranda-do-douro",
+    "address": "Rua Mouzinho de Albuquerque 4, 5210-225 Miranda do Douro",
+    "phone": "+351 273 431 061",
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru / TripAdvisor / Cinco Estrelas listings indicate credit cards and debit/Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://merceariatome.com",
+        "source": "merceariatome",
+        "says": "Address Rua Mouzinho de Albuquerque 4, 5210-225 Miranda do Douro, phone +351 273 431 061; hours vary seasonally."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Lists credit and debit cards (Multibanco) accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-montanhes-macedo-de-cavaleiros",
+    "address": "Rua Camilo Castelo Branco 19, 5340-264 Macedo de Cavaleiros",
+    "phone": "+351 278 422 481",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Mygon and All About Portugal both confirm Multibanco, debit cards, Visa, and Mastercard accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Address Rua Camilo Castelo Branco 19, 5340-264 Macedo de Cavaleiros, phone +351 278 422 481, Tue-Sat 12:00-14:30 & 19:00-21:30, Sun 12:00-14:30, closed Monday."
+      },
+      {
+        "url": "https://mygon.com",
+        "source": "mygon",
+        "says": "Accepts Multibanco, debit cards, Visa, and Mastercard."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "sol-da-noite-vila-flor",
+    "address": "Rua Rainha Santa 61, 5360 Vila Flor",
+    "phone": "+351 278 512 503",
+    "lunchOnly": false,
+    "closedDays": "Sábado",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit payment method data indexed on Restaurant Guru, TripAdvisor, or local directories.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Hours Mon-Fri & Sun 09:30-21:30, closed Saturday."
+      },
+      {
+        "url": "https://mesapp.pt",
+        "source": "mesapp",
+        "says": "Address Rua Rainha Santa 61, 5360 Vila Flor, phone +351 278 512 503."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taska-vila-velha-mirandela",
+    "address": "Rua de Santo António 10, 5370-347 Mirandela",
+    "phone": "+351 938 264 823",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards and electronic/Multibanco payment accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://taskavilavelha.com",
+        "source": "taskavilavelha",
+        "says": "Address Rua de Santo António 10, 5370-347 Mirandela; weekday lunches and Fri-Sat dinner; visitmirandela.com lists +351 938 264 823 and closed Sunday."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Lists credit cards accepted and budget-friendly pricing (no exact € meal range published)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "two-gastro-bar-gouveia",
+    "address": "Rua Luís de Camões, Gouveia",
+    "phone": "+351 969 988 641",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards / Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-gouveia.pt",
+        "source": "cm-gouveia",
+        "says": "Address Rua Luís de Camões, Gouveia, phone +351 969 988 641."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Hours Mon-Sat 11:00-23:00/23:30, closed Sunday; accepts credit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "lambisco-alfandega-da-fe",
+    "address": "Travessa da Praça 23, 5350-017 Alfândega da Fé",
+    "phone": "+351 916 112 841",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt / Restaurant Guru listings state cash and cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-alfandegadafe.pt",
+        "source": "cm-alfandegadafe",
+        "says": "Address Travessa da Praça 23, 5350-017 Alfândega da Fé."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Phone +351 916 112 841, hours Mon-Fri 09:00-02:00, Sat 17:30-02:00, closed Sunday."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts both cash and cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cinta-douro-freixo-de-espada-a-cinta",
+    "address": "Avenida Guerra Junqueiro (EN 221) s/n, 5180-104 Freixo de Espada à Cinta",
+    "phone": "+351 279 652 550",
+    "lunchOnly": false,
+    "closedDays": null,
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "All About Portugal lists Multibanco and credit cards (Visa, Mastercard) accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://freixoespadacinta.pt",
+        "source": "freixoespadacinta",
+        "says": "Address Avenida Guerra Junqueiro (EN 221) s/n, 5180-104 Freixo de Espada à Cinta; lunch 12:00-15:00, dinner 19:30-22:00."
+      },
+      {
+        "url": "https://cintadouro.com",
+        "source": "cintadouro",
+        "says": "Phone +351 279 652 550."
+      },
+      {
+        "url": "https://allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Lists Multibanco and credit cards (Visa, Mastercard)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-toto-vinhais",
+    "address": "Rua José Morais Charmendo 29, 5320-305 Vinhais",
+    "phone": "+351 968 138 802",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Neither Restaurant Guru nor Dig-in specifies card vs. cash-only payment.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Address Rua José Morais Charmendo 29, 5320-305 Vinhais, phone +351 968 138 802, open daily 07:30-20:55."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-das-caldas-manteigas",
+    "address": "Caldas de Manteigas (N338), 6260-012 Manteigas",
+    "phone": "+351 275 981 352",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru lists credit cards accepted; Dig-in and All About Portugal also note cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Address Caldas de Manteigas (N338), 6260-012 Manteigas, open Tue-Sun 10:00-21:00+, closed Monday; credit cards accepted."
+      },
+      {
+        "url": "https://beira.pt",
+        "source": "beira",
+        "says": "Phone +351 275 981 352 / +351 966 189 772."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-ze-nabeiro-sabugal",
+    "address": "Rua das Hortas 9, 6320-654 Soito, Sabugal",
+    "phone": "+351 271 605 116",
+    "lunchOnly": null,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Beira.pt explicitly states it accepts cash (numerário) and cards (Multibanco).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://soito.pt",
+        "source": "soito",
+        "says": "Address Rua das Hortas 9, 6320-654 Soito, Sabugal."
+      },
+      {
+        "url": "https://beira.pt",
+        "source": "beira",
+        "says": "Phone +351 271 605 116, closed Sundays and religious holidays, accepts cash and Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cafe-2000-sabugal",
+    "address": "Rua do Emigrante 28, 6320-352 Sabugal",
+    "phone": "+351 935 872 652",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt explicitly lists cash and cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://mesapp.pt",
+        "source": "mesapp",
+        "says": "Address Rua do Emigrante 28, Sabugal, phone +351 935 872 652."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Hours Tue-Sat 10:30-15:00 and 17:30-22:00, closed Sunday and Monday."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Lists cash and cards accepted (dinheiro e cartões aceites)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "domingos-ambrosio-sabugal",
+    "address": "Rua Doutor João Lopes 26, 6320-420 Sabugal",
+    "phone": "+351 963 334 773",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt explicitly lists cash, credit cards, and debit cards (Multibanco).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Address Rua Dr. João Lopes 26, 6320-420 Sabugal; accepts cash, credit and debit cards (Multibanco)."
+      },
+      {
+        "url": "https://cm-sabugal.pt",
+        "source": "cm-sabugal",
+        "says": "Phone +351 963 334 773, closed Monday; mapcarta lists Thu-Sat dinner until 23:00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "grelhados-da-serra-seia",
+    "address": "Rua do Barreiro 1, Sabugueiro, 6270-151 Seia",
+    "phone": "+351 238 312 137",
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Trip.com lists Cards accepted / Mobile payment.",
+    "priceRange": [
+      20,
+      25
+    ],
+    "evidence": [
+      {
+        "url": "https://trip.com",
+        "source": "trip",
+        "says": "Address Rua do Barreiro 1, 6270-151 Sabugueiro, Seia, phone +351 238 312 137; cards and mobile payment accepted."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Average price around €20-€25 per person."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-borges-seia",
+    "address": "Travessa do Funchal 7, 6270-517 Seia",
+    "phone": "+351 238 313 010",
+    "lunchOnly": false,
+    "closedDays": "Quarta (e quinta ao jantar)",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "VisitPortugal explicitly lists credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://visitseia.pt",
+        "source": "visitseia",
+        "says": "Address Travessa do Funchal 7, 6270-517 Seia, hours 12:00-15:00 & 19:00-22:00/23:00, closed Wed and Thu dinner."
+      },
+      {
+        "url": "https://visitportugal.com",
+        "source": "visitportugal",
+        "says": "Phone +351 238 313 010; accepts credit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-adega-mirandela",
+    "address": "Avenida 25 de Abril 866, 5370-202 Mirandela",
+    "phone": "+351 278 263 330",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "All About Portugal lists Multibanco, Visa, and Mastercard; Wanderlog notes occasional cash/MB WAY preference when terminal has issues.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://jf-mirandela.pt",
+        "source": "jf-mirandela",
+        "says": "Address Avenida 25 de Abril 866, 5370-202 Mirandela, phone +351 278 263 330, closed Monday."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Hours Tue-Sat 12:00-15:00 & 19:00-23:00, Sun 12:00-15:00."
+      },
+      {
+        "url": "https://allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Accepts Multibanco, Visa, and Mastercard."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-abel-braganca",
+    "address": "Rua do Sabor 3A, 5300-553 Gimonde, Bragança",
+    "phone": "+351 273 382 555",
+    "lunchOnly": false,
+    "closedDays": "Quarta (e domingo ao jantar)",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Booking.com lists Visa, Mastercard, and Maestro accepted alongside cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-braganca.pt",
+        "source": "cm-braganca",
+        "says": "Address Rua do Sabor 3A, 5300-553 Gimonde, Bragança."
+      },
+      {
+        "url": "https://oabelrestaurante.pt",
+        "source": "oabelrestaurante",
+        "says": "Phone +351 273 382 555, lunch 12:00-14:30, dinner 19:15-22:00, closed Wednesday and Sunday dinner."
+      },
+      {
+        "url": "https://booking.com",
+        "source": "booking",
+        "says": "Accepts Visa, Mastercard, Maestro, and cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "vasco-da-gama-vinhais",
+    "address": "Rua da Calçada 24, 5320-322 Vinhais",
+    "phone": "+351 937 314 251",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt explicitly states it accepts both cash and cards (Multibanco).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-vinhais.pt",
+        "source": "cm-vinhais",
+        "says": "Address Rua da Calçada 24, 5320-322 Vinhais, phone +351 937 314 251, Tue-Sun 12:00-16:00 & 18:30-21:00, closed Monday."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts both cash and cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-lombada-braganca",
+    "address": "Bairro de S. Sebastião 7, Babe, 5300-421 Bragança",
+    "phone": "+351 273 926 425",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantelombada.com",
+        "source": "restaurantelombada",
+        "says": "Address Bairro de S. Sebastião 7, 5300-421 Babe, Bragança, phone +351 273 926 425, Tue-Sat 12:00-15:00 & 19:00-20:00, Sun 09:00-15:45, closed Monday."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Lists credit cards accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "truticultura-do-aguincho-seia",
+    "address": "Aldeia do Aguincho, Alvoco da Serra, 6270 Seia",
+    "phone": "+351 968 248 257",
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit restaurant payment policy published online (sources only note remote mountain setting where bringing cash is advisable).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://visitseia.pt",
+        "source": "visitseia",
+        "says": "Address Aldeia do Aguincho, Alvoco da Serra, 6270 Seia."
+      },
+      {
+        "url": "https://booking.com",
+        "source": "booking",
+        "says": "Phone +351 968 248 257."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-os-carvalhos-gouveia",
+    "address": "Estrada Nacional 232, Zona Industrial de Gouveia, 6290 Nespereira, Gouveia",
+    "phone": "+351 967 301 121",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Official municipal listing (cm-gouveia.pt) explicitly states 'Cartões: não aceita' (cards not accepted).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-gouveia.pt",
+        "source": "cm-gouveia",
+        "says": "Address EN 232 / Zona Industrial de Gouveia, Nespereira, phone +351 967 301 121, Mon-Fri 09:00-22:00, Sat 09:00-16:00, closed Sunday; 'Cartões: não aceita'."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "caramelo-manteigas",
+    "address": "Rua da Enxertada, 6260-035 Manteigas",
+    "phone": "+351 275 981 071",
+    "lunchOnly": true,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "VisitManteigas.pt lists Multibanco as available.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-manteigas.pt",
+        "source": "cm-manteigas",
+        "says": "Address Rua da Enxertada, 6260-035 Manteigas, phone +351 275 981 071, Mon-Fri 10:00-14:30, Sat 10:00-14:00, closed Sunday."
+      },
+      {
+        "url": "https://visitmanteigas.pt",
+        "source": "visitmanteigas",
+        "says": "Lists Multibanco available."
+      }
+    ],
+    "closedSigns": ""
+  }
+]

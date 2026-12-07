@@ -1,0 +1,607 @@
+[
+  {
+    "id": "o-cortico-viseu",
+    "address": "Rua Augusto Hilário 45, 3500-089 Viseu",
+    "phone": "+351 232 416 127",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru and Posto de Turismo list Multibanco and Visa/credit cards; Wanderlog notes occasional terminal outage.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cortico-Viseu",
+        "source": "restaurantguru",
+        "says": "Lists Multibanco / Visa / credit cards accepted."
+      },
+      {
+        "url": "https://olaviseu.pt/onde-comer/?lang=en",
+        "source": "olaviseu",
+        "says": "Address Rua Augusto Hilário 45, 3500-089 Viseu; Tue-Sat 12:00-15:00 & 19:00-22:00, Sun 12:00-15:00, closed Mon."
+      },
+      {
+        "url": "https://visitviseu.pt",
+        "source": "visitviseu",
+        "says": "Phone +351 232 416 127 / 916 461 576."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-do-brasileiro-viseu",
+    "address": "Rua Camilo Castelo Branco, Lote 9, Quinta das Mesuras, 3510-427 Viseu",
+    "phone": "+351 232 423 013",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In explicitly lists debit/credit cards and cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/r/20034865/tasquinha-do-brasileiro-viseu-santa-maria-de-viseu",
+        "source": "dig-in",
+        "says": "Accepts debit/credit cards and cash."
+      },
+      {
+        "url": "https://olaviseu.pt/onde-comer/?lang=en",
+        "source": "olaviseu",
+        "says": "Phone +351 232 423 013; Mon, Wed-Thu 09:00-20:00, Tue 09:00-15:30, Fri 09:00-23:00, Sat 09:00-22:00, closed Sun."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-bastos-lamego",
+    "address": "Rua da Cruz 8, 5100-167 Lamego",
+    "phone": "+351 254 613 387",
+    "lunchOnly": false,
+    "closedDays": "Segunda e terça",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Confirmed cash-only across Restaurant Guru, Wanderlog, Wanderboat, and Os Melhores Restaurantes (no Multibanco terminal; occasional MB Way mentioned on Wanderlog).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Casa-Bastos-Lamego",
+        "source": "restaurantguru",
+        "says": "Phone +351 254 613 387; Wed-Sun 09:00-00:00, closed Mon-Tue; reviews note cash-only."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/2881893/casa-bastos",
+        "source": "wanderlog",
+        "says": "Reviews warn to bring cash (no Multibanco; occasional MB Way)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-dona-maria-viseu",
+    "address": "Avenida Alberto Sampaio 28, 3510-027 Viseu",
+    "phone": "+351 969 232 297",
+    "lunchOnly": false,
+    "closedDays": "Quarta",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Eatbu listing explicitly lists Debit Cards (Multibanco), MB Way, and Cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Phone +351 969 232 297; closed Wed; accepts Debit Cards (Multibanco), MB Way, and Cash."
+      },
+      {
+        "url": "https://olaviseu.pt",
+        "source": "olaviseu",
+        "says": "Mon, Thu-Sun 12:00-15:15 & 19:30-22:15; Tue 12:00-15:15; closed Wed."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-de-lafoes-vouzela",
+    "address": "Rua Teles Loureiro 18, 3670-261 Vouzela",
+    "phone": "+351 232 778 249",
+    "lunchOnly": false,
+    "closedDays": "Quarta",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists debit/credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts debit/credit cards."
+      },
+      {
+        "url": "https://cm-vouzela.pt",
+        "source": "cm-vouzela",
+        "says": "Hours 12:00-15:00 & 19:00-22:00, closed Wednesday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-tipica-da-pena-sao-pedro-do-sul",
+    "address": "Lugar da Aldeia da Pena 6, Covas do Rio, 3660-097 São Pedro do Sul",
+    "phone": "+351 232 731 808",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Both Restaurant Guru and Posto de Turismo explicitly state cash-only (no Multibanco, does not accept debit or credit cards).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Indicates cash-only operation."
+      },
+      {
+        "url": "https://postodeturismo.pt",
+        "source": "postodeturismo",
+        "says": "Explicitly states no Multibanco terminal, does not accept debit/credit cards, cash only."
+      },
+      {
+        "url": "https://montanhasmagicas.pt",
+        "source": "montanhasmagicas",
+        "says": "Address Lugar da Aldeia da Pena 6, Covas do Rio, 3660-097 São Pedro do Sul; phone +351 232 731 808 / +351 926 549 388."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-cantinho-da-manuela-armamar",
+    "address": "Avenida 8 de Setembro, 5110-121 Armamar",
+    "phone": "+351 254 858 303",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/O-Cantinho-Da-Manuela-Armamar",
+        "source": "restaurantguru",
+        "says": "Lists credit cards accepted."
+      },
+      {
+        "url": "https://cm-armamar.pt",
+        "source": "cm-armamar",
+        "says": "Address Avenida 8 de Setembro, 5110-121 Armamar; phone +351 254 858 303; Wed-Mon 12:00-22:00 (closed Tue)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cantiflas-sao-joao-da-pesqueira",
+    "address": "Rua Nova 13, Espinho, 5130-301 São João da Pesqueira",
+    "phone": "+351 254 484 474",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "All About Portugal lists Multibanco / Visa accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Lists Multibanco / Visa accepted."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Cantiflas-Sao-Joao-da-Pesqueira",
+        "source": "restaurantguru",
+        "says": "Tue-Sat 12:00-15:00 & 19:00-22:00 (Wed lunch only), Sun 12:00-14:30, closed Mon."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-da-estacao-fundao",
+    "address": "Largo da Estação 1, 6230-311 Fundão",
+    "phone": "+351 275 753 639",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit card or cash-only confirmation found in web sources.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://tascadaestacao.pt",
+        "source": "official",
+        "says": "Address Largo da Estação 1, 6230-311 Fundão; phone +351 275 753 639; Mon-Fri 07:00-19:00, Sat 07:00-13:00, closed Sun."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-quim-fundao",
+    "address": "Rua Loteamento da Boavista, Lote 11, Loja 5, 6230-219 Fundão",
+    "phone": "+351 275 032 527",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists cash and credit/debit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts cash and credit/debit cards; Rua Loteamento da Boavista 11, 6230-219 Fundão."
+      },
+      {
+        "url": "https://aldeiasdemontanha.pt",
+        "source": "aldeiasdemontanha",
+        "says": "Phone +351 275 032 527 / 926 382 976; closed Tue, open Wed-Mon up to 21:15-23:00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taska-chik-castro-daire",
+    "address": "Avenida 5 de Outubro 15, 3600-126 Castro Daire",
+    "phone": "+351 926 631 784",
+    "lunchOnly": false,
+    "closedDays": "Segunda e terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Menu-Pick lists credit cards, debit cards, and NFC mobile payments.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://menu-pick.com",
+        "source": "menu-pick",
+        "says": "Accepts credit cards, debit cards, and NFC mobile payments."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Taska-Chik-Restaurante-Castro-Daire",
+        "source": "restaurantguru",
+        "says": "Wed-Fri 12:00-14:00 & 19:30-23:00, Sat-Sun 12:00-14:00 & 19:30-22:00, closed Mon-Tue."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-dos-nunes-castro-daire",
+    "address": "Avenida da Misericórdia 20, 3600-136 Castro Daire",
+    "phone": "+351 932 593 030",
+    "lunchOnly": false,
+    "closedDays": "Sábado",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No reliable restaurant-level payment confirmation found across Google/Restaurant Guru/TripAdvisor/TheFork.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Tasca-Dos-Nunes-87-Castro-Daire",
+        "source": "restaurantguru",
+        "says": "Phone +351 932 593 030; Mon-Fri 11:30-15:00 & 18:00-21:30, Sun 11:00-16:00, closed Sat."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "douro-a-vista-resende",
+    "address": "Rua Santa Luzia 901, Lugar da Quintela, 4660-202 Resende",
+    "phone": "+351 254 877 900",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Nearby-Res lists NFC mobile payments and cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://nearby-res.com",
+        "source": "nearby-res",
+        "says": "Supports NFC mobile payments and card terminals."
+      },
+      {
+        "url": "https://cm-resende.pt",
+        "source": "cm-resende",
+        "says": "Address Lugar da Quintela / Rua Santa Luzia 901, 4660-202 Resende; Tue-Sun 09:00-22:00+, closed Mon."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taverna-a-tarraxa-tabuaco",
+    "address": "Rua dos Fornos dos Arcos 6, Sendim, 5120-358 Tabuaço",
+    "phone": "+351 254 536 164",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "All About Portugal lists Cash and Multibanco; GastroRanking advises carrying cash as backup due to rural location.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Lists Cash and Multibanco accepted."
+      },
+      {
+        "url": "https://cm-tabuaco.pt",
+        "source": "cm-tabuaco",
+        "says": "Rua dos Fornos dos Arcos 6, Sendim, 5120-358 Tabuaço; phone +351 254 536 164; Wed-Mon 12:00-22:30/23:00 (Sun 12:00-17:00), closed Tue."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-fornos-do-rei-penedono",
+    "address": "Rua de São Salvador 13, Praça 25 de Abril, 3630-246 Penedono",
+    "phone": "+351 960 071 487",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit payment attribute confirmed in Google, Restaurant Guru, GastroRanking, or municipal directory.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-penedono.pt",
+        "source": "cm-penedono",
+        "says": "Address Praça 25 de Abril / Rua de São Salvador 13, 3630-246 Penedono; phone +351 960 071 487; Tue-Sat 12:00-15:00 & 19:00-22:00, Sun 12:00-15:00, closed Mon."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cascata-de-pedra-mangualde",
+    "address": "Rua Fernão de Magalhães 14, 3530-260 Mangualde",
+    "phone": "+351 232 621 311",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Dig-In and Janelas do Bairro list Multibanco, debit cards, credit cards, and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts debit/credit cards and cash."
+      },
+      {
+        "url": "https://www.cascatadepedra.pt/Ementas/carta/",
+        "source": "official",
+        "says": "Rua Fernão de Magalhães 14, 3530-260 Mangualde; phone +351 232 621 311; Tue-Sat 12:00-15:00 & 19:00-22:00, Sun 12:00-15:00, closed Mon."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-a-laranjinha-covilha",
+    "address": "Rua 1.º de Dezembro 10, 6200-038 Covilhã",
+    "phone": "+351 275 083 586",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Trip.com and TheFork confirm credit/debit cards and mobile payments accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.thefork.pt/restaurante/taberna-a-laranjinha-r632463",
+        "source": "thefork",
+        "says": "Active TheFork listing with online reservations and card payments."
+      },
+      {
+        "url": "https://tabernalaranjinha.pt",
+        "source": "official",
+        "says": "Rua 1.º de Dezembro 10, 6200-038 Covilhã; phone +351 275 083 586 / +351 926 393 150."
+      },
+      {
+        "url": "https://lifecooler.com",
+        "source": "lifecooler",
+        "says": "Mon-Fri 12:30-15:00 & 19:30-23:00, Sat 19:30-23:00, closed Sun."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "quinta-das-vinhas-pombal",
+    "address": "Travessa da Quinta 41, Casal da Lagoa, Vila Cã, 3100-807 Pombal",
+    "phone": "+351 236 922 904",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru and All About Portugal list credit/debit cards and Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Quinta-das-Vinhas-Pombal",
+        "source": "restaurantguru",
+        "says": "Lists credit/debit cards accepted."
+      },
+      {
+        "url": "https://quintadasvinhaspombal.pt",
+        "source": "official",
+        "says": "Travessa da Quinta 41, Casal da Lagoa, 3100-807 Vila Cã, Pombal; phone +351 236 922 904; Tue-Sat 10:00-23:00, Sun 10:00-16:00, closed Mon."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-tipico-do-mezio-castro-daire",
+    "address": "EN 2, Mezio, 3600-404 Castro Daire",
+    "phone": "+351 254 689 265",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit payment method confirmed in official Associação Etnográfica do Montemuro or aggregator sources.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://montanhasmagicas.pt",
+        "source": "montanhasmagicas",
+        "says": "EN 2, Aldeia do Mezio, Castro Daire; open daily 12:00-15:00 & 19:00-22:00."
+      },
+      {
+        "url": "https://visitportugal.com",
+        "source": "visitportugal",
+        "says": "Phone +351 254 689 265."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "margarida-restaurante-vouzela",
+    "address": "Rua Mouzinho de Albuquerque 33, 3670-258 Vouzela",
+    "phone": "+351 232 778 116",
+    "lunchOnly": false,
+    "closedDays": "Segunda a quarta",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists cash and debit/credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts cash and debit/credit cards."
+      },
+      {
+        "url": "https://cm-vouzela.pt",
+        "source": "cm-vouzela",
+        "says": "Rua Mouzinho de Albuquerque 33, 3670-258 Vouzela; phone +351 232 778 116; Thu-Sat 12:00-14:00 & 19:30-21:30, Sun 12:00-14:30, closed Mon-Wed."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-cave-penamacor",
+    "address": "Largo Dona Bárbara Tavares da Silva 16, 6090-525 Penamacor",
+    "phone": "+351 277 394 312",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "All About Portugal lists cash (dinheiro), without explicit cash-only statement; no card confirmation found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-penamacor.pt",
+        "source": "cm-penamacor",
+        "says": "Phone +351 277 394 312."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Tue-Sat 08:00-21:30, Sun 08:00-14:30, closed Mon."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-tomaz-santa-comba-dao",
+    "address": "Avenida Vale de Maceira 8, 3440-403 Santa Comba Dão",
+    "phone": "+351 232 881 419",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit payment method information found in municipal or aggregator sources.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://cm-santacombadao.pt",
+        "source": "cm-santacombadao",
+        "says": "Av. Vale de Maceira 8, Santa Comba Dão; phone +351 232 881 419; Tue-Fri 08:00-23:00, Sat 09:00-23:00, closed Sun-Mon."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-gil-castanheira-de-pera",
+    "address": "Rua João Bebiano 44A, 3280-041 Castanheira de Pêra",
+    "phone": "+351 236 432 496",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Lists credit cards accepted."
+      },
+      {
+        "url": "https://restauranteogil.pt",
+        "source": "official",
+        "says": "Rua João Bebiano 44A, 3280-041 Castanheira de Pêra; phone +351 236 432 496; Mon-Sat 08:30-15:30 & 18:00-02:00, closed Sun."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-cascata-fundao",
+    "address": "Largo do Chafariz das 8 Bicas 28, 6230-327 Fundão",
+    "phone": "+351 966 532 523",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists credit and debit cards as well as cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts credit and debit cards and cash."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Mon-Sat 08:00-20:00, closed Sun."
+      },
+      {
+        "url": "https://mesapp.pt",
+        "source": "mesapp",
+        "says": "Phone +351 966 532 523."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-do-matias-tarouca",
+    "address": "Rua da Ponte, Gouviães, 3610-033 Tarouca",
+    "phone": "+351 254 678 241",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Conflicting evidence: All About Portugal lists Multibanco, while GastroRanking reviews warn that Multibanco/cards are not accepted or unavailable.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.allaboutportugal.pt",
+        "source": "allaboutportugal",
+        "says": "Phone +351 254 678 241 / +351 938 714 321; lists Multibanco."
+      },
+      {
+        "url": "https://gastroranking.pt",
+        "source": "gastroranking",
+        "says": "Reviews warn patrons that Multibanco/cards are not accepted or unavailable."
+      },
+      {
+        "url": "https://restaurantguru.com/Tasquinha-Do-Matias-Tarouca",
+        "source": "restaurantguru",
+        "says": "Tue-Sat 12:00-14:30 & 19:00-21:30, Sun 12:00-15:00, closed Mon."
+      }
+    ],
+    "closedSigns": ""
+  }
+]

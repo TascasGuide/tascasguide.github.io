@@ -1,0 +1,592 @@
+[
+  {
+    "id": "o-copinhos-braganca",
+    "name": "O Copinhos",
+    "city": "Bragança",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.80225,
+    "lon": -6.77754,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      16
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/O-Copinhos-Braganca",
+      "https://os-melhores-restaurantes.pt/restaurante-o-copinhos-10039.html"
+    ]
+  },
+  {
+    "id": "restaurante-esplanada-braganca",
+    "name": "Restaurante Esplanada",
+    "city": "Bragança",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.79002,
+    "lon": -6.77113,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      13,
+      20
+    ],
+    "sources": [
+      "https://os-melhores-restaurantes.pt/restaurante-esplanada-5654.html",
+      "https://nz.trip.com/restaurant/portugal/braganca/detail/restaurante-esplanada-34974884"
+    ]
+  },
+  {
+    "id": "tasca-noz-braganca",
+    "name": "Tasca Noz",
+    "city": "Bragança",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.80519,
+    "lon": -6.76955,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      14
+    ],
+    "sources": [
+      "https://restaurantguru.com/A-Noz-Bar-Braganca",
+      "https://cardapio.menu/restaurants/braganca-1/tasca-noz"
+    ]
+  },
+  {
+    "id": "tasca-da-zabel-mirandela",
+    "name": "Tasca da Zabel",
+    "city": "Mirandela",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.48962,
+    "lon": -7.17748,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": null,
+    "sources": []
+  },
+  {
+    "id": "restaurante-jordao-miranda-do-douro",
+    "name": "Restaurante Jordão",
+    "city": "Miranda do Douro",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.49739,
+    "lon": -6.27382,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      25
+    ],
+    "sources": [
+      "https://os-melhores-restaurantes.pt/jordao-9687.html",
+      "https://cardapio.menu/restaurants/miranda-do-douro/jordao-3"
+    ]
+  },
+  {
+    "id": "o-lameirinho-torre-de-moncorvo",
+    "name": "O Lameirinho",
+    "city": "Torre de Moncorvo",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.1871,
+    "lon": -7.12263,
+    "currentAddress": null,
+    "currentCashOnly": true,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/3671524/café-lameirinho",
+      "https://cardapio.menu/restaurants/torre-de-moncorvo/cafe-lameirinho",
+      "https://restaurantguru.com/Cafe-Lameirinho-Portugal"
+    ]
+  },
+  {
+    "id": "tasca-do-castelo-trancoso",
+    "name": "Tasca do Castelo",
+    "city": "Trancoso",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.77901,
+    "lon": -7.3479,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Tasca-do-Castelo-Trancoso",
+      "https://os-melhores-restaurantes.pt/tasca-do-castelo-429.html"
+    ]
+  },
+  {
+    "id": "adega-o-caneco-torre-de-moncorvo",
+    "name": "Adega o Caneco",
+    "city": "Torre de Moncorvo",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.1744,
+    "lon": -7.0512,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      18
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Taberna-O-Caneco-Torre-de-Moncorvo",
+      "https://www.tripadvisor.com/Restaurant_Review-g3175266-d26127068-Reviews-Adega_o_caneco-Torre_de_Moncorvo_Braganca_District_Northern_Portugal.html"
+    ]
+  },
+  {
+    "id": "tasquinha-mogadouro",
+    "name": "Tasquinha",
+    "city": "Mogadouro",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.34448,
+    "lon": -6.70755,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      22
+    ],
+    "sources": [
+      "https://os-melhores-restaurantes.pt/a-tasquinha-15701.html",
+      "https://restaurantguru.com/A-Tasquinha-Mogadouro"
+    ]
+  },
+  {
+    "id": "mercearia-tome-miranda-do-douro",
+    "name": "Mercearia Tomé",
+    "city": "Miranda do Douro",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.49442,
+    "lon": -6.2742,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      24
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/miranda-do-douro-municipality/mercearia-tome",
+      "https://os-melhores-restaurantes.pt/mercearia-tome-21796.html",
+      "https://pt.restaurantguru.com/Restaurante-Ze-Carlos-Miranda-do-Douro-Municipality"
+    ]
+  },
+  {
+    "id": "o-montanhes-macedo-de-cavaleiros",
+    "name": "O Montanhês",
+    "city": "Macedo de Cavaleiros",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.53196,
+    "lon": -6.95417,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      28
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/macedo-de-cavaleiros/montanhes",
+      "https://pt.restaurantguru.com/O-Montanhes-Macedo-de-Cavaleiros/menu",
+      "https://os-melhores-restaurantes.pt/o-montanhes-2383.html"
+    ]
+  },
+  {
+    "id": "sol-da-noite-vila-flor",
+    "name": "Sol da Noite",
+    "city": "Vila Flor",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.31009,
+    "lon": -7.16496,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://os-melhores-restaurantes.pt/sol-da-noite-17574.html",
+      "https://cardapio.menu/restaurants/vila-flor/sol-da-noite"
+    ]
+  },
+  {
+    "id": "taska-vila-velha-mirandela",
+    "name": "Taska Vila Velha",
+    "city": "Mirandela",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.48562,
+    "lon": -7.18274,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": null,
+    "sources": [
+      "https://cardapio.menu/restaurants/mirandela/taska-vila-velha",
+      "https://www.tripadvisor.com/Restaurants-g2360351-Mirandela_Braganca_District_Northern_Portugal.html"
+    ]
+  },
+  {
+    "id": "two-gastro-bar-gouveia",
+    "name": "Two Gastro bar",
+    "city": "Gouveia",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.48904,
+    "lon": -7.59451,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g652091-d26102663-Reviews-TWOgastro_BAR-Gouveia_Guarda_District_Central_Portugal.html"
+    ]
+  },
+  {
+    "id": "lambisco-alfandega-da-fe",
+    "name": "Lambisco",
+    "city": "Alfândega da Fé",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.34157,
+    "lon": -6.96318,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      5,
+      10
+    ],
+    "sources": [
+      "https://restaurantguru.com/Lambisco-Alfandega-da-Fe",
+      "https://cardapio.menu/restaurants/alfandega-da-fe/lambisco-a-nossa-casa",
+      "https://os-melhores-restaurantes.pt/lambisco-11020.html"
+    ]
+  },
+  {
+    "id": "cinta-douro-freixo-de-espada-a-cinta",
+    "name": "Cinta D’Ouro",
+    "city": "Freixo de Espada à Cinta",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.08768,
+    "lon": -6.80781,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      22
+    ],
+    "sources": [
+      "https://lifecooler.com/artigo/comer/restaurante-cinta-d-ouro/457250",
+      "https://bellaciao.pt/restaurante/cintadouro-actividades-turisticas-lda/",
+      "https://cardapio.menu/restaurants/freixo-de-espada-a-cinta/cinta-d-ouro-2"
+    ]
+  },
+  {
+    "id": "taberna-toto-vinhais",
+    "name": "Taberna Totó",
+    "city": "Vinhais",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.83057,
+    "lon": -7.01105,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://restaurantguru.com/Taberna-Toto-Vinhais",
+      "https://cardapio.menu/restaurants/vinhais/taberna-toto"
+    ]
+  },
+  {
+    "id": "taberna-das-caldas-manteigas",
+    "name": "Taberna das Caldas",
+    "city": "Manteigas (Caldas de Manteigas)",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.38432,
+    "lon": -7.54554,
+    "currentAddress": "Caldas de Manteigas, Manteigas",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/taberna-das-caldas_35407/"
+    ]
+  },
+  {
+    "id": "restaurante-ze-nabeiro-sabugal",
+    "name": "Restaurante Zé Nabeiro",
+    "city": "Sabugal (Soito)",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.35695,
+    "lon": -6.96412,
+    "currentAddress": "Rua das Hortas 9, 6320-654 Soito, Sabugal",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-ze-nabeiro_58370/",
+      "https://gastroranking.pt/restaurantes/guarda/sabugal/"
+    ]
+  },
+  {
+    "id": "cafe-2000-sabugal",
+    "name": "Café 2000",
+    "city": "Sabugal",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.35322,
+    "lon": -7.08059,
+    "currentAddress": "Rua do Emigrante 28, 6320-352 Sabugal",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      5,
+      10
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/cafe-2000_64330/"
+    ]
+  },
+  {
+    "id": "domingos-ambrosio-sabugal",
+    "name": "Domingos Ambrósio",
+    "city": "Sabugal",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.35039,
+    "lon": -7.07791,
+    "currentAddress": "Rua Doutor João Lopes 26, Sabugal",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      16,
+      23
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/domingos-ambrosio_79515/"
+    ]
+  },
+  {
+    "id": "grelhados-da-serra-seia",
+    "name": "Grelhados da Serra",
+    "city": "Seia (Sabugueiro)",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.40326,
+    "lon": -7.64207,
+    "currentAddress": "Sabugueiro, 6270-151 Seia",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": null,
+    "sources": [
+      "https://gastroranking.pt/r/grelhados-da-serra_38684/",
+      "https://wanderlog.com/place/details/3224011/grelhados-da-serra"
+    ]
+  },
+  {
+    "id": "o-borges-seia",
+    "name": "O Borges",
+    "city": "Seia",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.41909,
+    "lon": -7.70179,
+    "currentAddress": "Travessa do Funchal, 6270-496 Seia",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      20,
+      28
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/o-borges-2_38745/"
+    ]
+  },
+  {
+    "id": "a-adega-mirandela",
+    "name": "A Adega",
+    "city": "Mirandela",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.48294,
+    "lon": -7.17775,
+    "currentAddress": "Avenida 25 de Abril 866, 5370-202 Mirandela",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      22
+    ],
+    "sources": [
+      "https://www.allaboutportugal.pt/pt/mirandela/restaurantes/a-adega",
+      "https://wanderlog.com/place/details/1094980/a-adega",
+      "https://cardapio.menu/restaurants/mirandela/a-adega-3"
+    ]
+  },
+  {
+    "id": "o-abel-braganca",
+    "name": "O Abel",
+    "city": "Bragança (Gimonde)",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.80132,
+    "lon": -6.69756,
+    "currentAddress": "Gimonde, 5300 Bragança",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://www.e-konomista.pt/braganca-comer-posta-abel/",
+      "https://wanderlog.com/place/details/1094970/o-abel"
+    ]
+  },
+  {
+    "id": "vasco-da-gama-vinhais",
+    "name": "Vasco da Gama",
+    "city": "Vinhais",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.83529,
+    "lon": -7.00303,
+    "currentAddress": "Rua da Calçada 24, 5320-322 Vinhais",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      18
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/2822360/vasco-da-gama",
+      "https://cardapio.menu/restaurants/vinhais/vasco-da-gama-7"
+    ]
+  },
+  {
+    "id": "restaurante-lombada-braganca",
+    "name": "Restaurante Lombada",
+    "city": "Bragança (Babe)",
+    "region": "Bragança",
+    "country": "Portugal",
+    "lat": 41.81756,
+    "lon": -6.62943,
+    "currentAddress": "Lugar de Babe, 5300-421 Bragança",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://lifecooler.com/artigo/comer/restaurante-lombada/451325",
+      "https://wanderlog.com/place/details/2723455/restaurante-lombada"
+    ]
+  },
+  {
+    "id": "truticultura-do-aguincho-seia",
+    "name": "Truticultura do Aguincho",
+    "city": "Seia (Alvoco da Serra)",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.2841,
+    "lon": -7.72648,
+    "currentAddress": "Aguincho, Alvoco da Serra, 6270 Seia",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      15,
+      15
+    ],
+    "sources": [
+      "https://versa.iol.pt/restaurante/serra-da-estrela/nem-so-de-neve-vive-a-serra-da-estrela-neste-restaurante-escondido-come-se-o-peixe-mais-fresco-por-15-euros/20260720/6a5dd5d1d34ef04b4f3f7a83",
+      "https://www.nit.pt/comida/o-restaurante-portugues-onde-os-clientes-tem-de-pescar-a-truta-que-comem-ao-almoco",
+      "https://gastroranking.pt/r/truticultura-do-aguincho_67138/"
+    ]
+  },
+  {
+    "id": "restaurante-os-carvalhos-gouveia",
+    "name": "Restaurante Os Carvalhos",
+    "city": "Gouveia (Nespereira)",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.5102,
+    "lon": -7.62726,
+    "currentAddress": "EN 232, 6290 Gouveia",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      13
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/gouveia-1/os-carvalhos",
+      "https://gastroranking.pt/r/restaurante-os-carvalhos_71978/"
+    ]
+  },
+  {
+    "id": "caramelo-manteigas",
+    "name": "Caramelo",
+    "city": "Manteigas",
+    "region": "Guarda",
+    "country": "Portugal",
+    "lat": 40.39694,
+    "lon": -7.54013,
+    "currentAddress": "Rua da Enxertada, Manteigas",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/manteigas/caramelo-7",
+      "https://gastroranking.pt/r/caramelo_67763/"
+    ]
+  }
+]

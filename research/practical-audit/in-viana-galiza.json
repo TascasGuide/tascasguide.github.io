@@ -1,0 +1,568 @@
+[
+  {
+    "id": "casa-primavera-taberna-soares-viana-do-castelo",
+    "name": "Casa Primavera - Taberna Soares",
+    "city": "Viana do Castelo",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.69051,
+    "lon": -8.83343,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      16
+    ],
+    "sources": [
+      "https://www.tabernasoares.com/",
+      "https://lifecooler.com/artigo/comer/casa-primavera-taberna-soares/461367"
+    ]
+  },
+  {
+    "id": "tasca-do-necas-viana-do-castelo",
+    "name": "Tasca do Necas",
+    "city": "Viana do Castelo (Portuzelo)",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.70986,
+    "lon": -8.76725,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Tasca-do-Necas-Viana-do-Castelo",
+      "https://www.dig-in.pt/r/20003101/tasca-do-necas-santa-maria-de-portuzelo"
+    ]
+  },
+  {
+    "id": "o-tasco-regional-viana-do-castelo",
+    "name": "O Tasco Regional",
+    "city": "Viana do Castelo (Castelo do Neiva)",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.62638,
+    "lon": -8.79915,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      25
+    ],
+    "sources": [
+      "https://restaurantguru.com/O-tasco-regional-Castelo-do-Neiva"
+    ]
+  },
+  {
+    "id": "cafe-cacana-viana-do-castelo",
+    "name": "Café Caçana",
+    "city": "Viana do Castelo (Montaria)",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.79438,
+    "lon": -8.74083,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Cacana-Viana-do-Castelo",
+      "https://tascos.pt/tasco/cafe-cacana"
+    ]
+  },
+  {
+    "id": "tasca-d-alice-viana-do-castelo",
+    "name": "Tasca d'Alice",
+    "city": "Viana do Castelo",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.69066,
+    "lon": -8.83367,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Tasca-dAlice-Viana-do-Castelo",
+      "https://gastroranking.pt/r/cozinha-dalice_84992/"
+    ]
+  },
+  {
+    "id": "restaurante-tasc-adentro-viana-do-castelo",
+    "name": "Restaurante Tasc'Adentro",
+    "city": "Viana do Castelo",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.69284,
+    "lon": -8.82615,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      25
+    ],
+    "sources": [
+      "https://os-melhores-restaurantes.pt/viana-do-castelo/restaurantes/29432-restaurante-tasca-dentro.html",
+      "https://gastroranking.pt/r/restaurante-tascadentro_77885/"
+    ]
+  },
+  {
+    "id": "copita-moncao",
+    "name": "Copita",
+    "city": "Monção",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 42.07905,
+    "lon": -8.48007,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      13,
+      20
+    ],
+    "sources": [
+      "https://es.restaurantguru.com/Copita-Moncao",
+      "https://www.dig-in.pt/r/30011361/copita-moncao"
+    ]
+  },
+  {
+    "id": "o-pote-arcos-de-valdevez",
+    "name": "O Pote",
+    "city": "Arcos de Valdevez",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.8445,
+    "lon": -8.41868,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      25
+    ],
+    "sources": [
+      "https://pt.tastyrank.com/restaurantes/viana-do-castelo/arcos-de-valdevez/o-pote",
+      "https://pt.restaurantguru.com/O-Pote-Arcos-de-Valdevez"
+    ]
+  },
+  {
+    "id": "a-taberna-do-canico-valenca",
+    "name": "A Taberna do Caniço",
+    "city": "Valença",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 42.02417,
+    "lon": -8.64278,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      18
+    ],
+    "sources": [
+      "https://coisasboasemalta.com/gastronomia-em-alta/2024/04/07/taberna-do-canico/",
+      "https://pt.restaurantguru.com/Restaurante-O-Canico-Valenca-Viana-do-Castelo-District"
+    ]
+  },
+  {
+    "id": "curtisso-taberna-bar-vila-nova-de-cerveira",
+    "name": "Curt’isso Taberna Bar",
+    "city": "Vila Nova de Cerveira",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.93982,
+    "lon": -8.74519,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://www.ubereats.com/pt/store/curtisso-taberna-vila-nova-de-cerveira/p8RTd9a_UTq_g8Bq3iCCDg",
+      "https://www.dig-in.pt/r/30011202/curtisso-taberna-bar-vila-nova-de-cerveira"
+    ]
+  },
+  {
+    "id": "4-elementos-lume-galego-tui",
+    "name": "4 Elementos Lume Galego",
+    "city": "Tui",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.0466,
+    "lon": -8.6446,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      18,
+      28
+    ],
+    "sources": [
+      "https://www.vigopeques.com/restaurante-4-elementos-en-tui-uno-de-los-mejores-menus-del-dia-de-la-zona/",
+      "https://www.paxinasgalegas.es/4-elementos-716445em.html"
+    ]
+  },
+  {
+    "id": "parrillada-taperia-a-muralla-tui",
+    "name": "Parrillada-Tapería A Muralla",
+    "city": "Tui",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.04539,
+    "lon": -8.64513,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      18,
+      23
+    ],
+    "sources": [
+      "https://www.minube.com/rincon/a-muralla-a3308059",
+      "https://www.paxinasgalegas.es/la-muralla-263074em.html"
+    ]
+  },
+  {
+    "id": "casa-pote-tui",
+    "name": "Casa Pote",
+    "city": "Tui",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.05254,
+    "lon": -8.65118,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      22
+    ],
+    "sources": [
+      "https://restaurantguru.com/O-Pote-Tui/menu",
+      "https://casapote.com/"
+    ]
+  },
+  {
+    "id": "restaurante-o-carreteiro-o-porrino",
+    "name": "Restaurante O Carreteiro",
+    "city": "O Porriño",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.15295,
+    "lon": -8.62051,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      22
+    ],
+    "sources": [
+      "https://restauranteocarreteiro.com/carta/",
+      "https://restaurantguru.com/O-Porrino"
+    ]
+  },
+  {
+    "id": "restaurante-rio-tinto-a-granxa-o-porrino",
+    "name": "Restaurante Río Tinto A Granxa",
+    "city": "O Porriño",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.11563,
+    "lon": -8.61819,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      13,
+      18
+    ],
+    "sources": [
+      "https://restauranteriotinto.es/carta/",
+      "https://www.paxinasgalegas.es/rio-tinto-119199em.html"
+    ]
+  },
+  {
+    "id": "a-cantinera-salvaterra-de-mino",
+    "name": "A Cantinera",
+    "city": "Salvaterra de Miño",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.08132,
+    "lon": -8.49531,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://es.restaurantguru.com/A-Cantinera-Salvaterra-de-Mino",
+      "https://pos.do/en/mino/restaurant/a-cantinera"
+    ]
+  },
+  {
+    "id": "restaurante-casa-o-frenazo-as-neves",
+    "name": "Restaurante Casa O Frenazo",
+    "city": "As Neves",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.08828,
+    "lon": -8.41341,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      30
+    ],
+    "sources": [
+      "https://www.paginasamarillas.es/f/as-neves/restaurante-casa-o-frenazo_008055626_000000001.html",
+      "https://gastroranking.es/r/o-frenazo_79088/",
+      "https://rutaculinaria.com/restaurante-en-as-neves-restaurante-casa-o-frenazo-62362"
+    ]
+  },
+  {
+    "id": "asador-yambo-ponteareas",
+    "name": "Asador Yambo",
+    "city": "Ponteareas",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.17662,
+    "lon": -8.51165,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      32
+    ],
+    "sources": [
+      "https://www.paxinasgalegas.es/yambo-638637em.html",
+      "https://gastroranking.es/r/asador-yambo_290765/",
+      "https://es.restaurantguru.com/Yambo-Ponteareas"
+    ]
+  },
+  {
+    "id": "a-casa-da-triga-ponteareas",
+    "name": "A Casa da Triga",
+    "city": "Ponteareas",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.17636,
+    "lon": -8.50633,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://www.sluurpy.es/ponteareas/restaurant/1924933/a-casa-da-triga",
+      "https://www.acasadatriga.com/postres/"
+    ]
+  },
+  {
+    "id": "a-rodeira-mos",
+    "name": "A Rodeira",
+    "city": "Mos",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.18801,
+    "lon": -8.63855,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      20
+    ],
+    "sources": [
+      "https://es.restaurantguru.com/A-Rodeira-Pedraucha",
+      "https://www.paxinasgalegas.es/a-rodeira-644561em.html"
+    ]
+  },
+  {
+    "id": "casa-de-pasto-maria-de-perre-viana-do-castelo",
+    "name": "Casa de Pasto Maria de Perre",
+    "city": "Viana do Castelo",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.69176,
+    "lon": -8.82773,
+    "currentAddress": "Rua de Viana 118, 4900-326 Viana do Castelo",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      22,
+      32
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/249733/casa-de-pasto-maria-de-perre",
+      "https://bellaciao.pt/restaurante/casa-de-pasto-maria-de-perre/",
+      "https://lifecooler.com/artigo/comer/casa-de-pasto-maria-de-perre/356017"
+    ]
+  },
+  {
+    "id": "adega-sabino-melgaco",
+    "name": "Adega Sabino",
+    "city": "Melgaço",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 42.11317,
+    "lon": -8.2593,
+    "currentAddress": "Largo Hermenegildo Solheiro 46, 4960-551 Melgaço",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      25
+    ],
+    "sources": [
+      "https://discovermelgaco.pt/wp-content/uploads/2023/12/Brochura_LRMm_2026.pdf",
+      "https://extensionembed.wanderlog.com/place/details/2553035",
+      "https://lifecooler.com/artigo/atividades/adega-sabino/456909"
+    ]
+  },
+  {
+    "id": "encanada-ponte-de-lima",
+    "name": "Encanada",
+    "city": "Ponte de Lima",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.76675,
+    "lon": -8.5854,
+    "currentAddress": "Largo Doutor António Magalhães, Mercado Municipal Loja 8, 4990-110 Ponte de Lima",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://www.cm-pontedelima.pt/cmpontedelima/uploads/writer_file/document/7651/epocabaixa_2025_2026_restaurantes_aderentes.pdf",
+      "https://wanderlog.com/list/geoCategory/186032/best-cheap-eats-in-ponte-de-lima",
+      "https://lifecooler.com/artigo/comer/restaurante-encanada/331809/"
+    ]
+  },
+  {
+    "id": "bar-monte-aloia-tui",
+    "name": "Bar Monte Aloia",
+    "city": "Tui (Monte Aloia)",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.08427,
+    "lon": -8.67924,
+    "currentAddress": "Parque Natural Monte Aloia s/n, 36700 Tui",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      20
+    ],
+    "sources": [
+      "https://gastroranking.es/r/bar-monte-aloia_25198/",
+      "https://wanderlog.com/list/geoCategory/200696/where-to-eat-best-restaurants-in-tui"
+    ]
+  },
+  {
+    "id": "churrasqueira-do-mercado-caminha",
+    "name": "Churrasqueira Do Mercado",
+    "city": "Caminha (Vila Praia de Âncora)",
+    "region": "Viana do Castelo",
+    "country": "Portugal",
+    "lat": 41.81966,
+    "lon": -8.86881,
+    "currentAddress": "Rua 5 de Outubro 306, 4910-386 Vila Praia de Âncora",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      9,
+      14
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/churrasqueira-do-mercado_34926/",
+      "https://www.sluurpy.com/pt/vila-praia-de-ancora/restaurant/2208501/churrasqueira-do-mercado",
+      "https://pt.restaurantguru.com/Churrascaria-Do-Mercado-Vila-Praia-de-Ancora"
+    ]
+  },
+  {
+    "id": "cafe-bar-cubano-lobios",
+    "name": "Café Bar Cubano",
+    "city": "Lobios",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 41.89979,
+    "lon": -8.08347,
+    "currentAddress": "Estrada de Portugal 2, 32870 Lobios, Ourense",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      13,
+      16
+    ],
+    "sources": [
+      "https://gastroranking.es/r/cafe-bar-cubano_190129/",
+      "https://www.sluurpy.es/lobios/restaurant/1942797/caf%C3%A9-bar-cubano"
+    ]
+  },
+  {
+    "id": "os-foxos-salvaterra-de-mino",
+    "name": "Os Foxos",
+    "city": "Salvaterra de Miño",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 42.12148,
+    "lon": -8.49451,
+    "currentAddress": "Lugar Cantalarana s/n, Fornelos, 36450 Salvaterra de Miño, Pontevedra",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      14,
+      22
+    ],
+    "sources": [
+      "https://gastroranking.es/r/os-foxos-2_192993/",
+      "https://www.osfoxos.es/nuestra-carta.html",
+      "https://www.sluurpy.es/salvaterra-de-mi%C3%B1o/restaurant/1938527/os-foxos"
+    ]
+  },
+  {
+    "id": "casa-zapatillas-verin",
+    "name": "Casa Zapatillas",
+    "city": "Verín",
+    "region": "Galiza",
+    "country": "Espanha",
+    "lat": 41.93982,
+    "lon": -7.43883,
+    "currentAddress": "Avenida Luis Espada 34, 32600 Verín, Ourense",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      14,
+      18
+    ],
+    "sources": [
+      "https://gastroranking.es/r/restaurante-casa-zapatillas_24354/",
+      "https://www.restaurantecasazapatillas.com/"
+    ]
+  }
+]

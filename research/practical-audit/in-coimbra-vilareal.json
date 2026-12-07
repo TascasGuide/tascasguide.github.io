@@ -1,0 +1,672 @@
+[
+  {
+    "id": "a-gruta-coimbra",
+    "name": "A Gruta",
+    "city": "Coimbra",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.21711,
+    "lon": -8.40548,
+    "currentAddress": null,
+    "currentCashOnly": true,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      12
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/coimbra-1/a-gruta-7",
+      "https://restaurantguru.com/Restaurante-A-Gruta-Coimbra-2",
+      "https://www.restaurantji.com/pt/coimbra/restaurante-a-gruta-/comments/"
+    ]
+  },
+  {
+    "id": "a-gondola-coimbra",
+    "name": "A Gôndola",
+    "city": "Coimbra",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.19781,
+    "lon": -8.46281,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      6,
+      10
+    ],
+    "sources": [
+      "https://restaurantguru.com/Restaurante-Gondola-Coimbra"
+    ]
+  },
+  {
+    "id": "ze-manel-dos-ossos-coimbra",
+    "name": "Zé Manel dos Ossos",
+    "city": "Coimbra",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.20785,
+    "lon": -8.43015,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      22
+    ],
+    "sources": [
+      "https://www.nit.pt/comida/restaurantes/famosa-tasca-ze-manel-dos-ossos-muda-de-maos-mas-vai-ficar-tudo-na-mesma",
+      "https://cardapio.menu/restaurants/coimbra-1/ze-manel-dos-ossos",
+      "https://wanderlog.com/place/details/515137"
+    ]
+  },
+  {
+    "id": "cafe-cervejaria-borges-coimbra",
+    "name": "Café Cervejaria Borges",
+    "city": "Coimbra",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.20331,
+    "lon": -8.41917,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      5,
+      9
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Borges-Coimbra-2"
+    ]
+  },
+  {
+    "id": "tasquinha-do-queiros-coimbra",
+    "name": "Tasquinha do Queirós",
+    "city": "Coimbra",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.21102,
+    "lon": -8.38998,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://www.youtube.com/shorts/XYuGOY1UR4M",
+      "https://www.restaurantguru.com/",
+      "https://lifecooler.com/artigo/atividades/tasquinha-do-queiroz/356345"
+    ]
+  },
+  {
+    "id": "tasquinha-do-clides-penacova",
+    "name": "Tasquinha do Clides",
+    "city": "Penacova",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.27021,
+    "lon": -8.28107,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      6,
+      12
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/penacova/tasquinha-do-clides",
+      "https://restaurantguru.com/Cantinho-do-Clides-Penacova"
+    ]
+  },
+  {
+    "id": "chaxoila-casa-de-pasto-vila-real",
+    "name": "Chaxoila - Casa de Pasto",
+    "city": "Vila Real",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.31661,
+    "lon": -7.73236,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      18
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/vila-real-1/chaxoila",
+      "https://www.visitportugal.com/pt-pt/content/casa-de-pasto-chaxoila",
+      "https://lifecooler.com/artigo/comer/casa-de-pasto-chaxoila/356353"
+    ]
+  },
+  {
+    "id": "taberna-tipica-benito-chaves",
+    "name": "Taberna Típica Benito",
+    "city": "Chaves",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.73882,
+    "lon": -7.46783,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      22
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/1099957",
+      "https://restaurantguru.com/Taberna-Benito-Chaves",
+      "https://cardapio.menu/restaurants/chaves-1/taberna-tipica-benito"
+    ]
+  },
+  {
+    "id": "aprigio-chaves",
+    "name": "Aprígio",
+    "city": "Chaves",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.74214,
+    "lon": -7.47951,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      16
+    ],
+    "sources": [
+      "https://restaurantguru.com/Restaurante-Aprigio-Chaves",
+      "https://lifecooler.com/artigo/comer/restaurante-aprgio/356351",
+      "https://cardapio.menu/restaurants/chaves-1/aprigio"
+    ]
+  },
+  {
+    "id": "restaurante-convivio-vila-real",
+    "name": "Restaurante Convívio",
+    "city": "Vila Real",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.29769,
+    "lon": -7.72457,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      18
+    ],
+    "sources": [
+      "https://restaurantguru.com/Restaurante-Convivio-Vila-Real",
+      "https://lifecooler.com/artigo/comer/restaurante-convvio/410336",
+      "https://sg.trip.com/restaurant/vila-real-1951121/"
+    ]
+  },
+  {
+    "id": "adega-faustino-chaves",
+    "name": "Adega Faustino",
+    "city": "Chaves",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.74049,
+    "lon": -7.46878,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      13,
+      22
+    ],
+    "sources": [
+      "https://restaurantguru.com/Adega-Faustino-Chaves",
+      "https://lifecooler.com/artigo/comer/adega-faustino/335536",
+      "https://www.visitportugal.com/pt-pt/NR/exeres/A130D81F-8E20-4B22-B678-6DA2C6BEDDC4"
+    ]
+  },
+  {
+    "id": "a-tasquinha-da-paulita-coimbra",
+    "name": "A Tasquinha da Paulita",
+    "city": "Coimbra",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.21076,
+    "lon": -8.43033,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      9,
+      13
+    ],
+    "sources": [
+      "https://restaurantguru.com/A-Tasquinha-Coimbra-5"
+    ]
+  },
+  {
+    "id": "taberna-casa-costa-coimbra",
+    "name": "Taberna Casa Costa",
+    "city": "Coimbra",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.20616,
+    "lon": -8.41725,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://restaurantguru.com/Casa-Costa-Coimbra",
+      "https://cardapio.menu/restaurants/coimbra-1/restaurante-taberna-casa-costa",
+      "https://www.guiarepsol.com/es/fichas/solete/taberna-casa-costa-pt405342/"
+    ]
+  },
+  {
+    "id": "taberna-do-talasnal-lousa",
+    "name": "Taberna do Talasnal",
+    "city": "Lousã (Talasnal)",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.09162,
+    "lon": -8.22596,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      22
+    ],
+    "sources": [
+      "https://restaurantguru.com/Taberna-Talasnal-Lousa",
+      "https://www.tripadvisor.com/Restaurant_Review-g1769086-d25247864-Reviews-Talasnal-Lousa_Coimbra_District_Central_Portugal.html"
+    ]
+  },
+  {
+    "id": "tasca-maria-comida-caseira-figueira-da-foz",
+    "name": "Tasca Maria - Comida Caseira",
+    "city": "Figueira da Foz",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.14937,
+    "lon": -8.86318,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      22,
+      31
+    ],
+    "sources": [
+      "https://pt.tastyrank.com/restaurantes/coimbra/figueira-da-foz/tasca-maria",
+      "https://mapstr.com/place/GuAKJNfgemg/tasca-maria-comida-caseira-figueira-da-foz-restaurant-portugal-restaurante-poisson_fruits_de_mer-figueira_da_foz",
+      "https://cardapio.menu/restaurants/figueira-da-foz/tasca-maria"
+    ]
+  },
+  {
+    "id": "a-tasquinha-arganil",
+    "name": "A Tasquinha",
+    "city": "Arganil",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.21722,
+    "lon": -8.05378,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      20
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/arganil/tasqinha",
+      "https://restaurantguru.com/Tasquinha-Arganil"
+    ]
+  },
+  {
+    "id": "tasca-da-quinta-peso-da-regua",
+    "name": "Tasca da Quinta",
+    "city": "Peso da Régua",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.16162,
+    "lon": -7.79032,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      25
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/peso-da-regua/tasca-da-quinta-1/reviews",
+      "https://www.petitfute.com/v45465-peso-da-regua/c1165-restaurants/c1031-cuisines-du-monde/1562863-tasca-da-quinta.html",
+      "https://wanderlog.com/pt/list/geoCategory/200330/onde-comer-os-melhores-restaurantes-em-peso-da-r%C3%A9gua"
+    ]
+  },
+  {
+    "id": "taberna-do-ze-peso-da-regua",
+    "name": "Taberna do Zé",
+    "city": "Peso da Régua",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.16478,
+    "lon": -7.79315,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      18,
+      24
+    ],
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g1028273-d28009227-Reviews-Taberna_Do_Ze-Peso_Da_Regua_Vila_Real_District_Northern_Portugal.html",
+      "https://restaurantguru.com/Taberna-do-Ze-Peso-da-Regua"
+    ]
+  },
+  {
+    "id": "oporco-wine-tapas-pinhao",
+    "name": "O’Porco - Wine & Tapas",
+    "city": "Pinhão",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.19105,
+    "lon": -7.54768,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      25
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/alijo/o-por-co",
+      "https://restaurantguru.com/O-Por-Co-Pinhao"
+    ]
+  },
+  {
+    "id": "taberna-a-fonte-alijo",
+    "name": "Taberna A Fonte",
+    "city": "Alijó",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.34796,
+    "lon": -7.41077,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Taberna-a-Fonte-Portugal",
+      "https://www.tripadvisor.com/Restaurant_Review-g7385797-d7303580-Reviews-Restaurante_Taberna_a_Fonte-Santa_Eugenia_Alijo_Vila_Real_District_Northern_Port.html",
+      "https://lifecooler.com/artigo/comer/taberna-a-fonte/461323"
+    ]
+  },
+  {
+    "id": "tia-julia-vinhos-petiscos-vila-real",
+    "name": "Tia Júlia Vinhos & Petiscos",
+    "city": "Vila Real (Ponte Mouçós)",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.32023,
+    "lon": -7.71223,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      25
+    ],
+    "sources": [
+      "https://restaurantes-tia-julia-vinhos-petiscos.placejoys.com/",
+      "https://www.youtube.com/shorts/7dW51ctHw-o",
+      "https://dourovinhateiro.com/index.php/en/local/tia-julia-vinhos-petiscos"
+    ]
+  },
+  {
+    "id": "a-tasca-do-tome-pocarica",
+    "name": "A Tasca do Tomé",
+    "city": "Pocariça (Cantanhede)",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.3691,
+    "lon": -8.5882,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      13
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/cantanhede-1/a-tasca-do-tome",
+      "https://pt.restaurantguru.com/A-TASCA-do-TOME-Cantanhede"
+    ]
+  },
+  {
+    "id": "pedra-da-pena-cantanhede",
+    "name": "Pedra da Pena",
+    "city": "Cantanhede",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.31178,
+    "lon": -8.5521,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      5,
+      10
+    ],
+    "sources": [
+      "https://restaurantguru.com/Pedra-da-Pena-Portugal",
+      "https://www.tripadvisor.pt/Restaurant_Review-g1719246-d27420475-Reviews-Pedra_Da_Pena-Cantanhede_Coimbra_District_Central_Portugal.html"
+    ]
+  },
+  {
+    "id": "taberna-do-fumo-condeixa-a-nova",
+    "name": "Taberna do Fumo",
+    "city": "Condeixa-a-Nova",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.1117,
+    "lon": -8.49628,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": null,
+    "sources": [
+      "https://pt.restaurantguru.com/Taberna-do-Fumo-Condeixa-a-Nova/menu"
+    ]
+  },
+  {
+    "id": "taberna-ti-joao-boticas",
+    "name": "Taberna Ti João",
+    "city": "Boticas",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.68671,
+    "lon": -7.72646,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      25
+    ],
+    "sources": [
+      "https://tabernatijoao.pt/ementa.php",
+      "https://cardapio.menu/restaurants/boticas/taberna-ti-joao/reviews",
+      "https://restaurantguru.com/Taberna-Ti-Joao-Beca"
+    ]
+  },
+  {
+    "id": "jo-bifanas-penacova",
+    "name": "Jó Bifanas",
+    "city": "Penacova",
+    "region": "Coimbra",
+    "country": "Portugal",
+    "lat": 40.26979,
+    "lon": -8.28178,
+    "currentAddress": "Rua Conselheiro Barjona de Freitas, 3360 Penacova",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      4,
+      8
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/jo-bifanas_34120/"
+    ]
+  },
+  {
+    "id": "tasca-do-acougue-montalegre",
+    "name": "Tasca do Açougue",
+    "city": "Montalegre",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.8254,
+    "lon": -7.7915,
+    "currentAddress": "Terreiro do Açougue, 5470-250 Montalegre",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      18,
+      28
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/3044380",
+      "https://www.lonelyplanet.com/portugal/montalegre/restaurants"
+    ]
+  },
+  {
+    "id": "adega-regional-7-condes-mondim-de-basto",
+    "name": "Adega Regional 7 Condes",
+    "city": "Mondim de Basto",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.41171,
+    "lon": -7.95345,
+    "currentAddress": "Rua Velha - Travessa do Escourido 13, 4880-256 Mondim de Basto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      23
+    ],
+    "sources": [
+      "https://lifecooler.com/artigo/comer/adega-regional-sete-condes/355584",
+      "https://wanderlog.com/place/details/2564576/adega-regional-7-condes"
+    ]
+  },
+  {
+    "id": "adega-regional-escondidinho-mondim-de-basto",
+    "name": "Adega Regional Escondidinho",
+    "city": "Mondim de Basto",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.41195,
+    "lon": -7.95374,
+    "currentAddress": "Rua Velha, 4880-256 Mondim de Basto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      25
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/2822793/adega-regional-escondidinho",
+      "https://wanderlog.com/list/geoCategory/208030"
+    ]
+  },
+  {
+    "id": "curva-24-vila-real",
+    "name": "Curva 24",
+    "city": "Vila Real",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.29828,
+    "lon": -7.732,
+    "currentAddress": "Avenida da Europa, Edifício Tulipa II, Lote 31, 5000-557 Vila Real",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      18
+    ],
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-entre-petiscos-e-especialidades-ha-um-percurso-perfeito-a-fazer-no-curva-24-em-vila-real/18094050",
+      "https://wanderlog.com/place/details/2994249/curva-24",
+      "https://pt.restaurantguru.com/Curva-24-Vila-Real"
+    ]
+  },
+  {
+    "id": "adega-regional-passos-perdidos-vila-real",
+    "name": "Adega Regional Passos Perdidos",
+    "city": "Vila Real (Vilarinho de Samardã)",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.37882,
+    "lon": -7.70668,
+    "currentAddress": "Rua da Coutada, 5000-781 Vilarinho de Samardã, Vila Real",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      16,
+      22
+    ],
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-um-passo-de-vila-real-sabores-autenticos-e-receitas-fundadoras-sao-revelados-nos-passos-perdidos/18064244",
+      "https://wanderlog.com/place/details/2729218/adega-regional-passos-perdidos",
+      "https://pt.restaurantguru.com/Adega-Regional-Passos-Perdidos-Vila-Real-2"
+    ]
+  },
+  {
+    "id": "restaurante-gato-preto-peso-da-regua",
+    "name": "Restaurante Gato Preto",
+    "city": "Peso da Régua",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.16136,
+    "lon": -7.7907,
+    "currentAddress": "Avenida João Franco, 5050-282 Peso da Régua",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      18
+    ],
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-a-carne-e-pura-e-garantida-seducao-no-gato-preto-em-peso-da-regua/18109037",
+      "https://wanderlog.com/place/details/2727874/restaurante-gato-preto",
+      "https://pt.restaurantguru.com/Gato-Preto-Peso-da-Regua"
+    ]
+  },
+  {
+    "id": "tio-manel-peso-da-regua",
+    "name": "Tio Manel",
+    "city": "Peso da Régua",
+    "region": "Vila Real",
+    "country": "Portugal",
+    "lat": 41.16246,
+    "lon": -7.79091,
+    "currentAddress": "Rua da Ferreirinha 32, 5050-223 Peso da Régua",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/restaurante-tio-manel",
+      "https://wanderlog.com/place/details/2038612/tio-manel",
+      "https://pt.restaurantguru.com/Churrasqueira-Tio-Manel-Peso-da-Regua"
+    ]
+  }
+]

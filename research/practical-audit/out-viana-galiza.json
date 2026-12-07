@@ -1,0 +1,669 @@
+[
+  {
+    "id": "casa-primavera-taberna-soares-viana-do-castelo",
+    "address": "Rua Góis Pinto 57/59, 4900-368 Viana do Castelo",
+    "phone": "+351 258 821 807",
+    "lunchOnly": false,
+    "closedDays": "Terça (confirmar domingo)",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Câmara Municipal de Viana do Castelo lists Numerário (cash) and Dig-In states cards are not accepted, though Trip.com/Evendo conflict and list cards.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.guiarepsol.com",
+        "source": "guiarepsol",
+        "says": "Address Rua Góis Pinto 57/59, 4900-368 Viana do Castelo; phone +351 258 821 807."
+      },
+      {
+        "url": "https://www.cm-viana-castelo.pt",
+        "source": "cm-viana-castelo",
+        "says": "Hours 12:00-15:00, 16:30-22:00 (closed Tue or Sun); payment listed as Numerário (cash)."
+      },
+      {
+        "url": "https://www.dig-in.pt",
+        "source": "dig-in",
+        "says": "Explicitly notes credit/debit cards are not accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-necas-viana-do-castelo",
+    "address": "Rua de Santa Marta, Santa Marta de Portuzelo, 4925-104 Viana do Castelo",
+    "phone": "+351 258 831 643",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit web confirmation on card vs cash-only; only generic travel advice to carry cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.guiarepsol.com",
+        "source": "guiarepsol",
+        "says": "Address Rua de Santa Marta, Santa Marta de Portuzelo, 4925-104 Viana do Castelo; phone +351 258 831 643."
+      },
+      {
+        "url": "https://lifecooler.com",
+        "source": "lifecooler",
+        "says": "Hours Mon-Fri 09:30-14:00 & 16:00-20:30, Sat 08:30-13:00, closed Sunday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-tasco-regional-viana-do-castelo",
+    "address": "Avenida Central 2450, Castelo do Neiva, Viana do Castelo",
+    "phone": "+351 258 075 874",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog visitor reports explicitly note no cards, no Multibanco, no MB Way, cash only.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://offbeateats.org",
+        "source": "offbeateats",
+        "says": "Address Avenida Central 2450, Castelo do Neiva; phone +351 258 075 874; Tue-Sat 10:00-22:00, Sun 10:00-15:00, closed Mon."
+      },
+      {
+        "url": "https://wanderlog.com",
+        "source": "wanderlog",
+        "says": "Visitors explicitly note no cards, no Multibanco, no MB Way; cash only."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cafe-cacana-viana-do-castelo",
+    "address": "Estrada de Espantar 1036, Montaria, 4925-481 Viana do Castelo",
+    "phone": "+351 963 731 468",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards / Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Cacana-Viana-do-Castelo",
+        "source": "restaurantguru",
+        "says": "Phone +351 963 731 468; hours 10:00-00:00; accepts credit cards / Multibanco."
+      },
+      {
+        "url": "https://portugalplease.com",
+        "source": "portugalplease",
+        "says": "Address Estrada de Espantar 1036, Montaria, 4925-481 Viana do Castelo; closed Tuesday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-d-alice-viana-do-castelo",
+    "address": "Rua Góis Pinto 22, 4900-368 Viana do Castelo",
+    "phone": "+351 936 459 433",
+    "lunchOnly": false,
+    "closedDays": "Segunda (e domingo à tarde)",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Neither Câmara Municipal de Viana do Castelo, tascadalice.pt, nor Restaurant Guru explicitly specifies payment methods.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.cm-viana-castelo.pt",
+        "source": "cm-viana-castelo",
+        "says": "Address Rua Góis Pinto 22, 4900-368 Viana do Castelo; phone +351 936 459 433; Tue-Thu 09:00-20:00, Fri-Sat 09:30-22:00, Sun 09:30-13:00, closed Mon."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-tasc-adentro-viana-do-castelo",
+    "address": "Largo João Tomás da Costa 23/25, 4900-509 Viana do Castelo",
+    "phone": "+351 965 375 993",
+    "lunchOnly": false,
+    "closedDays": "Segunda e terça",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Official Eatbu listing explicitly lists cash, debit/credit cards (Visa, Mastercard, Maestro, NFC), and MB Way.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://eatbu.com",
+        "source": "eatbu",
+        "says": "Address Largo João Tomás da Costa 23/25, 4900-509 Viana do Castelo; phone +351 965 375 993; 12:00-15:00 & 19:00-22:00, closed Mon-Tue; accepts Cash, Visa, Mastercard, Maestro, NFC, MB Way."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "copita-moncao",
+    "address": "Alameda General Humberto Delgado 25, 4950-492 Monção",
+    "phone": "+351 935 858 584",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru explicitly notes Copita does not accept cards or have a Multibanco terminal; cash only.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://es.restaurantguru.com/Copita-Moncao",
+        "source": "restaurantguru",
+        "says": "Address Alameda General Humberto Delgado 25, 4950-492 Monção; phone +351 935 858 584; Tue-Sun 10:00-23:00, closed Mon; cash only (no cards/Multibanco)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-pote-arcos-de-valdevez",
+    "address": "Rua Amorim Soares 50/54, 4970-595 Arcos de Valdevez",
+    "phone": "+351 258 515 245",
+    "lunchOnly": false,
+    "closedDays": "Quinta (e último domingo do mês)",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "visitarcos.pt lists Multibanco & cash; visitportugal.com lists credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://visitarcos.pt",
+        "source": "visitarcos",
+        "says": "Address Rua Amorim Soares 50/54, 4970-595 Arcos de Valdevez; phone +351 258 515 245; 12:00-15:00 & 19:00-22:00, closed Thu & last Sun of month; accepts Multibanco and cash."
+      },
+      {
+        "url": "https://www.visitportugal.com",
+        "source": "visitportugal",
+        "says": "Lists credit cards accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-taberna-do-canico-valenca",
+    "address": "Avenida de São Teotónio, Edifício Lepanto, Loja 7 r/c, 4930-746 Valença",
+    "phone": "+351 964 499 173",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Both Restaurant Guru and coisasboasemalta.com report no cards / no Multibanco accepted (cash only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://pt.restaurantguru.com/Restaurante-O-Canico-Valenca-Viana-do-Castelo-District",
+        "source": "restaurantguru",
+        "says": "Mon-Sat 08:00-22:00, closed Sun; reviews state cards/Multibanco not accepted (cash only)."
+      },
+      {
+        "url": "https://coisasboasemalta.com/gastronomia-em-alta/2024/04/07/taberna-do-canico/",
+        "source": "coisasboasemalta",
+        "says": "Reports card/Multibanco restrictions; cash required."
+      },
+      {
+        "url": "https://mesapp.pt",
+        "source": "mesapp",
+        "says": "Address Avenida de São Teotónio, Edifício Lepanto, Loja 7 r/c, 4930-746 Valença; phone +351 964 499 173."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "curtisso-taberna-bar-vila-nova-de-cerveira",
+    "address": "Rua Costa Brava 7, 4920-268 Vila Nova de Cerveira",
+    "phone": "+351 251 094 566",
+    "lunchOnly": false,
+    "closedDays": "Segunda a quarta",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists cash and cards (Multibanco / credit cards) accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Address Rua Costa Brava 7, 4920-268 Vila Nova de Cerveira; phone +351 251 094 566; Thu-Fri 17:00-02:00, Sat 13:00-02:00, Sun 13:00-15:00 & 19:00-23:00, closed Mon-Wed."
+      },
+      {
+        "url": "https://www.dig-in.pt/r/30011202/curtisso-taberna-bar-vila-nova-de-cerveira",
+        "source": "dig-in",
+        "says": "Accepts cash, Multibanco, and credit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "4-elementos-lume-galego-tui",
+    "address": "Travesía Santo Domingo 16/20, 36700 Tui, Pontevedra",
+    "phone": "+34 604 486 658",
+    "lunchOnly": false,
+    "closedDays": "Terça e quarta",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "HappyCow listing states credit and debit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://covermanager.com",
+        "source": "covermanager",
+        "says": "Address Travesía Santo Domingo 16/20, 36700 Tui; phone +34 604 486 658."
+      },
+      {
+        "url": "https://happycow.net",
+        "source": "happycow",
+        "says": "Serves lunch until 16:30 and dinner 19:30-23:00, closed Tue-Wed; accepts credit and debit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "parrillada-taperia-a-muralla-tui",
+    "address": "Rúa Sanz 22, 36700 Tui, Pontevedra",
+    "phone": "+34 606 910 323",
+    "lunchOnly": false,
+    "closedDays": "Quarta",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Páxinas Galegas lists credit/debit cards and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://taperiaamuralla.es",
+        "source": "taperiaamuralla",
+        "says": "Address Rúa Sanz 22, 36700 Tui; phone +34 606 910 323; Thu-Tue 12:00-15:30 & 18:00-22:30, closed Wed."
+      },
+      {
+        "url": "https://www.paxinasgalegas.es/la-muralla-263074em.html",
+        "source": "paxinasgalegas",
+        "says": "Accepts credit/debit cards and cash; closed Wednesday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-pote-tui",
+    "address": "Carretera Continuación Colón 15, 36700 Tui, Pontevedra",
+    "phone": "+34 986 600 128",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Cylex.es lists Visa and MasterCard credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://casapote.com/",
+        "source": "casapote",
+        "says": "Address Carretera Continuación Colón 15, 36700 Tui; phone +34 986 600 128; Tue-Sun 13:00-15:30, Sat 21:00-23:30, closed Mon."
+      },
+      {
+        "url": "https://www.cylex.es",
+        "source": "cylex",
+        "says": "Accepts Visa and MasterCard."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-o-carreteiro-o-porrino",
+    "address": "Avenida Domingo Bueno 71 (Atios), 36400 O Porriño, Pontevedra",
+    "phone": "+34 886 094 343",
+    "lunchOnly": true,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restauranteocarreteiro.com/",
+        "source": "restauranteocarreteiro",
+        "says": "Address Avda. Domingo Bueno 71 (Atios), 36400 O Porriño; phone +34 886 094 343; Mon-Sat 13:00-17:00 (kitchen 13:15-15:45)."
+      },
+      {
+        "url": "https://www.paxinasgalegas.es",
+        "source": "paxinasgalegas",
+        "says": "Closed Sunday."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Accepts credit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-rio-tinto-a-granxa-o-porrino",
+    "address": "Polígono Industrial A Granxa, Rúa D Paralela, parcela 256, 36400 O Porriño, Pontevedra",
+    "phone": "+34 986 342 062",
+    "lunchOnly": true,
+    "closedDays": "Sábado e domingo",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit web source attribute found confirming card vs cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restauranteriotinto.es/",
+        "source": "restauranteriotinto",
+        "says": "Address Polígono Industrial A Granxa, Rúa D Paralela, parcela 256, 36400 O Porriño; phone +34 986 342 062."
+      },
+      {
+        "url": "https://www.paxinasgalegas.es/rio-tinto-119199em.html",
+        "source": "paxinasgalegas",
+        "says": "Hours Mon-Fri 07:30-18:00, closed Sat-Sun (no dinner service)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-cantinera-salvaterra-de-mino",
+    "address": "Rúa Marqués de Viana 5, 36450 Salvaterra de Miño, Pontevedra",
+    "phone": "+34 687 041 922",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit web source attribute found confirming card vs cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.paxinasgalegas.es",
+        "source": "paxinasgalegas",
+        "says": "Address Rúa Marqués de Viana 5, 36450 Salvaterra de Miño; phone +34 687 041 922."
+      },
+      {
+        "url": "https://es.restaurantguru.com/A-Cantinera-Salvaterra-de-Mino",
+        "source": "restaurantguru",
+        "says": "Closed Mon; Tue & Sun 12:00-16:30; Wed-Sat 12:00-16:30 & 20:00-23:30."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-casa-o-frenazo-as-neves",
+    "address": "Rúa Esperanza 9, Bajo, 36440 As Neves, Pontevedra",
+    "phone": "+34 986 648 442",
+    "lunchOnly": true,
+    "closedDays": "Segunda e terça (julho a dezembro; todos os dias de janeiro a maio)",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://webnode.es",
+        "source": "casaofrenazo",
+        "says": "Address Rúa Esperanza 9, Bajo, 36440 As Neves; phone +34 986 648 442; hours 13:00-18:00 (Mon-Sun Jan-May, Wed-Sun Jul-Dec)."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Accepts credit cards and cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "asador-yambo-ponteareas",
+    "address": "Calle San Roque s/n, 36860 Ponteareas, Pontevedra",
+    "phone": "+34 682 077 803",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit/debit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://es.restaurantguru.com/Yambo-Ponteareas",
+        "source": "restaurantguru",
+        "says": "Address Calle San Roque s/n, 36860 Ponteareas; closed Mon, open past 20:00; accepts credit/debit cards."
+      },
+      {
+        "url": "https://guiapenin.wine",
+        "source": "guiapenin",
+        "says": "Phone +34 682 077 803."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-casa-da-triga-ponteareas",
+    "address": "Praza Maior 17, 36860 Ponteareas, Pontevedra",
+    "phone": "+34 722 518 097",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru lists credit cards and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.paxinasgalegas.es",
+        "source": "paxinasgalegas",
+        "says": "Address Praza Maior 17, 36860 Ponteareas; phone +34 722 518 097; Mon-Sun 12:00-00:00."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Accepts credit cards and cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-rodeira-mos",
+    "address": "Rúa da Autovía 118 (Balteiro), Petelos, 36416 Mos, Pontevedra",
+    "phone": "+34 689 164 462",
+    "lunchOnly": false,
+    "closedDays": "Segunda e terça (verão; sexta a domingo no inverno)",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Páxinas Galegas lists credit/debit cards and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.paxinasgalegas.es/a-rodeira-644561em.html",
+        "source": "paxinasgalegas",
+        "says": "Address Rúa da Autovía 118 (Balteiro), Petelos, 36416 Mos; phone +34 689 164 462; 13:00-17:30 & 20:00-00:00 (seasonal days); accepts credit/debit cards and cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-de-pasto-maria-de-perre-viana-do-castelo",
+    "address": "Rua de Viana 118, 4900-549 Viana do Castelo",
+    "phone": "+351 258 822 410",
+    "lunchOnly": false,
+    "closedDays": "Segunda (e domingo ao jantar)",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Racius corporate listing indicates Multibanco payment supported.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.cm-viana-castelo.pt",
+        "source": "cm-viana-castelo",
+        "says": "Address Rua de Viana 118, Viana do Castelo; phone +351 258 822 410."
+      },
+      {
+        "url": "https://comerciocomhistoria.gov.pt",
+        "source": "comerciocomhistoria",
+        "says": "Hours Tue-Sat 12:00-15:00 & 19:00-23:00, Sun 12:00-15:00, closed Mon."
+      },
+      {
+        "url": "https://racius.com",
+        "source": "racius",
+        "says": "Lists Multibanco payment availability."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-sabino-melgaco",
+    "address": "Largo Hermenegildo Solheiro 46, 4960-551 Melgaço",
+    "phone": "+351 251 404 576",
+    "lunchOnly": false,
+    "closedDays": "Segunda e terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-In lists cash, Multibanco, and credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://discovermelgaco.pt",
+        "source": "discovermelgaco",
+        "says": "Address Largo Hermenegildo Solheiro 46, 4960-551 Melgaço; phone +351 251 404 576."
+      },
+      {
+        "url": "https://adega-sabino.com",
+        "source": "adega-sabino",
+        "says": "Hours Wed-Sun 12:00-15:00 & 19:00-22:00, closed Mon-Tue."
+      },
+      {
+        "url": "https://dig-in.pt",
+        "source": "dig-in",
+        "says": "Accepts cash, Multibanco, and credit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "encanada-ponte-de-lima",
+    "address": "Largo Doutor António Magalhães / Passeio 25 de Abril, Mercado Municipal Loja 8, 4990-110 Ponte de Lima",
+    "phone": "+351 258 941 189",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias (segunda-feira encerra ao jantar conforme época)",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog lists Multibanco and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://visitepontedelima.pt",
+        "source": "visitepontedelima",
+        "says": "Address Passeio 25 de Abril / Mercado Municipal Loja 8, 4990-110 Ponte de Lima; phone +351 258 941 189; 12:00-15:00/15:30 & 18:30/19:00-22:00/22:30."
+      },
+      {
+        "url": "https://wanderlog.com",
+        "source": "wanderlog",
+        "says": "Lists Multibanco and cash accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "bar-monte-aloia-tui",
+    "address": "Parque Natural Monte Aloia s/n, 36700 Tui, Pontevedra",
+    "phone": "+34 986 685 160",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit web source confirmation on card vs cash-only (only general advice to carry cash in mountain areas).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://hotfrog.es",
+        "source": "hotfrog",
+        "says": "Address Parque Natural Monte Aloia s/n, 36700 Tui; phone +34 986 685 160; open ~11:00 to 19:00/23:00, closed Tue."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "churrasqueira-do-mercado-caminha",
+    "address": "Rua 5 de Outubro 306C, 4910-490 Vila Praia de Âncora",
+    "phone": "+351 258 912 347",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Restaurant Guru explicitly notes cash only (does not accept Multibanco or card payments).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://minube.pt",
+        "source": "minube",
+        "says": "Address Rua 5 de Outubro 306C, Vila Praia de Âncora; phone +351 258 912 347; Tue-Sat 09:00-22:00, Sun 09:00-15:00, closed Mon."
+      },
+      {
+        "url": "https://pt.restaurantguru.com/Churrascaria-Do-Mercado-Vila-Praia-de-Ancora",
+        "source": "restaurantguru",
+        "says": "Notes cash only; does not accept Multibanco or cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "cafe-bar-cubano-lobios",
+    "address": "Estrada de Portugal 80, 32870 Lobios, Ourense",
+    "phone": null,
+    "lunchOnly": false,
+    "closedDays": "Quarta",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Páxinas Galegas lists credit cards accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.paxinasgalegas.es",
+        "source": "paxinasgalegas",
+        "says": "Hours Thu-Tue 08:00-00:00, closed Wed; accepts credit cards."
+      },
+      {
+        "url": "https://restaurantguru.com",
+        "source": "restaurantguru",
+        "says": "Address Estrada de Portugal 80, 32870 Lobios, Ourense."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "os-foxos-salvaterra-de-mino",
+    "address": "Lugar Cantalarana s/n, Fornelos, 36450 Salvaterra de Miño, Pontevedra",
+    "phone": "+34 986 649 688",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit web source attribute found confirming card vs cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.osfoxos.es/nuestra-carta.html",
+        "source": "osfoxos",
+        "says": "Address Cantalarana s/n - Fornelos, 36450 Salvaterra de Miño; phone +34 986 649 688; Mon-Thu 12:00-16:00, Fri-Sat 12:00-16:00 & 20:00-00:00, Sun 12:00-23:00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-zapatillas-verin",
+    "address": "Avenida Luis Espada 34 Interior, 32600 Verín, Ourense",
+    "phone": "+34 988 410 729",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Páxinas Galegas lists credit/debit cards and cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.paxinasgalegas.es",
+        "source": "paxinasgalegas",
+        "says": "Address Avda. Luis Espada 34 Interior, 32600 Verín; accepts credit/debit cards and cash."
+      },
+      {
+        "url": "https://www.restaurantecasazapatillas.com/",
+        "source": "restaurantecasazapatillas",
+        "says": "Phone +34 988 410 729; 10:00-16:00 & 19:30/20:00-00:00, closed Tue."
+      }
+    ],
+    "closedSigns": ""
+  }
+]

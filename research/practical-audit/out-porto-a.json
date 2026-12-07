@@ -1,0 +1,734 @@
+[
+  {
+    "id": "adega-rio-douro-casa-piedade-porto",
+    "address": "Rua do Ouro 223, 4150-553 Porto",
+    "phone": "+351 226 170 206",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog and local listings indicate Multibanco and cards are accepted, though carrying cash as backup is advised.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.timeout.pt/porto/pt/restaurantes/adega-rio-douro",
+        "source": "timeout",
+        "says": "Address Rua do Ouro 223, 4150-553 Porto."
+      },
+      {
+        "url": "https://www.visitporto.travel/",
+        "source": "visitporto",
+        "says": "Phone +351 226 170 206; open Mon-Sat 09:00-21:00/21:30, closed Sun."
+      },
+      {
+        "url": "https://wanderlog.com/",
+        "source": "wanderlog",
+        "says": "Notes Multibanco and cash accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-dos-presuntos-xico-porto",
+    "address": "Rua do Heroísmo 191, 4300-258 Porto",
+    "phone": "+351 225 370 514",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Wanderlog, Wanderboat, and food guides explicitly warn it is cash-only and does not accept credit cards or Multibanco.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.guiarepsol.com/pt/fichas/solete/casa-dos-presuntos-xico-pt405361/",
+        "source": "guiarepsol",
+        "says": "Phone +351 225 370 514."
+      },
+      {
+        "url": "https://lifecooler.com/",
+        "source": "lifecooler",
+        "says": "Address Rua do Heroísmo 191, 4300-258 Porto; Mon-Sat 09:00/11:00-19:00/20:00, closed Sun."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/3965170/casa-dos-presuntos-xico",
+        "source": "wanderlog",
+        "says": "Cash-only; does not accept credit cards or Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-badalhoca-porto",
+    "address": "Rua Doutor Alberto de Macedo 437, 4100-031 Porto",
+    "phone": "+351 226 185 325",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru, Wanderlog, and Wanderboat explicitly state cash only ('Bring cash, no cards!' / 'sem multibanco').",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://eatbu.com/",
+        "source": "eatbu",
+        "says": "Address Rua Doutor Alberto de Macedo 437, 4100-031 Porto; phone +351 226 185 325."
+      },
+      {
+        "url": "https://lifecooler.com/",
+        "source": "lifecooler",
+        "says": "Open Mon-Fri 10:00-19:30/20:00, Sat 09:00/10:00-14:00, closed Sun."
+      },
+      {
+        "url": "https://restaurantguru.com/A-Badalhoca-Porto",
+        "source": "restaurantguru",
+        "says": "Cash only / sem multibanco."
+      },
+      {
+        "url": "https://wanderlog.com/",
+        "source": "wanderlog",
+        "says": "Bring cash, no cards accepted."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "o-astro-porto",
+    "address": "Rua da Estação 16, 4300-171 Porto",
+    "phone": "+351 225 360 066",
+    "lunchOnly": false,
+    "closedDays": "Sábado",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog reviews confirm card payments are accepted (diners note walking to the counter to pay by card).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.porto.pt/",
+        "source": "porto.pt",
+        "says": "Address Rua da Estação 16, 4300-171 Porto; Mon-Fri 11:00-20:00/22:00, Sun 15:00-22:00, closed Sat."
+      },
+      {
+        "url": "https://viva-porto.pt/",
+        "source": "viva-porto",
+        "says": "Phone +351 225 360 066."
+      },
+      {
+        "url": "https://wanderlog.com/",
+        "source": "wanderlog",
+        "says": "Accepts card payments at the counter."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-casa-louro-porto",
+    "address": "Rua de Cimo de Vila 80, 4000-169 Porto",
+    "phone": "+351 222 008 995",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "AllAboutPortugal and Eatbu list cash only / usually does not accept Multibanco.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://tascando.pt/",
+        "source": "tascando",
+        "says": "Address Rua de Cimo de Vila 80, 4000-169 Porto."
+      },
+      {
+        "url": "https://mesapp.pt/",
+        "source": "mesapp",
+        "says": "Phone +351 222 008 995 (alt +351 915 641 167)."
+      },
+      {
+        "url": "https://allaboutportugal.pt/",
+        "source": "allaboutportugal",
+        "says": "Mon-Sat 09:00-20:00, closed Sun; usually does not accept Multibanco/card."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-viseu-porto",
+    "address": "Rua da Madeira 212/218, 4000-330 Porto",
+    "phone": "+351 222 004 227",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "low",
+    "paymentNotes": "Eatbu directory listing specifies Cash only; no newer card confirmation found.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://lifecooler.com/artigo/comer/restaurante-adega-viseu-no-porto/443491",
+        "source": "lifecooler",
+        "says": "Address Rua da Madeira 212/218, 4000-330 Porto; phone +351 222 004 227; Mon-Fri 08:00/09:00-22:00/23:00, Sat until 00:00, closed Sun."
+      },
+      {
+        "url": "https://eatbu.com/",
+        "source": "eatbu",
+        "says": "Listed payment option: Cash."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "snack-bar-gazela-porto",
+    "address": "Travessa Cimo de Vila 4, 4000-171 Porto",
+    "phone": "+351 221 124 981",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Eatbu confirms acceptance of cash and debit/credit cards (Multibanco).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.visitporto.travel/",
+        "source": "visitporto",
+        "says": "Address Travessa Cimo de Vila 4, 4000-171 Porto."
+      },
+      {
+        "url": "https://cervejariagazela.pt/",
+        "source": "cervejariagazela",
+        "says": "Mon-Sat 12:00-22:30, closed Sun."
+      },
+      {
+        "url": "https://eatbu.com/",
+        "source": "eatbu",
+        "says": "Phone +351 221 124 981; accepts cash, Multibanco, and debit/credit cards."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "conga-casa-das-bifanas-porto",
+    "address": "Rua do Bonjardim 314-318, 4000-115 Porto",
+    "phone": "+351 222 000 113",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Porto.pt and Pai.pt explicitly list Multibanco, MB Way, credit cards, and cash.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.porto.pt/",
+        "source": "porto.pt",
+        "says": "Address Rua do Bonjardim 314-318, 4000-115 Porto; phone +351 222 000 113; accepts Multibanco, MB Way, credit cards, cash."
+      },
+      {
+        "url": "https://soko.fyi/",
+        "source": "soko",
+        "says": "Open Tue-Sat 11:30-22:00, closed Sun and Mon."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-stadium-ze-papagaio-matosinhos",
+    "address": "Rua São Pedro 49, 4450-246 Matosinhos",
+    "phone": "+351 229 380 481",
+    "lunchOnly": false,
+    "closedDays": null,
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists cash and cards (Multibanco / credit and debit cards) accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/",
+        "source": "dig-in",
+        "says": "Address Rua São Pedro 49, 4450-246 Matosinhos; accepts cash, Multibanco, and credit/debit cards."
+      },
+      {
+        "url": "https://tastyrank.com/",
+        "source": "tastyrank",
+        "says": "Phone +351 229 380 481; open ~08:00-20:00 (weekly closing day unconfirmed between Sun or open daily)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-kilowatt-amarante",
+    "address": "Rua 31 de Janeiro 99, 4600-043 Amarante",
+    "phone": "+351 255 433 159",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists cash and card/Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://amarantetourism.com/",
+        "source": "amarantetourism",
+        "says": "Address Rua 31 de Janeiro 99, 4600-043 Amarante; phone +351 255 433 159; Tue-Sun 09:00-19:00, closed Mon."
+      },
+      {
+        "url": "https://www.dig-in.pt/",
+        "source": "dig-in",
+        "says": "Accepts cash and card/Multibanco."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-aviao-amarante",
+    "address": "Rua 31 de Janeiro 21, 4600-043 Amarante",
+    "phone": "+351 255 432 992",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit web source verified whether cards/Multibanco or cash-only is enforced.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com/Aviao-Amarante",
+        "source": "restaurantguru",
+        "says": "Address Rua 31 de Janeiro 21, 4600-043 Amarante."
+      },
+      {
+        "url": "https://amarantetourism.com/",
+        "source": "amarantetourism",
+        "says": "Phone +351 255 432 992."
+      },
+      {
+        "url": "https://tastyrank.com/",
+        "source": "tastyrank",
+        "says": "Open daily Mon-Sun until 22:00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "pensao-borges-baiao",
+    "address": "Rua de Camões 304, 4640-147 Campelo, Baião",
+    "phone": "+351 255 541 322",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "VisitBaiao.pt and Mygon confirm Multibanco, Visa, and MasterCard accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://compreembaiao.pt/",
+        "source": "compreembaiao",
+        "says": "Address Rua de Camões 304, 4640-147 Campelo, Baião; phone +351 255 541 322."
+      },
+      {
+        "url": "https://residencialborges.com/",
+        "source": "residencialborges",
+        "says": "Open Mon-Sun 12:00-15:00 and 18:00-23:00 (closed Sunday dinner)."
+      },
+      {
+        "url": "https://visitbaiao.pt/",
+        "source": "visitbaiao",
+        "says": "Accepts Multibanco, Visa, MasterCard."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-lura-baiao",
+    "address": "Rua de Camões 330, 4640-147 Campelo, Baião",
+    "phone": "+351 915 485 147",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Racius business registry data explicitly indicates Multibanco is available.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://menuscomhistoria.com/",
+        "source": "menuscomhistoria",
+        "says": "Address Rua de Camões 330, 4640-147 Campelo, Baião; phone +351 915 485 147; Tue-Thu 15:00-22:00, Fri-Sat 12:30-22:00, Sun 12:30-18:30, closed Mon."
+      },
+      {
+        "url": "https://racius.com/",
+        "source": "racius",
+        "says": "Lists Multibanco available."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-do-fumo-baiao",
+    "address": "Rua de Almofrela, 4640-101 Campelo, Baião",
+    "phone": "+351 965 814 339",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "cash-only",
+    "paymentConfidence": "high",
+    "paymentNotes": "NiT and GastroRanking explicitly state it does not accept cards and has no Multibanco (cash only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://lifecooler.com/",
+        "source": "lifecooler",
+        "says": "Address Rua de Almofrela, Campelo, 4640-101 Baião."
+      },
+      {
+        "url": "https://www.nit.pt/comida/restaurantes/os-clientes-ate-sobem-uma-serra-para-comer-cozido-a-portuguesa-nesta-tasca",
+        "source": "nit",
+        "says": "Lunch daily 13:00-15:00, dinner Wed-Sat 20:00-22:00; cash only, no cards."
+      },
+      {
+        "url": "https://gastroranking.pt/",
+        "source": "gastroranking",
+        "says": "No Multibanco on site; cash only."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-ze-povinho-porto",
+    "address": "Rua de Clemente Menéres 36, 4050-201 Porto",
+    "phone": "+351 220 939 355",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Eatbu and TastyRank indicate cash-only payment.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://eatbu.com/",
+        "source": "eatbu",
+        "says": "Address Rua de Clemente Menéres 36, 4050-201 Porto; phone +351 220 939 355; closed Sun; cash only."
+      },
+      {
+        "url": "https://www.timeout.pt/porto/pt/restaurantes/tasquinha-ze-povinho",
+        "source": "timeout",
+        "says": "Mon-Fri 09:00-19:30, Sat 09:00/10:00-23:00."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "restaurante-a-taska-porto",
+    "address": "Rua do General Silveira 23B, 4050-588 Porto",
+    "phone": "+351 222 009 438",
+    "lunchOnly": false,
+    "closedDays": "Domingo e segunda",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "PortugalDirectory lists cash only (no credit cards or Multibanco).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://mesapp.pt/",
+        "source": "mesapp",
+        "says": "Address Rua do General Silveira 23B, 4050-588 Porto; phone +351 222 009 438; Tue-Sat 12:00-14:30 and 19:00-22:00, closed Sun and Mon."
+      },
+      {
+        "url": "https://portugaldirectory.pt/",
+        "source": "portugaldirectory",
+        "says": "Cash only."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-de-pasto-da-palmeira-porto",
+    "address": "Rua do Passeio Alegre 450, 4150-572 Porto",
+    "phone": "+351 226 168 244",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "TheFork and local listings confirm credit/debit cards and Multibanco are accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.thefork.pt/restaurante/casa-de-pasto-da-palmeira-r834751",
+        "source": "thefork",
+        "says": "Address Rua do Passeio Alegre 450, 4150-572 Porto; accepts cards."
+      },
+      {
+        "url": "https://lifecooler.com/",
+        "source": "lifecooler",
+        "says": "Open Tue-Sun 12:00-00:00."
+      },
+      {
+        "url": "https://mygon.com/",
+        "source": "mygon",
+        "says": "Closed Monday."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "petisqueira-godinho-matosinhos",
+    "address": "Rua Godinho 144, 4450-145 Matosinhos",
+    "phone": "+351 939 951 407",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Time Out Porto notes it does not accept Multibanco (cash only).",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://allaboutportugal.pt/",
+        "source": "allaboutportugal",
+        "says": "Phone +351 939 951 407; open daily 12:30-15:00 and 19:00/19:30-23:00/00:00."
+      },
+      {
+        "url": "https://www.timeout.pt/porto/pt/restaurantes/pratos-para-partilhar-ate-10-no-porto",
+        "source": "timeout",
+        "says": "Notes it does not accept Multibanco (cash only)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasquinha-porto-de-leixoes-matosinhos",
+    "address": "Rua de São Sebastião 27, 4450-267 Matosinhos",
+    "phone": "+351 910 023 582",
+    "lunchOnly": null,
+    "closedDays": "Domingo",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Soko.fyi explicitly lists cash only.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://soko.fyi/pt/venues/tasquinha-porto-de-leixoes-vhdncv",
+        "source": "soko",
+        "says": "Address Rua São Sebastião 27, 4450-267 Matosinhos; phone +351 910 023 582; cash only."
+      },
+      {
+        "url": "https://restaurantguru.com/",
+        "source": "restaurantguru",
+        "says": "Mon-Fri 11:30-18:00, Sat 11:30-15:00/17:00, closed Sun (closes 18:00, borderline for lunchOnly)."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-d-aldeia-vila-nova-de-gaia",
+    "address": "Rua da Bélgica 3308, 4400-347 Vila Nova de Gaia",
+    "phone": "+351 224 958 461",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Dig-in.pt lists cash and credit cards / Multibanco accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.dig-in.pt/",
+        "source": "dig-in",
+        "says": "Address Rua da Bélgica 3308, 4400-347 Coimbrões, Vila Nova de Gaia; accepts cash and credit cards / Multibanco."
+      },
+      {
+        "url": "https://lifecooler.com/",
+        "source": "lifecooler",
+        "says": "Phone +351 224 958 461."
+      },
+      {
+        "url": "https://restaurantguru.com/Taberna-dAldeia-Porto",
+        "source": "restaurantguru",
+        "says": "Mon-Wed 10:00-20:00, Thu-Sat 10:00-22:00, closed Sun."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-memorias-amarante",
+    "address": "Rua 31 de Janeiro 105, 4600-043 Amarante",
+    "phone": "+351 255 073 236",
+    "lunchOnly": false,
+    "closedDays": "Quarta e quinta",
+    "payment": "cash-only",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Wanderlog cites Google review explicitly noting they do not accept card or MB Way ('não aceitar cartão... ou mbway é um contra').",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://amarantemaisdigital.pt/",
+        "source": "amarantemaisdigital",
+        "says": "Address Rua 31 de Janeiro 105, 4600-043 Amarante; phone +351 255 073 236; Mon-Tue 11:00-15:00, Wed-Thu closed, Fri 11:00-22:00, Sat 09:00-22:00, Sun 09:00-00:00."
+      },
+      {
+        "url": "https://wanderlog.com/place/details/12766828",
+        "source": "wanderlog",
+        "says": "Google review mentions not accepting cards or MB Way."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-do-arressaio-baiao",
+    "address": "Rua Eça de Queiroz 3114, 4640-433 Santa Cruz do Douro, Baião",
+    "phone": "+351 254 885 642",
+    "lunchOnly": false,
+    "closedDays": "Quarta",
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "No explicit payment method verification found across Restaurant Guru, Wanderlog, or TripAdvisor.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://wheree.com/",
+        "source": "wheree",
+        "says": "Address Rua Eça de Queiroz 3114, 4640-433 Santa Cruz do Douro, Baião; phone +351 254 885 642; open 07:30-22:30/23:00 except closed Wed."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "tasca-dino-baiao",
+    "address": "Rua de Camões, 4640-147 Campelo, Baião",
+    "phone": "+351 919 445 826",
+    "lunchOnly": null,
+    "closedDays": null,
+    "payment": "unknown",
+    "paymentConfidence": "none",
+    "paymentNotes": "Campelo (Baião) branch is permanently closed; no active payment info.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://rotadoromanico.com/",
+        "source": "rotadoromanico",
+        "says": "Tasca do Dino in Campelo, Baião is closed; original house remains open in Marco de Canaveses."
+      },
+      {
+        "url": "https://tastyrank.com/",
+        "source": "tastyrank",
+        "says": "Permanently closed in Campelo, Baião."
+      }
+    ],
+    "closedSigns": "Permanently closed in Campelo, Baião (rotadoromanico.com, lifecooler.com, tastyrank.com); owners concentrated activity at original Marco de Canaveses location."
+  },
+  {
+    "id": "casa-da-carreira-taberna-penafiel",
+    "address": "Avenida de Recezinhos 2749, São Mamede de Recezinhos, Penafiel",
+    "phone": "+351 913 917 407",
+    "lunchOnly": false,
+    "closedDays": "Terça",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Racius business registry data indicates Multibanco is supported.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://rotadoromanico.com/",
+        "source": "rotadoromanico",
+        "says": "Address Avenida de Recezinhos 2749, São Mamede de Recezinhos, Penafiel; phone +351 913 917 407."
+      },
+      {
+        "url": "https://tastyrank.com/",
+        "source": "tastyrank",
+        "says": "Closed on Tuesday; open other days including dinner."
+      },
+      {
+        "url": "https://racius.com/",
+        "source": "racius",
+        "says": "Indicates Multibanco is supported."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "taberna-da-maninha-valongo",
+    "address": "Rua Dr. Nunes da Ponte 10, 4440-645 Valongo",
+    "phone": "+351 220 197 754",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Eatbu explicitly lists cash, Multibanco, VISA, Mastercard, contactless, MB Way, and Apple Pay.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://eatbu.com/",
+        "source": "eatbu",
+        "says": "Address Rua Dr. Nunes da Ponte 10, 4440-645 Valongo; phone +351 220 197 754; closed Mon, open Tue-Sun including dinner; accepts Multibanco, VISA, Mastercard, MB Way, Apple Pay, contactless."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "casa-das-bifanas-valongo",
+    "address": "Avenida Primeiro de Maio 115, 4440-501 Valongo",
+    "phone": "+351 224 225 846",
+    "lunchOnly": false,
+    "closedDays": "Domingo",
+    "payment": "card",
+    "paymentConfidence": "high",
+    "paymentNotes": "Restaurant Guru and transaction records confirm card/Multibanco acceptance.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://www.nit.pt/",
+        "source": "nit",
+        "says": "Address Avenida Primeiro de Maio 115, 4440-501 Valongo; phone +351 224 225 846; Mon-Sat 10:00-22:00."
+      },
+      {
+        "url": "https://restaurantguru.com/Casa-Das-Bifanas-Valongo",
+        "source": "restaurantguru",
+        "says": "Confirms card/Multibanco acceptance."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "a-tasquinha-do-silva-povoa-de-varzim",
+    "address": "Avenida de Santo André 482, 4495-011 Aguçadoura, Póvoa de Varzim",
+    "phone": "+351 910 787 753",
+    "lunchOnly": false,
+    "closedDays": "Todos os dias",
+    "payment": "cash-only",
+    "paymentConfidence": "low",
+    "paymentNotes": "AllAboutPortugal flags cash only / limited digital payment options.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://restaurantguru.com/Pastelaria-Padaria-A-Tasquinha-do-Silva-Povoa-de-Varzim",
+        "source": "restaurantguru",
+        "says": "Address Avenida de Santo André 482, 4495-011 Aguçadoura, Póvoa de Varzim; phone +351 910 787 753; Mon-Thu 12:00-21:00, Fri-Sat 12:00-22:30, Sun 12:00-16:00."
+      },
+      {
+        "url": "https://allaboutportugal.pt/",
+        "source": "allaboutportugal",
+        "says": "Flags cash only / limited digital payment options."
+      }
+    ],
+    "closedSigns": ""
+  },
+  {
+    "id": "adega-da-vila-vila-do-conde",
+    "address": "Rua Comendador António Fernandes da Costa 57, 4480-740 Vila do Conde",
+    "phone": "+351 961 258 237",
+    "lunchOnly": false,
+    "closedDays": "Segunda",
+    "payment": "card",
+    "paymentConfidence": "medium",
+    "paymentNotes": "Official/local Weebly page explicitly lists Multibanco (MB) and Cash accepted.",
+    "priceRange": null,
+    "evidence": [
+      {
+        "url": "https://lifecooler.com/",
+        "source": "lifecooler",
+        "says": "Address Rua Comendador António Fernandes da Costa 57, 4480-740 Vila do Conde; phone +351 961 258 237."
+      },
+      {
+        "url": "https://mygon.com/",
+        "source": "mygon",
+        "says": "Tue-Sun 17:00-00:00, closed Mon."
+      },
+      {
+        "url": "https://weebly.com/",
+        "source": "weebly",
+        "says": "Accepts Multibanco (MB) and cash."
+      }
+    ],
+    "closedSigns": ""
+  }
+]

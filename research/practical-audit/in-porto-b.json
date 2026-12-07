@@ -1,0 +1,548 @@
+[
+  {
+    "id": "reliquia-vila-do-conde",
+    "name": "Relíquia",
+    "city": "Vila do Conde",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.3524,
+    "lon": -8.74369,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/vila-do-conde/reliquia",
+      "https://restaurantguru.com/Reliquia-Vila-do-Conde",
+      "https://www.cm-viladoconde.pt/cmviladoconde/uploads/writer_file/document/5783/restaurantes_aderentes.pdf"
+    ]
+  },
+  {
+    "id": "tasca-ginasio-santo-tirso",
+    "name": "Tasca Ginásio",
+    "city": "Santo Tirso",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.27573,
+    "lon": -8.45852,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      13,
+      18
+    ],
+    "sources": [
+      "https://sapo.pt/artigo/tasca-ginasio-ou-taberna-a-clinica-em-santo-tirso-a-saude-trata-se-com-naco-febras-e-bacalhau-assado-6938502847359b3ea7ed5ed4",
+      "https://pt.tastyrank.com/restaurantes/porto/santo-tirso/tasca-ginasio",
+      "https://bellaciao.pt/restaurante/tasca-ginasio/"
+    ]
+  },
+  {
+    "id": "bodeguita-do-bom-retiro-marco-de-canaveses",
+    "name": "Bodeguita do Bom Retiro",
+    "city": "Marco de Canaveses",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.1863,
+    "lon": -8.14909,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      16
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Bodeguita-do-Bom-Retiro-Marco-de-Canaveses",
+      "https://cardapio.menu/restaurants/marco-de-canaveses/bodeguita-do-bom-retiro",
+      "https://lifecooler.com/artigo/comer/bodeguita-do-bom-retiro/451443"
+    ]
+  },
+  {
+    "id": "murca-no-porto-porto",
+    "name": "Murça No Porto",
+    "city": "Porto",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.14722,
+    "lon": -8.60383,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      7,
+      12
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/3638120/murça-no-porto",
+      "https://restaurantguru.com/Murca-No-Porto-Porto",
+      "https://intravel.net/porto/restaurants-cafes/murca-no-porto"
+    ]
+  },
+  {
+    "id": "casa-expresso-porto",
+    "name": "Casa Expresso",
+    "city": "Porto",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.14872,
+    "lon": -8.61533,
+    "currentAddress": "Praça de Carlos Alberto 73, 4050-158 Porto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      6,
+      11
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/as-melhores-tascas-no-porto",
+      "https://wanderlog.com/place/details/1177484"
+    ]
+  },
+  {
+    "id": "o-golfinho-porto",
+    "name": "O Golfinho",
+    "city": "Porto",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.14858,
+    "lon": -8.61502,
+    "currentAddress": "Rua de Sá de Noronha 137, 4050-526 Porto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      9,
+      13
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/as-melhores-tascas-no-porto",
+      "https://wanderlog.com/place/details/1378456"
+    ]
+  },
+  {
+    "id": "adega-a-viela-porto",
+    "name": "Adega A Viela",
+    "city": "Porto (Campanhã)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.14878,
+    "lon": -8.58694,
+    "currentAddress": "Travessa de Miraflor 15, 4300-430 Porto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      7,
+      11
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/as-melhores-tascas-no-porto",
+      "https://wanderlog.com/place/details/4551590"
+    ]
+  },
+  {
+    "id": "adega-alfredo-portista-porto",
+    "name": "Adega Alfredo Portista",
+    "city": "Porto",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.14417,
+    "lon": -8.60923,
+    "currentAddress": "Rua do Cativo 14, 4000-098 Porto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      5,
+      10
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/sente-se-a-mesa-aqui-prova-se-o-verdadeiro-porto",
+      "https://wanderlog.com/place/details/4551612"
+    ]
+  },
+  {
+    "id": "taberna-santo-antonio-porto",
+    "name": "Taberna Santo António",
+    "city": "Porto (Miragaia)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.14343,
+    "lon": -8.6181,
+    "currentAddress": "Rua das Virtudes 32, 4050-630 Porto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      11,
+      18
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+      "https://versa.iol.pt/tasca-da-badalhoca/restaurante/nao-percas-a-esperanca-ainda-podes-comer-por-menos-de-10-euros-nestas-5-tascas-emblematicas-do-porto/20260501/69f32fc5d34edcee7c63a168",
+      "https://wanderlog.com/place/details/400335"
+    ]
+  },
+  {
+    "id": "o-buraco-porto",
+    "name": "O Buraco",
+    "city": "Porto (Bolhão)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.15114,
+    "lon": -8.60752,
+    "currentAddress": "Rua do Bolhão 95, 4000-112 Porto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+      "https://wanderlog.com/place/details/487044"
+    ]
+  },
+  {
+    "id": "republica-dos-cachorros-porto",
+    "name": "República dos Cachorros",
+    "city": "Porto (Baixa)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.1461,
+    "lon": -8.60464,
+    "currentAddress": "Rua de Santo André 28, 4000-033 Porto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      14
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/1287805",
+      "https://www.timeout.com/porto/restaurants/best-cachorrinhos-in-porto"
+    ]
+  },
+  {
+    "id": "buraquinho-do-freixo-porto",
+    "name": "Buraquinho do Freixo",
+    "city": "Porto (Campanhã)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.14659,
+    "lon": -8.5851,
+    "currentAddress": "Rua do Freixo 1495, 4300-220 Porto",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      6,
+      10
+    ],
+    "sources": [
+      "https://versa.iol.pt/tasca-da-badalhoca/restaurante/nao-percas-a-esperanca-ainda-podes-comer-por-menos-de-10-euros-nestas-5-tascas-emblematicas-do-porto/20260501/69f32fc5d34edcee7c63a168",
+      "https://www.timeout.pt/porto/pt/restaurantes/buraquinho-do-freixo"
+    ]
+  },
+  {
+    "id": "salta-o-muro-matosinhos",
+    "name": "Salta o Muro",
+    "city": "Matosinhos",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.18252,
+    "lon": -8.69456,
+    "currentAddress": "Rua Heróis de França 386, 4450-155 Matosinhos",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      28
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/1465566"
+    ]
+  },
+  {
+    "id": "lage-senhor-do-padrao-matosinhos",
+    "name": "Lage Senhor do Padrão",
+    "city": "Matosinhos",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.18158,
+    "lon": -8.69372,
+    "currentAddress": "Rua Heróis de França 516, 4450-159 Matosinhos",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      15,
+      22
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/210328"
+    ]
+  },
+  {
+    "id": "a-badalhoca-do-fredo-matosinhos",
+    "name": "A Badalhoca do Fredo",
+    "city": "Matosinhos",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.18548,
+    "lon": -8.69551,
+    "currentAddress": "Rua de São Pedro 81, 4450-262 Matosinhos",
+    "currentCashOnly": true,
+    "currentBookAhead": false,
+    "priceRange": [
+      5,
+      10
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/3109007",
+      "https://www.timeout.pt/porto/pt/restaurantes/a-badalhoca-do-fredo"
+    ]
+  },
+  {
+    "id": "a-badalhoca-do-fredo-vila-do-conde",
+    "name": "A Badalhoca do Fredo",
+    "city": "Vila do Conde",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.35306,
+    "lon": -8.74303,
+    "currentAddress": "Rua de São Bento 29, 4480-759 Vila do Conde",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      5,
+      10
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/a-badalhoca-do-fredo"
+    ]
+  },
+  {
+    "id": "taberna-sao-pedro-vila-nova-de-gaia",
+    "name": "Taberna São Pedro",
+    "city": "Vila Nova de Gaia (Afurada)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.14404,
+    "lon": -8.64618,
+    "currentAddress": "Rua de Costa Goodolfim 42, 4400-607 Vila Nova de Gaia",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      35
+    ],
+    "sources": [
+      "https://wanderlog.com/place/details/2112729"
+    ]
+  },
+  {
+    "id": "ze-das-letras-povoa-de-varzim",
+    "name": "Zé das Letras",
+    "city": "Póvoa de Varzim",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.38573,
+    "lon": -8.76496,
+    "currentAddress": "Rua Gomes de Amorim 126, 4490-641 Póvoa de Varzim",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      22
+    ],
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-o-ze-das-letras-na-povoa-de-varzim-e-uma-escola-de-bem-comer/18132455",
+      "https://wanderlog.com/place/details/2738826"
+    ]
+  },
+  {
+    "id": "a-margarida-matosinhos",
+    "name": "A Margarida",
+    "city": "Matosinhos (Leça da Palmeira)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.18833,
+    "lon": -8.70238,
+    "currentAddress": "Rua do Castelo 59, 4450-632 Leça da Palmeira",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      28
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/os-melhores-restaurantes-de-comida-tradicional-no-porto",
+      "https://wanderlog.com/place/details/2599467"
+    ]
+  },
+  {
+    "id": "tasca-do-joao-amarante",
+    "name": "Tasca do João",
+    "city": "Amarante (Padronelo)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.25676,
+    "lon": -8.05346,
+    "currentAddress": "Rua Santo André 1185, 4600-704 Padronelo, Amarante",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      12,
+      20
+    ],
+    "sources": [
+      "https://www.rotadoromanico.com/en/Experiences/where-to-eat/tasca-do-joao/",
+      "https://wanderlog.com/place/details/2719726"
+    ]
+  },
+  {
+    "id": "tasquinha-toninho-mila-penafiel",
+    "name": "Tasquinha Toninho & Mila",
+    "city": "Penafiel",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.21248,
+    "lon": -8.27666,
+    "currentAddress": "Rua Abílio Miranda 353, Penafiel",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      13
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/penafiel-1/tasquinha-toninhomila-1",
+      "https://www.allaboutportugal.pt/en/penafiel/restaurants/tasquinha-toninho-mila"
+    ]
+  },
+  {
+    "id": "adega-regional-cavalinho-amarante",
+    "name": "Adega Regional Cavalinho",
+    "city": "Amarante (Gondar)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.24484,
+    "lon": -8.03633,
+    "currentAddress": "Rua do Cavalinho 24, 4600-642 Amarante",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://www.tiktok.com/@o.tasqueiro/video/7473237613453774082",
+      "https://gastroranking.pt/r/adega-regional-cavalinho_76557/",
+      "https://estradanacional.pt/restaurantes/norte/amarante/adega-regional-cavalinho/"
+    ]
+  },
+  {
+    "id": "tasca-do-mosteiro-penafiel",
+    "name": "Tasca do Mosteiro",
+    "city": "Penafiel (Bustelo)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.22783,
+    "lon": -8.26797,
+    "currentAddress": "Avenida de São Miguel 2198, 4560-043 Penafiel (Bustelo)",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      20
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/penafiel-1/tasca-do-mosteiro",
+      "https://gastroranking.pt/r/tasca-do-mosteiro_81252/",
+      "https://www.rotadoromanico.com/en/Experiences/where-to-eat/tasca-do-mosteiro/"
+    ]
+  },
+  {
+    "id": "adega-regional-o-mineiro-valongo",
+    "name": "Adega Regional O Mineiro",
+    "city": "Valongo (Campo)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.16939,
+    "lon": -8.46831,
+    "currentAddress": "Rua Central das Vinhas 301, 4440-541 Campo, Valongo",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      15
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/adega-regional-o-mineiro_41227/",
+      "https://mesapp.pt/app/restaurant/ovt-86864f04-53fd-45b1-a43a-842c2d6d650c"
+    ]
+  },
+  {
+    "id": "taberna-a-clinica-santo-tirso",
+    "name": "Taberna A Clínica",
+    "city": "Santo Tirso (Areias)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.35009,
+    "lon": -8.47184,
+    "currentAddress": "Rua Alexandre Lima Carneiro 1265, 4780-023 Areias, Santo Tirso",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      15,
+      22
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/taberna-a-clinica_81504/",
+      "https://mesapp.pt/app/restaurant/ovt-76a507f9-893e-4cba-b62e-6300575c6790",
+      "https://tascos.pt/tasco/taberna-clinica"
+    ]
+  },
+  {
+    "id": "taberna-do-antonio-santo-tirso",
+    "name": "Taberna do António",
+    "city": "Santo Tirso",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.34356,
+    "lon": -8.47726,
+    "currentAddress": "Rua de São João de Brito 22, 4780-548 Santo Tirso",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      9,
+      15
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/taberna-do-antonio_51576/",
+      "https://mesapp.pt/app/restaurant/ovt-7ee3e833-5ea8-49e2-8d92-bde62d1fb995",
+      "https://www.convivio-sts.com/pt/venues"
+    ]
+  },
+  {
+    "id": "adega-o-pinto-baiao",
+    "name": "Adega O Pinto",
+    "city": "Baião (Campelo)",
+    "region": "Porto",
+    "country": "Portugal",
+    "lat": 41.15976,
+    "lon": -8.03659,
+    "currentAddress": "Rua de Camões 264, 4640-147 Campelo, Baião",
+    "currentCashOnly": true,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      14
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-adega-o-pinto_64230/",
+      "https://mesapp.pt/app/restaurant/ovt-37f30875-6c30-4c17-99b8-7a837d3ce0d4",
+      "https://www.allaboutportugal.pt/pt/baiao/restaurantes/o-pinto-3"
+    ]
+  }
+]

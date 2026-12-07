@@ -1,0 +1,503 @@
+[
+  {
+    "id": "o-cortico-viseu",
+    "name": "O Cortiço",
+    "city": "Viseu",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.65916,
+    "lon": -7.91132,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      25
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Cortico-Viseu",
+      "https://ondevamosjantar.com/o-cortico-viseu/",
+      "https://www.trip.com/restaurant/portugal/viseu/detail/cortio-46338786/"
+    ]
+  },
+  {
+    "id": "tasquinha-do-brasileiro-viseu",
+    "name": "Tasquinha do Brasileiro",
+    "city": "Viseu",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.65171,
+    "lon": -7.9097,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      16
+    ],
+    "sources": [
+      "https://olaviseu.pt/onde-comer/?lang=en",
+      "https://wanderlog.com/ms/place/details/2702155/tasquinha-do-brasileiro",
+      "https://www.dig-in.pt/r/20034865/tasquinha-do-brasileiro-viseu-santa-maria-de-viseu"
+    ]
+  },
+  {
+    "id": "casa-bastos-lamego",
+    "name": "Casa Bastos",
+    "city": "Lamego",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 41.09766,
+    "lon": -7.80965,
+    "currentAddress": null,
+    "currentCashOnly": true,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      16
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Casa-Bastos-Lamego",
+      "https://wanderlog.com/place/details/2881893/casa-bastos"
+    ]
+  },
+  {
+    "id": "taberna-dona-maria-viseu",
+    "name": "Taberna Dona Maria",
+    "city": "Viseu",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.65737,
+    "lon": -7.91541,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      14,
+      20
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Taberna-Dona-Maria-Viseu/menu",
+      "https://www.ubereats.com/pt-en/store/taberna-d-maria/Ett5jcNIVceaBInjBugWxQ"
+    ]
+  },
+  {
+    "id": "tasquinha-de-lafoes-vouzela",
+    "name": "Tasquinha de Lafões",
+    "city": "Vouzela",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.72305,
+    "lon": -8.1105,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      27
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/vouzela/tasquinha-de-lafoes",
+      "https://os-melhores-restaurantes.pt/vouzela/restaurantes/6478-tasquinha-de-lafoes.html",
+      "https://wanderlog.com/place/details/3214810"
+    ]
+  },
+  {
+    "id": "adega-tipica-da-pena-sao-pedro-do-sul",
+    "name": "Adega Típica da Pena",
+    "city": "São Pedro do Sul (Aldeia da Pena)",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.87771,
+    "lon": -8.07883,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      22,
+      28
+    ],
+    "sources": [
+      "https://www.thefork.pt/restaurante/adega-tipica-da-pena-r843749/menu",
+      "https://www.tripadvisor.pt/ShowUserReviews-g1466995-d6813355-r818717161-Restaurante_Adega_Tipica_Da_Pena-Sao_Pedro_do_Sul_Viseu_District_Northern_Portu.html",
+      "https://www.thefork.co.uk/restaurant/adega-tipica-da-pena-r843749/menu"
+    ]
+  },
+  {
+    "id": "o-cantinho-da-manuela-armamar",
+    "name": "O Cantinho da Manuela",
+    "city": "Armamar",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 41.1095,
+    "lon": -7.69108,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://dourovinhateiro.com/index.php/de/local/o-cantinho-da-manuela",
+      "https://pt.restaurantguru.com/O-Cantinho-Da-Manuela-Armamar"
+    ]
+  },
+  {
+    "id": "cantiflas-sao-joao-da-pesqueira",
+    "name": "Cantiflas",
+    "city": "São João da Pesqueira",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 41.13977,
+    "lon": -7.42068,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      25
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Cantiflas-Sao-Joao-da-Pesqueira"
+    ]
+  },
+  {
+    "id": "tasca-da-estacao-fundao",
+    "name": "Tasca da Estação",
+    "city": "Fundão",
+    "region": "Castelo Branco",
+    "country": "Portugal",
+    "lat": 40.14131,
+    "lon": -7.49676,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      6,
+      10
+    ],
+    "sources": [
+      "https://www.nit.pt/comida/restaurantes/a-sandes-de-bacalhau-desta-tasca-no-fundao-custa-350e-e-e-a-mais-viajada-do-pais",
+      "https://pt.restaurantguru.com/Tasca-Da-Estacao-Fundao"
+    ]
+  },
+  {
+    "id": "tasca-do-quim-fundao",
+    "name": "Tasca Do Quim",
+    "city": "Fundão",
+    "region": "Castelo Branco",
+    "country": "Portugal",
+    "lat": 40.13873,
+    "lon": -7.50427,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      14
+    ],
+    "sources": [
+      "https://restaurantguru.com/Tasca-do-QUIM-Fundao",
+      "https://wanderboat.ai/restaurants/portugal/fund%C3%A3o/tasca-do-quim/Pxw9RrmDRWKtaXKErgZa3A"
+    ]
+  },
+  {
+    "id": "taska-chik-castro-daire",
+    "name": "Taska Chik",
+    "city": "Castro Daire",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.89807,
+    "lon": -7.93375,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      18,
+      25
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Taska-Chik-Restaurante-Castro-Daire"
+    ]
+  },
+  {
+    "id": "tasca-dos-nunes-castro-daire",
+    "name": "Tasca Dos Nunes",
+    "city": "Castro Daire",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.90026,
+    "lon": -7.9328,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Tasca-Dos-Nunes-87-Castro-Daire"
+    ]
+  },
+  {
+    "id": "douro-a-vista-resende",
+    "name": "Douro à Vista",
+    "city": "Resende (Quintela)",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 41.1073,
+    "lon": -7.94264,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      16,
+      23
+    ],
+    "sources": [
+      "https://www.timeout.pt/porto/pt/restaurantes/douro-a-vista",
+      "https://pt.restaurantguru.com/Douro-a-Vista-Resende-Viseu-District"
+    ]
+  },
+  {
+    "id": "taverna-a-tarraxa-tabuaco",
+    "name": "Taverna A Tarraxa",
+    "city": "Tabuaço",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 41.03797,
+    "lon": -7.54075,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      25
+    ],
+    "sources": [
+      "https://wanderboat.ai/restaurants/portugal/tabua%C3%A7o/taverna-a-tarraxa/8LWDW9pGRRWfBfFjPikBbw",
+      "https://restaurantguru.com/Tarraxa-Portugal"
+    ]
+  },
+  {
+    "id": "taberna-fornos-do-rei-penedono",
+    "name": "Taberna Fornos do Rei",
+    "city": "Penedono",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.98963,
+    "lon": -7.39433,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      16
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/fornos-do-rei-taberna-medieval_61657/",
+      "https://pt.restaurantguru.com/Fornos-Do-Rei-Taberna-Medieval-Penedono"
+    ]
+  },
+  {
+    "id": "cascata-de-pedra-mangualde",
+    "name": "Cascata de Pedra",
+    "city": "Mangualde",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.616,
+    "lon": -7.76012,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      19,
+      25
+    ],
+    "sources": [
+      "https://www.cascatadepedra.pt/Ementas/carta/",
+      "https://pt.restaurantguru.com/Cascata-de-Pedra-Mangualde"
+    ]
+  },
+  {
+    "id": "taberna-a-laranjinha-covilha",
+    "name": "Taberna A Laranjinha",
+    "city": "Covilhã",
+    "region": "Castelo Branco",
+    "country": "Portugal",
+    "lat": 40.28066,
+    "lon": -7.50498,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      16,
+      24
+    ],
+    "sources": [
+      "https://www.thefork.de/restaurant/taberna-a-laranjinha-r632463",
+      "https://www.thefork.es/restaurante/taberna-a-laranjinha-r632463/menu"
+    ]
+  },
+  {
+    "id": "quinta-das-vinhas-pombal",
+    "name": "Quinta das Vinhas",
+    "city": "Pombal",
+    "region": "Leiria",
+    "country": "Portugal",
+    "lat": 39.88636,
+    "lon": -8.55803,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      18,
+      25
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Quinta-das-Vinhas-Pombal",
+      "https://www.igogpsuadviser.com/pt/igo/quinta-das-vinhas-restaurante-pombal-especialidades-picanha-cabrito-bacalhau-ideal-para-jantares-de-grupo-batizados-casamentos"
+    ]
+  },
+  {
+    "id": "restaurante-tipico-do-mezio-castro-daire",
+    "name": "Restaurante Típico do Mezio",
+    "city": "Castro Daire (Mezio)",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.97968,
+    "lon": -7.88669,
+    "currentAddress": "EN 2, Mezio, 3600-404 Castro Daire",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      14
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-tipico-do-mezio-2_81518/"
+    ]
+  },
+  {
+    "id": "margarida-restaurante-vouzela",
+    "name": "Margarida Restaurante",
+    "city": "Vouzela",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.7238,
+    "lon": -8.10983,
+    "currentAddress": "Rua Mouzinho de Albuquerque 33, 3670 Vouzela",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      18,
+      24
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/margarida-restaurante_55469/"
+    ]
+  },
+  {
+    "id": "a-cave-penamacor",
+    "name": "A Cave",
+    "city": "Penamacor",
+    "region": "Castelo Branco",
+    "country": "Portugal",
+    "lat": 40.1675,
+    "lon": -7.17007,
+    "currentAddress": "Largo Dona Bárbara Tavares da Silva 16, 6090 Penamacor",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      11
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/penamacor/a-cave",
+      "https://gastroranking.pt/r/restaurante-a-cave_37020/"
+    ]
+  },
+  {
+    "id": "casa-tomaz-santa-comba-dao",
+    "name": "Casa Tomaz",
+    "city": "Santa Comba Dão",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 40.39048,
+    "lon": -8.14222,
+    "currentAddress": "Avenida Vale de Maceira 8, 3440-403 Santa Comba Dão",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      14
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/santa-comba-dao/casa-tomaz",
+      "https://gastroranking.pt/r/casa-tomaz_40754/"
+    ]
+  },
+  {
+    "id": "o-gil-castanheira-de-pera",
+    "name": "O Gil",
+    "city": "Castanheira de Pêra",
+    "region": "Leiria",
+    "country": "Portugal",
+    "lat": 40.00279,
+    "lon": -8.20928,
+    "currentAddress": "Rua João Bebiano 44A, 3280-041 Castanheira de Pêra",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      13
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/castanheira-de-pera/o-gil",
+      "https://gastroranking.pt/r/o-gil_35159/"
+    ]
+  },
+  {
+    "id": "a-cascata-fundao",
+    "name": "A Cascata",
+    "city": "Fundão",
+    "region": "Castelo Branco",
+    "country": "Portugal",
+    "lat": 40.13571,
+    "lon": -7.50242,
+    "currentAddress": "Largo do Chafariz das 8 Bicas 28, 6230-327 Fundão",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      14
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/a-cascata-4_57846/",
+      "https://visitfundao.pt/index.php/pt/o-fundao/para-bons-garfos/32-restaurantes/204-cascata",
+      "https://cardapio.menu/restaurants/fundao-1/a-cascata"
+    ]
+  },
+  {
+    "id": "tasquinha-do-matias-tarouca",
+    "name": "Tasquinha do Matias",
+    "city": "Tarouca (Gouviães)",
+    "region": "Viseu",
+    "country": "Portugal",
+    "lat": 41.0485,
+    "lon": -7.7478,
+    "currentAddress": "Rua da Ponte, Gouviães, 3610-033 Tarouca",
+    "currentCashOnly": false,
+    "currentBookAhead": true,
+    "priceRange": [
+      15,
+      22
+    ],
+    "sources": [
+      "https://www.jn.pt/evasoes/artigo/prato-do-dia-comida-de-forno-e-pote-na-tasquinha-do-matias-em-tarouca/18106084",
+      "https://casadosino.pt/guia/onde-comer",
+      "https://restaurantguru.com/Tasquinha-Do-Matias-Tarouca"
+    ]
+  }
+]

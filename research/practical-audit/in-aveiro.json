@@ -1,0 +1,458 @@
+[
+  {
+    "id": "a-bateira-aveiro",
+    "name": "A Bateira",
+    "city": "Aveiro",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.64371,
+    "lon": -8.65563,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      25
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/A-Bateira-Aveiro",
+      "https://www.trip.com/restaurant/portugal/aveiro/detail/a-bateira-34893146/"
+    ]
+  },
+  {
+    "id": "o-telheiro-aveiro",
+    "name": "O Telheiro",
+    "city": "Aveiro",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.64249,
+    "lon": -8.65568,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      25
+    ],
+    "sources": [
+      "https://skip.menu/at/73618-adega-tpica-o-telheiro",
+      "https://www.petitfute.es/v45453-aveiro/c1165-restaurants/c1031-cuisines-du-monde/156694-restaurante-o-telheiro.html",
+      "https://pt.restaurantguru.com/O-Telheiro-Aveiro"
+    ]
+  },
+  {
+    "id": "rossio-o-augusto-aveiro",
+    "name": "Rossio - O Augusto",
+    "city": "Aveiro",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.64234,
+    "lon": -8.65614,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      6,
+      12
+    ],
+    "sources": [
+      "https://soko.fyi/pt/venues/cervejaria-restaurante-rossio-o-augusto-edb8as",
+      "https://pt.restaurantguru.com/O-Augusto-Aveiro"
+    ]
+  },
+  {
+    "id": "tasca-do-amarelinho-aveiro",
+    "name": "Tasca do Amarelinho",
+    "city": "Aveiro",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.64238,
+    "lon": -8.64886,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      7,
+      12
+    ],
+    "sources": [
+      "https://food.bolt.eu/en/839-aveiro/p/94165-tasca-do-amarelinho/",
+      "https://www.ubereats.com/pt/store/tasca-do-amarelinho/nlAdIxbjQJqJQNCcn8HBKg",
+      "https://tascadoamarelinho.com/menu/"
+    ]
+  },
+  {
+    "id": "restaurante-marinhas-aveiro",
+    "name": "Restaurante Marinhas",
+    "city": "Aveiro",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.64747,
+    "lon": -8.64525,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      22,
+      30
+    ],
+    "sources": [
+      "https://observador.pt/2026/06/12/do-arroz-de-polvo-ao-veterano-nos-tachos-o-que-faz-de-um-restaurante-em-aveiro-o-melhor-tasco-portugues/",
+      "https://observador.pt/2026/06/10/tasca-de-aveiro-e-eleita-a-melhor-do-pais-o-arroz-de-polvo-com-camarao-do-marinhas-destacou-se-entre-os-120-inscritos-no-concurso-tascando/",
+      "https://wanderlog.com/place/details/2694470/restaurante-marinhas"
+    ]
+  },
+  {
+    "id": "taberna-cacola-aveiro",
+    "name": "Taberna Caçola",
+    "city": "Aveiro (Vilar)",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.62911,
+    "lon": -8.63305,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      20
+    ],
+    "sources": [
+      "https://restaurantguru.com/Taberna-Cacola-Aveiro",
+      "https://gastroranking.pt/r/taberna-cacola-patio-das-cantigas_51660/"
+    ]
+  },
+  {
+    "id": "tasquinha-da-ria-aveiro",
+    "name": "Tasquinha da Ria",
+    "city": "Aveiro",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.64252,
+    "lon": -8.65583,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      28
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/aveiro/tasquinha-da-ria",
+      "https://wanderlog.com/place/details/3096066/tasquinha-da-ria",
+      "https://pt.restaurantguru.com/Tasquinha-da-Ria-Aveiro/menu"
+    ]
+  },
+  {
+    "id": "cervejaria-costa-nova-aveiro",
+    "name": "Cervejaria Costa Nova",
+    "city": "Aveiro",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.63881,
+    "lon": -8.65204,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      20,
+      28
+    ],
+    "sources": [
+      "https://os-melhores-restaurantes.pt/aveiro/restaurantes/15840-cervejaria-costa-nova.html",
+      "https://cardapio.menu/restaurants/aveiro/cervejaria-costa-nova",
+      "https://www.publico.pt/2020/08/14/fugas/noticia/cervejaria-costa-nova-aveiro-bom-prato-dentro-1927606"
+    ]
+  },
+  {
+    "id": "o-navegante-ilhavo",
+    "name": "O Navegante",
+    "city": "Ílhavo (Gafanha da Nazaré)",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.59405,
+    "lon": -8.66884,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      22,
+      30
+    ],
+    "sources": [
+      "https://os-melhores-restaurantes.pt/ilhavo/restaurantes/19344-o-navegante.html",
+      "https://restaurantguru.com/O-Navegante-Ilhavo",
+      "https://wanderlog.com/place/details/2747772/restaurante-o-navegante"
+    ]
+  },
+  {
+    "id": "taberna-do-joaquim-ovar",
+    "name": "Taberna do Joaquim",
+    "city": "Ovar",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.86399,
+    "lon": -8.61712,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://mesapp.pt/app/restaurant/osm-n7033970203",
+      "https://pt.restaurantguru.com/Taberna-Dom-Joaquim-Ovar"
+    ]
+  },
+  {
+    "id": "adega-do-manel-agueda",
+    "name": "Adega do Manel",
+    "city": "Águeda",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.56981,
+    "lon": -8.45019,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      13,
+      16
+    ],
+    "sources": [
+      "https://www.dig-in.pt/r/30008550/adega-do-manel-agueda"
+    ]
+  },
+  {
+    "id": "taberna-belo-mealhada",
+    "name": "Taberna Belo",
+    "city": "Mealhada",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.35649,
+    "lon": -8.41203,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      16,
+      24
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/cafe-belo-Portugal"
+    ]
+  },
+  {
+    "id": "botequim-amigos-dalex-mealhada",
+    "name": "Botequim Amigos d’Alex",
+    "city": "Mealhada",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.37852,
+    "lon": -8.44992,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      25
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Amigos-Dalex-Mealhada"
+    ]
+  },
+  {
+    "id": "restaurante-dona-mena-ilhavo",
+    "name": "Restaurante Dona Mena",
+    "city": "Ílhavo",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.57273,
+    "lon": -8.65369,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      15,
+      25
+    ],
+    "sources": [
+      "https://cardapio.menu/restaurants/vale-de-ilhavo/dona-mena",
+      "https://pt.restaurantguru.com/Dona-Mena-Vale-de-Ilhavo"
+    ]
+  },
+  {
+    "id": "baliza-espinho",
+    "name": "Baliza",
+    "city": "Espinho",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 41.00926,
+    "lon": -8.64395,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      25
+    ],
+    "sources": [
+      "https://www.visit.espinho.pt/pt/turismo/baliza/",
+      "https://pt.restaurantguru.com/Restaurante-Baliza-Espinho"
+    ]
+  },
+  {
+    "id": "taberna-da-soninha-espinho",
+    "name": "Taberna Da Soninha",
+    "city": "Espinho",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 41.00475,
+    "lon": -8.63744,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      5,
+      10
+    ],
+    "sources": [
+      "https://pt.restaurantguru.com/Taberna-da-Soninha-Espinho"
+    ]
+  },
+  {
+    "id": "restaurante-o-boinas-sao-joao-da-madeira",
+    "name": "Restaurante O Boinas",
+    "city": "São João da Madeira",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.90298,
+    "lon": -8.49565,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      12,
+      25
+    ],
+    "sources": [
+      "https://www.thefork.com/restaurant/restaurante-o-boinas-r732232/menu"
+    ]
+  },
+  {
+    "id": "taberna-a-missa-oliveira-de-azemeis",
+    "name": "Taberna a Missa",
+    "city": "Oliveira de Azeméis",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.84026,
+    "lon": -8.48125,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      8,
+      12
+    ],
+    "sources": [
+      "https://www.ubereats.com/pt-en/store/taberna-a-missa/KlaAKt1-QJ682umnQz6l9w",
+      "https://pt.restaurantguru.com/Oliveira-de-Azemeis"
+    ]
+  },
+  {
+    "id": "tasca-da-ti-alice-pardilho",
+    "name": "Tasca da Ti Alice",
+    "city": "Pardilhó (Estarreja)",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.7961,
+    "lon": -8.6174,
+    "currentAddress": null,
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      13
+    ],
+    "sources": [
+      "https://www.dig-in.pt/r/30009192/tasca-da-ti-alice-murtosa"
+    ]
+  },
+  {
+    "id": "taberna-escondidinho-murtosa",
+    "name": "Taberna Escondidinho",
+    "city": "Murtosa",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.7483,
+    "lon": -8.65236,
+    "currentAddress": "Viela Fontes 5, 3870-190 Murtosa",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      18
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/taberna-escondidinho_51646/"
+    ]
+  },
+  {
+    "id": "a-tasquinha-de-sao-lourenco-murtosa",
+    "name": "A Tasquinha de São Lourenço",
+    "city": "Murtosa",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.75029,
+    "lon": -8.65147,
+    "currentAddress": "Rua Carlos Sousa Ferreira 5C, 3870-209 Murtosa",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/a-tasquinha-de-sao-lourenco_57546/"
+    ]
+  },
+  {
+    "id": "engraca-tasca-portuguesa-estarreja",
+    "name": "Engraça \"Tasca Portuguesa\"",
+    "city": "Estarreja (Fermelã)",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.70661,
+    "lon": -8.55401,
+    "currentAddress": "EN 109 n.º 59, Fermelã, Estarreja",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      10,
+      15
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/engraca-tasca-portuguesa_75237/"
+    ]
+  },
+  {
+    "id": "restaurante-do-pedrogao-arouca",
+    "name": "Restaurante do Pedrogão",
+    "city": "Arouca (Pedrogão)",
+    "region": "Aveiro",
+    "country": "Portugal",
+    "lat": 40.89909,
+    "lon": -8.2123,
+    "currentAddress": "Pedrogão, Moldes, Arouca",
+    "currentCashOnly": false,
+    "currentBookAhead": false,
+    "priceRange": [
+      13,
+      25
+    ],
+    "sources": [
+      "https://gastroranking.pt/r/restaurante-do-pedrogao_36264/"
+    ]
+  }
+]
