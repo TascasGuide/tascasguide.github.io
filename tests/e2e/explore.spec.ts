@@ -116,11 +116,11 @@ test("Explore region, price, rating and special filters update results and chips
   const prices = page.getByRole("group", { name: "Preço por pessoa" });
   await expect(prices.getByRole("button")).toHaveCount(2);
   const chipName = {
-    1: "Barato: até 12 euros por pessoa",
-    2: "Médio: 12 a 25 euros por pessoa",
+    1: "Barato: cerca de até 12 euros por pessoa",
+    2: "Médio: cerca de 12 a 25 euros por pessoa",
   } as const;
-  await expect(prices.getByRole("button", { name: chipName[1] })).toHaveText(/^€\s*até 12\s€$/);
-  await expect(prices.getByRole("button", { name: chipName[2] })).toHaveText(/^€€\s*12–25\s€$/);
+  await expect(prices.getByRole("button", { name: chipName[1] })).toHaveText(/^€\s*≈ até 12\s€$/);
+  await expect(prices.getByRole("button", { name: chipName[2] })).toHaveText(/^€€\s*≈ 12–25\s€$/);
   for (const price of [1, 2] as const) {
     const chip = prices.getByRole("button", { name: chipName[price], exact: true });
     await chip.click();

@@ -34,11 +34,11 @@ import { formatCount, Link, plural } from "./bits.tsx";
 import { InstallNote } from "./Install.tsx";
 import { PlaceRow } from "./PlaceRow.tsx";
 
-/** The tier buttons carry their euro band: "€ até 12 €", "€€ 12–25 €". */
-const PRICE_SHORT: Record<Price, string> = { 1: "até 12\u00a0€", 2: "12–25\u00a0€" };
+/** The tier buttons carry their approximate euro band: "€ ≈ até 12 €", "€€ ≈ 12–25 €". */
+const PRICE_SHORT: Record<Price, string> = { 1: "≈ até 12\u00a0€", 2: "≈ 12–25\u00a0€" };
 const PRICE_ARIA: Record<Price, string> = {
-  1: "Barato: até 12 euros por pessoa",
-  2: "Médio: 12 a 25 euros por pessoa",
+  1: "Barato: cerca de até 12 euros por pessoa",
+  2: "Médio: cerca de 12 a 25 euros por pessoa",
 };
 
 function Hero() {

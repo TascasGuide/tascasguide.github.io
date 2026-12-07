@@ -26,6 +26,8 @@ export function ReportForm({ place }: { place: Place }) {
   const trap = useSignal("");
   const trigger = useRef<HTMLButtonElement>(null);
   const kindSelect = useRef<HTMLSelectElement>(null);
+  const detailInput = useRef<HTMLTextAreaElement>(null);
+  const contactInput = useRef<HTMLInputElement>(null);
   const thanks = useRef<HTMLParagraphElement>(null);
 
   // Opening moves focus into the form; the thanks line takes focus so it is announced.
@@ -41,6 +43,7 @@ export function ReportForm({ place }: { place: Place }) {
   };
 
   const close = (): void => {
+    if (sending.value) return;
     open.value = false;
     errors.value = {};
     failure.value = "";
@@ -53,6 +56,9 @@ export function ReportForm({ place }: { place: Place }) {
     const checked = checkCorrection(place, draft.value);
     if (!checked.ok) {
       errors.value = checked.errors;
+      if (checked.errors.kind) kindSelect.current?.focus();
+      else if (checked.errors.detail) detailInput.current?.focus();
+      else if (checked.errors.contact) contactInput.current?.focus();
       return;
     }
     errors.value = {};
@@ -91,6 +97,7 @@ export function ReportForm({ place }: { place: Place }) {
           type="button"
           class="textlink"
           ref={trigger}
+          disabled={sending.value}
           aria-expanded={open.value}
           aria-controls="report-form"
           onClick={() => {
@@ -116,7 +123,9 @@ export function ReportForm({ place }: { place: Place }) {
               ref={kindSelect}
               value={d.kind}
               required
+              disabled={sending.value}
               aria-invalid={e.kind !== undefined}
+              aria-describedby={e.kind ? "report-kind-error" : undefined}
               onChange={(event) => set({ kind: event.currentTarget.value as CorrectionKind | "" })}
             >
               <option value="">Escolhe…</option>
@@ -126,34 +135,55 @@ export function ReportForm({ place }: { place: Place }) {
                 </option>
               ))}
             </select>
-            {e.kind && <span class="field__error">{e.kind}</span>}
+            {e.kind && (
+              <span id="report-kind-error" class="field__error" role="alert">
+                {e.kind}
+              </span>
+            )}
           </label>
 
           <label class="field">
-            <span class="field__label">O que viste (opcional)</span>
+            <span class="field__label">
+              {d.kind === "other" ? "O que viste" : "O que viste (opcional)"}
+            </span>
             <textarea
+              ref={detailInput}
               class="input"
               rows={3}
               value={d.detail}
+              required={d.kind === "other"}
+              disabled={sending.value}
               maxLength={CORRECTION_DETAIL_MAX}
               placeholder="Quando lá foste e o que encontraste."
               aria-invalid={e.detail !== undefined}
+              aria-describedby={e.detail ? "report-detail-error" : undefined}
               onInput={(event) => set({ detail: event.currentTarget.value })}
             />
-            {e.detail && <span class="field__error">{e.detail}</span>}
+            {e.detail && (
+              <span id="report-detail-error" class="field__error" role="alert">
+                {e.detail}
+              </span>
+            )}
           </label>
 
           <label class="field">
             <span class="field__label">Email ou telefone, se quiseres resposta (opcional)</span>
             <input
+              ref={contactInput}
               type="text"
               class="input"
               value={d.contact}
+              disabled={sending.value}
               maxLength={LIMITS.contact.max}
               aria-invalid={e.contact !== undefined}
+              aria-describedby={e.contact ? "report-contact-error" : undefined}
               onInput={(event) => set({ contact: event.currentTarget.value })}
             />
-            {e.contact && <span class="field__error">{e.contact}</span>}
+            {e.contact && (
+              <span id="report-contact-error" class="field__error" role="alert">
+                {e.contact}
+              </span>
+            )}
           </label>
 
           <label class="form__trap" aria-hidden="true">
@@ -179,7 +209,7 @@ export function ReportForm({ place }: { place: Place }) {
             <button type="submit" class="btn btn--primary" disabled={sending.value}>
               {sending.value ? "A enviar…" : "Enviar aviso"}
             </button>
-            <button type="button" class="btn btn--quiet" onClick={close}>
+            <button type="button" class="btn btn--quiet" disabled={sending.value} onClick={close}>
               Cancelar
             </button>
           </div>

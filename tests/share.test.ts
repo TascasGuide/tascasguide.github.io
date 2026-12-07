@@ -295,7 +295,7 @@ describe("share page content", () => {
     expect(body).not.toContain("A abrir o guia");
     expect(body).toContain("<main>");
     expect(body).toContain("<h1>Casa dos Presuntos &quot;Xico&quot;</h1>");
-    expect(body).toContain("Tasca e petiscos em Porto.");
+    expect(body).toContain("Tasca e petiscos no Porto.");
     expect(body).toContain(`<p>${escapeHtml(xico!.note)}</p>`);
     expect(body).toContain("<h2>O que pedir</h2>");
     expect(body).toContain("<li>Rojões</li><li>Salpicão de Cinfães</li>");

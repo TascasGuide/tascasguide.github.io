@@ -140,13 +140,42 @@ export function districtOf(region: string): string {
   return `distrito ${article} ${region}`;
 }
 
+const TOWN_NO = new Set([
+  "Porto",
+  "Fundão",
+  "Sabugal",
+  "Pinhão",
+  "Peso da Régua",
+  "Marco de Canaveses",
+]);
+const TOWN_NA = new Set([
+  "Guarda",
+  "Covilhã",
+  "Figueira da Foz",
+  "Lousã",
+  "Mealhada",
+  "Murtosa",
+  "Póvoa de Varzim",
+]);
+const TOWN_NOS = new Set(["Arcos de Valdevez"]);
+
+/** "no Porto", "na Guarda", "nos Arcos de Valdevez", "em Braga". */
+export function inTownOf(city: string): string {
+  const town = townOf({ city });
+  if (TOWN_NO.has(town)) return `no ${city}`;
+  if (TOWN_NA.has(town)) return `na ${city}`;
+  if (TOWN_NOS.has(town)) return `nos ${city}`;
+  return `em ${city}`;
+}
+
 export function placeShareContent(place: SharePlace): ShareContent {
+  const location = inTownOf(place.city);
   const where =
-    townOf(place) === place.region ? place.city : `${place.city}, ${districtOf(place.region)}`;
+    townOf(place) === place.region ? location : `${location}, ${districtOf(place.region)}`;
   const price = place.priceRange
     ? `${formatPriceRange(place.priceRange)} por pessoa, sem vinho`
     : `${"€".repeat(place.price)} (${PRICE_BAND[place.price]} por pessoa, sem vinho)`;
-  const paragraphs = [`${TYPE_LABEL[place.type]} em ${where}.`];
+  const paragraphs = [`${TYPE_LABEL[place.type]} ${where}.`];
   if (place.address) paragraphs.push(`Morada: ${place.address}.`.replace(/\.\.$/, "."));
   paragraphs.push(`Preço: ${price}.`, place.note);
   return {

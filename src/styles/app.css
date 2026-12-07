@@ -2583,6 +2583,19 @@ textarea.input {
     height: 44px;
   }
 
+  .row:has(.row__tools) .row__save {
+    margin-right: 0;
+  }
+
+  .btn--small {
+    min-height: 44px;
+  }
+
+  .report button.textlink {
+    padding-block: 12px;
+    margin-block: -12px;
+  }
+
   .type,
   .tabs button {
     padding: 13px 0 11px;

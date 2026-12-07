@@ -42,9 +42,12 @@ window.addEventListener("beforeinstallprompt", (event) => {
   promptEvent.value = event as InstallPromptEvent;
 });
 
+let installedNoticeShown = false;
+
 window.addEventListener("appinstalled", () => {
   promptEvent.value = null;
   isStandalone.value = true;
+  installedNoticeShown = true;
   notify("Instalado. O guia abre agora a partir do ecrã principal.");
 });
 
@@ -81,7 +84,9 @@ export function startOffline(): void {
       notify("Há uma versão nova do guia.", { label: "Atualizar", run: () => void update(true) });
     },
     onOfflineReady() {
-      notify("Guia guardado no dispositivo: funciona sem rede.");
+      if (!installedNoticeShown && !isStandalone.peek()) {
+        notify("Guia guardado no dispositivo: funciona sem rede.");
+      }
     },
   });
 }

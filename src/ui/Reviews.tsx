@@ -258,18 +258,20 @@ export function Reviews({ place }: { place: Place }) {
         />
       ) : (
         <>
-          {state.status === "ready" && summary.count === 0 ? (
-            <div class="reviews__empty">
-              <b>Sê o primeiro a contar como foi.</b>
-              <p>
-                Esta secção é escrita por quem lá comeu: o que pediste, quanto pagaste, se voltavas.
-                Duas linhas chegam.
-              </p>
-              {writeButton}
-            </div>
-          ) : (
-            writeButton
-          )}
+          <div
+            class={state.status === "ready" && summary.count === 0 ? "reviews__empty" : undefined}
+          >
+            {state.status === "ready" && summary.count === 0 && (
+              <>
+                <b>Sê o primeiro a contar como foi.</b>
+                <p>
+                  Esta secção é escrita por quem lá comeu: o que pediste, quanto pagaste, se
+                  voltavas. Duas linhas chegam.
+                </p>
+              </>
+            )}
+            {writeButton}
+          </div>
           <p class="smallprint reviews__how">
             Não é preciso conta nem email. Cada opinião é lida por uma pessoa antes de aparecer
             aqui.

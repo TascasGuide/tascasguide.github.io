@@ -76,9 +76,12 @@ function depth(): number {
 }
 
 function accept(next: Loc): void {
-  // Arriving in another section (also by the back button) leaves the phone map behind. Opening a
-  // house, or closing it back onto its own screen, keeps the map as the person left it.
-  if (next.view !== "place" && sectionOf(next.view) !== sectionOf(base.value.view)) {
+  // Arriving in another section (also by the back button) leaves the phone map behind. A missing
+  // house also clears map mode so its recovery controls are never hidden behind the mobile map.
+  if (
+    (next.view !== "place" && sectionOf(next.view) !== sectionOf(base.value.view)) ||
+    (next.view === "place" && !PLACE_BY_ID.has(next.id))
+  ) {
     mobileMapOpen.value = false;
   }
   loc.value = next;
