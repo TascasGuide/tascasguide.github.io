@@ -44,6 +44,20 @@ test.describe("what a preview card is drawn from", () => {
     expect(html).not.toContain(`content="${HOUSE.name}`.replace(/&quot;/g, '"') + '"');
   });
 
+  test("a house page has readable text for search engines, under the redirect", async ({
+    request,
+  }) => {
+    const html = await (await request.get(`/casa/${HOUSE.id}/`)).text();
+    const body = html.slice(html.indexOf("<body>"));
+    expect(html.indexOf("location.replace")).toBeLessThan(html.indexOf("<body>"));
+    expect(body).not.toContain("A abrir o guia");
+    expect(body).toMatch(/<main>[\s\S]*<h1>[^<]+<\/h1>/);
+    expect(body).toContain(HOUSE.note.replace(/&/g, "&amp;").replace(/"/g, "&quot;"));
+    expect(body).toContain("<h2>O que pedir</h2>");
+    expect(body).toMatch(/Preço: .+ por pessoa, sem vinho/);
+    expect(body).toContain(`href="../../#/casa/${HOUSE.id}"`);
+  });
+
   test("a route, a riding road, the route list and the ride planner have their own text", async ({
     request,
   }) => {

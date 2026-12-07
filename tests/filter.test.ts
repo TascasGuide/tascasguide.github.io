@@ -7,6 +7,7 @@ import {
   fold,
   matches,
   matchesQuery,
+  priceMidpoint,
   score,
   sortPlaces,
   toggleIn,
@@ -86,7 +87,7 @@ describe("matches", () => {
     const place = makePlace({ price: 2 });
 
     expect(matches(place, makeFilters({ prices: [1, 2] }))).toBe(true);
-    expect(matches(place, makeFilters({ prices: [1, 3] }))).toBe(false);
+    expect(matches(place, makeFilters({ prices: [1] }))).toBe(false);
     expect(matches(place, makeFilters({ prices: [] }))).toBe(true);
   });
 
@@ -194,6 +195,50 @@ describe("sortPlaces", () => {
       "cheap-low",
       "expensive",
     ]);
+  });
+
+  it("sorts by the middle of the real price range before the tier", () => {
+    const wideMeal = makePlace({
+      id: "wide",
+      price: 2,
+      priceRange: [10, 30],
+      rating: 5,
+      reviews: 9,
+    });
+    const cheapRange = makePlace({ id: "cheap-range", price: 2, priceRange: [12, 14] });
+    const tierOnly = makePlace({ id: "tier-only", price: 1 });
+    const dearTier = makePlace({ id: "dear-tier", price: 2 });
+
+    expect(ids(sortPlaces([dearTier, wideMeal, tierOnly, cheapRange], "price"))).toEqual([
+      "tier-only",
+      "cheap-range",
+      "dear-tier",
+      "wide",
+    ]);
+  });
+
+  it("breaks price ties by tier, then score, then name", () => {
+    const twoAtNine = makePlace({ id: "two", name: "Beta", price: 2, priceRange: [8, 10] });
+    const oneAtNine = makePlace({ id: "one", name: "Zeta", price: 1 });
+    const oneAtNineRated = makePlace({
+      id: "rated",
+      name: "Gama",
+      price: 1,
+      rating: 4.8,
+      reviews: 500,
+    });
+
+    expect(ids(sortPlaces([twoAtNine, oneAtNine, oneAtNineRated], "price"))).toEqual([
+      "rated",
+      "one",
+      "two",
+    ]);
+  });
+
+  it("gives every house a price midpoint", () => {
+    expect(priceMidpoint({ price: 1 })).toBe(9);
+    expect(priceMidpoint({ price: 2 })).toBe(18);
+    expect(priceMidpoint({ price: 2, priceRange: [15, 20] })).toBe(17.5);
   });
 
   it("sorts near places by distance when an origin is supplied", () => {

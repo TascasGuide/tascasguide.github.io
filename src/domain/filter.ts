@@ -88,6 +88,12 @@ export function score(place: Pick<Place, "rating" | "reviews">): number {
 
 const byName = (a: Place, b: Place): number => a.name.localeCompare(b.name, "pt");
 
+/** Middle of the typical bill per person; the middle of the tier where we have no range. */
+export function priceMidpoint(place: Pick<Place, "price" | "priceRange">): number {
+  if (place.priceRange) return (place.priceRange[0] + place.priceRange[1]) / 2;
+  return place.price === 1 ? 9 : 18;
+}
+
 export function sortPlaces(
   places: readonly Place[],
   sort: SortKey,
@@ -98,7 +104,13 @@ export function sortPlaces(
     case "name":
       return out.sort(byName);
     case "price":
-      return out.sort((a, b) => a.price - b.price || score(b) - score(a) || byName(a, b));
+      return out.sort(
+        (a, b) =>
+          priceMidpoint(a) - priceMidpoint(b) ||
+          a.price - b.price ||
+          score(b) - score(a) ||
+          byName(a, b),
+      );
     case "near":
       if (origin) {
         const km = new Map(out.map((p) => [p, haversineKm(origin, p)]));

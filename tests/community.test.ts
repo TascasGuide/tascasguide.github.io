@@ -1,6 +1,12 @@
 import { describe, expect, it } from "vitest";
-import type { Review, ReviewDraft, SuggestionDraft } from "../src/domain/community.ts";
+import type {
+  CorrectionDraft,
+  Review,
+  ReviewDraft,
+  SuggestionDraft,
+} from "../src/domain/community.ts";
 import {
+  checkCorrection,
   checkReview,
   checkSuggestion,
   LIMITS,
@@ -223,5 +229,104 @@ describe("reviewSchema", () => {
   it("accepts a rating of five but rejects six", () => {
     expect(reviewSchema.safeParse(makeReview(1, 5, false, false)).success).toBe(true);
     expect(reviewSchema.safeParse(makeReview(1, 6, false, false)).success).toBe(false);
+  });
+});
+
+describe("checkCorrection", () => {
+  const house = {
+    id: "o-tasco-regional-viana-do-castelo",
+    name: "O Tasco Regional",
+    city: "Viana do Castelo (Castelo do Neiva)",
+  };
+  const draft = (overrides: Partial<CorrectionDraft> = {}): CorrectionDraft => ({
+    kind: "closed",
+    detail: "",
+    contact: "",
+    ...overrides,
+  });
+
+  it("asks what is wrong when nothing was chosen", () => {
+    expect(checkCorrection(house, draft({ kind: "" }))).toEqual({
+      ok: false,
+      errors: { kind: "Escolhe o que está errado." },
+    });
+  });
+
+  it("sends a closed house with no text as a suggestion row naming the house", () => {
+    expect(checkCorrection(house, draft())).toEqual({
+      ok: true,
+      row: {
+        name: "Correção · O Tasco Regional",
+        town: "Viana do Castelo (Castelo do Neiva)",
+        why: "Fechou de vez.\nFicha: o-tasco-regional-viana-do-castelo",
+        dishes: null,
+        link: null,
+        contact: null,
+      },
+    });
+  });
+
+  it("keeps the person's text between the kind and the id, tidied", () => {
+    const checked = checkCorrection(
+      house,
+      draft({
+        kind: "price",
+        detail: "  Agora o prato   do dia\n\n custa 14 €. ",
+        contact: " 912 345 678 ",
+      }),
+    );
+    expect(checked.ok && checked.row.why).toBe(
+      "O preço já não é este.\nAgora o prato do dia\ncusta 14 €.\nFicha: o-tasco-regional-viana-do-castelo",
+    );
+    expect(checked.ok && checked.row.contact).toBe("912 345 678");
+  });
+
+  it("needs two lines of text only for «Outra coisa»", () => {
+    expect(checkCorrection(house, draft({ kind: "other", detail: "fechado" }))).toEqual({
+      ok: false,
+      errors: { detail: "Conta o que está errado, em duas linhas." },
+    });
+    expect(
+      checkCorrection(house, draft({ kind: "other", detail: "Só abre ao fim de semana." })).ok,
+    ).toBe(true);
+    for (const kind of ["closed", "moved", "price", "map"] as const) {
+      expect(checkCorrection(house, draft({ kind })).ok).toBe(true);
+    }
+  });
+
+  it("rejects text and contacts longer than the form allows", () => {
+    const result = checkCorrection(
+      house,
+      draft({ detail: "a".repeat(801), contact: "9".repeat(LIMITS.contact.max + 1) }),
+    );
+    expect(result.ok).toBe(false);
+    expect(!result.ok && Object.keys(result.errors).sort()).toEqual(["contact", "detail"]);
+  });
+
+  it("always fits the suggestions table, whatever the house and the text", () => {
+    const long = {
+      id: "casa-" + "x".repeat(110),
+      name: "N".repeat(120),
+      city: "C".repeat(120),
+    };
+    const checked = checkCorrection(long, draft({ kind: "map", detail: "palavra ".repeat(100) }));
+    expect(checked.ok).toBe(true);
+    if (!checked.ok) return;
+    expect(checked.row.name.length).toBeLessThanOrEqual(LIMITS.name.max);
+    expect(checked.row.town.length).toBeLessThanOrEqual(LIMITS.town.max);
+    expect(checked.row.why.length).toBeLessThanOrEqual(LIMITS.why.max);
+    expect(checked.row.why.length).toBeGreaterThanOrEqual(LIMITS.why.min);
+    expect(checked.row.why.endsWith(`Ficha: ${long.id}`)).toBe(true);
+    // A real suggestion with the same values passes the same checks the database makes.
+    expect(
+      checkSuggestion({
+        name: checked.row.name,
+        town: checked.row.town,
+        why: checked.row.why,
+        dishes: "",
+        link: "",
+        contact: "",
+      }).ok,
+    ).toBe(true);
   });
 });

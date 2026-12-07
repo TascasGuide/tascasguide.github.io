@@ -64,3 +64,12 @@ export async function suggestionsNamed(name: string): Promise<StoredSuggestion[]
     [name],
   );
 }
+
+/** Suggestions by their contact field: a correction is named after its house, so the test's
+    own contact is what tells its row apart from other runs. */
+export async function suggestionsFrom(contact: string): Promise<StoredSuggestion[]> {
+  return run<StoredSuggestion>(
+    "select name, town, why, dishes, link, contact, status from suggestions where contact = $1 order by id",
+    [contact],
+  );
+}

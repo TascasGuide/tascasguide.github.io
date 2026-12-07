@@ -23,8 +23,7 @@ export function InstallNote() {
   return (
     <aside class="install" aria-label="Instalar o guia">
       <p>
-        <b>Leva o guia no telemóvel.</b>{" "}
-        {canPrompt.value ? "Abre como uma app e funciona sem rede." : <IosSteps />}
+        <b>Leva o guia no telemóvel.</b> {canPrompt.value ? "Funciona sem rede." : <IosSteps />}
       </p>
       {canPrompt.value && (
         <button
@@ -37,12 +36,12 @@ export function InstallNote() {
       )}
       <button
         type="button"
-        class="icon-btn"
-        aria-label="Agora não"
-        title="Agora não"
+        class="icon-btn icon-btn--box install__close"
+        aria-label="Fechar convite para instalar"
+        title="Fechar"
         onClick={dismissInstallNote}
       >
-        <X size={16} aria-hidden="true" />
+        <X size={18} strokeWidth={2.5} aria-hidden="true" />
       </button>
     </aside>
   );

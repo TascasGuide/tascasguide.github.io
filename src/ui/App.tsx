@@ -66,7 +66,9 @@ const SECTIONS: { key: Section; label: string; icon: ComponentChildren }[] = [
 ];
 
 function NavLinks({ withIcons }: { withIcons: boolean }) {
-  const current = sectionOf(base.value.view);
+  // A house that is no longer in the guide belongs to no section: nothing is highlighted.
+  const missing = loc.value.view === "place" && !PLACE_BY_ID.has(loc.value.id);
+  const current = missing ? null : sectionOf(base.value.view);
   const savedCount = saved.value.length;
   return (
     <>
@@ -146,7 +148,7 @@ function titleOf(current: Loc): string {
   switch (current.view) {
     case "place": {
       const place = PLACE_BY_ID.get(current.id);
-      return place ? `${place.name}, ${place.city} — ${site}` : site;
+      return place ? `${place.name}, ${place.city} — ${site}` : `Casa não encontrada — ${site}`;
     }
     case "routes":
       return `Rotas — ${site}`;

@@ -1,6 +1,6 @@
 import type { ComponentChildren, TargetedMouseEvent } from "preact";
-import type { Price } from "../domain/schema.ts";
-import { PRICE_LABEL } from "../domain/schema.ts";
+import type { Place } from "../domain/schema.ts";
+import { formatPriceRange, PRICE_BAND } from "../domain/schema.ts";
 import type { Loc } from "../domain/url.ts";
 import { sharePageUrl } from "../domain/share.ts";
 import { toHash } from "../domain/url.ts";
@@ -54,14 +54,28 @@ export function Tile({ size = 28 }: { size?: number }) {
   );
 }
 
-/** "€" with the unused tiers ghosted, so the three levels line up in a column. */
-export function PriceMark({ price }: { price: Price }) {
-  return (
-    <span class="price" role="img" aria-label={`Preço: ${PRICE_LABEL[price].toLowerCase()}`}>
-      {"€".repeat(price)}
-      <span class="price__rest" aria-hidden="true">
-        {"€".repeat(3 - price)}
+/** The typical bill in euros where we know it ("12–18 €"); otherwise the tier, "€" or "€€". */
+export function PriceMark({ place }: { place: Pick<Place, "price" | "priceRange"> }) {
+  const range = place.priceRange;
+  if (range) {
+    const [low, high] = range;
+    return (
+      <span
+        class="price price--range"
+        role="img"
+        aria-label={
+          low === high
+            ? `Preço: cerca de ${low} euros por pessoa`
+            : `Preço: ${low} a ${high} euros por pessoa`
+        }
+      >
+        {formatPriceRange(range)}
       </span>
+    );
+  }
+  return (
+    <span class="price" role="img" aria-label={`Preço: ${PRICE_BAND[place.price]} por pessoa`}>
+      {"€".repeat(place.price)}
     </span>
   );
 }

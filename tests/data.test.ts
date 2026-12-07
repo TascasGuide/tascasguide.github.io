@@ -28,6 +28,30 @@ describe("places dataset", () => {
     expect(parsed.success).toBe(true);
   });
 
+  it("has only the two price tiers", () => {
+    expect(raw.filter((place) => (place.price as number) === 3).map((place) => place.id)).toEqual(
+      [],
+    );
+  });
+
+  it("keeps every real price range inside its tier", () => {
+    const places = placeListSchema.parse(raw);
+    const outOfTier = places.filter(({ price, priceRange }) => {
+      if (!priceRange) return false;
+      const [low, high] = priceRange;
+      return price === 1 ? low > 12 || high > 16 : high <= 12;
+    });
+
+    expect(outOfTier.map((place) => place.id)).toEqual([]);
+  });
+
+  it("has a real price range and sources for nearly every house", () => {
+    const places = placeListSchema.parse(raw);
+
+    expect(places.filter((place) => place.priceRange).length).toBeGreaterThanOrEqual(215);
+    expect(places.filter((place) => place.sources).length).toBeGreaterThanOrEqual(220);
+  });
+
   it("has unique place ids", () => {
     const placeIds = raw.map((place) => place.id);
 
@@ -92,6 +116,14 @@ describe("place schema invariants", () => {
     for (const coordinates of invalidCoordinates) {
       expect(placeListSchema.safeParse([makePlace(coordinates)]).success).toBe(false);
     }
+  });
+
+  it("rejects a third price tier and a price range that runs backwards", () => {
+    expect(placeSchema.safeParse({ ...makePlace(), price: 3 }).success).toBe(false);
+    expect(placeSchema.safeParse(makePlace({ priceRange: [18, 12] })).success).toBe(false);
+    expect(placeSchema.safeParse(makePlace({ priceRange: [12.5, 18] })).success).toBe(false);
+    expect(placeSchema.safeParse(makePlace({ priceRange: [12, 12] })).success).toBe(true);
+    expect(placeSchema.safeParse(makePlace({ priceRange: [12, 18] })).success).toBe(true);
   });
 
   it("rejects unknown keys", () => {

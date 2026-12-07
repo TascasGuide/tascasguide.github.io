@@ -9,8 +9,11 @@ import {
   assertShareId,
   escapeHtml,
   motoShareTexts,
+  placeShareContent,
   placeShareTexts,
+  roadShareContent,
   roadShareTexts,
+  routeShareContent,
   routeShareTexts,
   routesShareTexts,
   sharePageHtml,
@@ -277,6 +280,78 @@ describe("sharePageHtml", () => {
   });
 });
 
+describe("share page content", () => {
+  const page: SharePage = {
+    title: "t",
+    description: "d",
+    target: "../../#/casa/x",
+  };
+
+  it("puts the house's own facts in the body, not just «A abrir o guia…»", () => {
+    expect(xico).toBeDefined();
+    const content = placeShareContent(xico!);
+    const html = sharePageHtml({ ...page, content });
+    const body = html.slice(html.indexOf("<body>"));
+    expect(body).not.toContain("A abrir o guia");
+    expect(body).toContain("<main>");
+    expect(body).toContain("<h1>Casa dos Presuntos &quot;Xico&quot;</h1>");
+    expect(body).toContain("Tasca e petiscos em Porto.");
+    expect(body).toContain(`<p>${escapeHtml(xico!.note)}</p>`);
+    expect(body).toContain("<h2>O que pedir</h2>");
+    expect(body).toContain("<li>Rojões</li><li>Salpicão de Cinfães</li>");
+    expect(body).toContain('<a href="../../#/casa/x">Continuar para o guia</a>');
+    // The redirect for people still comes first, in the head.
+    expect(html.indexOf("location.replace")).toBeLessThan(html.indexOf("<body>"));
+  });
+
+  it("gives the price in euros where the range is known, otherwise the tier and its band", () => {
+    const base = {
+      name: "Casa",
+      city: "Braga (Celeirós)",
+      region: "Braga",
+      type: "tasca" as const,
+      dishes: ["Rojões"],
+      note: "Nota.",
+    };
+    expect(placeShareContent({ ...base, price: 2, priceRange: [12, 18] }).paragraphs).toContain(
+      "Preço: 12–18\u00a0€ por pessoa, sem vinho.",
+    );
+    expect(placeShareContent({ ...base, price: 1 }).paragraphs).toContain(
+      "Preço: € (até 12\u00a0€ por pessoa, sem vinho).",
+    );
+    expect(placeShareContent({ ...base, price: 1 }).paragraphs[0]).toBe(
+      "Tasca e petiscos em Braga (Celeirós).",
+    );
+    expect(
+      placeShareContent({ ...base, price: 1, address: "Rua Direita, 4" }).paragraphs,
+    ).toContain("Morada: Rua Direita, 4.");
+    expect(
+      placeShareContent({ ...base, city: "Tui", region: "Galiza", price: 1 }).paragraphs[0],
+    ).toBe("Tasca e petiscos em Tui, Galiza, Espanha.");
+    expect(
+      placeShareContent({ ...base, city: "Amarante", region: "Porto", price: 1 }).paragraphs[0],
+    ).toBe("Tasca e petiscos em Amarante, distrito do Porto.");
+    expect(
+      placeShareContent({ ...base, city: "Trancoso", region: "Guarda", price: 1 }).paragraphs[0],
+    ).toBe("Tasca e petiscos em Trancoso, distrito da Guarda.");
+  });
+
+  it("lists the stops of a route and the houses along a road", () => {
+    const route = ROUTES[0]!;
+    const routeContent = routeShareContent(route, ["Casa A, Porto", "Casa B, Braga"]);
+    expect(routeContent.heading).toBe(route.title);
+    expect(routeContent.list).toEqual({
+      title: "Paragens",
+      items: ["Casa A, Porto", "Casa B, Braga"],
+    });
+    const road = ROADS[0]!.road;
+    const roadContent = roadShareContent(road, []);
+    expect(roadContent.heading).toBe(`${road.ref} ${road.title}`);
+    expect(roadContent.paragraphs[0]).toBe(`Estrada de moto com ${road.km} km, ${road.region}.`);
+    expect(roadContent.list).toBeUndefined();
+  });
+});
+
 describe("shareTarget", () => {
   it("climbs one folder per path segment", () => {
     expect(shareTarget("rotas/", "#/rotas")).toBe("../#/rotas");
@@ -293,6 +368,14 @@ describe("generated share pages", () => {
     expect(pages.length).toBe(PLACES.length + ROUTES.length + ROADS.length + 2);
     expect(pages.some((page) => page.fileName === "rotas/index.html")).toBe(true);
     expect(pages.some((page) => page.fileName === "moto/index.html")).toBe(true);
+  });
+
+  it("gives every page a readable heading and stays small", () => {
+    for (const page of pages) {
+      expect(page.html, page.fileName).toMatch(/<main>[\s\S]*<h1>[^<]+<\/h1>/);
+      expect(page.html, page.fileName).not.toContain("A abrir o guia");
+      expect(page.html.length, page.fileName).toBeLessThan(6000);
+    }
   });
 
   it("sends every page back into the guide under a sub-folder, whatever its depth", () => {

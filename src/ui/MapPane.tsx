@@ -391,7 +391,7 @@ function MapCard() {
         </span>
         <span class="map-card__facts">
           {place.rating !== undefined && <span class="rating">{formatRating(place.rating)}</span>}
-          <PriceMark price={place.price} />
+          <PriceMark place={place} />
           <span class="map-card__cta">Ver ficha</span>
         </span>
       </button>

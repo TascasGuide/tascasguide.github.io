@@ -1,6 +1,6 @@
 import type { Locator, Page, Route } from "@playwright/test";
 import { monthOf } from "../../src/domain/community.ts";
-import { approveReviews, reviewsBy, suggestionsNamed } from "./support/db.ts";
+import { approveReviews, reviewsBy, suggestionsFrom, suggestionsNamed } from "./support/db.ts";
 import { API_URL, expect, openApp, test } from "./support/app.ts";
 import { detail, expectHash, fieldError, openHouse, place, uniqueName } from "./support/guide.ts";
 
@@ -171,8 +171,16 @@ test("a real review is pending, hidden until approval, then shown with its summa
   const body = "Comida caseira excelente, serviço simpático e uma conta muito justa.";
   await openHouse(page, p.id);
   const section = page.locator(".reviews");
-  await expect(section).toContainText("Ainda ninguém escreveu sobre esta casa.");
-  await section.getByRole("button", { name: "Escrever opinião" }).click();
+  const empty = section.locator(".reviews__empty");
+  await expect(empty).toContainText("Sê o primeiro a contar como foi.");
+  await expect(empty).toContainText("Duas linhas chegam.");
+  await expect(section.locator(".reviews__how")).toHaveText(
+    "Não é preciso conta nem email. Cada opinião é lida por uma pessoa antes de aparecer aqui.",
+  );
+  await empty.getByRole("button", { name: "Escrever opinião" }).click();
+  // While the form is open the invitation and the small print make way for it.
+  await expect(empty).toHaveCount(0);
+  await expect(section.locator(".reviews__how")).toHaveCount(0);
   await fillReview(section, author, 5, body, { moto: true, groups: true });
   const responsePromise = page.waitForResponse(
     (response) => response.url() === `${API_URL}/reviews` && response.request().method() === "POST",
@@ -181,8 +189,9 @@ test("a real review is pending, hidden until approval, then shown with its summa
   expect((await responsePromise).status()).toBe(201);
   await expect(section.getByRole("status")).toContainText("Obrigado.");
   await expect(section.getByRole("status")).toContainText(
-    "A tua opinião aparece aqui depois de lida.",
+    "Recebemos a tua opinião; aparece aqui depois de lida.",
   );
+  await expect(section.locator(".reviews__how")).toHaveCount(0);
   await expect(section.locator(".reviews__list")).toHaveCount(0);
   await expect(section.getByText(author, { exact: true })).toHaveCount(0);
   await expect
@@ -457,4 +466,149 @@ test("the Explore colophon is an entry point to the suggestion form", async ({ p
   await page.getByRole("link", { name: "Sugerir uma casa", exact: true }).click();
   await expectHash(page, "#/sugerir");
   await expect(page.getByRole("heading", { name: "Sugerir uma casa" })).toBeVisible();
+});
+
+/* ---------- "Assinalar erro ou fecho" ---------- */
+
+function reportTrigger(page: Page) {
+  return detail(page).getByRole("button", { name: "Assinalar erro ou fecho" });
+}
+
+test("a real correction report validates, is sent as a private suggestion and says thanks", async ({
+  page,
+}, testInfo) => {
+  const p = place("tasca-casa-louro-porto");
+  const contact = `${uniqueName(testInfo, "correcao")}@example.com`.replace(/\s+/g, "-");
+  await openHouse(page, p.id);
+  await expect(detail(page).locator(".report")).toHaveText(
+    "Porta fechada ou ficha errada? Assinalar erro ou fecho",
+  );
+  // It sits under the opening-hours warning and above the opinions.
+  const order = await detail(page).evaluate((root) => {
+    const at = (selector: string) =>
+      [...root.querySelectorAll("*")].indexOf(root.querySelector(selector) as Element);
+    return [at(":scope > .smallprint"), at(".report"), at(".reviews")];
+  });
+  expect(order[0]).toBeLessThan(order[1] ?? 0);
+  expect(order[1]).toBeLessThan(order[2] ?? 0);
+
+  const trigger = reportTrigger(page);
+  await expect(trigger).toHaveAttribute("aria-expanded", "false");
+  await trigger.click();
+  await expect(trigger).toHaveAttribute("aria-expanded", "true");
+  const form = page.locator("#report-form");
+  await expect(form).toBeVisible();
+  const kind = form.getByRole("combobox", { name: "O que se passa" });
+  await expect(kind).toBeFocused();
+  await expect(form).toContainText(
+    "Vai direto a quem mantém o guia e não fica público. Confirmamos antes de mexer na ficha.",
+  );
+
+  const submit = form.getByRole("button", { name: "Enviar aviso" });
+  await submit.click();
+  await expect(fieldError(page, "Escolhe o que está errado.")).toBeVisible();
+  await kind.selectOption({ label: "Outra coisa" });
+  await submit.click();
+  await expect(fieldError(page, "Conta o que está errado, em duas linhas.")).toBeVisible();
+  await textField(form, "O que viste (opcional)").fill("Fechado para obras até à primavera.");
+  await textField(form, "Email ou telefone, se quiseres resposta (opcional)").fill(contact);
+
+  const responsePromise = page.waitForResponse(
+    (response) =>
+      response.url() === `${API_URL}/suggestions` && response.request().method() === "POST",
+  );
+  await submit.click();
+  expect((await responsePromise).status()).toBe(201);
+  const thanks = detail(page).locator(".report__thanks");
+  await expect(thanks).toHaveText("Obrigado. Vamos confirmar e corrigir a ficha.");
+  await expect(thanks).toHaveAttribute("role", "status");
+  await expect(thanks).toBeFocused();
+  await expect(reportTrigger(page)).toHaveCount(0);
+  await expect(form).toHaveCount(0);
+  await expect
+    .poll(() => suggestionsFrom(contact))
+    .toEqual([
+      {
+        name: `Correção · ${p.name}`,
+        town: p.city,
+        why: `Outra coisa.\nFechado para obras até à primavera.\nFicha: ${p.id}`,
+        dishes: null,
+        link: null,
+        contact,
+        status: "new",
+      },
+    ]);
+});
+
+test("the correction form closes with Cancelar and gives focus back to its link", async ({
+  page,
+}) => {
+  let posts = 0;
+  await mockTable(page, "suggestions", {
+    post: (route) => {
+      posts += 1;
+      return created(route);
+    },
+  });
+  await openHouse(page, place("adega-viseu-porto").id);
+  const trigger = reportTrigger(page);
+  await trigger.click();
+  await page.locator("#report-form").getByRole("button", { name: "Cancelar" }).click();
+  await expect(page.locator("#report-form")).toHaveCount(0);
+  await expect(trigger).toHaveAttribute("aria-expanded", "false");
+  await expect(trigger).toBeFocused();
+
+  // A script that fills every field gets the thanks and sends nothing.
+  await trigger.click();
+  const form = page.locator("#report-form");
+  await form.getByRole("combobox", { name: "O que se passa" }).selectOption("closed");
+  await form.locator(".form__trap input").evaluate((input: HTMLInputElement) => {
+    input.value = "bot";
+    input.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+  await form.getByRole("button", { name: "Enviar aviso" }).click();
+  await expect(detail(page).locator(".report__thanks")).toBeVisible();
+  expect(posts).toBe(0);
+});
+
+test.describe("deliberate correction API failure", () => {
+  test.use({ allowPageErrors: true });
+
+  test("a failed correction keeps what was written and can be sent again", async ({ page }) => {
+    let failing = true;
+    let sent: unknown = null;
+    await mockTable(page, "suggestions", {
+      post: (route) => {
+        if (failing) return route.fulfill({ status: 500, body: "stubbed", headers: CORS });
+        sent = route.request().postDataJSON();
+        return created(route);
+      },
+    });
+    const p = place("adega-viseu-porto");
+    await openHouse(page, p.id);
+    await reportTrigger(page).click();
+    const form = page.locator("#report-form");
+    await form.getByRole("combobox", { name: "O que se passa" }).selectOption("price");
+    await textField(form, "O que viste (opcional)").fill("O prato do dia já custa 16 €.");
+    const submit = form.getByRole("button", { name: "Enviar aviso" });
+    await submit.click();
+    await expect(form.getByRole("alert")).toHaveText(
+      "Algo falhou do nosso lado. Tenta outra vez daqui a pouco.",
+    );
+    await expect(form.getByRole("combobox", { name: "O que se passa" })).toHaveValue("price");
+    await expect(textField(form, "O que viste (opcional)")).toHaveValue(
+      "O prato do dia já custa 16 €.",
+    );
+    failing = false;
+    await submit.click();
+    await expect(detail(page).locator(".report__thanks")).toBeVisible();
+    expect(sent).toEqual({
+      name: `Correção · ${p.name}`,
+      town: p.city,
+      why: `O preço já não é este.\nO prato do dia já custa 16 €.\nFicha: ${p.id}`,
+      dishes: null,
+      link: null,
+      contact: null,
+    });
+  });
 });

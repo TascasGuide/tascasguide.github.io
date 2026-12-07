@@ -21,14 +21,19 @@ export const TYPE_SHORT: Record<PlaceType, string> = {
   regional: "Regional",
 };
 
-export const PRICES = [1, 2, 3] as const;
+export const PRICES = [1, 2] as const;
 export type Price = (typeof PRICES)[number];
 
-export const PRICE_LABEL: Record<Price, string> = {
-  1: "Barato",
-  2: "Médio",
-  3: "Mais caro",
+/** What each tier means, per person and without wine. */
+export const PRICE_BAND: Record<Price, string> = {
+  1: "até 12\u00a0€",
+  2: "12 a 25\u00a0€",
 };
+
+/** "12–18 €", or "15 €" when both ends agree. The space before the euro sign does not break. */
+export function formatPriceRange([low, high]: readonly [number, number]): string {
+  return low === high ? `${low}\u00a0€` : `${low}–${high}\u00a0€`;
+}
 
 // The guide runs from Pombal in the south to the first towns across the Galician border.
 const LAT_RANGE = { min: 39.5, max: 42.6 };
@@ -43,7 +48,12 @@ export const placeSchema = z.strictObject({
   region: z.string().min(1),
   country: z.literal("Espanha").optional(),
   type: z.enum(PLACE_TYPES),
-  price: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  price: z.union([z.literal(1), z.literal(2)]),
+  /** Typical bill per person without wine, in whole euros, where the price audit found one. */
+  priceRange: z
+    .tuple([z.number().int().positive(), z.number().int().positive()])
+    .refine(([low, high]) => low <= high, { message: "priceRange min must be <= max" })
+    .optional(),
   lat: z.number().min(LAT_RANGE.min).max(LAT_RANGE.max),
   lon: z.number().min(LON_RANGE.min).max(LON_RANGE.max),
   /** Geocoded to the street rather than the door. */

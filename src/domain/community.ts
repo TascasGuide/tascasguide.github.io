@@ -190,6 +190,78 @@ export function checkSuggestion(draft: SuggestionDraft): Checked<SuggestionRow, 
   };
 }
 
+/* ---------- Corrections: "Assinalar erro ou fecho" ---------- */
+
+/** What is wrong with a house's entry. The empty string means "not chosen yet". */
+export const CORRECTION_KINDS = ["closed", "moved", "price", "map", "other"] as const;
+export type CorrectionKind = (typeof CORRECTION_KINDS)[number];
+
+export const CORRECTION_LABEL: Record<CorrectionKind, string> = {
+  closed: "Fechou de vez",
+  moved: "Mudou de morada ou de nome",
+  price: "O preço já não é este",
+  map: "O ponto no mapa está errado",
+  other: "Outra coisa",
+};
+
+export interface CorrectionDraft {
+  kind: CorrectionKind | "";
+  detail: string;
+  contact: string;
+}
+
+export const EMPTY_CORRECTION: CorrectionDraft = { kind: "", detail: "", contact: "" };
+
+/** Longest the free text may be, so the whole message fits the suggestions table. */
+export const CORRECTION_DETAIL_MAX = 800;
+
+function isCorrectionKind(value: string): value is CorrectionKind {
+  return (CORRECTION_KINDS as readonly string[]).includes(value);
+}
+
+/**
+ * A report that a house's entry is wrong travels as a suggestion, so it needs no table of its
+ * own: the name says it is a correction and for which house, and the text ends with the id.
+ */
+export function checkCorrection(
+  place: { id: string; name: string; city: string },
+  draft: CorrectionDraft,
+): Checked<SuggestionRow, "kind" | "detail" | "contact"> {
+  const kind = draft.kind;
+  const detail = tidy(draft.detail);
+  const contact = squeeze(draft.contact);
+  const errors: Partial<Record<"kind" | "detail" | "contact", string>> = {};
+
+  if (!isCorrectionKind(kind)) errors.kind = "Escolhe o que está errado.";
+  else if (kind === "other" && detail.length < 10) {
+    errors.detail = "Conta o que está errado, em duas linhas.";
+  }
+  if (detail.length > CORRECTION_DETAIL_MAX) {
+    errors.detail = `O texto não pode passar de ${CORRECTION_DETAIL_MAX} caracteres.`;
+  }
+  if (contact.length > LIMITS.contact.max) errors.contact = "Contacto demasiado comprido.";
+  if (Object.keys(errors).length > 0 || !isCorrectionKind(kind)) return { ok: false, errors };
+
+  const sentence = `${CORRECTION_LABEL[kind]}.`;
+  const tail = `Ficha: ${place.id}`;
+  // The kind and the id always fit; the person's text gives way if the three together would not.
+  const room = LIMITS.why.max - sentence.length - tail.length - 2;
+  const clipped = detail.length > room ? `${detail.slice(0, room - 1).trimEnd()}…` : detail;
+  const why = [sentence, clipped, tail].filter(Boolean).join("\n");
+
+  return {
+    ok: true,
+    row: {
+      name: `Correção · ${place.name}`.slice(0, LIMITS.name.max),
+      town: place.city.slice(0, LIMITS.town.max),
+      why,
+      dishes: null,
+      link: null,
+      contact: contact === "" ? null : contact,
+    },
+  };
+}
+
 /** "2026-12-04T18:20:00+00:00" → "dezembro de 2026". */
 export function monthOf(isoDate: string): string {
   const date = new Date(isoDate);

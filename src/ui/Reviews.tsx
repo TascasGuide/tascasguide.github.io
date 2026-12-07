@@ -187,6 +187,17 @@ export function Reviews({ place }: { place: Place }) {
   const state = loaded.value;
   const reviews = state.status === "ready" ? state.reviews : [];
   const summary = summarize(reviews);
+  const writeButton = (
+    <button
+      type="button"
+      class="btn"
+      onClick={() => {
+        writing.value = true;
+      }}
+    >
+      Escrever opinião
+    </button>
+  );
 
   return (
     <section class="block reviews">
@@ -196,11 +207,6 @@ export function Reviews({ place }: { place: Place }) {
       {state.status === "failed" && (
         <p class="reviews__status">
           Não foi possível carregar as opiniões agora. Podes escrever a tua na mesma.
-        </p>
-      )}
-      {state.status === "ready" && summary.count === 0 && (
-        <p class="reviews__status">
-          Ainda ninguém escreveu sobre esta casa. Foste lá? Conta como correu.
         </p>
       )}
 
@@ -240,7 +246,7 @@ export function Reviews({ place }: { place: Place }) {
 
       {sent.value ? (
         <p class="form__thanks" role="status">
-          <b>Obrigado.</b> A tua opinião aparece aqui depois de lida.
+          <b>Obrigado.</b> Recebemos a tua opinião; aparece aqui depois de lida.
         </p>
       ) : writing.value ? (
         <ReviewForm
@@ -251,15 +257,24 @@ export function Reviews({ place }: { place: Place }) {
           }}
         />
       ) : (
-        <button
-          type="button"
-          class="btn"
-          onClick={() => {
-            writing.value = true;
-          }}
-        >
-          Escrever opinião
-        </button>
+        <>
+          {state.status === "ready" && summary.count === 0 ? (
+            <div class="reviews__empty">
+              <b>Sê o primeiro a contar como foi.</b>
+              <p>
+                Esta secção é escrita por quem lá comeu: o que pediste, quanto pagaste, se voltavas.
+                Duas linhas chegam.
+              </p>
+              {writeButton}
+            </div>
+          ) : (
+            writeButton
+          )}
+          <p class="smallprint reviews__how">
+            Não é preciso conta nem email. Cada opinião é lida por uma pessoa antes de aparecer
+            aqui.
+          </p>
+        </>
       )}
     </section>
   );

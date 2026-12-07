@@ -10,7 +10,7 @@
 import type { Plan } from "./moto.ts";
 import { planToQuery } from "./moto.ts";
 import type { Place } from "./schema.ts";
-import { TYPE_LABEL, townOf } from "./schema.ts";
+import { formatPriceRange, PRICE_BAND, TYPE_LABEL, townOf } from "./schema.ts";
 import type { Loc } from "./url.ts";
 
 /** The same slug rule as `parseHash` in url.ts: ids travel in paths, so they must be safe. */
@@ -119,6 +119,78 @@ export function motoShareTexts(): ShareTexts {
 }
 
 /**
+ * What a search engine (or anyone without JavaScript) reads on the small page: a heading, a few
+ * plain sentences and, for a house, what to order there. Real text, so the page is worth indexing.
+ */
+export interface ShareContent {
+  heading: string;
+  paragraphs: string[];
+  list?: { title: string; items: string[] } | undefined;
+}
+
+type SharePlace = Pick<
+  Place,
+  "name" | "city" | "region" | "type" | "dishes" | "note" | "price" | "priceRange" | "address"
+>;
+
+/** "distrito do Porto", "distrito da Guarda", "distrito de Braga"; Galiza is across the border. */
+export function districtOf(region: string): string {
+  if (region === "Galiza") return "Galiza, Espanha";
+  const article = region === "Porto" ? "do" : region === "Guarda" ? "da" : "de";
+  return `distrito ${article} ${region}`;
+}
+
+export function placeShareContent(place: SharePlace): ShareContent {
+  const where =
+    townOf(place) === place.region ? place.city : `${place.city}, ${districtOf(place.region)}`;
+  const price = place.priceRange
+    ? `${formatPriceRange(place.priceRange)} por pessoa, sem vinho`
+    : `${"€".repeat(place.price)} (${PRICE_BAND[place.price]} por pessoa, sem vinho)`;
+  const paragraphs = [`${TYPE_LABEL[place.type]} em ${where}.`];
+  if (place.address) paragraphs.push(`Morada: ${place.address}.`.replace(/\.\.$/, "."));
+  paragraphs.push(`Preço: ${price}.`, place.note);
+  return {
+    heading: place.name,
+    paragraphs,
+    // Set as a menu, each dish starts with a capital, as on the house page.
+    list: {
+      title: "O que pedir",
+      items: place.dishes.map((dish) => dish.charAt(0).toUpperCase() + dish.slice(1)),
+    },
+  };
+}
+
+export function routeShareContent(route: ShareRoute, stops: readonly string[]): ShareContent {
+  return {
+    heading: route.title,
+    paragraphs: [`${route.area}.`, route.intro],
+    ...(stops.length > 0 ? { list: { title: "Paragens", items: [...stops] } } : {}),
+  };
+}
+
+export function roadShareContent(road: ShareRoad, stops: readonly string[]): ShareContent {
+  return {
+    heading: `${road.ref} ${road.title}`,
+    paragraphs: [`Estrada de moto com ${road.km} km, ${road.region}.`, road.summary],
+    ...(stops.length > 0 ? { list: { title: "Onde comer pelo caminho", items: [...stops] } } : {}),
+  };
+}
+
+export function routesShareContent(): ShareContent {
+  return {
+    heading: "Rotas prontas",
+    paragraphs: [routesShareTexts().description],
+  };
+}
+
+export function motoShareContent(): ShareContent {
+  return {
+    heading: "Almoço a caminho",
+    paragraphs: [motoShareTexts().description],
+  };
+}
+
+/**
  * Path of the small static page for a screen, relative to the site root, with a trailing slash:
  * "casa/<id>/". Screens with no page of their own (the explore list, a personal route, the saved
  * list) return null: their links keep the plain address of the guide.
@@ -179,6 +251,27 @@ export interface SharePage {
   target: string;
   /** Carry the page's own query string into the hash: the ride planner is shared that way. */
   carryQuery?: boolean | undefined;
+  /** Readable summary in the body, for search engines and anyone without JavaScript. */
+  content?: ShareContent | undefined;
+}
+
+function bodyOf(page: SharePage): string {
+  const link = `<p><a href="${escapeHtml(page.target)}">Continuar para o guia</a></p>`;
+  const content = page.content;
+  if (content === undefined) return `<p>A abrir o guia…</p>\n    ${link}`;
+  const parts = [
+    `<p>${escapeHtml(SITE_NAME)}</p>`,
+    `<h1>${escapeHtml(content.heading)}</h1>`,
+    ...content.paragraphs.map((text) => `<p>${escapeHtml(text)}</p>`),
+  ];
+  if (content.list !== undefined && content.list.items.length > 0) {
+    parts.push(
+      `<h2>${escapeHtml(content.list.title)}</h2>`,
+      `<ul>${content.list.items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`,
+    );
+  }
+  parts.push(link);
+  return `<main>\n      ${parts.join("\n      ")}\n    </main>`;
 }
 
 function metaTag(attr: "property" | "name", key: string, content: string): string {
@@ -231,8 +324,7 @@ export function sharePageHtml(page: SharePage): string {
     <script>location.replace(${redirect});</script>
   </head>
   <body>
-    <p>A abrir o guia…</p>
-    <p><a href="${escapeHtml(page.target)}">Continuar para o guia</a></p>
+    ${bodyOf(page)}
   </body>
 </html>
 `;

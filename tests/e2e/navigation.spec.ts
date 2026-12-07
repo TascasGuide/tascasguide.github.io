@@ -103,8 +103,13 @@ test("install invitation dismisses and the About install button consumes the bro
   await dispatchPrompt();
   const note = page.getByRole("complementary", { name: "Instalar o guia" });
   await expect(note).toBeVisible();
+  await expect(note).toContainText("Leva o guia no telemóvel. Funciona sem rede.");
   await expect(note.getByRole("button", { name: "Instalar", exact: true })).toBeVisible();
-  await note.getByRole("button", { name: "Agora não" }).click();
+  // The invitation sits under the search bar: it never pushes the search down the screen.
+  const searchBox = await page.locator(".filters").boundingBox();
+  const noteBox = await note.boundingBox();
+  expect(searchBox && noteBox && noteBox.y >= searchBox.y + searchBox.height).toBe(true);
+  await note.getByRole("button", { name: "Fechar convite para instalar" }).click();
   await expect(note).toHaveCount(0);
   await openApp(page, "#/sobre");
   await dispatchPrompt();
@@ -122,6 +127,7 @@ test("each main screen has a useful document title", async ({ page }) => {
     ["#/guardados", "Guardados — Tascas do Norte"],
     ["#/sobre", "Sobre — Tascas do Norte"],
     ["#/sugerir", "Sugerir uma casa — Tascas do Norte"],
+    ["#/casa/casa-que-nao-existe", "Casa não encontrada — Tascas do Norte"],
   ] as const;
   for (const [hash, title] of titles) {
     await openApp(page, hash);
@@ -225,5 +231,5 @@ test("Tab reaches the main controls and the focused search and filter controls a
 
 test("the guide has the advertised number of houses on the first screen", async ({ page }) => {
   await openApp(page);
-  await expect(page.locator(".stats dd").first()).toHaveText(String(PLACES.length));
+  await expect(page.locator(".stats li").first()).toHaveText(`${PLACES.length} casas`);
 });

@@ -7,21 +7,26 @@
    crawlers and share sheets, not something a visitor should cache. */
 
 import type { Plugin } from "vite";
-import { PLACES } from "../src/data/index.ts";
+import { PLACE_BY_ID, PLACES } from "../src/data/index.ts";
 import { ROADS } from "../src/data/roads.ts";
 import { ROUTES } from "../src/data/routes.ts";
 import { DEFAULT_PLAN } from "../src/domain/moto.ts";
-import type { ShareTexts } from "../src/domain/share.ts";
+import type { ShareContent, ShareTexts } from "../src/domain/share.ts";
 import {
   IMAGE_ALT,
   IMAGE_HEIGHT,
   IMAGE_TYPE,
   IMAGE_WIDTH,
   escapeHtml,
+  motoShareContent,
   motoShareTexts,
+  placeShareContent,
   placeShareTexts,
+  roadShareContent,
   roadShareTexts,
+  routeShareContent,
   routeShareTexts,
+  routesShareContent,
   routesShareTexts,
   sharePageHtml,
   sharePath,
@@ -71,7 +76,13 @@ export function sharePageFiles(siteUrl: string | null): SharePageFile[] {
   const image = siteUrl === null ? undefined : `${siteUrl}og.png`;
   const files: SharePageFile[] = [];
 
-  const emit = (loc: Loc, texts: ShareTexts, hash: string, carryQuery = false): void => {
+  const emit = (
+    loc: Loc,
+    texts: ShareTexts,
+    content: ShareContent,
+    hash: string,
+    carryQuery = false,
+  ): void => {
     const path = sharePath(loc);
     if (path === null) throw new Error(`no share page for view "${loc.view}"`);
     // Pages sit at different depths ("rotas/" vs "casa/<id>/"): the way back depends on it.
@@ -83,22 +94,43 @@ export function sharePageFiles(siteUrl: string | null): SharePageFile[] {
       image,
       target,
       carryQuery,
+      content,
     });
     files.push({ fileName: `${path}index.html`, target, html });
   };
 
   for (const place of PLACES) {
-    emit({ view: "place", id: place.id }, placeShareTexts(place), `#/casa/${place.id}`);
+    emit(
+      { view: "place", id: place.id },
+      placeShareTexts(place),
+      placeShareContent(place),
+      `#/casa/${place.id}`,
+    );
   }
-  emit({ view: "routes" }, routesShareTexts(), "#/rotas");
+  emit({ view: "routes" }, routesShareTexts(), routesShareContent(), "#/rotas");
   for (const route of ROUTES) {
-    emit({ view: "route", id: route.id }, routeShareTexts(route), `#/rotas/${route.id}`);
+    const stops = route.days.flatMap((day) =>
+      day.stops.flatMap((id) => {
+        const stop = PLACE_BY_ID.get(id);
+        return stop ? [`${stop.name}, ${stop.city}`] : [];
+      }),
+    );
+    emit(
+      { view: "route", id: route.id },
+      routeShareTexts(route),
+      routeShareContent(route, stops),
+      `#/rotas/${route.id}`,
+    );
   }
-  emit({ view: "moto", plan: DEFAULT_PLAN }, motoShareTexts(), "#/moto", true);
+  emit({ view: "moto", plan: DEFAULT_PLAN }, motoShareTexts(), motoShareContent(), "#/moto", true);
   for (const entry of ROADS) {
     emit(
       { view: "road", id: entry.road.id },
       roadShareTexts(entry.road),
+      roadShareContent(
+        entry.road,
+        entry.stops.map(({ item }) => `${item.name}, ${item.city}`),
+      ),
       `#/moto/${entry.road.id}`,
     );
   }

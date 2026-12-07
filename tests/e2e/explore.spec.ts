@@ -33,10 +33,11 @@ test("Explore lists every house with the hero, statistics and result count", asy
   await expect(
     page.getByRole("heading", { name: "Comer bem e barato, de Coimbra para cima." }),
   ).toBeVisible();
-  await expect(page.locator(".stats")).toContainText("Casas");
-  await expect(page.locator(".stats")).toContainText(String(ALL));
-  await expect(page.locator(".stats")).toContainText("Terras");
-  await expect(page.locator(".stats")).toContainText("Regiões");
+  const stats = page.locator(".stats li");
+  await expect(stats).toHaveCount(3);
+  await expect(stats.nth(0)).toHaveText(`${ALL} casas`);
+  await expect(stats.nth(1)).toHaveText(/^\d+ terras$/);
+  await expect(stats.nth(2)).toHaveText(/^\d+ regiões$/);
   await expectResultCount(ALL, page);
   await expect(resultRows(page)).toHaveCount(ALL);
   const first = place("adega-rio-douro-casa-piedade-porto");
@@ -112,9 +113,16 @@ test("Explore region, price, rating and special filters update results and chips
   await expectResultCount(matches.length, page);
   await expectHash(page, "#/?r=Braga");
 
-  const prices = page.getByRole("group", { name: "Preço" });
-  for (const price of [1, 2, 3] as const) {
-    const chip = prices.getByRole("button", { name: "€".repeat(price), exact: true });
+  const prices = page.getByRole("group", { name: "Preço por pessoa" });
+  await expect(prices.getByRole("button")).toHaveCount(2);
+  const chipName = {
+    1: "Barato: até 12 euros por pessoa",
+    2: "Médio: 12 a 25 euros por pessoa",
+  } as const;
+  await expect(prices.getByRole("button", { name: chipName[1] })).toHaveText(/^€\s*até 12\s€$/);
+  await expect(prices.getByRole("button", { name: chipName[2] })).toHaveText(/^€€\s*12–25\s€$/);
+  for (const price of [1, 2] as const) {
+    const chip = prices.getByRole("button", { name: chipName[price], exact: true });
     await chip.click();
     matches = expected({ ...DEFAULT_FILTERS, region: "Braga", prices: [price] });
     await expect(chip).toHaveAttribute("aria-pressed", "true");
@@ -133,7 +141,7 @@ test("Explore region, price, rating and special filters update results and chips
   await expectHash(page, "#/?r=Braga&x=1&m=4.5");
   await expect(page.locator(".more__n")).toHaveText("3");
 
-  await prices.getByRole("button", { name: "€€", exact: true }).click();
+  await prices.getByRole("button", { name: chipName[2], exact: true }).click();
   await expect(page.locator(".more__n")).toHaveText("4");
   await page.getByRole("button", { name: "Limpar filtros", exact: true }).click();
   await expectResultCount(ALL, page);
@@ -274,7 +282,7 @@ test("Explore hero shortcuts open routes and the motorcycle planner", async ({ p
   await expect(page.getByRole("heading", { name: "Comer pelo caminho" })).toBeVisible();
   await page.goBack();
   await expectHash(page, "#/");
-  await page.getByRole("link", { name: /Passeio de moto/ }).click();
+  await page.getByRole("link", { name: /^De moto/ }).click();
   await expectHash(page, "#/moto");
   await expect(page.getByRole("heading", { name: "Almoço a caminho" })).toBeVisible();
 });

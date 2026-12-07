@@ -49,7 +49,7 @@ describe("parseHash", () => {
 });
 
 describe("query filters", () => {
-  it("drops unknown types, prices, sort orders and minimum ratings", () => {
+  it("drops unknown types, prices (the old third tier too), sort orders and minimum ratings", () => {
     expect(
       queryToFilters(
         "q=petiscos&t=tasca,desconhecido,peixe,tasca&p=3,9,1,foo,3&r=Braga&x=1&s=desconhecido&m=4.9",
@@ -58,7 +58,7 @@ describe("query filters", () => {
       q: "petiscos",
       types: ["tasca", "peixe"],
       region: "Braga",
-      prices: [1, 3],
+      prices: [1],
       special: true,
       minRating: 0,
       sort: "recommended",
@@ -76,7 +76,7 @@ describe("query filters", () => {
         q: "bacalhau à Braga",
         types: ["tasca", "regional"],
         region: "Braga",
-        prices: [1, 3],
+        prices: [1],
         special: true,
         minRating: 4.7,
         sort: "near",
@@ -94,7 +94,7 @@ describe("query filters", () => {
         q: "",
         types: [],
         region: "Viseu",
-        prices: [1, 2, 3],
+        prices: [1, 2],
         special: true,
         minRating: 0,
         sort: "price",

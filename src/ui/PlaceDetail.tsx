@@ -10,17 +10,21 @@ import {
   Share2,
 } from "lucide-preact";
 import { useEffect, useRef } from "preact/hooks";
+import { communityEnabled } from "../api/community.ts";
 import { monthLabel, PLACES } from "../data/index.ts";
 import { roadsNear } from "../data/roads.ts";
 import { routesThrough } from "../data/routes.ts";
+import { DEFAULT_FILTERS } from "../domain/filter.ts";
 import { nearestTo } from "../domain/geo.ts";
 import { clockOf, groupMessage, whatsAppUrl } from "../domain/moto.ts";
 import { mapsDirectionsToUrl, mapsSearchUrl } from "../domain/route.ts";
 import type { Place } from "../domain/schema.ts";
-import { PRICE_LABEL, townOf, TYPE_LABEL } from "../domain/schema.ts";
+import { formatPriceRange, PRICE_BAND, townOf, TYPE_LABEL } from "../domain/schema.ts";
 import {
   base,
+  boundsOnly,
   closePlace,
+  go,
   mobileMapOpen,
   rideStops,
   routeSet,
@@ -32,6 +36,7 @@ import {
 } from "../state/store.ts";
 import { absoluteUrl, formatCount, formatRating, Link, share } from "./bits.tsx";
 import { PlaceRow } from "./PlaceRow.tsx";
+import { ReportForm } from "./ReportForm.tsx";
 import { Reviews } from "./Reviews.tsx";
 
 const BACK_LABEL: Record<string, string> = {
@@ -138,11 +143,11 @@ export function PlaceDetail({ place }: { place: Place }) {
 
       <dl class="facts">
         <div>
-          <dt>Nota no Google</dt>
+          <dt>Nota</dt>
           {place.rating !== undefined ? (
             <dd>
               <b>{formatRating(place.rating)}</b>
-              <small>{formatCount(place.reviews ?? 0)} críticas</small>
+              <small>{formatCount(place.reviews ?? 0)} críticas no Google</small>
             </dd>
           ) : (
             <dd>
@@ -153,10 +158,17 @@ export function PlaceDetail({ place }: { place: Place }) {
         </div>
         <div>
           <dt>Preço</dt>
-          <dd>
-            <b>{"€".repeat(place.price)}</b>
-            <small>{PRICE_LABEL[place.price]}</small>
-          </dd>
+          {place.priceRange ? (
+            <dd>
+              <b class="is-range">{formatPriceRange(place.priceRange)}</b>
+              <small>por pessoa, sem vinho</small>
+            </dd>
+          ) : (
+            <dd>
+              <b>{"€".repeat(place.price)}</b>
+              <small>{PRICE_BAND[place.price]} por pessoa</small>
+            </dd>
+          )}
         </div>
         <div>
           <dt>Verificada</dt>
@@ -253,6 +265,9 @@ export function PlaceDetail({ place }: { place: Place }) {
         Muitas destas casas só servem almoços.
       </p>
 
+      {/* Keyed by house, like the reviews: a half-written report must not move to the next one. */}
+      {communityEnabled && <ReportForm key={place.id} place={place} />}
+
       {/* Keyed by house: a review still being sent belongs to the house it was written for, and
           must not leave its "Obrigado" (or its half-written form) on the next one. */}
       <Reviews key={place.id} place={place} />
@@ -328,7 +343,15 @@ export function PlaceMissing() {
           Esta casa já não está no guia.
         </p>
         <p>O link pode ser antigo, ou a casa fechou e saiu da lista.</p>
-        <button type="button" class="btn" onClick={closePlace}>
+        <button
+          type="button"
+          class="btn btn--primary"
+          onClick={() => {
+            boundsOnly.value = false;
+            mobileMapOpen.value = false;
+            go({ view: "explore", filters: { ...DEFAULT_FILTERS } }, { replace: true });
+          }}
+        >
           Ver todas as casas
         </button>
       </div>

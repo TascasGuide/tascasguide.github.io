@@ -14,7 +14,8 @@ import {
   typeCounts,
 } from "../domain/filter.ts";
 import { haversineKm } from "../domain/geo.ts";
-import { PLACE_TYPES, PRICE_LABEL, PRICES, TYPE_SHORT } from "../domain/schema.ts";
+import type { Price } from "../domain/schema.ts";
+import { PLACE_TYPES, PRICES, TYPE_SHORT } from "../domain/schema.ts";
 import {
   boundsOnly,
   filters,
@@ -33,55 +34,63 @@ import { formatCount, Link, plural } from "./bits.tsx";
 import { InstallNote } from "./Install.tsx";
 import { PlaceRow } from "./PlaceRow.tsx";
 
+/** The tier buttons carry their euro band: "€ até 12 €", "€€ 12–25 €". */
+const PRICE_SHORT: Record<Price, string> = { 1: "até 12\u00a0€", 2: "12–25\u00a0€" };
+const PRICE_ARIA: Record<Price, string> = {
+  1: "Barato: até 12 euros por pessoa",
+  2: "Médio: 12 a 25 euros por pessoa",
+};
+
 function Hero() {
   return (
     <header class="hero">
-      <p class="overline">Guia de tascas · Edição de {monthLabel(EDITION)}</p>
+      <p class="overline">Edição de {monthLabel(EDITION)}</p>
       <h1 class="hero__title">Comer bem e barato, de Coimbra para cima.</h1>
       <p class="standfirst">
         Tascas, adegas e casas de bairro onde ainda se almoça por pouco — sem turistadas nem contas
-        de 60&nbsp;€. Escolhidas uma a uma, com o que pedir em cada casa.
+        de 60&nbsp;€.
       </p>
-      <dl class="stats">
-        <div>
-          <dt>Casas</dt>
-          <dd>{PLACES.length}</dd>
-        </div>
-        <div>
-          <dt>Terras</dt>
-          <dd>{TOWN_COUNT}</dd>
-        </div>
-        <div>
-          <dt>Regiões</dt>
-          <dd>{REGIONS.length}</dd>
-        </div>
-      </dl>
+      <ul class="stats">
+        <li>
+          <b>{PLACES.length}</b> casas
+        </li>
+        <li>
+          <b>{TOWN_COUNT}</b> terras
+        </li>
+        <li>
+          <b>{REGIONS.length}</b> regiões
+        </li>
+      </ul>
       <ul class="starts">
         <li>
-          <button type="button" class="start" onClick={() => void sortByNearest()}>
-            <b>
-              Perto de mim
-              <ArrowRight size={16} aria-hidden="true" />
-            </b>
-            <small>{locating.value ? "A localizar…" : "Ordena pela distância a que estás"}</small>
+          <button
+            type="button"
+            class="start"
+            aria-label="Perto de mim: ordenar as casas pela distância a que estás"
+            onClick={() => void sortByNearest()}
+          >
+            <span aria-live="polite">{locating.value ? "A localizar…" : "Perto de mim"}</span>
+            <ArrowRight size={16} aria-hidden="true" />
           </button>
         </li>
         <li>
-          <Link to={{ view: "routes" }} class="start">
-            <b>
-              {ROUTES.length} rotas prontas
-              <ArrowRight size={16} aria-hidden="true" />
-            </b>
-            <small>Do Porto a pé a três dias em Trás-os-Montes</small>
+          <Link
+            to={{ view: "routes" }}
+            class="start"
+            aria-label={`${ROUTES.length} rotas prontas, do Porto a pé a três dias em Trás-os-Montes`}
+          >
+            <span>{ROUTES.length} rotas</span>
+            <ArrowRight size={16} aria-hidden="true" />
           </Link>
         </li>
         <li>
-          <Link to={{ view: "moto", plan: plan.value }} class="start">
-            <b>
-              Passeio de moto
-              <ArrowRight size={16} aria-hidden="true" />
-            </b>
-            <small>Onde almoça o grupo, no percurso que vão fazer</small>
+          <Link
+            to={{ view: "moto", plan: plan.value }}
+            class="start"
+            aria-label="De moto: onde almoça o grupo, no percurso que vão fazer"
+          >
+            <span>De moto</span>
+            <ArrowRight size={16} aria-hidden="true" />
           </Link>
         </li>
       </ul>
@@ -202,18 +211,21 @@ function FilterBar() {
               ))}
             </select>
           </label>
-          <div class="field" role="group" aria-label="Preço">
-            <span class="field__label">Preço</span>
-            <div class="seg">
+          <div class="field" role="group" aria-labelledby="price-label">
+            <span class="field__label" id="price-label">
+              Preço por pessoa
+            </span>
+            <div class="seg seg--price">
               {PRICES.map((price) => (
                 <button
                   key={price}
                   type="button"
                   aria-pressed={f.prices.includes(price)}
-                  title={PRICE_LABEL[price]}
+                  aria-label={PRICE_ARIA[price]}
                   onClick={() => setFilters({ prices: toggleIn(f.prices, price).sort() })}
                 >
-                  {"€".repeat(price)}
+                  <b>{"€".repeat(price)}</b>
+                  <small>{PRICE_SHORT[price]}</small>
                 </button>
               ))}
             </div>
@@ -374,8 +386,8 @@ export function ExploreView() {
   return (
     <>
       <Hero />
-      <InstallNote />
       <FilterBar />
+      <InstallNote />
       <ResultList />
       <Colophon />
     </>

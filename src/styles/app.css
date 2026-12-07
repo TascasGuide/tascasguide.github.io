@@ -7,7 +7,7 @@
   --paper-2: #f3f2ee;
   --ink: #111315;
   --ink-2: #3b4046;
-  --muted: #6a7078;
+  --muted: #5c626a;
   --rule: #d8d7d1;
   --blue: #1d3bb3;
   --on-blue: #ffffff;
@@ -34,7 +34,7 @@
   --paper-2: #181b1f;
   --ink: #f2f0ea;
   --ink-2: #cbcac4;
-  --muted: #8f959c;
+  --muted: #9aa0a7;
   --rule: #2c3036;
   --blue: #8ea5ff;
   --on-blue: #0c0e10;
@@ -151,17 +151,19 @@ svg {
 /* ---------- Type ---------- */
 
 .overline {
-  font-size: 11px;
+  font-size: 12px;
+  font-stretch: 88%;
   font-weight: 650;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
 }
 
 .label {
-  font-size: 11px;
+  font-size: 12px;
+  font-stretch: 88%;
   font-weight: 750;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   border-top: 1.5px solid var(--ink);
   padding-top: 9px;
@@ -207,12 +209,12 @@ button.textlink {
 
 .tag {
   display: inline-block;
-  font-size: 10.5px;
+  font-size: 11.5px;
   font-weight: 750;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   line-height: 1;
-  padding: 4px 7px 3px;
+  padding: 5px 7px 4px;
 }
 
 .tag--yellow {
@@ -328,9 +330,17 @@ button.textlink {
 }
 
 .icon-btn--box {
+  position: relative;
   border: 1.5px solid var(--ink);
   width: 34px;
   height: 34px;
+}
+
+/* The drawn box stays small; the area that takes a press is 44px square. */
+.icon-btn--box::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
 }
 
 .stage {
@@ -389,42 +399,50 @@ button.textlink {
   margin: 12px 0 16px;
 }
 
-.stats {
+/* The first screen is a doorway to the list, not a cover: the title is set a size down. */
+.hero__title {
+  font-size: clamp(32px, 2.6vw, 38px);
+  line-height: 0.94;
+  margin: 8px 0;
+}
+
+.stats,
+.starts {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  margin-top: 20px;
+  grid-template-columns: 1.3fr 1fr 1fr;
+}
+
+.stats {
+  margin-top: 14px;
   border-top: 1.5px solid var(--ink);
   border-bottom: 1px solid var(--rule);
 }
 
-.stats > div {
-  padding: 9px 0 6px 14px;
+.stats li {
+  padding: 8px 0 7px 12px;
   border-left: 1px solid var(--rule);
+  font-size: 12px;
+  font-stretch: 88%;
+  letter-spacing: 0.1em;
+  font-weight: 650;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
 }
 
-.stats > div:first-child {
+.stats li:first-child {
   padding-left: 0;
   border-left: 0;
 }
 
-.stats dt {
-  font-size: 11px;
-  font-weight: 650;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.stats dd {
+.stats b {
+  margin-right: 2px;
   font-stretch: 62%;
   font-weight: 800;
-  font-size: 40px;
+  font-size: 22px;
   line-height: 1;
-}
-
-.starts {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  letter-spacing: 0;
+  color: var(--ink);
 }
 
 .starts li + li {
@@ -432,51 +450,39 @@ button.textlink {
 }
 
 .start {
-  display: block;
-  width: 100%;
-  height: 100%;
-  padding: 12px 12px 14px 14px;
-  text-align: left;
-  text-decoration: none;
-  color: var(--ink);
-}
-
-.starts li:first-child .start {
-  padding-left: 0;
-}
-
-.start b {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 6px;
-  font-size: 11.5px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  text-align: left;
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 12px;
   font-weight: 750;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   line-height: 1.2;
 }
 
-.start b svg {
+.starts li:first-child .start {
+  padding-left: 0;
+}
+
+.start svg {
   color: var(--muted);
   transition: transform 0.15s ease;
 }
 
-.start:hover b {
+.start:hover {
   color: var(--blue);
 }
 
-.start:hover b svg {
+.start:hover svg {
   color: var(--blue);
   transform: translateX(3px);
-}
-
-.start small {
-  display: block;
-  margin-top: 4px;
-  font-size: 12.5px;
-  line-height: 1.35;
-  color: var(--muted);
 }
 
 /* ---------- Search and filters ---------- */
@@ -533,7 +539,7 @@ button.textlink {
   align-self: stretch;
   padding: 0 14px;
   border-left: 1.5px solid var(--ink);
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -575,7 +581,7 @@ button.textlink {
   flex: none;
   padding: 11px 0 9px;
   border-bottom: 3px solid transparent;
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -615,9 +621,10 @@ button.textlink {
 
 .field__label {
   display: block;
-  font-size: 10.5px;
+  font-size: 12px;
+  font-stretch: 88%;
   font-weight: 650;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
   margin-bottom: 4px;
@@ -670,6 +677,18 @@ select option {
 .seg button[aria-pressed="true"] {
   background: var(--ink);
   color: var(--paper);
+}
+
+/* "€ até 12 €": the tier and what it means, on one line. */
+.seg--price small {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.seg--price button[aria-pressed="true"] small {
+  color: inherit;
 }
 
 .check {
@@ -864,17 +883,18 @@ input[type="checkbox"]:checked {
 }
 
 .rating--none {
-  color: var(--rule);
+  color: var(--muted);
 }
 
 .price {
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.04em;
+  white-space: nowrap;
 }
 
-.price__rest {
-  color: var(--rule);
+.price--range {
+  letter-spacing: 0;
 }
 
 .row__save,
@@ -887,9 +907,9 @@ input[type="checkbox"]:checked {
   flex: none;
   display: grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
-  margin: -6px -8px 0 -6px;
+  width: 44px;
+  height: 44px;
+  margin: -11px -13px 0 -11px;
   color: var(--muted);
 }
 
@@ -1020,7 +1040,7 @@ input[type="checkbox"]:checked {
 .btn--small {
   min-height: 36px;
   padding: 0 13px;
-  font-size: 11.5px;
+  font-size: 12px;
 }
 
 .btn--quiet {
@@ -1040,7 +1060,7 @@ input[type="checkbox"]:checked {
   align-items: center;
   gap: 8px;
   height: 36px;
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1096,7 +1116,7 @@ input[type="checkbox"]:checked {
 
 .facts {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr);
   margin: 24px var(--gutter) 0;
   border-top: 1.5px solid var(--ink);
   border-bottom: 1px solid var(--rule);
@@ -1118,9 +1138,10 @@ input[type="checkbox"]:checked {
 }
 
 .facts dt {
-  font-size: 10.5px;
+  font-size: 12px;
+  font-stretch: 88%;
   font-weight: 650;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -1131,6 +1152,13 @@ input[type="checkbox"]:checked {
   font-weight: 800;
   font-size: 34px;
   line-height: 1.05;
+  white-space: nowrap;
+}
+
+/* "12–18 €" is wider than "4,6": a size down, on the same baseline. */
+.facts dd b.is-range {
+  font-size: 28px;
+  line-height: 1.28;
 }
 
 .facts dd small {
@@ -1234,6 +1262,24 @@ input[type="checkbox"]:checked {
 }
 
 .detail > .smallprint {
+  margin: 14px var(--gutter) 0;
+}
+
+/* ---------- "Assinalar erro ou fecho" ---------- */
+
+.detail > .report {
+  margin: 12px var(--gutter) 0;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+
+.detail > .report__form {
+  margin: 14px var(--gutter) 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.detail > .report__thanks {
   margin: 14px var(--gutter) 0;
 }
 
@@ -2153,6 +2199,39 @@ textarea.input {
   font-size: 12.5px;
 }
 
+/* No opinions yet: an invitation, not an apology. */
+.reviews__empty {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  padding: 14px 16px 16px;
+  background: var(--paper-2);
+  border-left: 4px solid var(--blue);
+}
+
+.reviews__empty b {
+  font-stretch: 72%;
+  font-weight: 750;
+  font-size: 19px;
+  line-height: 1.1;
+  letter-spacing: 0.012em;
+  text-transform: uppercase;
+}
+
+.reviews__empty p {
+  max-width: 46ch;
+  font: 400 15.5px/1.5 var(--serif);
+  color: var(--ink-2);
+}
+
+.reviews__empty .btn {
+  margin-top: 6px;
+}
+
+.reviews__how {
+  margin-top: 10px;
+}
+
 .reviews__body {
   margin-top: 6px;
   font: 400 15.5px/1.5 var(--serif);
@@ -2166,8 +2245,8 @@ textarea.input {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 0 var(--gutter) 16px;
-  padding: 8px 6px 8px 14px;
+  margin: 14px var(--gutter) 0;
+  padding: 6px 6px 6px 12px;
   background: var(--blue-soft);
   border-left: 4px solid var(--blue);
   font-size: 13.5px;
@@ -2181,6 +2260,22 @@ textarea.input {
 
 .install svg {
   vertical-align: -2px;
+}
+
+.install__close {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  background: var(--paper);
+}
+
+.install__close::after {
+  inset: -4px;
+}
+
+.install__close:hover:not(:disabled) {
+  background: var(--ink);
+  color: var(--paper);
 }
 
 .prose .btn {
@@ -2234,9 +2329,10 @@ textarea.input {
   .nav--tabs .nav__item {
     flex-direction: column;
     justify-content: center;
-    gap: 4px;
-    font-size: 9.5px;
-    letter-spacing: 0.06em;
+    gap: 3px;
+    font-size: 11px;
+    font-stretch: 88%;
+    letter-spacing: 0.05em;
     border-bottom: 0;
   }
 
@@ -2352,12 +2448,12 @@ textarea.input {
     font-size: clamp(36px, 11vw, 48px);
   }
 
-  .standfirst {
-    font-size: 16.5px;
+  .hero__title {
+    font-size: clamp(30px, 8.8vw, 36px);
   }
 
-  .stats dd {
-    font-size: 36px;
+  .standfirst {
+    font-size: 16.5px;
   }
 
   .types {
@@ -2381,25 +2477,15 @@ textarea.input {
     align-self: center;
   }
 
-  .starts {
-    grid-template-columns: repeat(3, 62%);
-    overflow-x: auto;
-    scroll-snap-type: x proximity;
-    scrollbar-width: none;
-    margin-right: calc(-1 * var(--gutter));
-  }
-
-  .starts::-webkit-scrollbar,
   .types::-webkit-scrollbar {
     display: none;
   }
 
-  .starts li {
-    scroll-snap-align: start;
-  }
-
-  .starts li:last-child {
-    border-right: 1px solid var(--rule);
+  .start {
+    gap: 4px;
+    padding: 0 8px 0 10px;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
   }
 
   .results__head {
@@ -2451,7 +2537,7 @@ textarea.input {
     flex-direction: column;
     gap: 4px;
     min-height: 54px;
-    font-size: 10.5px;
+    font-size: 11.5px;
   }
 
   .page {
@@ -2464,6 +2550,70 @@ textarea.input {
 
   .check {
     min-height: 44px;
+  }
+}
+
+/* Fingers, not a pointer: every control takes a press of at least 44px. */
+@media (max-width: 860px), (pointer: coarse) {
+  .icon-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .icon-btn--box {
+    width: 34px;
+    height: 34px;
+  }
+
+  .install__close {
+    width: 36px;
+    height: 36px;
+  }
+
+  .search .icon-btn {
+    height: 100%;
+  }
+
+  .detail__bar {
+    padding-right: calc(var(--gutter) - 13px);
+  }
+
+  .row__tools .icon-btn {
+    width: 40px;
+    height: 44px;
+  }
+
+  .type,
+  .tabs button {
+    padding: 13px 0 11px;
+  }
+
+  .back,
+  select,
+  .sort select,
+  .time {
+    height: 44px;
+  }
+
+  .seg button {
+    height: 44px;
+  }
+
+  .rate button,
+  .map__tools button {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* The smallest phones: the three ways in keep their words and lose their arrows. */
+@media (max-width: 380px) {
+  .start {
+    padding: 0 10px;
+  }
+
+  .start svg {
+    display: none;
   }
 }
 

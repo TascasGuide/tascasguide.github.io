@@ -79,7 +79,7 @@ export function PlaceRow({ place, km, n, tools, extra }: PlaceRowProps) {
             —
           </span>
         )}
-        <PriceMark price={place.price} />
+        <PriceMark place={place} />
       </div>
       <button
         type="button"

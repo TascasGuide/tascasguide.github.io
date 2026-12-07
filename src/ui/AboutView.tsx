@@ -6,6 +6,8 @@ import { InstallHelp } from "./Install.tsx";
 
 const RATED = PLACES.filter((p) => p.rating !== undefined).length;
 const ADDED = PLACES.filter((p) => p.checked === "2026-12").length;
+const SOURCED = PLACES.filter((p) => p.sources !== undefined && p.sources.length > 0).length;
+const RANGED = PLACES.filter((p) => p.priceRange !== undefined).length;
 
 export function AboutView() {
   return (
@@ -34,9 +36,10 @@ export function AboutView() {
       </p>
       <p>
         As casas da primeira edição foram vistas diretamente no Google Maps em novembro de 2026. As{" "}
-        {ADDED} acrescentadas em dezembro foram confirmadas em imprensa e listagens recentes — as
-        fontes estão na ficha de cada uma — e a sua nota Google foi lida através do Wanderlog, pelo
-        que pode ter uns dias de atraso.
+        {ADDED} acrescentadas em dezembro foram confirmadas em imprensa e listagens recentes, e a
+        sua nota Google foi lida através do Wanderlog, pelo que pode ter uns dias de atraso. As
+        páginas que lemos para confirmar cada casa e o seu preço — ementas, imprensa, críticas de
+        clientes — estão no fim da ficha, em «Fontes» ({SOURCED} das {PLACES.length} casas).
       </p>
 
       <h2 class="label">Nota e preço</h2>
@@ -48,9 +51,10 @@ export function AboutView() {
       </p>
       <p>
         O preço é indicativo, por pessoa e sem vinho. Em regra: € até uns 12&nbsp;€, €€ até uns
-        25&nbsp;€, €€€ acima disso. Em dezembro de 2026 os preços foram revistos casa a casa, com
-        base em ementas e em contas de clientes recentes, sempre que as encontrámos: as casas que
-        passavam claramente dos 25&nbsp;€ saíram do guia.
+        25&nbsp;€. Onde sabemos o intervalo real, mostramo-lo em euros ({RANGED} das {PLACES.length}{" "}
+        casas). Em dezembro de 2026 os preços foram revistos casa a casa, com base em ementas e em
+        contas de clientes recentes, sempre que as encontrámos: as casas que passavam claramente dos
+        25&nbsp;€ saíram do guia.
       </p>
 
       <h2 class="label">Antes de ir</h2>
@@ -125,7 +129,8 @@ export function AboutView() {
       <h2 class="label">Fontes</h2>
       <p>
         Google Maps (fichas e críticas), Time Out Porto, Expresso / Boa Cama Boa Mesa, NiT, SIC
-        Notícias, Gastropiço, TripAdvisor, TheFork e OpenStreetMap. Mapa:{" "}
+        Notícias, Gastropiço, TripAdvisor, TheFork, Restaurant Guru, Wanderlog e OpenStreetMap; as
+        de cada casa estão na sua ficha. Mapa:{" "}
         <a class="textlink" href="https://openfreemap.org" target="_blank" rel="noopener">
           OpenFreeMap
         </a>

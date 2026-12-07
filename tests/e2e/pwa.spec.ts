@@ -178,7 +178,7 @@ test.describe("the invitation to install", () => {
     const note = page.getByLabel("Instalar o guia");
     await expect(note).toBeVisible();
     await expect(note).toContainText("Leva o guia no telemóvel");
-    await note.getByRole("button", { name: "Instalar" }).click();
+    await note.getByRole("button", { name: "Instalar", exact: true }).click();
     await expect.poll(() => promptCalls(page)).toBe(1);
     // Once answered the offer is spent: the button goes away.
     await expect(note).toHaveCount(0);
@@ -195,7 +195,7 @@ test.describe("the invitation to install", () => {
     await openApp(page);
     await offerInstall(page, "dismissed");
     const note = page.getByLabel("Instalar o guia");
-    await note.getByRole("button", { name: "Instalar" }).click();
+    await note.getByRole("button", { name: "Instalar", exact: true }).click();
     await expect(note).toHaveCount(0);
     await page.reload();
     await offerInstall(page, "accepted");
@@ -205,7 +205,7 @@ test.describe("the invitation to install", () => {
     await page.reload();
     await offerInstall(page, "accepted");
     await expect(note).toBeVisible();
-    await note.getByRole("button", { name: "Agora não" }).click();
+    await note.getByRole("button", { name: "Fechar convite para instalar" }).click();
     await expect(note).toHaveCount(0);
     await page.reload();
     await offerInstall(page, "accepted");
@@ -231,8 +231,8 @@ test.describe("the invitation to install", () => {
       const note = page.getByLabel("Instalar o guia");
       await expect(note).toBeVisible();
       await expect(note).toContainText("Adicionar ao ecrã principal");
-      await expect(note.getByRole("button", { name: "Instalar" })).toHaveCount(0);
-      await note.getByRole("button", { name: "Agora não" }).click();
+      await expect(note.getByRole("button", { name: "Instalar", exact: true })).toHaveCount(0);
+      await note.getByRole("button", { name: "Fechar convite para instalar" }).click();
       await expect(note).toHaveCount(0);
       await page.goto("/#/sobre");
       await expect(page.getByText("iPhone e iPad:")).toBeVisible();

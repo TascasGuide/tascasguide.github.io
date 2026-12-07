@@ -2,7 +2,7 @@ import { ROUTE_BY_ID } from "../../src/data/routes.ts";
 import { groupMessage, whatsAppUrl } from "../../src/domain/moto.ts";
 import { mapsDirectionsToUrl, mapsSearchUrl } from "../../src/domain/route.ts";
 import { PLACES } from "./guide-data.ts";
-import { expect, isPhone, openApp, test } from "./support/app.ts";
+import { expect, isPhone, nav, openApp, test } from "./support/app.ts";
 import {
   detail,
   expectedPriceLabel,
@@ -29,9 +29,9 @@ test("house ficha shows every fact, menu item, address and source link", async (
   await expect(detail(page).locator(".detail__where")).toHaveText(expectedWhere(p));
   await expect(detail(page).locator(".detail__address")).toHaveText(p.address ?? "");
   const facts = detail(page).locator(".facts");
-  await expect(facts).toContainText("Nota no Google");
+  await expect(facts.locator("dt").first()).toHaveText("Nota");
   await expect(facts).toContainText(formatRating(p.rating ?? 0));
-  await expect(facts).toContainText(`${formatCount(p.reviews ?? 0)} críticas`);
+  await expect(facts).toContainText(`${formatCount(p.reviews ?? 0)} críticas no Google`);
   await expect(facts).toContainText("Preço");
   await expect(facts).toContainText(priceText(p));
   await expect(facts).toContainText(expectedPriceLabel(p));
@@ -244,16 +244,54 @@ test("house ficha nearby houses are links to their own fichas", async ({ page })
 test("an unknown house id shows the no-longer-in-the-guide page and both exits work", async ({
   page,
 }) => {
-  await openHouse(page, "casa-que-nao-existe");
-  await expect(page).toHaveTitle("Tascas do Norte");
+  await openApp(page, "#/?q=braga&p=1");
+  await openApp(page, "#/casa/casa-que-nao-existe");
+  await expect(page.locator(".detail")).toBeVisible();
+  await expect(page).toHaveTitle("Casa não encontrada — Tascas do Norte");
   await expect(page.getByText("Esta casa já não está no guia.", { exact: true })).toBeVisible();
   await expect(
     page.getByText("O link pode ser antigo, ou a casa fechou e saiu da lista."),
   ).toBeVisible();
-  await page.getByRole("button", { name: "Ver todas as casas" }).click();
+  // The page belongs to no section: no tab is marked as the current one.
+  await expect(nav(page).getByRole("link")).toHaveCount(5);
+  await expect(nav(page).locator('[aria-current="page"]')).toHaveCount(0);
+  const all = page.getByRole("button", { name: "Ver todas as casas" });
+  await expect(all).toHaveClass(/btn--primary/);
+  await all.click();
   await expectHash(page, "#/");
+  await expect(page.locator(".detail")).toHaveCount(0);
   await expect(resultRows(page)).toHaveCount(PLACES.length);
+  await expect(nav(page).getByRole("link", { name: /Explorar/ })).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
   await openHouse(page, "casa-que-nao-existe");
   await page.getByRole("button", { name: "Voltar", exact: true }).click();
   await expectHash(page, "#/");
+});
+
+test("house ficha shows the real price range in euros where the audit found one", async ({
+  page,
+}) => {
+  const ranged = PLACES.find(
+    (entry) => entry.priceRange && entry.priceRange[0] !== entry.priceRange[1],
+  );
+  if (!ranged?.priceRange) throw new Error("No house with a price range");
+  const [low, high] = ranged.priceRange;
+  await openHouse(page, ranged.id);
+  const price = detail(page).locator(".facts dd b.is-range");
+  await expect(price).toHaveText(new RegExp(`^${low}–${high}\\s€$`));
+  await expect(detail(page).locator(".facts")).toContainText("por pessoa, sem vinho");
+
+  const tierOnly = PLACES.find((entry) => !entry.priceRange);
+  if (!tierOnly) throw new Error("No house without a price range");
+  await openHouse(page, tierOnly.id);
+  await expect(detail(page).locator(".facts dd b").nth(1)).toHaveText("€".repeat(tierOnly.price));
+  await expect(detail(page).locator(".facts")).toContainText(expectedPriceLabel(tierOnly));
+
+  await openApp(page, `#/?q=${encodeURIComponent(ranged.name)}`);
+  const mark = rowNamed(page, ranged.name).locator(".price");
+  await expect(mark).toHaveClass(/price--range/);
+  await expect(mark).toHaveAttribute("aria-label", `Preço: ${low} a ${high} euros por pessoa`);
+  await expect(mark).toHaveText(new RegExp(`^${low}–${high}\\s€$`));
 });

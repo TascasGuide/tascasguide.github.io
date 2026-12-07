@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import type { Page, TestInfo } from "@playwright/test";
 import type { Road } from "../../../src/domain/moto.ts";
 import type { Place } from "../../../src/domain/schema.ts";
-import { PRICE_LABEL, TYPE_LABEL } from "../../../src/domain/schema.ts";
+import { formatPriceRange, PRICE_BAND, TYPE_LABEL } from "../../../src/domain/schema.ts";
 import { expect, isPhone, openApp } from "./app.ts";
 
 // Read fixtures directly: Node's ESM loader does not accept the app's bare JSON imports.
@@ -38,7 +38,7 @@ export const REGIONS = [...new Set(PLACES.map((entry) => entry.region))].sort(
   (a, b) => Number(a === "Galiza") - Number(b === "Galiza") || a.localeCompare(b, "pt"),
 );
 
-export { PRICE_LABEL, TYPE_LABEL };
+export { PRICE_BAND, TYPE_LABEL };
 export type { Place };
 
 export function road(id: string): Road {
@@ -124,8 +124,9 @@ export function fieldError(page: Page, message: string) {
   return page.locator(".field__error").filter({ hasText: message });
 }
 
+/** What the price slot shows: the real range in euros where known, otherwise "€" or "€€". */
 export function priceText(p: Place): string {
-  return "€".repeat(p.price);
+  return p.priceRange ? formatPriceRange(p.priceRange) : "€".repeat(p.price);
 }
 
 export function expectedWhere(p: Place): string {
@@ -139,5 +140,5 @@ export function expectedType(p: Place): string {
 }
 
 export function expectedPriceLabel(p: Place): string {
-  return PRICE_LABEL[p.price];
+  return p.priceRange ? "por pessoa, sem vinho" : `${PRICE_BAND[p.price]} por pessoa`;
 }
