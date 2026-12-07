@@ -217,6 +217,9 @@ test.describe("the invitation to install", () => {
 
   test("says so once installed", async ({ page }) => {
     await openApp(page, "#/sobre");
+    // A first visit also stores the guide for offline use, and that notice would replace this
+    // one if it came second (Firefox installs the worker later than Chrome): let it come first.
+    await expect(page.locator(".toast")).toContainText("Guia guardado no dispositivo");
     await offerInstall(page, "accepted");
     await page.evaluate(() => window.dispatchEvent(new Event("appinstalled")));
     await expect(page.locator(".toast")).toContainText("Instalado");
