@@ -19,5 +19,13 @@
     "forceConsistentCasingInFileNames": true,
     "allowImportingTsExtensions": true
   },
-  "include": ["src", "tests", "db", "vite.config.ts", "vitest.db.config.ts", "playwright.config.ts"]
+  "include": [
+    "src",
+    "tests",
+    "db",
+    "scripts",
+    "vite.config.ts",
+    "vitest.db.config.ts",
+    "playwright.config.ts"
+  ]
 }

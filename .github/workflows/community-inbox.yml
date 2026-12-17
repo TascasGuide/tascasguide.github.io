@@ -1,0 +1,33 @@
+name: community-inbox
+# Checks Supabase daily for unmoderated suggestions, closure reports, and pending reviews,
+# opening a deduplicated GitHub Issue for each one (never exporting private visitor contacts).
+on:
+  schedule:
+    - cron: "30 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 10 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - name: Sync new Supabase submissions to GitHub Issues
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ ! -f .env.production ]; then
+            echo "Community backend not configured; skipping."
+            exit 0
+          fi
+          set -a; . ./.env.production; set +a
+          pnpm exec tsx scripts/community-inbox.ts
