@@ -1,0 +1,47 @@
+name: Sugerir uma tasca / Suggest a house
+description: Propor uma nova tasca, adega, taberna ou casa de pasto para o guia.
+title: "[Tasca] "
+labels: ["new-place"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        O guia cobre casas tradicionais, honestas e acessíveis (até ~25 € sem vinho) de Coimbra para norte e na Galiza.
+        Se preferires enviar um Pull Request diretamente (manualmente ou com um agente de IA), consulta `CONTRIBUTING.md` e `AGENTS.md`.
+  - type: input
+    id: name
+    attributes:
+      label: Nome da casa / Place name
+      placeholder: Ex. Taberna do Zé
+    validations:
+      required: true
+  - type: input
+    id: town
+    attributes:
+      label: Localidade e distrito / Town and district
+      placeholder: Ex. Braga (Celeirós), Braga
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Porque merece entrar no guia? / Why does it belong?
+      description: O que a torna autêntica, pratos obrigatórios e preço típico por pessoa sem vinho.
+      placeholder: Prato do dia a 10 €, rojões e papas de sarrabulho, clientela da terra...
+    validations:
+      required: true
+  - type: input
+    id: price
+    attributes:
+      label: Preço típico por pessoa sem vinho / Typical price per person
+      placeholder: Ex. 10–14 €
+  - type: input
+    id: link
+    attributes:
+      label: Link (Google Maps, artigo ou rede social)
+      placeholder: https://...
+  - type: textarea
+    id: details
+    attributes:
+      label: Detalhes práticos (opcional) / Practical details
+      description: Morada, telefone, dias de folga, só almoços ou só dinheiro (se souberes de certeza).

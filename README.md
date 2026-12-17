@@ -147,6 +147,17 @@ guide" page.
 `research/build_data.py` is how the first edition (`tascas-norte.html`) and the research files
 were merged into `places.json`. It is kept for provenance; re-running it overwrites manual edits.
 
+## Contributing
+
+Contributions are welcome — new verified houses, corrections, curated routes, moto roads, bug
+fixes, and UX improvements across the [TascasGuide organization](https://github.com/TascasGuide).
+
+- **Humans**: read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for editorial criteria, data rules, and
+  how to open an issue or pull request.
+- **AI coding agents**: read [`AGENTS.md`](./AGENTS.md) (also loaded by [`CLAUDE.md`](./CLAUDE.md))
+  for the full schema, zero-hallucination verification rules, formatting constraints, and required
+  local checks before opening a PR.
+
 ## Why this is not the usual service stack
 
 The house standard is a Fastify service with PostgreSQL in Docker. This project keeps the parts

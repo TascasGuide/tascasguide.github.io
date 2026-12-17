@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sugerir uma tasca no guia (mais rápido)
+    url: https://tascasguide.github.io/#/sugerir
+    about: Envia uma sugestão diretamente no site, sem precisar de conta GitHub.
+  - name: Guia de contribuição (humans & AI agents)
+    url: https://github.com/TascasGuide/tascasguide.github.io/blob/main/CONTRIBUTING.md
+    about: Lê os critérios editoriais e como abrir um Pull Request (incluindo com agentes de IA).

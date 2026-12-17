@@ -1,0 +1,33 @@
+name: Corrigir dados ou assinalar fecho / Report a data fix or closure
+description: Informar que uma casa fechou, mudou de morada, horário, telefone, preço ou método de pagamento.
+title: "[Correção] "
+labels: ["data-fix"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Casa afetada (nome ou ID) / Affected house
+      placeholder: Ex. Tasca do Brito (tasca-do-brito-braga)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Tipo de problema / Kind of issue
+      options:
+        - Fechou permanentemente / Permanently closed
+        - Morada ou pin no mapa errado / Wrong address or map pin
+        - Preço ou faixa de preço desatualizada / Outdated price
+        - Horário, dias de folga ou "só almoços" / Schedule or closing days
+        - Pagamento (aceita cartão / só dinheiro) / Payment method
+        - Telefone errado / Wrong phone
+        - Outro / Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: O que deve ser corrigido? / What needs updating?
+      description: Indica o valor correto e, se possível, quando verificaste ou um link de prova.
+    validations:
+      required: true

@@ -1,0 +1,25 @@
+name: Bug ou melhoria / Bug report or feature request
+description: Reportar um erro na aplicação/mapa/rotas ou propor uma funcionalidade.
+title: "[App] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Tipo / Type
+      options:
+        - Bug
+        - Melhoria / Feature request
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Descrição / Description
+      description: Explica o problema (passos para reproduzir) ou a melhoria proposta.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Dispositivo e browser (se for bug) / Device & browser
+      placeholder: Ex. iPhone 15 / Safari, ou Linux / Firefox
