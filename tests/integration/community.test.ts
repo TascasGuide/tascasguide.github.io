@@ -63,6 +63,8 @@ const defaultSuggestion: SuggestionInput = {
   contact: null,
 };
 
+const EXPECTED_MIGRATIONS = ["0001_community.sql", "0002_service_role_grants.sql"];
+
 let admin: Client | undefined;
 let owner: Client | undefined;
 let visitor: Client | undefined;
@@ -199,15 +201,14 @@ describe.skipIf(!process.env.DATABASE_URL)("community SQL migration integration"
   });
 
   describe("migration runner", () => {
-    it("applies the migration once and records one schema_migrations row", async () => {
-      expect(appliedMigrations).toEqual(["0001_community.sql"]);
+    it("applies every migration once and records each schema_migrations row", async () => {
+      expect(appliedMigrations).toEqual(EXPECTED_MIGRATIONS);
       expect(await migrate(testConnectionString)).toEqual([]);
 
       const result = await requireOwner().query<MigrationRow>(
         "select name from schema_migrations order by name",
       );
-      expect(result.rows).toHaveLength(1);
-      expect(result.rows[0]?.name).toBe("0001_community.sql");
+      expect(result.rows.map((row) => row.name)).toEqual(EXPECTED_MIGRATIONS);
     });
   });
 
@@ -462,7 +463,7 @@ describe.skipIf(!process.env.DATABASE_URL)("community SQL migration integration"
         await owner.query("revoke all on schema_migrations from anon");
       }
       const kept = await owner.query("select name from schema_migrations");
-      expect(kept.rows).toHaveLength(1);
+      expect(kept.rows).toHaveLength(EXPECTED_MIGRATIONS.length);
     });
 
     it("does not allow anon to create tables in public", async () => {
