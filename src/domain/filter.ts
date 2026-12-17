@@ -1,5 +1,7 @@
 import type { Bounds, LatLon } from "./geo.ts";
 import { haversineKm, inBounds } from "./geo.ts";
+import type { Weekday } from "./hours.ts";
+import { isOpenOn, lisbonWeekday } from "./hours.ts";
 import type { Place, PlaceType, Price } from "./schema.ts";
 import { PLACE_TYPES, TYPE_LABEL } from "./schema.ts";
 
@@ -24,6 +26,8 @@ export interface Filters {
   prices: Price[];
   /** Only the "experiências diferentes". */
   special: boolean;
+  /** Only houses known not to rest today. */
+  openToday: boolean;
   /** 0 means no minimum. */
   minRating: number;
   sort: SortKey;
@@ -35,6 +39,7 @@ export const DEFAULT_FILTERS: Filters = {
   region: "",
   prices: [],
   special: false,
+  openToday: false,
   minRating: 0,
   sort: "recommended",
 };
@@ -67,11 +72,13 @@ export function matchesQuery(place: Place, q: string): boolean {
   return words.every((word) => hay.includes(word));
 }
 
-export function matches(place: Place, f: Filters): boolean {
+/** `today` is the weekday "open today" is checked against; it defaults to today in Portugal. */
+export function matches(place: Place, f: Filters, today?: Weekday): boolean {
   if (f.types.length > 0 && !f.types.includes(place.type)) return false;
   if (f.region !== "" && place.region !== f.region) return false;
   if (f.prices.length > 0 && !f.prices.includes(place.price)) return false;
   if (f.special && place.special !== true) return false;
+  if (f.openToday && isOpenOn(place, today ?? lisbonWeekday()) !== true) return false;
   if (f.minRating > 0 && (place.rating ?? 0) < f.minRating) return false;
   return matchesQuery(place, f.q);
 }
@@ -128,6 +135,8 @@ export interface ApplyOptions {
   origin?: LatLon | null;
   /** When given, keep only the places inside these bounds. */
   bounds?: Bounds | null;
+  /** The weekday "open today" means. Defaults to today in Portugal. */
+  today?: Weekday;
 }
 
 export function applyFilters(
@@ -136,16 +145,21 @@ export function applyFilters(
   options: ApplyOptions = {},
 ): Place[] {
   const { bounds, origin } = options;
-  const kept = places.filter((p) => matches(p, f) && (!bounds || inBounds(p, bounds)));
+  const today = options.today ?? lisbonWeekday();
+  const kept = places.filter((p) => matches(p, f, today) && (!bounds || inBounds(p, bounds)));
   return sortPlaces(kept, f.sort, origin);
 }
 
 /** Places per type under every filter except the type filter itself — for the counts on the tabs. */
-export function typeCounts(places: readonly Place[], f: Filters): Record<PlaceType, number> {
+export function typeCounts(
+  places: readonly Place[],
+  f: Filters,
+  today: Weekday = lisbonWeekday(),
+): Record<PlaceType, number> {
   const counts = Object.fromEntries(PLACE_TYPES.map((t) => [t, 0])) as Record<PlaceType, number>;
   const withoutTypes: Filters = { ...f, types: [] };
   for (const place of places) {
-    if (matches(place, withoutTypes)) counts[place.type] += 1;
+    if (matches(place, withoutTypes, today)) counts[place.type] += 1;
   }
   return counts;
 }
@@ -158,6 +172,7 @@ export function activeCount(f: Filters): number {
     (f.region !== "" ? 1 : 0) +
     (f.prices.length > 0 ? 1 : 0) +
     (f.special ? 1 : 0) +
+    (f.openToday ? 1 : 0) +
     (f.minRating > 0 ? 1 : 0)
   );
 }

@@ -31,7 +31,7 @@ test("all five section links work in the desktop header or phone tab bar with ar
 
 test("the brand link returns to the guide start", async ({ page }) => {
   await openApp(page, "#/sobre");
-  const brand = page.getByRole("link", { name: "Tascas do Norte — início" });
+  const brand = page.getByRole("link", { name: "Tascas Guide — início" });
   await expect(brand).toHaveAttribute("href", "#/");
   await brand.click();
   await expectHash(page, "#/");
@@ -130,13 +130,13 @@ test("install invitation dismisses and the About install button consumes the bro
 
 test("each main screen has a useful document title", async ({ page }) => {
   const titles = [
-    ["#/", "Tascas do Norte — comer bem e barato, de Coimbra para cima"],
-    ["#/rotas", "Rotas — Tascas do Norte"],
-    ["#/moto", "Moto: almoço a caminho — Tascas do Norte"],
-    ["#/guardados", "Guardados — Tascas do Norte"],
-    ["#/sobre", "Sobre — Tascas do Norte"],
-    ["#/sugerir", "Sugerir uma casa — Tascas do Norte"],
-    ["#/casa/casa-que-nao-existe", "Casa não encontrada — Tascas do Norte"],
+    ["#/", "Tascas Guide — comer bem e barato, de Coimbra para cima"],
+    ["#/rotas", "Rotas — Tascas Guide"],
+    ["#/moto", "Moto: almoço a caminho — Tascas Guide"],
+    ["#/guardados", "Guardados — Tascas Guide"],
+    ["#/sobre", "Sobre — Tascas Guide"],
+    ["#/sugerir", "Sugerir uma casa — Tascas Guide"],
+    ["#/casa/casa-que-nao-existe", "Casa não encontrada — Tascas Guide"],
   ] as const;
   for (const [hash, title] of titles) {
     await openApp(page, hash);
@@ -215,7 +215,7 @@ test("Tab reaches the main controls and the focused search and filter controls a
   page,
 }) => {
   await openApp(page);
-  const brand = page.getByRole("link", { name: "Tascas do Norte — início" });
+  const brand = page.getByRole("link", { name: "Tascas Guide — início" });
   await expect(brand).toBeVisible();
   await page.keyboard.press("Tab");
   await expect(brand).toBeFocused();

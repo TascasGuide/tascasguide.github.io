@@ -1,4 +1,4 @@
-# Tascas do Norte
+# Tascas Guide
 
 A pocket guide to cheap, traditional places to eat from Coimbra northwards, plus a few across
 the Galician border: 226 houses in 100 towns.
@@ -80,6 +80,12 @@ through Supabase's REST API. Without it the guide still works; the forms are sim
 
 Free projects are paused after a week without activity; `.github/workflows/keepalive.yml` reads
 one row twice a week to prevent that. Delete `.env.production` to publish without reviews.
+
+**Inbox.** `.github/workflows/community-inbox.yml` runs `scripts/community-inbox.ts` once a day:
+every suggestion with status `new` and every review with status `pending` becomes one GitHub
+issue (labels `new-place`, `data-fix`, `community`), never twice, and never with the visitor's
+contact. It needs the repository secret `SUPABASE_SECRET_KEY` (a Supabase secret key) and the
+grants in `db/migrations/0002_service_role_grants.sql`; without the secret it does nothing.
 
 **Moderating.** Nothing a visitor sends is public until you approve it. In the Supabase table
 editor, set `status` to `approved` (or `rejected`) on rows of `reviews`; suggestions arrive in

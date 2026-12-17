@@ -57,7 +57,7 @@ test("Routes lists the six itineraries with days, mode, area, stops and distance
   page,
 }) => {
   await openApp(page, "#/rotas");
-  await expect(page).toHaveTitle("Rotas — Tascas do Norte");
+  await expect(page).toHaveTitle("Rotas — Tascas Guide");
   await expect(page.getByRole("heading", { level: 1, name: "Comer pelo caminho" })).toBeVisible();
   const cards = page.locator(".routes .route-card");
   await expect(cards).toHaveCount(6);
@@ -123,7 +123,7 @@ for (const route of ROUTES) {
     test("shows its title, days, houses in order, legs and totals", async ({ page }) => {
       await openApp(page, `#/rotas/${route.id}`);
       const sum = figures(route);
-      await expect(page).toHaveTitle(`${route.title} — Tascas do Norte`);
+      await expect(page).toHaveTitle(`${route.title} — Tascas Guide`);
       await expect(
         page.getByRole("heading", { level: 1, name: route.title, exact: true }),
       ).toBeVisible();
@@ -321,7 +321,7 @@ test("the back link returns to the list of routes", async ({ page }) => {
 
 test("an unknown route has a not-found page and a way back to the list", async ({ page }) => {
   await openApp(page, "#/rotas/nao-existe");
-  await expect(page).toHaveTitle("Rota — Tascas do Norte");
+  await expect(page).toHaveTitle("Rota — Tascas Guide");
   await expect(page.getByText("Rota não encontrada.", { exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Ver todas as rotas" }).click();
   await expect(page).toHaveURL(/#\/rotas$/);

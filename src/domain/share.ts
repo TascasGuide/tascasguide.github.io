@@ -16,11 +16,11 @@ import type { Loc } from "./url.ts";
 /** The same slug rule as `parseHash` in url.ts: ids travel in paths, so they must be safe. */
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
-export const SITE_NAME = "Tascas do Norte";
+export const SITE_NAME = "Tascas Guide";
 export const IMAGE_WIDTH = 1200;
 export const IMAGE_HEIGHT = 630;
 export const IMAGE_TYPE = "image/png";
-export const IMAGE_ALT = "Capa do guia Tascas do Norte: comer bem e barato, de Coimbra para cima.";
+export const IMAGE_ALT = "Capa do Tascas Guide: comer bem e barato, de Coimbra para cima.";
 
 /** Longest a card description should be; apps cut mid-sentence anyway, we cut at a word. */
 export const DESCRIPTION_MAX = 160;

@@ -14,6 +14,7 @@ import {
   typeCounts,
 } from "../domain/filter.ts";
 import { haversineKm } from "../domain/geo.ts";
+import { weekdayName } from "../domain/hours.ts";
 import type { Price } from "../domain/schema.ts";
 import { PLACE_TYPES, PRICES, TYPE_SHORT } from "../domain/schema.ts";
 import {
@@ -28,6 +29,7 @@ import {
   results,
   setFilters,
   sortByNearest,
+  today,
   userLocation,
 } from "../state/store.ts";
 import { formatCount, Link, plural } from "./bits.tsx";
@@ -100,7 +102,7 @@ function Hero() {
 
 function FilterBar() {
   const f = filters.value;
-  const counts = typeCounts(PLACES, f);
+  const counts = typeCounts(PLACES, f, today.value);
   const total = PLACE_TYPES.reduce((sum, t) => sum + counts[t], 0);
   const extra =
     (f.region !== "" ? 1 : 0) +
@@ -172,27 +174,39 @@ function FilterBar() {
         </button>
       </div>
 
-      <div class="types" role="group" aria-label="Tipo de casa">
+      <div class="types">
         <button
           type="button"
-          class="type"
-          aria-pressed={f.types.length === 0}
-          onClick={() => setFilters({ types: [] })}
+          class="type type--today"
+          aria-pressed={f.openToday}
+          title={`Só casas sem folga hoje, ${weekdayName(today.value)}. Confirma sempre o horário.`}
+          onClick={() => setFilters({ openToday: !f.openToday })}
         >
-          Todas <sup>{total}</sup>
+          <span class="type__dot" aria-hidden="true" />
+          Abertas hoje
         </button>
-        {PLACE_TYPES.map((type) => (
+        <div class="types__group" role="group" aria-label="Tipo de casa">
           <button
-            key={type}
             type="button"
             class="type"
-            aria-pressed={f.types.includes(type)}
-            disabled={counts[type] === 0 && !f.types.includes(type)}
-            onClick={() => setFilters({ types: toggleIn(f.types, type) })}
+            aria-pressed={f.types.length === 0}
+            onClick={() => setFilters({ types: [] })}
           >
-            {TYPE_SHORT[type]} <sup>{counts[type]}</sup>
+            Todas <sup>{total}</sup>
           </button>
-        ))}
+          {PLACE_TYPES.map((type) => (
+            <button
+              key={type}
+              type="button"
+              class="type"
+              aria-pressed={f.types.includes(type)}
+              disabled={counts[type] === 0 && !f.types.includes(type)}
+              onClick={() => setFilters({ types: toggleIn(f.types, type) })}
+            >
+              {TYPE_SHORT[type]} <sup>{counts[type]}</sup>
+            </button>
+          ))}
+        </div>
       </div>
 
       {open.value && (

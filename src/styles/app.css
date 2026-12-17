@@ -1,4 +1,4 @@
-/* Tascas do Norte — a printed pocket guide, on screen.
+/* Tascas Guide — a printed pocket guide, on screen.
    White paper, black ink and hairline rules; cobalt and yellow from the azulejo are the only
    colours. Square corners, no shadows: hierarchy comes from type and rules. */
 
@@ -642,6 +642,38 @@ button.textlink {
 .type sup,
 .tabs sup {
   color: var(--muted);
+}
+
+.types__group {
+  display: contents;
+}
+
+/* "Open today" is a switch, not a type of house: a dot that lights up, and a rule after it. */
+.type--today {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-right: 20px;
+  border-right: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.type__dot {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+}
+
+.type--today[aria-pressed="true"] .type__dot {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.row__rest {
+  font-weight: 700;
+  color: var(--ink);
 }
 
 .facets {

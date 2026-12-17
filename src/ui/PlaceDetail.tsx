@@ -16,6 +16,7 @@ import { monthLabel, PLACES } from "../data/index.ts";
 import { roadsNear } from "../data/roads.ts";
 import { routesThrough } from "../data/routes.ts";
 import { DEFAULT_FILTERS } from "../domain/filter.ts";
+import { isOpenOn } from "../domain/hours.ts";
 import { nearestTo } from "../domain/geo.ts";
 import { clockOf, groupMessage, whatsAppUrl } from "../domain/moto.ts";
 import { mapsDirectionsToUrl, mapsSearchUrl } from "../domain/route.ts";
@@ -41,6 +42,7 @@ import {
   toggleSaved,
   toggleVisited,
   visitedSet,
+  today,
 } from "../state/store.ts";
 import { absoluteUrl, formatCount, formatRating, Link, share } from "./bits.tsx";
 import { PlaceRow } from "./PlaceRow.tsx";
@@ -148,7 +150,12 @@ export function PlaceDetail({ place }: { place: Place }) {
         {place.address && <p class="detail__address">{place.address}</p>}
         {(place.closedDays || place.phone) && (
           <p class="detail__practical">
-            {place.closedDays && <span>{scheduleLabel(place.closedDays)}</span>}
+            {place.closedDays && (
+              <span>
+                {scheduleLabel(place.closedDays)}
+                {isOpenOn(place, today.value) === false && <b class="row__rest"> (hoje)</b>}
+              </span>
+            )}
             {place.closedDays && place.phone && (
               <span class="sep" aria-hidden="true">
                 /

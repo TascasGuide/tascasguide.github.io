@@ -1,6 +1,6 @@
-# Contributing to Tascas do Norte
+# Contributing to Tascas Guide
 
-Thank you for helping build **Tascas do Norte** (`https://github.com/TascasGuide`). This guide
+Thank you for helping build **Tascas Guide** (`https://github.com/TascasGuide`). This guide
 covers every way to contribute — whether you want to suggest a neighborhood tasca in 30 seconds,
 open a data pull request, fix a bug, or use an AI coding agent to help you contribute.
 
@@ -36,7 +36,24 @@ We keep the bar tight so visitors can trust every pin on the map:
 3. **Add or edit a house** in `src/data/places.json` — keep **one JSON object per line** (2-space
    indent) so diffs stay clean. Example:
    ```json
-   {"id": "tasca-exemplo-braga", "name": "Tasca Exemplo", "city": "Braga", "region": "Braga", "type": "tasca", "price": 1, "priceRange": [8, 12], "lat": 41.55032, "lon": -8.42651, "address": "Rua Exemplo 12, 4700-000 Braga", "phone": "+351 253 000 000", "dishes": ["Rojões", "papas de sarrabulho"], "note": "Balcão de bairro, prato do dia honesto e clientela da terra.", "closedDays": "Domingo", "checked": "2026-12", "sources": ["https://..."]}
+   {
+     "id": "tasca-exemplo-braga",
+     "name": "Tasca Exemplo",
+     "city": "Braga",
+     "region": "Braga",
+     "type": "tasca",
+     "price": 1,
+     "priceRange": [8, 12],
+     "lat": 41.55032,
+     "lon": -8.42651,
+     "address": "Rua Exemplo 12, 4700-000 Braga",
+     "phone": "+351 253 000 000",
+     "dishes": ["Rojões", "papas de sarrabulho"],
+     "note": "Balcão de bairro, prato do dia honesto e clientela da terra.",
+     "closedDays": "Domingo",
+     "checked": "2026-12",
+     "sources": ["https://..."]
+   }
    ```
    Key field rules (full schema in `src/domain/schema.ts`):
    - `id`: unique lowercase kebab-case (`<slug>-<town>`).
@@ -63,11 +80,13 @@ with the full schema, editorial bar, formatting rules, and required test command
 knows exactly what to do.
 
 **Example prompts you can give your agent**:
-- *"Read AGENTS.md. Research and verify [Tasca Name] in [Town], add it to `src/data/places.json` if it meets the criteria, and run all required checks."*
-- *"Read AGENTS.md. Verify whether [Tasca Name] is still open and check its address, phone, closing days, and card/cash policy, then update `src/data/places.json`."*
-- *"Read AGENTS.md. Fix issue #123 and run `pnpm lint && pnpm typecheck && pnpm test && pnpm build`."*
+
+- _"Read AGENTS.md. Research and verify [Tasca Name] in [Town], add it to `src/data/places.json` if it meets the criteria, and run all required checks."_
+- _"Read AGENTS.md. Verify whether [Tasca Name] is still open and check its address, phone, closing days, and card/cash policy, then update `src/data/places.json`."_
+- _"Read AGENTS.md. Fix issue #123 and run `pnpm lint && pnpm typecheck && pnpm test && pnpm build`."_
 
 **Ground rules for AI-assisted PRs**:
+
 - **You are responsible for what you submit.** Double-check every place name, coordinate, price,
   phone number, and source URL your agent produces — LLMs frequently hallucinate addresses,
   coordinates, and closed restaurants if they don't verify live sources.
@@ -88,6 +107,7 @@ knows exactly what to do.
 ## Pull Request checklist
 
 Before opening a PR, verify:
+
 - [ ] Changes match the guide's scope and European Portuguese (`pt-PT`) voice.
 - [ ] Every added or updated place is verified against real sources or a recent personal visit.
 - [ ] `pnpm lint`, `pnpm typecheck`, `pnpm test`, and `pnpm build` all pass locally.

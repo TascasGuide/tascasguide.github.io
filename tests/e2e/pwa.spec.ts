@@ -48,7 +48,7 @@ test.describe("what the browser needs to install it", () => {
       icons: { src: string; sizes: string; type: string; purpose?: string }[];
       shortcuts?: { name: string; url: string }[];
     };
-    expect(manifest.name).toContain("Tascas do Norte");
+    expect(manifest.name).toContain("Tascas Guide");
     expect(manifest.short_name.length).toBeLessThanOrEqual(12);
     expect(manifest.display).toBe("standalone");
     // Relative, so the same build installs from any folder it is published in.

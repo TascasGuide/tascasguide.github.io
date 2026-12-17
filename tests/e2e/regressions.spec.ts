@@ -124,7 +124,7 @@ test.describe("the phone's map", () => {
     await openApp(page);
     await showMap(page);
     await expect(page.locator(".app")).toHaveClass(/is-map/);
-    await page.getByRole("link", { name: "Tascas do Norte — início" }).click();
+    await page.getByRole("link", { name: "Tascas Guide — início" }).click();
     await expect(page.locator(".app")).not.toHaveClass(/is-map/);
     await expect(page.locator(".results .row").first()).toBeVisible();
   });

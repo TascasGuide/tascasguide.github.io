@@ -23,7 +23,7 @@ import {
 test("house ficha shows every fact, menu item, address and source link", async ({ page }) => {
   const p = place("restaurante-ze-nabeiro-sabugal");
   await openHouse(page, p.id);
-  await expect(page).toHaveTitle(`${p.name}, ${p.city} — Tascas do Norte`);
+  await expect(page).toHaveTitle(`${p.name}, ${p.city} — Tascas Guide`);
   await expect(detail(page).getByRole("heading", { name: p.name, exact: true })).toBeVisible();
   await expect(detail(page).locator(".overline")).toHaveText(expectedType(p));
   await expect(detail(page).locator(".detail__where")).toHaveText(expectedWhere(p));
@@ -277,7 +277,7 @@ test("an unknown house id shows the no-longer-in-the-guide page and both exits w
   await openApp(page, "#/?q=braga&p=1");
   await openApp(page, "#/casa/casa-que-nao-existe");
   await expect(page.locator(".detail")).toBeVisible();
-  await expect(page).toHaveTitle("Casa não encontrada — Tascas do Norte");
+  await expect(page).toHaveTitle("Casa não encontrada — Tascas Guide");
   await expect(page.getByText("Esta casa já não está no guia.", { exact: true })).toBeVisible();
   await expect(
     page.getByText("O link pode ser antigo, ou a casa fechou e saiu da lista."),

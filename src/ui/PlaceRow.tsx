@@ -1,9 +1,10 @@
 import { Bookmark, Check, Star } from "lucide-preact";
 import type { ComponentChildren } from "preact";
 import { formatKm } from "../domain/geo.ts";
+import { isOpenOn } from "../domain/hours.ts";
 import type { Place } from "../domain/schema.ts";
 import { TYPE_LABEL } from "../domain/schema.ts";
-import { hoveredId, savedSet, toggleSaved, visitedSet } from "../state/store.ts";
+import { hoveredId, savedSet, today, toggleSaved, visitedSet } from "../state/store.ts";
 import { formatRating, Link, PriceMark } from "./bits.tsx";
 
 interface PlaceRowProps {
@@ -61,6 +62,14 @@ export function PlaceRow({ place, km, n, tools, extra }: PlaceRowProps) {
                 /
               </span>
               a {formatKm(km)}
+            </>
+          )}
+          {isOpenOn(place, today.value) === false && (
+            <>
+              <span class="sep" aria-hidden="true">
+                /
+              </span>
+              <b class="row__rest">Folga hoje</b>
             </>
           )}
         </span>

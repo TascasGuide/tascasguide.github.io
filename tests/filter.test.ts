@@ -91,6 +91,20 @@ describe("matches", () => {
     expect(matches(place, makeFilters({ prices: [] }))).toBe(true);
   });
 
+  it("keeps only houses known to open today when asked", () => {
+    const restsMonday = makePlace({ closedDays: "Segunda" });
+    const unknown = makePlace();
+    const on = makeFilters({ openToday: true });
+
+    expect(matches(restsMonday, on, 1)).toBe(false);
+    expect(matches(restsMonday, on, 2)).toBe(true);
+    expect(matches(unknown, on, 2)).toBe(false);
+    expect(matches(restsMonday, makeFilters(), 1)).toBe(true);
+    expect(ids(applyFilters([restsMonday, unknown], on, { today: 3 }))).toEqual([restsMonday.id]);
+    expect(typeCounts([restsMonday, unknown], on, 1).tasca).toBe(0);
+    expect(activeCount(on)).toBe(1);
+  });
+
   it("filters special places only when requested", () => {
     const ordinary = makePlace();
     const special = makePlace({ special: true });

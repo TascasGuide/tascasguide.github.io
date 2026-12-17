@@ -68,7 +68,7 @@ const remove = (page: Page, id: string) =>
 
 test("the empty builder explains the flow, and its links work", async ({ page }) => {
   await openApp(page, MINE);
-  await expect(page).toHaveTitle("A minha rota — Tascas do Norte");
+  await expect(page).toHaveTitle("A minha rota — Tascas Guide");
   await expect(
     page.getByRole("heading", { level: 1, name: "A minha rota", exact: true }),
   ).toBeVisible();
@@ -445,7 +445,7 @@ test("a shared link opened in a fresh browser shows the same stops, read-only", 
   expect(url).toBe(`http://localhost:8080/#/rotas/minha?s=${ids.join(",")}`);
 
   await withFreshPage(browser, testInfo, url ?? "", async (fresh) => {
-    await expect(fresh).toHaveTitle("A minha rota — Tascas do Norte");
+    await expect(fresh).toHaveTitle("A minha rota — Tascas Guide");
     await expect(fresh.getByRole("heading", { level: 1, name: "Uma rota para ti" })).toBeVisible();
     await expect(fresh.locator(".page__head .overline")).toHaveText("Rota recebida por link");
     await expect(fresh.locator(".banner")).toContainText(

@@ -61,7 +61,7 @@ function expectedRide(detour: 2 | 5 | 10 = 5, depart: string | null = null) {
 
 test("the Moto screen introduces the planner before any plan is made", async ({ page }) => {
   await openApp(page, "#/moto");
-  await expect(page).toHaveTitle("Moto: almoço a caminho — Tascas do Norte");
+  await expect(page).toHaveTitle("Moto: almoço a caminho — Tascas Guide");
   await expect(page.getByRole("heading", { level: 1, name: "Almoço a caminho" })).toBeVisible();
   await expect(page.getByText("Diz de onde sai o grupo e para onde vai.")).toBeVisible();
   await expect(nav(page).getByRole("link", { name: "Moto" })).toHaveAttribute(

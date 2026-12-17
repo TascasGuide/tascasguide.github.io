@@ -302,7 +302,7 @@ export function expectGpxEnvelope(gpx: GpxSummary, title: string, fileName: stri
   expect(gpx.wellFormed, "the GPX parses as XML").toBe(true);
   expect(gpx.root).toBe("gpx");
   expect(gpx.version).toBe("1.1");
-  expect(gpx.creator).toBe("Tascas do Norte");
+  expect(gpx.creator).toBe("Tascas Guide");
   expect(gpx.namespace).toBe("http://www.topografix.com/GPX/1/1");
   expect(gpx.metadataName).toBe(title);
 }

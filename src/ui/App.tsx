@@ -99,9 +99,9 @@ function NavLinks({ withIcons }: { withIcons: boolean }) {
 function Masthead() {
   return (
     <header class="masthead">
-      <Link to={sectionLoc("explore")} class="brand" aria-label="Tascas do Norte — início">
+      <Link to={sectionLoc("explore")} class="brand" aria-label="Tascas Guide — início">
         <Tile size={30} />
-        <span class="brand__name">Tascas do Norte</span>
+        <span class="brand__name">Tascas Guide</span>
       </Link>
       <nav class="nav nav--top" aria-label="Secções">
         <NavLinks withIcons={false} />
@@ -161,7 +161,7 @@ function BaseView({ at }: { at: BaseLoc }) {
 }
 
 function titleOf(current: Loc): string {
-  const site = "Tascas do Norte";
+  const site = "Tascas Guide";
   switch (current.view) {
     case "place": {
       const place = PLACE_BY_ID.get(current.id);

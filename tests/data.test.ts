@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { closedWeekdays } from "../src/domain/hours.ts";
 import raw from "../src/data/places.json";
 import { ROUTES } from "../src/data/routes.ts";
 import type { Place } from "../src/domain/schema.ts";
@@ -196,6 +197,13 @@ describe("place schema invariants", () => {
       })
       .map((place) => `${place.id}: ${place.closedDays}`);
     expect(bad).toEqual([]);
+  });
+
+  it("writes every closedDays so the 'open today' filter can read it", () => {
+    const unreadable = raw
+      .filter((place) => place.closedDays && closedWeekdays(place.closedDays) === null)
+      .map((place) => `${place.id}: ${place.closedDays}`);
+    expect(unreadable).toEqual([]);
   });
 
   it("rejects unknown keys", () => {

@@ -52,7 +52,7 @@ describe("query filters", () => {
   it("drops unknown types, prices (the old third tier too), sort orders and minimum ratings", () => {
     expect(
       queryToFilters(
-        "q=petiscos&t=tasca,desconhecido,peixe,tasca&p=3,9,1,foo,3&r=Braga&x=1&s=desconhecido&m=4.9",
+        "q=petiscos&t=tasca,desconhecido,peixe,tasca&p=3,9,1,foo,3&r=Braga&x=1&o=1&s=desconhecido&m=4.9",
       ),
     ).toEqual({
       q: "petiscos",
@@ -60,6 +60,7 @@ describe("query filters", () => {
       region: "Braga",
       prices: [1],
       special: true,
+      openToday: true,
       minRating: 0,
       sort: "recommended",
     });
@@ -78,6 +79,7 @@ describe("query filters", () => {
         region: "Braga",
         prices: [1],
         special: true,
+        openToday: true,
         minRating: 4.7,
         sort: "near",
       },
@@ -87,6 +89,7 @@ describe("query filters", () => {
         region: "Bragança",
         prices: [2],
         special: false,
+        openToday: false,
         minRating: 4.5,
         sort: "name",
       },
@@ -96,6 +99,7 @@ describe("query filters", () => {
         region: "Viseu",
         prices: [1, 2],
         special: true,
+        openToday: true,
         minRating: 0,
         sort: "price",
       },

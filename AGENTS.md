@@ -1,13 +1,13 @@
 # AGENTS.md — Instructions for AI Coding Agents
 
 This file tells AI coding agents (Claude Code, Codex, Cursor, OpenCode, Antigravity, Copilot, etc.)
-how to contribute safely and accurately to **Tascas do Norte** (`TascasGuide/tascasguide.github.io`).
+how to contribute safely and accurately to **Tascas Guide** (`TascasGuide/tascasguide.github.io`).
 
 Read this before editing any file.
 
 ## 1. What this project is
 
-**Tascas do Norte** is a free, static, offline-capable pocket guide (PWA) to cheap, traditional,
+**Tascas Guide** is a free, static, offline-capable pocket guide (PWA) to cheap, traditional,
 non-touristy places to eat in northern Portugal (from Coimbra/Pombal northwards) plus a few just
 across the Galician border.
 
@@ -45,27 +45,28 @@ Keep the stack lightweight, static, and free to host:
 
 ## 3. Repository layout
 
-| Path | Purpose |
-| --- | --- |
-| `src/data/places.json` | Canonical list of houses (**one JSON object per line**; ignored by Prettier). |
-| `src/data/roads.json` | Riding roads for the Moto tab (ignored by Prettier). |
-| `src/data/routes.ts` | Curated multi-stop routes referencing place IDs from `places.json`. |
-| `src/domain/` | Pure TypeScript logic: Zod schemas (`schema.ts`, `moto.ts`), filtering, routing, GPX, URLs, share-page text, form checks. |
-| `src/api/` | Network clients: PostgREST (`community.ts`), Valhalla (`routing.ts`), Photon (`geocode.ts`). |
-| `src/state/` | Preact signals store, routing, localStorage persistence, PWA install state. |
-| `src/ui/` | Preact components and MapLibre map. |
-| `src/styles/app.css` | All styling (light theme default, WCAG AA contrast, 44px touch targets on mobile). |
-| `scripts/` | Build-time static share pages (`share-pages.ts`) and OG image template (`og-image.html`). |
-| `db/migrations/` | Numbered PostgreSQL migrations (`db/migrate.ts` tracks them in `schema_migrations`). |
-| `supabase-setup.sql` | Generated copy of all migrations (`pnpm db:print > supabase-setup.sql`). |
-| `tests/` | Vitest unit tests, PostgreSQL integration tests (`tests/integration/`), Playwright E2E (`tests/e2e/`). |
-| `research/` | Historical research and audit datasets/briefs (reference only; do not edit unless running a dedicated audit). |
+| Path                   | Purpose                                                                                                                                           |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/data/places.json` | Canonical list of houses (**one JSON object per line**; ignored by Prettier).                                                                     |
+| `src/data/roads.json`  | Riding roads for the Moto tab (ignored by Prettier).                                                                                              |
+| `src/data/routes.ts`   | Curated multi-stop routes referencing place IDs from `places.json`.                                                                               |
+| `src/domain/`          | Pure TypeScript logic: Zod schemas (`schema.ts`, `moto.ts`), filtering, rest days (`hours.ts`), routing, GPX, URLs, share-page text, form checks. |
+| `src/api/`             | Network clients: PostgREST (`community.ts`), Valhalla (`routing.ts`), Photon (`geocode.ts`).                                                      |
+| `src/state/`           | Preact signals store, routing, localStorage persistence, PWA install state.                                                                       |
+| `src/ui/`              | Preact components and MapLibre map.                                                                                                               |
+| `src/styles/app.css`   | All styling (light theme default, WCAG AA contrast, 44px touch targets on mobile).                                                                |
+| `scripts/`             | Build-time static share pages (`share-pages.ts`) and OG image template (`og-image.html`).                                                         |
+| `db/migrations/`       | Numbered PostgreSQL migrations (`db/migrate.ts` tracks them in `schema_migrations`).                                                              |
+| `supabase-setup.sql`   | Generated copy of all migrations (`pnpm db:print > supabase-setup.sql`).                                                                          |
+| `tests/`               | Vitest unit tests, PostgreSQL integration tests (`tests/integration/`), Playwright E2E (`tests/e2e/`).                                            |
+| `research/`            | Historical research and audit datasets/briefs (reference only; do not edit unless running a dedicated audit).                                     |
 
 ## 4. Task playbooks
 
 ### A. Adding, updating, or removing a house (`src/data/places.json`)
 
 **Editorial fit**:
+
 - Must be a real, currently open traditional tasca, adega, taberna, casa de pasto, bifana/sandes
   counter, cachorrinho/francesinha snack-bar, or traditional grill/seafood house.
 - Geography: northern Portugal (roughly Coimbra/Pombal northwards: `lat` 39.5–42.6, `lon` -9.3 to
@@ -74,6 +75,7 @@ Keep the stack lightweight, static, and free to host:
   No fine dining, chains, hotel restaurants, or tourist traps.
 
 **Hard accuracy rules (zero hallucination)**:
+
 1. **Never invent or guess facts from memory.** Every house, open status, address, phone,
    coordinate, price range, closing day, payment flag, and dish must come from sources you actually
    opened/verified in your session (or explicit first-hand facts provided by the human contributor).
@@ -111,7 +113,11 @@ Keep the stack lightweight, static, and free to host:
      that contradict `priceRange`.
    - `closedDays`: short Portuguese phrase (`"Domingo"`, `"Segunda e terça"`, or `"Todos os dias"`
      when verified open 7 days). Never put researcher notes like `"confirmar"`, and if `"todos os
-     dias"` appears, the string must start with `"Todos os dias"`.
+dias"` appears, the string must start with `"Todos os dias"`. The "Abertas hoje" filter reads
+     this phrase (`closedWeekdays` in `src/domain/hours.ts`), so stick to weekday names joined by
+     `e` or a range with `a` (`"Segunda a quarta"`); put partial closures in an aside starting
+     with `e` (`"Segunda (e domingo ao jantar)"`). `tests/data.test.ts` fails on a phrase the
+     parser cannot read.
    - `checked`: `"YYYY-MM"` month of verification.
    - `sources`: array of valid `https://` URLs backing the entry (strongly recommended for every
      addition or update).

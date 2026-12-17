@@ -19,7 +19,7 @@ export default defineConfig({
       includeAssets: ["icons/*.png"],
       manifest: {
         id: "./",
-        name: "Tascas do Norte",
+        name: "Tascas Guide",
         short_name: "Tascas",
         description:
           "Guia de tascas, adegas e casas de bairro de Coimbra para cima: mapa, rotas, almoço a caminho para passeios de moto.",

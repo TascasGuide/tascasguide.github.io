@@ -8,6 +8,8 @@ import type { Filters } from "../domain/filter.ts";
 import { applyFilters, DEFAULT_FILTERS } from "../domain/filter.ts";
 import type { Bounds, LatLon } from "../domain/geo.ts";
 import { haversineKm } from "../domain/geo.ts";
+import type { Weekday } from "../domain/hours.ts";
+import { lisbonWeekday } from "../domain/hours.ts";
 import type { Plan, Ride } from "../domain/moto.ts";
 import {
   DEFAULT_PLAN,
@@ -490,8 +492,16 @@ export function focusMap(
   mapFocus.value = { ...target, tick: focusTick };
 }
 
+/** Today's weekday in Portugal. Checked again whenever the app comes back to the front. */
+export const today = signal<Weekday>(lisbonWeekday());
+
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") today.value = lisbonWeekday();
+});
+
 export const results = computed<Place[]>(() =>
   applyFilters(PLACES, filters.value, {
+    today: today.value,
     origin: userLocation.value,
     bounds: boundsOnly.value ? mapBounds.value : null,
   }),

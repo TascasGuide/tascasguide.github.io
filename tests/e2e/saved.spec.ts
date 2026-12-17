@@ -5,7 +5,7 @@ test("Saved empty states explain both lists and Explorar casas returns to Explor
   page,
 }) => {
   await openApp(page, "#/guardados");
-  await expect(page).toHaveTitle("Guardados — Tascas do Norte");
+  await expect(page).toHaveTitle("Guardados — Tascas Guide");
   await expect(page.getByRole("heading", { name: "As tuas casas" })).toBeVisible();
   await expect(page.locator(".progress")).toHaveAttribute(
     "aria-label",
@@ -104,6 +104,6 @@ test("two saved houses can be sent to A minha rota", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Fazer uma rota com 2 casas" })).toBeVisible();
   await page.getByRole("button", { name: "Fazer uma rota com 2 casas" }).click();
   await expectHash(page, "#/rotas/minha");
-  await expect(page).toHaveTitle("A minha rota — Tascas do Norte");
+  await expect(page).toHaveTitle("A minha rota — Tascas Guide");
   await expect(page.getByRole("heading", { name: "A minha rota" })).toBeVisible();
 });

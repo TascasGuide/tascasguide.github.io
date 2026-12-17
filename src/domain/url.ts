@@ -47,6 +47,7 @@ export function queryToFilters(query: string): Filters {
     region: (params.get("r") ?? "").slice(0, 40),
     prices: [...new Set(prices)].sort(),
     special: params.get("x") === "1",
+    openToday: params.get("o") === "1",
     minRating: MIN_RATINGS.includes(minRating) ? minRating : 0,
     sort,
   };
@@ -59,6 +60,7 @@ export function filtersToQuery(f: Filters): string {
   if (f.region !== "") params.set("r", f.region);
   if (f.prices.length > 0) params.set("p", [...f.prices].sort().join(","));
   if (f.special) params.set("x", "1");
+  if (f.openToday) params.set("o", "1");
   if (f.minRating > 0) params.set("m", String(f.minRating));
   if (f.sort !== DEFAULT_FILTERS.sort) params.set("s", f.sort);
   return params.toString();

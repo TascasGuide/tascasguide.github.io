@@ -67,7 +67,7 @@ for (const road of ROADS) {
       page,
     }) => {
       const rows = await openRoad(page, road);
-      await expect(page).toHaveTitle(`${roadTitle(road)} — Tascas do Norte`);
+      await expect(page).toHaveTitle(`${roadTitle(road)} — Tascas Guide`);
       await expect(page.getByText(`${road.ref} · ${road.region}`, { exact: true })).toBeVisible();
       await expect(page.locator(".standfirst")).toHaveText(road.summary);
 
@@ -278,7 +278,7 @@ test("when copying is refused 'Partilhar' says so", async ({ page }) => {
 
 test("an unknown road shows a not-found page with a way out", async ({ page }) => {
   await openApp(page, "#/moto/estrada-que-nao-existe");
-  await expect(page).toHaveTitle("Estrada — Tascas do Norte");
+  await expect(page).toHaveTitle("Estrada — Tascas Guide");
   await expect(page.getByText("Estrada não encontrada.", { exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Ver todas as estradas" }).click();
   await expect(page).toHaveURL(/#\/moto$/);

@@ -29,7 +29,7 @@ async function expectResultCount(count: number, page: Parameters<typeof openApp>
 
 test("Explore lists every house with the hero, statistics and result count", async ({ page }) => {
   await openApp(page);
-  await expect(page).toHaveTitle("Tascas do Norte — comer bem e barato, de Coimbra para cima");
+  await expect(page).toHaveTitle("Tascas Guide — comer bem e barato, de Coimbra para cima");
   await expect(
     page.getByRole("heading", { name: "Comer bem e barato, de Coimbra para cima." }),
   ).toBeVisible();
@@ -413,4 +413,23 @@ test("Explore phone Mapa and Lista toggle switches the visible pane", async ({ p
     await expect(page.locator(".map")).toBeVisible();
     await expect(toggle).not.toBeVisible();
   }
+});
+
+test("Explore 'Abertas hoje' keeps only houses without a rest day today", async ({ page }) => {
+  await openApp(page);
+  const toggle = page.getByRole("button", { name: "Abertas hoje", exact: true });
+  await expect(toggle).toHaveAttribute("aria-pressed", "false");
+  await toggle.click();
+  const open = expected({ ...DEFAULT_FILTERS, openToday: true });
+  expect(open.length).toBeGreaterThan(0);
+  expect(open.length).toBeLessThan(ALL);
+  await expect(toggle).toHaveAttribute("aria-pressed", "true");
+  await expectResultCount(open.length, page);
+  await expectHash(page, "#/?o=1");
+  await expect(page.locator(".row__rest")).toHaveCount(0);
+
+  await page.getByRole("button", { name: "Limpar filtros", exact: true }).click();
+  await expect(toggle).toHaveAttribute("aria-pressed", "false");
+  await expectResultCount(ALL, page);
+  await expectHash(page, "#/");
 });

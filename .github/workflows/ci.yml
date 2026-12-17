@@ -48,7 +48,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: docker build -t tascas-norte .
+      - run: docker build -t tascas-guide .
 
   # The whole guide in real browsers (Chrome, Firefox and Safari's engine) at six window
   # sizes, against the local stack: the built page, the reviews API and its database.

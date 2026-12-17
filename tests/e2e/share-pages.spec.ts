@@ -31,13 +31,13 @@ test.describe("what a preview card is drawn from", () => {
     const html = await response.text();
     // Small enough that a crawler reading only the start of a page gets all of it.
     expect(html.length).toBeLessThan(4000);
-    expect(meta(html, "og:title")).toBe(`${HOUSE.name}, ${HOUSE.city} — Tascas do Norte`);
+    expect(meta(html, "og:title")).toBe(`${HOUSE.name}, ${HOUSE.city} — Tascas Guide`);
     expect(meta(html, "twitter:title")).toBe(meta(html, "og:title"));
     const description = meta(html, "og:description") ?? "";
     expect(description).toContain(HOUSE.city);
     expect(description).toContain(HOUSE.dishes[0] ?? "");
     expect(description.length).toBeLessThanOrEqual(160);
-    expect(meta(html, "og:site_name")).toBe("Tascas do Norte");
+    expect(meta(html, "og:site_name")).toBe("Tascas Guide");
     expect(meta(html, "og:locale")).toBe("pt_PT");
     expect(meta(html, "twitter:card")).toMatch(/^summary/);
     // A name with quotes in it must not break out of the attribute.
@@ -101,7 +101,7 @@ test.describe("what a preview card is drawn from", () => {
   test("the main page carries the card text before its scripts", async ({ request }) => {
     const html = await (await request.get("/")).text();
     const head = html.slice(0, 4000);
-    expect(meta(head, "og:title")).toContain("Tascas do Norte");
+    expect(meta(head, "og:title")).toContain("Tascas Guide");
     expect((meta(head, "og:description") ?? "").length).toBeGreaterThan(40);
     expect(meta(head, "twitter:card")).toBe("summary_large_image");
     // Messaging apps only fetch an image from a full address.

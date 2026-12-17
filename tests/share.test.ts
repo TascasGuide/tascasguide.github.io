@@ -86,7 +86,7 @@ describe("share texts", () => {
   it("names the house and its town, with type, region and dishes in the description", () => {
     expect(xico).toBeDefined();
     const texts = placeShareTexts(xico!);
-    expect(texts.title).toBe(`Casa dos Presuntos "Xico", Porto — Tascas do Norte`);
+    expect(texts.title).toBe(`Casa dos Presuntos "Xico", Porto — Tascas Guide`);
     expect(texts.description).toContain("Tasca e petiscos, Porto.");
     expect(texts.description).toContain("Rojões, salpicão de Cinfães, sandes de presunto.");
     expect(texts.description.length).toBeLessThanOrEqual(DESCRIPTION_MAX);
@@ -107,11 +107,11 @@ describe("share texts", () => {
   });
 
   it("describes routes, the route list, roads and the planner", () => {
-    expect(routeShareTexts(ROUTES[0]!).title).toBe("O clássico do Norte — Tascas do Norte");
+    expect(routeShareTexts(ROUTES[0]!).title).toBe("O clássico do Norte — Tascas Guide");
     expect(routeShareTexts(ROUTES[0]!).description).toContain("Porto, costa até Viana");
-    expect(routesShareTexts().title).toBe("Rotas prontas — Tascas do Norte");
+    expect(routesShareTexts().title).toBe("Rotas prontas — Tascas Guide");
     const road = ROADS[0]!.road;
-    expect(roadShareTexts(road).title).toBe(`${road.ref} ${road.title} — Tascas do Norte`);
+    expect(roadShareTexts(road).title).toBe(`${road.ref} ${road.title} — Tascas Guide`);
     expect(roadShareTexts(road).description).toContain(`${road.km} km, ${road.region}.`);
     expect(motoShareTexts().description).toContain("passeio de moto");
   });
@@ -195,7 +195,7 @@ describe("sharePageUrl", () => {
 
 describe("sharePageHtml", () => {
   const page = (over: Partial<SharePage> = {}): SharePage => ({
-    title: `Casa dos Presuntos "Xico", Porto — Tascas do Norte`,
+    title: `Casa dos Presuntos "Xico", Porto — Tascas Guide`,
     description: "Tasca e petiscos em Porto. Rojões, salpicão de Cinfães.",
     target: "../../#/casa/casa-dos-presuntos-xico-porto",
     ...over,
@@ -204,7 +204,7 @@ describe("sharePageHtml", () => {
   it("escapes the data it is given", () => {
     const html = sharePageHtml(page());
     expect(html).toContain(
-      "<title>Casa dos Presuntos &quot;Xico&quot;, Porto — Tascas do Norte</title>",
+      "<title>Casa dos Presuntos &quot;Xico&quot;, Porto — Tascas Guide</title>",
     );
     expect(html).not.toContain(`<title>Casa dos Presuntos "Xico"`);
     expect(html).toContain('href="../../#/casa/casa-dos-presuntos-xico-porto"');
